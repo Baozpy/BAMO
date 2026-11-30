@@ -1,0 +1,23 @@
+{
+  "protocol": "development LOSO, five disjoint scenarios, sparse observed allocations only",
+  "ridge": 0.1,
+  "score_sha256": "aa2313dd31a92a2ac87992b4dcd7748efcba340708cee1addcf56fd0e0f4ab50",
+  "observation_sha256": "b0161836402901ed560de7afef63ff5a6a5841265bee19a584bf6d0981ac993c",
+  "task_types": [
+    "VS",
+    "other"
+  ],
+  "budgets": "all unique observed costs, macro over scenarios; nontrivial excludes singleton feasible sets",
+  "methods": [
+    "text_only",
+    "text_first_cost",
+    "text_first_recency",
+    "text_first_occurrence",
+    "visual_first",
+    "uniform_feasible",
+    "direct_ridge",
+    "conditional_global_mix",
+    "distribution_aware"
+  ],
+  "caveat": "No independent test; no refit or selection on held-out rewards within folds; hyperparameters chosen in development; no query metadata used for prediction"
+}

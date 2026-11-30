@@ -1,0 +1,26 @@
+{
+  "protocol": "bamo-sfep-development-v3",
+  "model": "qwen3.5:27b",
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "context": 16384,
+  "max_tokens": 4096,
+  "seed": 2026,
+  "temperature": 0,
+  "think": false,
+  "method": "structure_first_evidence",
+  "slot_types": {
+    "p01": "text_singleton",
+    "p02": "image_singleton",
+    "p03": "cross_turn_and",
+    "p04": "cross_modal_and",
+    "p05": "text_or",
+    "p06": "text_or"
+  },
+  "episode_aliases": [
+    "ep01"
+  ],
+  "input_histories_sha256": "509b77b55e8f1f2159ad38f7eb2a459e1463a3e964c9c1d4a3ef74455fde95e4",
+  "script_sha256": "3d8e42e26f6941e7e2cd5649b3768beed91edf924643dfdd104a9588ecd18841",
+  "v2_sha256": "07e0962a3d7365c7077cd5b8b393dd6a40f3a5d17952ff3d127ef6278b275fd4",
+  "scope": "train development; hypotheses only; abstentions retained; no target or reward access"
+}

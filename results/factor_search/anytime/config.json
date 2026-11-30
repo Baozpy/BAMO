@@ -1,0 +1,39 @@
+{
+  "sizes": [
+    8,
+    12,
+    16,
+    24
+  ],
+  "trials": 5,
+  "budgets": [
+    0.15,
+    0.3,
+    0.5
+  ],
+  "node_caps": [
+    0,
+    100,
+    500,
+    2000,
+    10000
+  ],
+  "time_caps": [
+    0.05,
+    0.2,
+    0.5
+  ],
+  "beam_width": 32,
+  "milp_seconds": 2.0,
+  "seed": 3026,
+  "output": "results/factor_search/anytime",
+  "self_test": false,
+  "lambdas": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16
+  ]
+}

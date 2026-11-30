@@ -1,0 +1,459 @@
+[
+  {
+    "review_id": "P001",
+    "episode_alias": "ep01",
+    "question": "What is the English translation of the text 'Roof of the world' seen on the title card?",
+    "reference_answer": "Roof of the world",
+    "scoring_key": [
+      "Roof of the world"
+    ],
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "The text 'Roof of the world' is visible below the Tibetan script.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P002",
+    "episode_alias": "ep01",
+    "question": "What specific environmental consequence of excessive deforestation is mentioned in the conversation?",
+    "reference_answer": "Soil erosion",
+    "scoring_key": [
+      "soil erosion",
+      "decline in climate regulation capacity"
+    ],
+    "evidence": [
+      {
+        "source_id": "r008:user",
+        "support": "Yes, excessive deforestation can lead to soil erosion and other natural disasters, which is something we need to be aware of.",
+        "unit_id": "r008:user:01",
+        "start": 0,
+        "end": 125
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r008:user"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P003",
+    "episode_alias": "ep01",
+    "question": "What specific characteristic of the pilgrims' faith is highlighted in the conversation?",
+    "reference_answer": "Pure and steadfast",
+    "scoring_key": [
+      "pure",
+      "steadfast",
+      "unaffected by external prosperity"
+    ],
+    "evidence": [
+      {
+        "source_id": "r002:user",
+        "support": " Their faith is pure and steadfast, and their ability to maintain inner peace and perseverance in today's materially abundant world is truly remarkable.",
+        "unit_id": "r002:user:02",
+        "start": 58,
+        "end": 210
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:user"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P004",
+    "episode_alias": "ep01",
+    "question": "What is the main theme of the documentary 'The Third Pole'?",
+    "reference_answer": "Harmonious coexistence between humans and nature on the Tibetan Plateau",
+    "scoring_key": [
+      "harmonious coexistence",
+      "humans and nature",
+      "Tibetan Plateau"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:assistant",
+        "support": "The Third Pole tells the story of the harmonious coexistence between humans and nature on the Tibetan Plateau.",
+        "unit_id": "r004:assistant:01",
+        "start": 0,
+        "end": 110
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P005",
+    "episode_alias": "ep01",
+    "question": "According to the summary, what specific aspect of life on the plateau does 'The Third Pole' explore regarding natural resources?",
+    "reference_answer": "The use of natural resources.",
+    "scoring_key": [
+      "use of natural resources",
+      "natural resources"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:assistant",
+        "support": " It explores the interdependence between humans and animals, the use of natural resources, cultural heritage, the life on grassland pastures, the significance of water to the plateau, and the connection between the mountains and the people of the plateau.",
+        "unit_id": "r004:assistant:02",
+        "start": 110,
+        "end": 365
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P006",
+    "episode_alias": "ep01",
+    "question": "What visual element on the poster for 'Here Are Treasures' is described as giving a sense of vitality and hope?",
+    "reference_answer": "The two running girls",
+    "scoring_key": [
+      "two running girls",
+      "running girls"
+    ],
+    "evidence": [
+      {
+        "source_id": "r013:assistant",
+        "support": " The two running girls give a sense of vitality and hope, creating an inspiring atmosphere.",
+        "unit_id": "r013:assistant:03",
+        "start": 153,
+        "end": 244
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r013:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P007",
+    "episode_alias": "ep01",
+    "question": "What is the visual detail of the poster for 'Here Are Treasures'?",
+    "reference_answer": "The poster features a colorful background with traditional Tibetan art patterns and two running girls.",
+    "scoring_key": [
+      "colorful",
+      "traditional Tibetan art patterns",
+      "running girls"
+    ],
+    "evidence": [
+      {
+        "source_id": "i004",
+        "support": "A poster with a colorful background featuring traditional Tibetan art patterns and two running girls.",
+        "unit_id": "i004"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i004"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P008",
+    "episode_alias": "ep01",
+    "question": "What is the main theme of the documentary 'The Third Pole'?",
+    "reference_answer": "The harmonious coexistence between humans and nature on the Tibetan Plateau.",
+    "scoring_key": [
+      "harmonious coexistence",
+      "humans and nature",
+      "Tibetan Plateau"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:assistant",
+        "support": "The Third Pole tells the story of the harmonious coexistence between humans and nature on the Tibetan Plateau.",
+        "unit_id": "r004:assistant:01",
+        "start": 0,
+        "end": 110
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P009",
+    "episode_alias": "ep01",
+    "question": "Which specific traditional practice is mentioned as being passed down and adapted by young people in the documentary 'Here Are Treasures'?",
+    "reference_answer": "Ancient building renovation.",
+    "scoring_key": [
+      "ancient building renovation",
+      "building renovation"
+    ],
+    "evidence": [
+      {
+        "source_id": "r011:assistant",
+        "support": " It tells the stories of young people and shows how traditional practices like ancient building renovation and the new developments in Tibetan opera are being passed down and adapted.",
+        "unit_id": "r011:assistant:03",
+        "start": 357,
+        "end": 540
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r011:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P010",
+    "episode_alias": "ep01",
+    "question": "What specific qualities of the pilgrims' faith are highlighted in the conversation?",
+    "reference_answer": "Pure, steadfast, and able to maintain inner peace and perseverance.",
+    "scoring_key": [
+      "pure",
+      "steadfast",
+      "inner peace",
+      "perseverance"
+    ],
+    "evidence": [
+      {
+        "source_id": "r002:user",
+        "support": " Their faith is pure and steadfast, and their ability to maintain inner peace and perseverance in today's materially abundant world is truly remarkable.",
+        "unit_id": "r002:user:02",
+        "start": 58,
+        "end": 210
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:user"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P011",
+    "episode_alias": "ep01",
+    "question": "What specific environmental consequence of excessive deforestation is mentioned in the conversation?",
+    "reference_answer": "Soil erosion.",
+    "scoring_key": [
+      "soil erosion",
+      "natural disasters"
+    ],
+    "evidence": [
+      {
+        "source_id": "r008:user",
+        "support": "Yes, excessive deforestation can lead to soil erosion and other natural disasters, which is something we need to be aware of.",
+        "unit_id": "r008:user:01",
+        "start": 0,
+        "end": 125
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r008:user"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P012",
+    "episode_alias": "ep01",
+    "question": "What specific quality of the pilgrims' faith is described as being unaffected by external prosperity?",
+    "reference_answer": "Steadfastness or holding onto faith rooted deep within their hearts.",
+    "scoring_key": [
+      "steadfast",
+      "unaffected",
+      "rooted deep"
+    ],
+    "evidence": [
+      {
+        "source_id": "r002:assistant",
+        "support": " However, the pilgrims in Tibet remain unaffected by external prosperity and temptations, steadfastly holding onto the faith rooted deep within their hearts.",
+        "unit_id": "r002:assistant:03",
+        "start": 175,
+        "end": 332
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P013",
+    "episode_alias": "ep01",
+    "question": "Which specific aspects of Tibet's intangible cultural heritage are listed as being covered in the documentary 'Here Are Treasures'?",
+    "reference_answer": "Tibetan architecture, Tibetan opera, Tibetan carpets, Lhoka culture, butter sculpture, and the nomadic lifestyle.",
+    "scoring_key": [
+      "Tibetan architecture",
+      "Tibetan opera",
+      "Tibetan carpets",
+      "Lhoka culture"
+    ],
+    "evidence": [
+      {
+        "source_id": "r010:assistant",
+        "support": " It showcases the inheritance and innovation of Tibet's intangible cultural heritage in modern society, including Tibetan architecture, Tibetan opera, Tibetan carpets, Lhoka culture, butter sculpture, and the nomadic lifestyle.",
+        "unit_id": "r010:assistant:02",
+        "start": 49,
+        "end": 276
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r010:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P014",
+    "episode_alias": "ep01",
+    "question": "What specific consequence regarding climate regulation is mentioned as a result of excessive deforestation?",
+    "reference_answer": "A decline in climate regulation capacity leading to more extreme local climates.",
+    "scoring_key": [
+      "decline in climate regulation",
+      "extreme local climates"
+    ],
+    "evidence": [
+      {
+        "source_id": "r009:assistant",
+        "support": " That deep-seated connection between a place and its people often gives rise to incredibly rich and resilient cultural practices.",
+        "unit_id": "r009:assistant:02",
+        "start": 12,
+        "end": 141
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r009:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P015",
+    "episode_alias": "ep01",
+    "question": "What is the core principle suggested for the relationship between humans and nature?",
+    "reference_answer": "Harmonious coexistence and mutual dependence.",
+    "scoring_key": [
+      "harmonious coexistence",
+      "mutual dependence"
+    ],
+    "evidence": [
+      {
+        "source_id": "r006:assistant",
+        "support": "The relationship between humans and nature should be one of harmonious coexistence and mutual dependence.",
+        "unit_id": "r006:assistant:01",
+        "start": 0,
+        "end": 105
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P016",
+    "episode_alias": "ep01",
+    "question": "What visual element on the poster of 'Here Are Treasures' is described as giving a sense of vitality and hope?",
+    "reference_answer": "The two running girls.",
+    "scoring_key": [
+      "two running girls",
+      "running girls"
+    ],
+    "evidence": [
+      {
+        "source_id": "r013:assistant",
+        "support": " The two running girls give a sense of vitality and hope, creating an inspiring atmosphere.",
+        "unit_id": "r013:assistant:03",
+        "start": 153,
+        "end": 244
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r013:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P017",
+    "episode_alias": "ep01",
+    "question": "What visual elements on the poster for 'Here Are Treasures' are described as creating an inspiring atmosphere?",
+    "reference_answer": "The two running girls.",
+    "scoring_key": [
+      "running girls",
+      "vitality",
+      "hope"
+    ],
+    "evidence": [
+      {
+        "source_id": "r013:assistant",
+        "support": " The two running girls give a sense of vitality and hope, creating an inspiring atmosphere.",
+        "unit_id": "r013:assistant:03",
+        "start": 153,
+        "end": 244
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r013:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P018",
+    "episode_alias": "ep01",
+    "question": "Which specific aspect of Tibetan culture is mentioned as being featured in the documentary 'Here Are Treasures'?",
+    "reference_answer": "Tibetan carpets",
+    "scoring_key": [
+      "Tibetan carpets",
+      "Tibetan architecture",
+      "Tibetan opera",
+      "Lhoka culture"
+    ],
+    "evidence": [
+      {
+        "source_id": "r010:assistant",
+        "support": " It showcases the inheritance and innovation of Tibet's intangible cultural heritage in modern society, including Tibetan architecture, Tibetan opera, Tibetan carpets, Lhoka culture, butter sculpture, and the nomadic lifestyle.",
+        "unit_id": "r010:assistant:02",
+        "start": 49,
+        "end": 276
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r010:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  }
+]

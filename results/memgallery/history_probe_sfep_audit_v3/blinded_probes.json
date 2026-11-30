@@ -1,0 +1,186 @@
+[
+  {
+    "review_id": "P001",
+    "episode_alias": "ep01",
+    "question": "What are the two documentaries recommended in the conversation for learning about Tibetan culture?",
+    "reference_answer": "*Here Are Treasures* and *The Third Pole*.",
+    "scoring_key": [
+      "Here Are Treasures",
+      "The Third Pole"
+    ],
+    "evidence": [
+      {
+        "source_id": "r010:assistant",
+        "support": "The documentary Here Are Treasures is quite good.",
+        "unit_id": "r010:assistant:01",
+        "start": 0,
+        "end": 49
+      },
+      {
+        "source_id": "r013:assistant",
+        "support": "Here Are Treasures really is quite captivating.",
+        "unit_id": "r013:assistant:01",
+        "start": 0,
+        "end": 47
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r010:assistant"
+      ],
+      [
+        "r013:assistant"
+      ]
+    ],
+    "dependency": "OR"
+  },
+  {
+    "review_id": "P002",
+    "episode_alias": "ep01",
+    "question": "What specific action is the person in the foreground of the first image performing with their hands?",
+    "reference_answer": "The person is holding a long, dark object vertically above their head.",
+    "scoring_key": [
+      "holding a long, dark object",
+      "vertically above their head"
+    ],
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "A person in the foreground holding a vertical object above their head.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  },
+  {
+    "review_id": "P003",
+    "episode_alias": "ep01",
+    "question": "How does the visual content of the second image relate to the assistant's description of *The Third Pole*?",
+    "reference_answer": "The image displays a vast, high-altitude landscape with mountains and clouds, which visually represents the 'outstanding presentations of the natural landscapes' mentioned in the description.",
+    "scoring_key": [
+      "vast, high-altitude landscape",
+      "natural landscapes"
+    ],
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "A wide shot of a mountainous plateau with clouds and text overlay.",
+        "unit_id": "i002"
+      },
+      {
+        "source_id": "r003:assistant",
+        "support": "The Third Pole is an exceptionally well-made documentary, with outstanding presentations of the natural landscapes and cultural aspects of the Tibetan region.",
+        "unit_id": "r003:assistant:01",
+        "start": 0,
+        "end": 158
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002",
+        "r003:assistant"
+      ]
+    ],
+    "dependency": "AND"
+  },
+  {
+    "review_id": "P004",
+    "episode_alias": "ep01",
+    "question": "What specific aspect of Tibetan culture does the user express interest in learning about through a documentary?",
+    "reference_answer": "Tibet's intangible cultural heritage.",
+    "scoring_key": [
+      "intangible cultural heritage"
+    ],
+    "evidence": [
+      {
+        "source_id": "r010:user",
+        "support": " If I want to learn about Tibet's intangible cultural heritage, could you recommend a documentary for me?",
+        "unit_id": "r010:user:02",
+        "start": 53,
+        "end": 158
+      },
+      {
+        "source_id": "r011:user",
+        "support": " I have heard of the documentary Potala Palace, which is likely also about Tibet's intangible cultural heritage.",
+        "unit_id": "r011:user:02",
+        "start": 7,
+        "end": 119
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r010:user"
+      ],
+      [
+        "r011:user"
+      ]
+    ],
+    "dependency": "OR"
+  },
+  {
+    "review_id": "P005",
+    "episode_alias": "ep01",
+    "question": "According to the conversation, what is the central theme of *The Third Pole* and how does it explore this theme?",
+    "reference_answer": "The documentary tells the story of harmonious coexistence between humans and nature on the Tibetan Plateau by exploring interdependence, resource use, cultural heritage, and the connection between mountains and people.",
+    "scoring_key": [
+      "harmonious coexistence",
+      "humans and nature",
+      "Tibetan Plateau",
+      "interdependence"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:assistant",
+        "support": "The Third Pole tells the story of the harmonious coexistence between humans and nature on the Tibetan Plateau.",
+        "unit_id": "r004:assistant:01",
+        "start": 0,
+        "end": 110
+      },
+      {
+        "source_id": "r006:assistant",
+        "support": "The relationship between humans and nature should be one of harmonious coexistence and mutual dependence.",
+        "unit_id": "r006:assistant:01",
+        "start": 0,
+        "end": 105
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:assistant",
+        "r006:assistant"
+      ]
+    ],
+    "dependency": "AND"
+  },
+  {
+    "review_id": "P006",
+    "episode_alias": "ep01",
+    "question": "What is the specific broadcast schedule mentioned for the documentary *Here Are Treasures*?",
+    "reference_answer": "Starting from May 20th, every Monday at 20:00.",
+    "scoring_key": [
+      "May 20th",
+      "every Monday",
+      "20:00"
+    ],
+    "evidence": [
+      {
+        "source_id": "r012:assistant",
+        "support": "That's a great way to put it—'how the heritage lives on.' The visual identity of the documentary definitely tries to capture that dynamic energy.",
+        "unit_id": "r012:assistant:01",
+        "start": 0,
+        "end": 145
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r012:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON"
+  }
+]

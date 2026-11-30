@@ -1,0 +1,39 @@
+{
+  "answer": "D7:IMG_004",
+  "meta": {
+    "allocation": "111:LDDDD",
+    "answer_bytes": 3378,
+    "case_id": "d8955f5b05383735b34bea56",
+    "episode_id": "Fashion_Personal_Care_Lifestyle_Shopping::D7",
+    "image_bytes": 1958,
+    "image_hashes": [
+      "4d9e7a4e3c38679f404ee6ee8c0181823b0c0b391337206fe5dbe3082fe1854c"
+    ],
+    "memory_bytes": 6941,
+    "point": "VS",
+    "prompt_sha256": "96946127ea540f1d3616254a9b72a2499a0a40f8b6a0bf9cca59681391f63be7",
+    "query_id": "Fashion_Personal_Care_Lifestyle_Shopping::qa_0038",
+    "retained_rounds": 16,
+    "total_rounds": 16,
+    "user_bytes": 1605
+  },
+  "raw_response": {
+    "created_at": "2026-11-28T11:09:40.079463Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 9,
+    "eval_duration": 1225499000,
+    "load_duration": 1685958,
+    "message": {
+      "content": "D7:IMG_004",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 471,
+    "prompt_eval_count": 1491,
+    "prompt_eval_duration": 8710545000,
+    "total_duration": 10041811250
+  },
+  "seconds": 10.043783457993413,
+  "source_case_id": "722f6da327ae62a64f0f6f70"
+}

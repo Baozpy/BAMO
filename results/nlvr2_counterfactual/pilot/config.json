@@ -1,0 +1,54 @@
+{
+  "protocol": "nlvr2-mapped-images-json-1",
+  "model": "qwen3.5:27b",
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "source": "/Users/bao/Documents/GitHub/BAMO/data/nlvr2/pilot/samples.json",
+  "source_sha256": "9f96cd585fc7eeb538294e1092b9afe26db7dd58cc5f0ae0ab4b4b24a5afe8b5",
+  "source_image_sha256": [
+    [
+      "e887a2bec55591d3862dae5419713f578e13c32ea77cf93141259a44f06cb580",
+      "46a0bc49c2f3551765e8dec3e293e2a38908e395f3fdff378f457ae93e09cd8b"
+    ],
+    [
+      "6eb94d48ab67ddae0000efd4e05706b90c5dd306d7c2c1f5d587cbd7ba5028db",
+      "de52a35a0d6b609896957b887e124d65ae27199e907d60012225dfe0d53c52df"
+    ],
+    [
+      "d449de19bcad708bb13322543bbe3f25b846035479d590b69c4930ce2e2259e7",
+      "3486345120319011e87e586212e37b53cf20327fe1a05c4a83a7e6ced77d9a4e"
+    ],
+    [
+      "81126aff2bf1e053034c50403f27bad4c25e1cb690b44c125292ae8399c3bb30",
+      "4785480432a63214b1a874f55ffe97d6dcba261341308720400a977e1b5bdd13"
+    ],
+    [
+      "ca8341bbcc28751e3f5b3a0048fdf93f446a332453588e3c6246c9b34b691d96",
+      "e439b2b50be48fd71c6a583881427a68a42cb1d88e9e3850b3d76140aa319647"
+    ],
+    [
+      "661f0a07d1448d07b26d1a3e40952c63df3d4dbb4561f9ae81fa397bb4ff69c1",
+      "76dff2522c3992933f45d1b696030b565fe74ad8c595af1e6f1deea260f4b810"
+    ],
+    [
+      "01d26e6980c316dc9232866dfaa4ced721243dd666814b1a89d875c30b95a557",
+      "5618dea8db00189850bdc482ae9e022efe9a3d4257eebe2f830304063868d3e4"
+    ],
+    [
+      "2ac8580f787614ce1f9705d47d3498d1761c0a2e6836a6504fc46dbcc0b6c54a",
+      "396c6e8a09caa14523e325e2bc2b98096ac6d336e712a8e56ed949c3b5d2a57e"
+    ]
+  ],
+  "context": 8192,
+  "seed": 2026,
+  "temperature": 0,
+  "think": false,
+  "num_predict": 128,
+  "jpeg_quality": 90,
+  "resize": "LANCZOS",
+  "modes": {
+    "discard": null,
+    "low": 128,
+    "medium": 384
+  },
+  "purpose": "development_only_viewer_assets"
+}

@@ -1,0 +1,534 @@
+{
+  "protocol": "mmdu-contextual-bank-v1",
+  "split": "train",
+  "batch": 1,
+  "plan_sha256": "6b3b76206eb3298d4327c78fba923070ac1139c5fa18e3936b76c855bcf7065f",
+  "manifest": [
+    {
+      "episode_id": "80",
+      "path_group": "80",
+      "cutoff_turn": 2,
+      "n": 3,
+      "images": [
+        {
+          "image_id": 1,
+          "source_path": "/mmdu_pics/Bk1GhUc1RhkB7W4Vrv75_1.jpg",
+          "resolved_path": "/Users/bao/Documents/GitHub/Analysis_VLM_memory_decay/MMDU-main/_mmdu_pics/mmdu_pics/Bk1GhUc1RhkB7W4Vrv75_1.jpg",
+          "sha256": "82cc49db221b1dc316b63ec0601e5d5577127f286ae1134ad7bd94e3ce7e5b56",
+          "width": 1280,
+          "height": 960,
+          "representations": {
+            "D": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "L": {
+              "bytes": 5533,
+              "sha256": "e555c0c7793bf52a28d68e4798d9d3db2dc10b5300c7bd3f1894195a6ca54d2b"
+            },
+            "M": {
+              "bytes": 43627,
+              "sha256": "ae11bd1ffc55917ff8f2342b114f83fd7abd18da704ee4038320258c625202fc"
+            }
+          }
+        },
+        {
+          "image_id": 2,
+          "source_path": "/mmdu_pics/Bk1GkxU1S0JD0Zp0MvdW_2.jpg",
+          "resolved_path": "/Users/bao/Documents/GitHub/Analysis_VLM_memory_decay/MMDU-main/_mmdu_pics/mmdu_pics/Bk1GkxU1S0JD0Zp0MvdW_2.jpg",
+          "sha256": "4c7dbc8b6d3259ee49d4275c6b98c169228ac4b2bba0c5a44b05d5a41e29392a",
+          "width": 2800,
+          "height": 2128,
+          "representations": {
+            "D": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "L": {
+              "bytes": 3931,
+              "sha256": "48d9471853e84f56821344321cde07d29ff1cdf8880da8418fafa9ea314662b9"
+            },
+            "M": {
+              "bytes": 23919,
+              "sha256": "8576aac0036ad47c3f6bb5da9c3f12e9ee1dd1be48ca2f6d02daf7b8ce0b8217"
+            }
+          }
+        },
+        {
+          "image_id": 3,
+          "source_path": "/mmdu_pics/Bk1Gkz41S0JD0Zp0Mvqd_1.jpg",
+          "resolved_path": "/Users/bao/Documents/GitHub/Analysis_VLM_memory_decay/MMDU-main/_mmdu_pics/mmdu_pics/Bk1Gkz41S0JD0Zp0Mvqd_1.jpg",
+          "sha256": "16b150f8496675cd8db96a0ec02824c35f6be7ef8b8274ff5a8e57393b764041",
+          "width": 1024,
+          "height": 768,
+          "representations": {
+            "D": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "L": {
+              "bytes": 4390,
+              "sha256": "d22b134a6cb688dee88d3b4daf60c820659b4c754d04ca894c551a7bce34a884"
+            },
+            "M": {
+              "bytes": 29225,
+              "sha256": "79d64e6fd70b1705ae41786c193c21a6aa0dc0d4151f8445f21d58a1ef83435c"
+            }
+          }
+        }
+      ],
+      "query_turns": [
+        4,
+        6
+      ],
+      "states": [
+        [
+          "question_only",
+          "DDD"
+        ],
+        [
+          "full",
+          "DDD"
+        ],
+        [
+          "question_only",
+          "DLD"
+        ],
+        [
+          "full",
+          "DLD"
+        ],
+        [
+          "question_only",
+          "LDL"
+        ],
+        [
+          "full",
+          "LDL"
+        ],
+        [
+          "question_only",
+          "LLL"
+        ],
+        [
+          "full",
+          "LLL"
+        ]
+      ],
+      "text_increment_bytes": 4964,
+      "question_only_bytes": 309,
+      "low_bytes": [
+        5533,
+        3931,
+        4390
+      ]
+    },
+    {
+      "episode_id": "58",
+      "path_group": "58",
+      "cutoff_turn": 10,
+      "n": 4,
+      "images": [
+        {
+          "image_id": 1,
+          "source_path": "/mmdu_pics/Bk1GhN81SR3DuQtEdfkU_1.jpg",
+          "resolved_path": "/Users/bao/Documents/GitHub/Analysis_VLM_memory_decay/MMDU-main/_mmdu_pics/mmdu_pics/Bk1GhN81SR3DuQtEdfkU_1.jpg",
+          "sha256": "2041f609424955f326d73d5ac49cbe0b78936688895b8ce1d592379e0e16cb63",
+          "width": 3117,
+          "height": 4706,
+          "representations": {
+            "D": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "L": {
+              "bytes": 4466,
+              "sha256": "264fa76a179da6b5e7caf2b37901779281a20316e4e9294fab735c455e3eaa0c"
+            },
+            "M": {
+              "bytes": 25906,
+              "sha256": "b048a0267a28b082af69fbf56d8241d2ee0d94077b416e188160f23e6832a850"
+            }
+          }
+        },
+        {
+          "image_id": 2,
+          "source_path": "/mmdu_pics/Bk1GhZA08VWC2b30RI0P_1.jpg",
+          "resolved_path": "/Users/bao/Documents/GitHub/Analysis_VLM_memory_decay/MMDU-main/_mmdu_pics/mmdu_pics/Bk1GhZA08VWC2b30RI0P_1.jpg",
+          "sha256": "4a39926be9383372b0af51ef130494612a304153095da82d0b8424c1627c7226",
+          "width": 1920,
+          "height": 1301,
+          "representations": {
+            "D": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "L": {
+              "bytes": 6211,
+              "sha256": "48071f545a2b7a292836248ad08d617fb8215e70bc049863ae3969b5759ac007"
+            },
+            "M": {
+              "bytes": 36582,
+              "sha256": "99aa3e89c17526c00057530d80d9e6a066b5847e6a7537d5e1ab52e68d717ad0"
+            }
+          }
+        },
+        {
+          "image_id": 3,
+          "source_path": "/mmdu_pics/Bk1Ghek1Sj5ArBwjXfYL_1.jpg",
+          "resolved_path": "/Users/bao/Documents/GitHub/Analysis_VLM_memory_decay/MMDU-main/_mmdu_pics/mmdu_pics/Bk1Ghek1Sj5ArBwjXfYL_1.jpg",
+          "sha256": "07401c7b895c8250ef10720d17de7f1a3d3dc45dc4f484abb9ab49341b6afb6f",
+          "width": 1920,
+          "height": 1374,
+          "representations": {
+            "D": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "L": {
+              "bytes": 7127,
+              "sha256": "9c07b4f9a6cfa3a691de1c6cc7535d19fde6acfdb09dcdecdc1dd800de556664"
+            },
+            "M": {
+              "bytes": 42085,
+              "sha256": "bf49f37898d3f12734e6fb85195ce25aa995daa7ebfdfc528f20639166988ead"
+            }
+          }
+        },
+        {
+          "image_id": 4,
+          "source_path": "/mmdu_pics/Bk1Ghgk1SkVAwaauuhwv_1.jpg",
+          "resolved_path": "/Users/bao/Documents/GitHub/Analysis_VLM_memory_decay/MMDU-main/_mmdu_pics/mmdu_pics/Bk1Ghgk1SkVAwaauuhwv_1.jpg",
+          "sha256": "7c4552a228f28454a696ca1e792ba4878d5387c562c12c9b2bbe3604cc104289",
+          "width": 1200,
+          "height": 795,
+          "representations": {
+            "D": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "L": {
+              "bytes": 5039,
+              "sha256": "ecaf573bd7efbf6922a40d673bfd3bee77cd24e7908692faa648bdc6000b9d72"
+            },
+            "M": {
+              "bytes": 28670,
+              "sha256": "4bc79baf9b40dc5a70c6c97eecffb98a1281e033a3d9df3cb0da59b6a8e7d358"
+            }
+          }
+        }
+      ],
+      "query_turns": [
+        14,
+        17
+      ],
+      "states": [
+        [
+          "question_only",
+          "DDDD"
+        ],
+        [
+          "full",
+          "DDDD"
+        ],
+        [
+          "question_only",
+          "DDLD"
+        ],
+        [
+          "full",
+          "DDLD"
+        ],
+        [
+          "question_only",
+          "LLDL"
+        ],
+        [
+          "full",
+          "LLDL"
+        ],
+        [
+          "question_only",
+          "LLLL"
+        ],
+        [
+          "full",
+          "LLLL"
+        ]
+      ],
+      "text_increment_bytes": 22416,
+      "question_only_bytes": 1095,
+      "low_bytes": [
+        4466,
+        6211,
+        7127,
+        5039
+      ]
+    },
+    {
+      "episode_id": "0",
+      "path_group": "0",
+      "cutoff_turn": 7,
+      "n": 5,
+      "images": [
+        {
+          "image_id": 1,
+          "source_path": "/mmdu_pics/Bk7v-yLxK0zil8279f1u_1.jpg",
+          "resolved_path": "/Users/bao/Documents/GitHub/Analysis_VLM_memory_decay/MMDU-main/_mmdu_pics/mmdu_pics/Bk7v-yLxK0zil8279f1u_1.jpg",
+          "sha256": "67d7da8b0221c972b8783127a9ca990fd6332f1de0a856e5acf6e57d52c8cfad",
+          "width": 400,
+          "height": 300,
+          "representations": {
+            "D": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "L": {
+              "bytes": 6066,
+              "sha256": "ee552a79f7cd4facfbec9c3a22c03bd97896e79fd3f9adff0891f77352e53644"
+            },
+            "M": {
+              "bytes": 39900,
+              "sha256": "00d5a8901e15222cc60f64e788819d4c39a97863d42f573c7af9db7b8122fcf6"
+            }
+          }
+        },
+        {
+          "image_id": 2,
+          "source_path": "/mmdu_pics/Bk7v-yXxK0zil8279f11_1.jpg",
+          "resolved_path": "/Users/bao/Documents/GitHub/Analysis_VLM_memory_decay/MMDU-main/_mmdu_pics/mmdu_pics/Bk7v-yXxK0zil8279f11_1.jpg",
+          "sha256": "dbd70de4be7300c489dcc4e86155d73fb4000beeb5fe1ff7dff55134788bf835",
+          "width": 400,
+          "height": 300,
+          "representations": {
+            "D": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "L": {
+              "bytes": 8969,
+              "sha256": "b9bf0f4d7f484671d11f80eeb7477dfc08690c4c536f906a628173901f744d47"
+            },
+            "M": {
+              "bytes": 55253,
+              "sha256": "30b2c0232b156d4448a9bee72bf6ecac98e2a79f4fab303ccf1be3ab0594f0e9"
+            }
+          }
+        },
+        {
+          "image_id": 3,
+          "source_path": "/mmdu_pics/Bk7v-yXxK0zil8279f2M_1.jpg",
+          "resolved_path": "/Users/bao/Documents/GitHub/Analysis_VLM_memory_decay/MMDU-main/_mmdu_pics/mmdu_pics/Bk7v-yXxK0zil8279f2M_1.jpg",
+          "sha256": "6464da12bca87d23d1edcea9be8c883b5fc18f9d380c692a956bc2910cd0b12f",
+          "width": 239,
+          "height": 180,
+          "representations": {
+            "D": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "L": {
+              "bytes": 7720,
+              "sha256": "720984d107de11a80b7ea59321eb3c30256c164b462d3672e7556fcba45e2039"
+            },
+            "M": {
+              "bytes": 22772,
+              "sha256": "a5ac2a84a76cb3b22bdfaaa63e4b40b4e09995cb5b2bdb7207b845e4e0782fbc"
+            }
+          }
+        },
+        {
+          "image_id": 4,
+          "source_path": "/mmdu_pics/Bk7v-ybxK0zil8279f2S_1.jpg",
+          "resolved_path": "/Users/bao/Documents/GitHub/Analysis_VLM_memory_decay/MMDU-main/_mmdu_pics/mmdu_pics/Bk7v-ybxK0zil8279f2S_1.jpg",
+          "sha256": "1f8dbd1e24e2c3be7f9cc7a9bb1b9860574300809d9f3c524d171f9b5a90dac6",
+          "width": 327,
+          "height": 245,
+          "representations": {
+            "D": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "L": {
+              "bytes": 9598,
+              "sha256": "edf024f08eeeef5c978297c0905357febfea1a139a3dc41837e3b5e00ba9ebff"
+            },
+            "M": {
+              "bytes": 51620,
+              "sha256": "c824dcb529262e1f43dfa071307cd0edeffd20ae0502f7e96aa455744a25ebba"
+            }
+          }
+        },
+        {
+          "image_id": 5,
+          "source_path": "/mmdu_pics/Bk7v-ybxK0zil8279f2l_1.jpg",
+          "resolved_path": "/Users/bao/Documents/GitHub/Analysis_VLM_memory_decay/MMDU-main/_mmdu_pics/mmdu_pics/Bk7v-ybxK0zil8279f2l_1.jpg",
+          "sha256": "85fd2f3b263df7b1a8e30858abd41eb2dd7c1f0630f3ecae665626026e5babcd",
+          "width": 300,
+          "height": 198,
+          "representations": {
+            "D": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "L": {
+              "bytes": 9288,
+              "sha256": "d07087d31f3aa49044493ca80337800fec1c50bdb30b6cf38e02ba5ab198ea6c"
+            },
+            "M": {
+              "bytes": 40322,
+              "sha256": "0860d1e91f51ad40e3495cce7fa7e67ddd6c0e296f33352f48113c5545b1b82e"
+            }
+          }
+        }
+      ],
+      "query_turns": [
+        8,
+        12
+      ],
+      "states": [
+        [
+          "question_only",
+          "DDDDD"
+        ],
+        [
+          "full",
+          "DDDDD"
+        ],
+        [
+          "question_only",
+          "DLLDD"
+        ],
+        [
+          "full",
+          "DLLDD"
+        ],
+        [
+          "question_only",
+          "LDDLL"
+        ],
+        [
+          "full",
+          "LDDLL"
+        ],
+        [
+          "question_only",
+          "LLLLL"
+        ],
+        [
+          "full",
+          "LLLLL"
+        ]
+      ],
+      "text_increment_bytes": 15470,
+      "question_only_bytes": 847,
+      "low_bytes": [
+        6066,
+        8969,
+        7720,
+        9598,
+        9288
+      ]
+    }
+  ],
+  "order": [
+    "d0ee30f6bf1126c1ffc3438f",
+    "5b74349cfc585675ce6ca2eb",
+    "7f2d1e9a7c6017dd41a1087c",
+    "694abd84a4a1ea1302ba4d15",
+    "62b87681f3aaefb3ae40eda2",
+    "e2dc40da96b5c7e29c5079fd",
+    "4b00f47d4aa5a51efa3d0301",
+    "87324617a826112fcd9cf4e1",
+    "c07baeb4bded99f995400b15",
+    "a79f8df0108594cc987f6a28",
+    "1eec90c4938e09080f01509d",
+    "4cc5c67fc7c26149e7710439",
+    "625de4aec7ad8c355f4e6687",
+    "8416f01d157d23e746471052",
+    "937a8d2c45475a7be5cf2d33",
+    "b45e4143174d7ba57b22b7c2",
+    "b0c60131f6eb4ea85067e89a",
+    "164c018413437872a662fb18",
+    "bc99413764745c47b99fa239",
+    "ab6d58a753e09782407599c1",
+    "6e073d2ed4ec11c131f89507",
+    "9e24a51f8b2086dca31a9d9f",
+    "9dbd60df0a8461c7d817eb89",
+    "3bd66f4d321a89842d7d6657",
+    "abed61f8f3f418f03eac128e",
+    "a1e1efe5d27725766d229385",
+    "991ad74540ca9d72e5d8f5f6",
+    "1cb07fe85abdc619fa7ab76b",
+    "04516e051466a06b206ee2b1",
+    "b3d42dd8d61c693b0d41aacc",
+    "e271d3a93d431860b2d26ca2",
+    "74a9bfe1978ad499385d824f",
+    "d309dc1d096917dee4cc2317",
+    "d71a9c0927249e4215508198",
+    "99c50c040a3170ae69be0b93",
+    "bc6da3046a695bf880791ee5",
+    "4878e5d5fe3cdc033360e229",
+    "0121e44df7d93887745f1ff7",
+    "863c202fd33a5fc9dc418e6d",
+    "42f9d50b2c0e36be133a4300",
+    "1ebac1704d25af4e5e087947",
+    "2b7645cd2e7f26c99b759cd2",
+    "19456962f2041ee4aa3aa122",
+    "2d6d5516ff176d90fbc38184",
+    "e5025531e6df157f3e76e88f",
+    "335786930b634316baa4a031",
+    "252dda010a6acf5b45613f08",
+    "46aef42d1e8e1e4ea31b002f"
+  ],
+  "prompt_hashes": {
+    "d0ee30f6bf1126c1ffc3438f": "a0a50c796a17cb90a878eac8103ea4feafcddad11011898b2455b9bc5124515b",
+    "5b74349cfc585675ce6ca2eb": "368ed4cb6d0fdeffb911851fe7d9cd19c3b216379ba377d30155df9ea2e4f4a9",
+    "7f2d1e9a7c6017dd41a1087c": "6412aa2bae08beec02ef2311086fb5e3a98da0e2a919727bdea796779e070da3",
+    "694abd84a4a1ea1302ba4d15": "23de1f94c5a1da217fef11f47da8201d996b8e3fd8fc18e44eb1ae0334bb4e49",
+    "62b87681f3aaefb3ae40eda2": "cc6eff5768ca1fae6259edc5ead3d6894e1c2bfc67d9c6e87d362422c17aa5d5",
+    "e2dc40da96b5c7e29c5079fd": "a811759543c9a3406eadc0e9869962acf721628a9b5c0854bb444f63bdbab165",
+    "4b00f47d4aa5a51efa3d0301": "3aefee3175b1c9499e57e7e06022d6f9ea7ccb9ecb361e9ce477ce8bb01f79e5",
+    "87324617a826112fcd9cf4e1": "caf1485371a2a1d2944c6ca59dbe389c71a4f7390d7b16857a5d53f08f01d58d",
+    "c07baeb4bded99f995400b15": "cce7d9f130fc8d16fe7efa710b65fe2500310489ee164134c9cef521f71c95dc",
+    "a79f8df0108594cc987f6a28": "1f3aabecc487e1441316b107ae3932a4dde75b17203234c56f8af98ce8fa3414",
+    "1eec90c4938e09080f01509d": "898843ea75c73b73dcff61b226e4d48a31eeb3e555c5ba5258a95bdaf13bf7d4",
+    "4cc5c67fc7c26149e7710439": "40b67111240c4d9e9e394cd64f0cd764c0e9c52a5e3e54a83b582f29a1c9e39c",
+    "625de4aec7ad8c355f4e6687": "b068e96866ff0a13970f372b232d9166147e4031ffee40074d86daf808348bc6",
+    "8416f01d157d23e746471052": "53fffa0d3956da79d0a66e09404801f4262ebfe8a885f6789f22d022af62fb3c",
+    "937a8d2c45475a7be5cf2d33": "7e9d8dcf46e5eef749309a70abe29d01b304061f73904191aed8bdc42e95b825",
+    "b45e4143174d7ba57b22b7c2": "f3c4454ff98f1a835df177891b8d441f273f317cb14f5600bb6b833b4ebf4655",
+    "b0c60131f6eb4ea85067e89a": "cbcb4ad1d9fdb94bd611bdd8883f89b8d70d18187b37be6a8bb6e340ba323544",
+    "164c018413437872a662fb18": "ae74002e2a3527e5b69c80086e8bda1cab3ae4f3c74a099cff258fdcc8a39260",
+    "bc99413764745c47b99fa239": "ff2527f599e362e7638e97efcc7ba2d77c8a223a509f41a6cc76ae9aa99f218c",
+    "ab6d58a753e09782407599c1": "85ab71292bc8d91eb3ca6ff1121fbdc797b5cee6b5efe1e8610e37a238db06dd",
+    "6e073d2ed4ec11c131f89507": "8fae75338b93f9c25f3f882d01bca6e222ecce7b0cd7cf76029da21ad1a55246",
+    "9e24a51f8b2086dca31a9d9f": "819438547bb355c6bc8ce5a92eb45c844bcc22c7c5e4d9a6e245cf0b4db629c0",
+    "9dbd60df0a8461c7d817eb89": "364a4c1e436e80bf74d69b88172422b5dfa9b9e47efd11a0d114319e0278bc28",
+    "3bd66f4d321a89842d7d6657": "47fef216a6b7bba85e9645df5d72ba22d0423e6be5eeca36fa16af1ec0c2f319",
+    "abed61f8f3f418f03eac128e": "0859c9db1142ea75419c4a7c709fd7570c9f4d6b13f5c9a4dfd7edb477f85007",
+    "a1e1efe5d27725766d229385": "e8169e7f263a16504a0c31502c7e253fc2e964fe6048eb5c2016867294edebee",
+    "991ad74540ca9d72e5d8f5f6": "5aead6786f0066bccfa943be6395c752e138cc4b39e2ad76bb6776715f926099",
+    "1cb07fe85abdc619fa7ab76b": "b5748d993ec6722df5a78b75d4fccfa403b3c08657486c31a7203a69c1f136f5",
+    "04516e051466a06b206ee2b1": "d053ae3d68b6052779039dfd89172423c2cdeeea179f6c5a8c09a7b0372ff2c7",
+    "b3d42dd8d61c693b0d41aacc": "64c98b5f71ff2fb4a49102722fe4fb5a0e80fa07c5ae5bed41b307bb169b20b2",
+    "e271d3a93d431860b2d26ca2": "bdd42354bb1a0f632bce1e07afd9bfb4846453c7628bc7719db7e89f471a983a",
+    "74a9bfe1978ad499385d824f": "c782ee152ec5665aded4f4986c9b750584f4d31109ea2734bad043814a0cd323",
+    "d309dc1d096917dee4cc2317": "d0d88749d8fc993a15c53c62cfda8880f658dca2bdeed2dff0871b00cfae8dcb",
+    "d71a9c0927249e4215508198": "a4c0ebffb25793a5426428fa13fa5a72716ddc2f726dbe11d9d5679541e40176",
+    "99c50c040a3170ae69be0b93": "679815711dc973c45331e5585e73067fc26e03006269f8c612469187891c644c",
+    "bc6da3046a695bf880791ee5": "5767fa9ff97a5a0d0a0997873628f0530889039a5a9bee773bcf959f02b011ea",
+    "4878e5d5fe3cdc033360e229": "51f258b68656ae00e38b61f9003e0caac6bfd47bcb5f56c4106ecd20343705d8",
+    "0121e44df7d93887745f1ff7": "a594320cf230af2f67f900521bce882390403de052abdfc6ec8f7d31fb31f46f",
+    "863c202fd33a5fc9dc418e6d": "f16465145e96c8b2d5086900c85277a02a3035afc7c5845664daf07fde2bec65",
+    "42f9d50b2c0e36be133a4300": "2a272a9e854dac8afbd34d7240f464aa72d0be01a1f0f9f4d0174f39043a3f3e",
+    "1ebac1704d25af4e5e087947": "7fa9b3da905f9da43711bbd9ec52c637836243036c9b81cb152b6d98539e9c86",
+    "2b7645cd2e7f26c99b759cd2": "2bb3d4b332239b5cf1c910e7e1ea7e6824f16a918e67edeafb9babcfac1829d4",
+    "19456962f2041ee4aa3aa122": "4fd32c83672f959229d3b13f525526d4e8b769f162d0c13501418599b0e58dd5",
+    "2d6d5516ff176d90fbc38184": "5a53402c07e6a11cd2206a9296bfabc9614324e1c48d7270ef24dc80c5710e45",
+    "e5025531e6df157f3e76e88f": "57a0683fa60f3459d81845332fd0d555d7972191d2b3d1c390a61299e0ee9aa3",
+    "335786930b634316baa4a031": "901e044ca1b413d5cf494e2728390eaeaef93e1dc255b7c6a597880dfc5f5879",
+    "252dda010a6acf5b45613f08": "b613aff14282ee5881b327a71a4878cd7f9fd177557e76cf0f73fee34343972f",
+    "46aef42d1e8e1e4ea31b002f": "e3640067226d1323952430570f9915521f592238b77025897e0d3219666ff2eb"
+  }
+}

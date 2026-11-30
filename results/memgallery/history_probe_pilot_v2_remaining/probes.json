@@ -1,0 +1,332 @@
+[
+  {
+    "question": "What specific characteristic of the pilgrims' faith is highlighted in the conversation?",
+    "reference_answer": "Pure and steadfast",
+    "scoring_key": [
+      "pure",
+      "steadfast",
+      "unaffected by external prosperity"
+    ],
+    "evidence": [
+      {
+        "source_id": "r002:user",
+        "support": " Their faith is pure and steadfast, and their ability to maintain inner peace and perseverance in today's materially abundant world is truly remarkable.",
+        "unit_id": "r002:user:02",
+        "start": 58,
+        "end": 210
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:direct_generation:01",
+    "episode_alias": "ep01",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What is the main theme of the documentary 'The Third Pole'?",
+    "reference_answer": "Harmonious coexistence between humans and nature on the Tibetan Plateau",
+    "scoring_key": [
+      "harmonious coexistence",
+      "humans and nature",
+      "Tibetan Plateau"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:assistant",
+        "support": "The Third Pole tells the story of the harmonious coexistence between humans and nature on the Tibetan Plateau.",
+        "unit_id": "r004:assistant:01",
+        "start": 0,
+        "end": 110
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:direct_generation:02",
+    "episode_alias": "ep01",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What specific environmental consequence of excessive deforestation is mentioned in the conversation?",
+    "reference_answer": "Soil erosion",
+    "scoring_key": [
+      "soil erosion",
+      "decline in climate regulation capacity"
+    ],
+    "evidence": [
+      {
+        "source_id": "r008:user",
+        "support": "Yes, excessive deforestation can lead to soil erosion and other natural disasters, which is something we need to be aware of.",
+        "unit_id": "r008:user:01",
+        "start": 0,
+        "end": 125
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r008:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:direct_generation:03",
+    "episode_alias": "ep01",
+    "method": "direct_generation"
+  },
+  {
+    "question": "Which specific aspect of Tibetan culture is mentioned as being featured in the documentary 'Here Are Treasures'?",
+    "reference_answer": "Tibetan carpets",
+    "scoring_key": [
+      "Tibetan carpets",
+      "Tibetan architecture",
+      "Tibetan opera",
+      "Lhoka culture"
+    ],
+    "evidence": [
+      {
+        "source_id": "r010:assistant",
+        "support": " It showcases the inheritance and innovation of Tibet's intangible cultural heritage in modern society, including Tibetan architecture, Tibetan opera, Tibetan carpets, Lhoka culture, butter sculpture, and the nomadic lifestyle.",
+        "unit_id": "r010:assistant:02",
+        "start": 49,
+        "end": 276
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r010:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:direct_generation:04",
+    "episode_alias": "ep01",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What visual element on the poster for 'Here Are Treasures' is described as giving a sense of vitality and hope?",
+    "reference_answer": "The two running girls",
+    "scoring_key": [
+      "two running girls",
+      "running girls"
+    ],
+    "evidence": [
+      {
+        "source_id": "r013:assistant",
+        "support": " The two running girls give a sense of vitality and hope, creating an inspiring atmosphere.",
+        "unit_id": "r013:assistant:03",
+        "start": 153,
+        "end": 244
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r013:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:direct_generation:05",
+    "episode_alias": "ep01",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What is the English translation of the text 'Roof of the world' seen on the title card?",
+    "reference_answer": "Roof of the world",
+    "scoring_key": [
+      "Roof of the world"
+    ],
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "The text 'Roof of the world' is visible below the Tibetan script.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:direct_generation:06",
+    "episode_alias": "ep01",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What specific qualities of the pilgrims' faith are highlighted in the conversation?",
+    "reference_answer": "Pure, steadfast, and able to maintain inner peace and perseverance.",
+    "scoring_key": [
+      "pure",
+      "steadfast",
+      "inner peace",
+      "perseverance"
+    ],
+    "evidence": [
+      {
+        "source_id": "r002:user",
+        "support": " Their faith is pure and steadfast, and their ability to maintain inner peace and perseverance in today's materially abundant world is truly remarkable.",
+        "unit_id": "r002:user:02",
+        "start": 58,
+        "end": 210
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:structured_evidence:01",
+    "episode_alias": "ep01",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What is the main theme of the documentary 'The Third Pole'?",
+    "reference_answer": "The harmonious coexistence between humans and nature on the Tibetan Plateau.",
+    "scoring_key": [
+      "harmonious coexistence",
+      "humans and nature",
+      "Tibetan Plateau"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:assistant",
+        "support": "The Third Pole tells the story of the harmonious coexistence between humans and nature on the Tibetan Plateau.",
+        "unit_id": "r004:assistant:01",
+        "start": 0,
+        "end": 110
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:structured_evidence:02",
+    "episode_alias": "ep01",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What specific environmental consequence of excessive deforestation is mentioned in the conversation?",
+    "reference_answer": "Soil erosion.",
+    "scoring_key": [
+      "soil erosion",
+      "natural disasters"
+    ],
+    "evidence": [
+      {
+        "source_id": "r008:user",
+        "support": "Yes, excessive deforestation can lead to soil erosion and other natural disasters, which is something we need to be aware of.",
+        "unit_id": "r008:user:01",
+        "start": 0,
+        "end": 125
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r008:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:structured_evidence:03",
+    "episode_alias": "ep01",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "Which specific aspects of Tibet's intangible cultural heritage are listed as being covered in the documentary 'Here Are Treasures'?",
+    "reference_answer": "Tibetan architecture, Tibetan opera, Tibetan carpets, Lhoka culture, butter sculpture, and the nomadic lifestyle.",
+    "scoring_key": [
+      "Tibetan architecture",
+      "Tibetan opera",
+      "Tibetan carpets",
+      "Lhoka culture"
+    ],
+    "evidence": [
+      {
+        "source_id": "r010:assistant",
+        "support": " It showcases the inheritance and innovation of Tibet's intangible cultural heritage in modern society, including Tibetan architecture, Tibetan opera, Tibetan carpets, Lhoka culture, butter sculpture, and the nomadic lifestyle.",
+        "unit_id": "r010:assistant:02",
+        "start": 49,
+        "end": 276
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r010:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:structured_evidence:04",
+    "episode_alias": "ep01",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What visual elements on the poster for 'Here Are Treasures' are described as creating an inspiring atmosphere?",
+    "reference_answer": "The two running girls.",
+    "scoring_key": [
+      "running girls",
+      "vitality",
+      "hope"
+    ],
+    "evidence": [
+      {
+        "source_id": "r013:assistant",
+        "support": " The two running girls give a sense of vitality and hope, creating an inspiring atmosphere.",
+        "unit_id": "r013:assistant:03",
+        "start": 153,
+        "end": 244
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r013:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:structured_evidence:05",
+    "episode_alias": "ep01",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What is the visual detail of the poster for 'Here Are Treasures'?",
+    "reference_answer": "The poster features a colorful background with traditional Tibetan art patterns and two running girls.",
+    "scoring_key": [
+      "colorful",
+      "traditional Tibetan art patterns",
+      "running girls"
+    ],
+    "evidence": [
+      {
+        "source_id": "i004",
+        "support": "A poster with a colorful background featuring traditional Tibetan art patterns and two running girls.",
+        "unit_id": "i004"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i004"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:structured_evidence:06",
+    "episode_alias": "ep01",
+    "method": "structured_evidence"
+  }
+]

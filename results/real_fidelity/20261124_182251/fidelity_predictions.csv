@@ -1,0 +1,9 @@
+sample_id,category,mode,num_original_images,num_retained_images,ground_truth,prediction,raw_answer,correct,valid_response,memory_bytes,total_pixels,prompt_tokens,generated_tokens,elapsed_seconds,load_seconds
+cw_12,orientation of objects,discard,2,0,A,C,C,0,1,0,0,131,2,10.533885749988258,9.674738209
+cw_12,orientation of objects,medium,2,2,A,B,B,0,1,38523,177792,316,2,4.227361208002549,0.013019083
+cw_12,orientation of objects,low,2,2,A,B,B,0,1,7363,19712,168,2,3.679403332993388,0.004951583
+cw_12,orientation of objects,high,2,2,A,B,B,0,1,96394,718130,849,2,10.758832291990984,0.008786166
+xh_12,economic or social status indicators in images,medium,2,2,B,B,B,1,1,80778,196608,305,2,3.8904672500211746,0.003963958
+xh_12,economic or social status indicators in images,discard,2,0,B,A,A,0,1,0,0,96,2,1.4331012080074288,0.004353291
+xh_12,economic or social status indicators in images,low,2,2,B,B,B,1,1,11702,21760,137,2,2.740259625017643,0.004643791
+xh_12,economic or social status indicators in images,high,2,2,B,B,B,1,1,462370,1397760,1457,2,16.84826187498402,0.015151333

@@ -1,0 +1,17 @@
+{
+  "protocol": "development LOQO; target-informed oracle diagnostics only",
+  "hashes": {
+    "train": "cdef8abd298112fe9be9133cfd17a6a129f3591a9d79cece97840eb700bc3c13",
+    "validation": "adc3e0c2f057c28d632fb4a974b4afe0dce54b38042b346b6faa09b85be40659"
+  },
+  "radii": [
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "reference_summary": "results/memgallery/certified_heldout_development/heldout_summary.csv",
+  "tie_tolerance": 1e-08,
+  "reference_reproduced": true,
+  "test_accessed": false
+}

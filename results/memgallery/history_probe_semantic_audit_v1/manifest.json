@@ -1,0 +1,46 @@
+{
+  "protocol": "bamo-history-probe-semantic-audit-v1",
+  "packet_id": "2dc00016dd61aa8003a31cf00e2465f2f81c0ccf1e96b51fe6270abd1d0d2f8c",
+  "criteria": {
+    "question_valid": "Question is standalone, unambiguous, history-specific, and does not disclose its answer.",
+    "answer_correct": "Reference answer is correct given the complete historical text and original images, without external facts.",
+    "scoring_key_valid": "Scoring keys identify the essential answer content without misleading omissions or unrelated terms.",
+    "evidence_grounded": "Every quoted span or claimed visual observation actually appears in its referenced source.",
+    "groups_sufficient": "Each proposed evidence group independently supports the complete answer; do not rely on other history.",
+    "members_necessary": "Within each group, each member contributes necessary evidence; no redundant member or artificial conjunction."
+  },
+  "history_sha256": "509b77b55e8f1f2159ad38f7eb2a459e1463a3e964c9c1d4a3ef74455fde95e4",
+  "sources": [
+    {
+      "run": "results/memgallery/history_probe_pilot_v2_uniform",
+      "config_sha256": "46d1e689db1216cca4e3df96af501a4e808e62801bf4569a8569c36858869aa2",
+      "probes_sha256": "d7b042fd689dde86c81bf7ea9ca0a9e60ffd51726c83d6d416cf148cc55c6b94",
+      "ledger_sha256": "21bf58b0b1b0cb92ffeea7a0f023b21a3f269ecc163ef6ea2642c11be9e969bf"
+    },
+    {
+      "run": "results/memgallery/history_probe_pilot_v2_remaining",
+      "config_sha256": "04c2705e54c5b17fb8efc00eeedb129d01ef8cbff6478be85abc8bfaa177ec30",
+      "probes_sha256": "e141a3f2af2ceea856eed99286fc6453daac77168a331add050f7494d1b27943",
+      "ledger_sha256": "3053cbac1d8fe3c58f5dfef528b0dbfc88c9fe1c090a023aacf409ec8acf2e14"
+    }
+  ],
+  "generator_settings": {
+    "model": "qwen3.5:27b",
+    "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "context": 16384,
+    "max_tokens": 4096,
+    "temperature": 0,
+    "seed": 2026,
+    "think": false,
+    "probes_per_method": 6,
+    "max_span_chars": 360,
+    "script_sha256": "07e0962a3d7365c7077cd5b8b393dd6a40f3a5d17952ff3d127ef6278b275fd4"
+  },
+  "review_seed": 2026,
+  "episode_count": 1,
+  "probe_count": 18,
+  "blinded_sha256": "1899945a4ca245775c3c3b3f79b15d924d1c2306d4546257f760fed1f27ca195",
+  "mapping_sha256": "0cc708312ffaf3169ac2ef04d95ae9c3a18f5b19465eee93f760f77f984fbc14",
+  "html_sha256": "6ddaf7bb71e9362fe1d39053aa3413eae7433270406185703c9e274934ee903d",
+  "scope": "development-only; human semantic assessment, not causal dependency verification"
+}

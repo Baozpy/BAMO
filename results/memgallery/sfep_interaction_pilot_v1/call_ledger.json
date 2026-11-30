@@ -1,0 +1,50 @@
+[
+  {
+    "arm": "A01",
+    "text_retained": false,
+    "image_retained": true,
+    "prompt_sha256": "de7a7f4b7226bbb2154cd1d0a1f69cf38475ecc629ce0d0289e0c1e9ac9a926b",
+    "image_sha256": "093a70567146562542e6d92feee6bff13b525717523cf8906ab853cce7cefe7e",
+    "status": "completed",
+    "prompt_tokens": 1095,
+    "generated_tokens": 301,
+    "done_reason": "stop",
+    "seconds": 67.776
+  },
+  {
+    "arm": "A11",
+    "text_retained": true,
+    "image_retained": true,
+    "prompt_sha256": "ef99b611c594450a9009636e13e207de3cfe83c7aedcd93338c876e5bee7f5ad",
+    "image_sha256": "093a70567146562542e6d92feee6bff13b525717523cf8906ab853cce7cefe7e",
+    "status": "completed",
+    "prompt_tokens": 1116,
+    "generated_tokens": 135,
+    "done_reason": "stop",
+    "seconds": 32.435
+  },
+  {
+    "arm": "A10",
+    "text_retained": true,
+    "image_retained": false,
+    "prompt_sha256": "0382bec96b052660bc6ae0c70466a1bd6ba3f7f0699600059902986aa581c5e3",
+    "image_sha256": null,
+    "status": "completed",
+    "prompt_tokens": 115,
+    "generated_tokens": 57,
+    "done_reason": "stop",
+    "seconds": 10.364
+  },
+  {
+    "arm": "A00",
+    "text_retained": false,
+    "image_retained": false,
+    "prompt_sha256": "14a43952e4e179890076e191bb57383c0b126e023bd225ced9c29b7d87075fb0",
+    "image_sha256": null,
+    "status": "completed",
+    "prompt_tokens": 94,
+    "generated_tokens": 66,
+    "done_reason": "stop",
+    "seconds": 11.807
+  }
+]

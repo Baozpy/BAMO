@@ -1,0 +1,62 @@
+{
+  "signature": {
+    "prompt_sha256": "0dd0cce521f5645fe440c7bb70288462f2e26d7f0ff5f9b4284e63e0b19a60d3",
+    "image_sha256": []
+  },
+  "parsed": [
+    {
+      "fact_id": "f1",
+      "label": "partial",
+      "turn": 1,
+      "role": "assistant",
+      "quote": "there is even a small wooden structure that looks historic and rustic"
+    },
+    {
+      "fact_id": "f2",
+      "label": "unknown",
+      "turn": null,
+      "role": null,
+      "quote": ""
+    },
+    {
+      "fact_id": "f3",
+      "label": "unknown",
+      "turn": null,
+      "role": null,
+      "quote": ""
+    },
+    {
+      "fact_id": "f4",
+      "label": "partial",
+      "turn": 1,
+      "role": "assistant",
+      "quote": "the road meanders through a forested area"
+    },
+    {
+      "fact_id": "f5",
+      "label": "supported",
+      "turn": 1,
+      "role": "assistant",
+      "quote": "In Image1, the road is flanked by a lush green environment with dense foliage, indicating a rural setting with a significant presence of nature. The trees and greenery envelop the road"
+    },
+    {
+      "fact_id": "f6",
+      "label": "unknown",
+      "turn": null,
+      "role": null,
+      "quote": ""
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 2026,
+      "prompt_sha256": "0dd0cce521f5645fe440c7bb70288462f2e26d7f0ff5f9b4284e63e0b19a60d3",
+      "raw": "{\"judgments\":[{\"fact_id\":\"f1\",\"label\":\"partial\",\"turn\":1,\"role\":\"assistant\",\"quote\":\"there is even a small wooden structure that looks historic and rustic\"},{\"fact_id\":\"f2\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"},{\"fact_id\":\"f3\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"},{\"fact_id\":\"f4\",\"label\":\"partial\",\"turn\":1,\"role\":\"assistant\",\"quote\":\"the road meanders through a forested area\"},{\"fact_id\":\"f5\",\"label\":\"supported\",\"turn\":1,\"role\":\"assistant\",\"quote\":\"In Image1, the road is flanked by a lush green environment with dense foliage... The trees and greenery envelop the road\"},{\"fact_id\":\"f6\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"}]}",
+      "done_reason": "stop",
+      "input_tokens": 1593,
+      "output_tokens": 179,
+      "seconds": 52.02744145899851
+    }
+  ]
+}

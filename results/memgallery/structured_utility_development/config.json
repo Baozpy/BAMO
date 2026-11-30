@@ -1,0 +1,28 @@
+{
+  "input_hashes": {
+    "expansion_zip": "82f4141de375d2a0a9cb34167d22fbde443f6bb7dcd066b60b224149ca6e8b62",
+    "audit_zip": "ce636c26a3a5fc08756213ffbf06a0a0ebf634655fb09cffc4d2a00d3c359176",
+    "pilot_audit_zip": "3b84db1ce1d4478a34848592388ae9a8f7e030b860203468bc411a565aba1464",
+    "prepared_zip": "f40ed697ae1b606a45b164683c949a1668a07c82e84067e5097c9c736934d05c",
+    "source_zip": "7d36f88f89c31ced95e95ed9c2782ff68e66171d3786244e6d7accf2abafb8cb",
+    "pilot_zip": "86dc56477c8875635c325c565706168c285cc38235ac327162f639d17b2773fc"
+  },
+  "alpha": 0.1,
+  "protocol": "five-scenario development LOSO; no held-out query or reward features; fixed sparse text-stage allocations; equal episode weights",
+  "stats": {
+    "total": 552,
+    "allocations": 92,
+    "episodes": 5,
+    "new": 84,
+    "imported_expansion": 172,
+    "new_score_counts": {
+      "0": 44,
+      "1": 28,
+      "0.5": 12
+    },
+    "new_seconds": 1024.5398823329015,
+    "new_prompt_tokens": 58564,
+    "new_generated_tokens": 4227
+  },
+  "notes": "Baseline residual uses pairwise differences against lexical coverage at each source budget; no safety guarantee; early_first and low-unary/high-lexical added as development diagnostics; latter is post-hoc; raw scores for decisions, clipped scores for predictive MSE; byte-weighted integral over [0,full memory cost]"
+}

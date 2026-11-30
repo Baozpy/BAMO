@@ -1,0 +1,39 @@
+{
+  "answer": "Yes. In Round D7:7, the user (Chloe) shares an image of a green dress (D7:IMG_002). Later, in Round D7:11, she proposes a burgundy scarf (D7:IMG_003) specifically to match that dress for winter wear.",
+  "meta": {
+    "allocation": "111:DDDDL",
+    "answer_bytes": 3378,
+    "case_id": "3cca8d3084fe31b1d3f92007",
+    "episode_id": "Fashion_Personal_Care_Lifestyle_Shopping::D7",
+    "image_bytes": 4437,
+    "image_hashes": [
+      "eee9952e2be699f1de2ffe122b9c11a2ffa4a016952acc9a5307d8846dcd1769"
+    ],
+    "memory_bytes": 9420,
+    "point": "TR",
+    "prompt_sha256": "a0ad98a0cf81b384d9af6353801b5014577c3464c7478c950ece6dcdc27e3cee",
+    "query_id": "Fashion_Personal_Care_Lifestyle_Shopping::qa_0034",
+    "retained_rounds": 16,
+    "total_rounds": 16,
+    "user_bytes": 1605
+  },
+  "raw_response": {
+    "created_at": "2026-11-28T11:13:31.1196Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 68,
+    "eval_duration": 10392643000,
+    "load_duration": 5143417,
+    "message": {
+      "content": "Yes. In Round D7:7, the user (Chloe) shares an image of a green dress (D7:IMG_002). Later, in Round D7:11, she proposes a burgundy scarf (D7:IMG_003) specifically to match that dress for winter wear.",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 472,
+    "prompt_eval_count": 1495,
+    "prompt_eval_duration": 8873049000,
+    "total_duration": 19293729250
+  },
+  "seconds": 19.302724041001056,
+  "source_case_id": "e218255418056bf0b0c6223b"
+}

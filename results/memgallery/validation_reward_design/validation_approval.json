@@ -1,0 +1,56 @@
+{
+  "counts": {
+    "allocations": 56,
+    "endpoint_calls": 88,
+    "images": 18,
+    "pending_visual": 8,
+    "queries": 22,
+    "scenarios": 4,
+    "sessions": 5,
+    "singleton_calls": 158
+  },
+  "flagged_query_ids": [
+    "Astronomy_Physics_Scientific_Experiments_Cosmology::qa_0031",
+    "Fashion_Personal_Care_Lifestyle_Shopping::qa_0035",
+    "Music_Dance_Theater_Performance_Learning::qa_0038",
+    "Music_Dance_Theater_Performance_Learning::qa_0040",
+    "Parenting_Commuting_Hobbies_Travel_Gear::qa_0040"
+  ],
+  "image_manifest_sha256": "7e20310486145778aa5d4f9ffa911c36531bd7b3e5cfc4444e69c116387a06fc",
+  "lock_sha256": "0aab9475404c0c2b5ae9f4d5f50b344ad818523140660443d0e7434099dad255",
+  "plan_sha256": "796ab9e691319a6c9cb1bf6fe25455cbb4a58558047b4dbd4c120621ffcf003d",
+  "protocol": "memgallery-validation-reward-v1",
+  "query_ids": [
+    "Astronomy_Physics_Scientific_Experiments_Cosmology::qa_0028",
+    "Astronomy_Physics_Scientific_Experiments_Cosmology::qa_0029",
+    "Astronomy_Physics_Scientific_Experiments_Cosmology::qa_0030",
+    "Astronomy_Physics_Scientific_Experiments_Cosmology::qa_0031",
+    "Astronomy_Physics_Scientific_Experiments_Cosmology::qa_0032",
+    "Fashion_Personal_Care_Lifestyle_Shopping::qa_0033",
+    "Fashion_Personal_Care_Lifestyle_Shopping::qa_0034",
+    "Fashion_Personal_Care_Lifestyle_Shopping::qa_0035",
+    "Fashion_Personal_Care_Lifestyle_Shopping::qa_0038",
+    "Music_Dance_Theater_Performance_Learning::qa_0038",
+    "Music_Dance_Theater_Performance_Learning::qa_0039",
+    "Music_Dance_Theater_Performance_Learning::qa_0040",
+    "Music_Dance_Theater_Performance_Learning::qa_0041",
+    "Parenting_Commuting_Hobbies_Travel_Gear::qa_0009",
+    "Parenting_Commuting_Hobbies_Travel_Gear::qa_0010",
+    "Parenting_Commuting_Hobbies_Travel_Gear::qa_0013",
+    "Parenting_Commuting_Hobbies_Travel_Gear::qa_0014",
+    "Parenting_Commuting_Hobbies_Travel_Gear::qa_0015",
+    "Parenting_Commuting_Hobbies_Travel_Gear::qa_0037",
+    "Parenting_Commuting_Hobbies_Travel_Gear::qa_0038",
+    "Parenting_Commuting_Hobbies_Travel_Gear::qa_0039",
+    "Parenting_Commuting_Hobbies_Travel_Gear::qa_0040"
+  ],
+  "scoring": {
+    "VR_mapping": "score correct image-to-style mapping, not ID set alone; 1 complete, 0.5 meaningful partial, 0 otherwise",
+    "VS": "exact final ID set; F1 secondary; abstention is zero, explanatory candidate IDs not final answers",
+    "note": "AI-assisted assessment, not independent human review.",
+    "other": "1 complete, 0.5 meaningful partial, 0 incorrect or no substantive answer",
+    "sensitivity": "exclude five preflagged queries identically for every allocation; preserve all five sessions even if fewer than four clean queries remain"
+  },
+  "split": "validation",
+  "visual_review_sha256": "eba926f72fb163f72782942e0d648999964b0f1449c8715e50af9f61d04c36f0"
+}

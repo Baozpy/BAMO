@@ -1,0 +1,76 @@
+{
+  "source_sha256": "7d36f88f89c31ced95e95ed9c2782ff68e66171d3786244e6d7accf2abafb8cb",
+  "endpoint_sha256": "891d4c948910a4af2ba52d2b6f4cb9fa3949c90d7d6546044669f34eae51b2be",
+  "prior_audit_sha256": "261e468d464a08c4ab8dd0b26ae3e7352bea8905c0107530485acd39d44b2a44",
+  "verified_cases": 372,
+  "previous_unchanged": 120,
+  "new_cases": 252,
+  "report": {
+    "cached_calls": 120,
+    "cases": 372,
+    "new_calls": 252,
+    "scoring": "pending auxiliary review; no rewards assigned",
+    "seconds": 7137.100256884041,
+    "simulation": false,
+    "stage": "singletons"
+  },
+  "scoring": "AI-assisted fixed judgments; not independent human annotation",
+  "scenarios": {
+    "all": {
+      "allocations": 62,
+      "pareto": 13,
+      "marginals": {
+        "recent": {
+          "zero": 18,
+          "negative": 1,
+          "positive": 2
+        },
+        "full": {
+          "zero": 17,
+          "positive": 1,
+          "negative": 3
+        }
+      }
+    },
+    "exclude_flagged": {
+      "allocations": 62,
+      "pareto": 12,
+      "marginals": {
+        "recent": {
+          "zero": 19,
+          "negative": 1,
+          "positive": 1
+        },
+        "full": {
+          "zero": 18,
+          "positive": 1,
+          "negative": 2
+        }
+      }
+    },
+    "image_set_f1": {
+      "allocations": 62,
+      "pareto": 15,
+      "marginals": {
+        "recent": {
+          "zero": 13,
+          "positive": 6,
+          "negative": 2
+        },
+        "full": {
+          "negative": 5,
+          "positive": 2,
+          "zero": 14
+        }
+      }
+    }
+  },
+  "new_response_scores": {
+    "1": 147,
+    "0": 87,
+    "0.5": 18
+  },
+  "new_seconds": 5566.6188218000025,
+  "new_input_tokens": 269666,
+  "new_output_tokens": 13525
+}

@@ -1,0 +1,26 @@
+{
+  "protocol": "bamo-sfep-p003-image-quality-v1",
+  "review_id": "P003",
+  "question": "How does the visual content of the second image relate to the assistant's description of *The Third Pole*?",
+  "reference_answer": "The image displays a vast, high-altitude landscape with mountains and clouds, which visually represents the 'outstanding presentations of the natural landscapes' mentioned in the description.",
+  "original_scoring_key": [
+    "vast, high-altitude landscape",
+    "natural landscapes"
+  ],
+  "rubric": {
+    "visual_specificity": "Identifies the mountainous landscape and at least one other grounded visual property (clouds, vast scale, or high-altitude plateau); a generic mention of nature alone is insufficient.",
+    "text_visual_connection": "Connects the depicted scenery to the assistant's favorable description of the documentary's presentation of natural landscapes. A generic statement that Tibet has scenery without this connection is insufficient."
+  },
+  "scoring_rule": "Each criterion is yes/no/uncertain. Credit paraphrases; do not require exact keywords. Score = (number of yes)/2 only if both judgments are resolved. Judge answer content, not inferred condition. Do not penalize stated limitations unless requested content is missing.",
+  "answers": [
+    {
+      "response_id": "R01",
+      "answer": "The second image displays the title \"The Third Pole\" against a backdrop of vast, high-altitude landscapes with mountains and clouds. This directly reflects the assistant's description of the documentary as having \"outstanding presentations of the natural landscapes\" of the Tibetan region, visually representing the setting where the story of human-nature coexistence unfolds."
+    },
+    {
+      "response_id": "R02",
+      "answer": "The second image (D8:IMG_002) displays a vast, high-altitude landscape with mountains and clouds, featuring the title \"The Third Pole\" in Chinese and Tibetan. This visual directly corresponds to the assistant's description of the documentary as exploring Tibet's natural environment and its people's relationship with this unique, harsh landscape."
+    }
+  ],
+  "packet_id": "9839334dca3d66aca64ce49b21664c6cfd5268e3247c56010d6c892e6ff37622"
+}

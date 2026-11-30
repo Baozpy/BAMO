@@ -1,0 +1,25 @@
+{
+  "protocol": "bamo-sfep-p003-interaction-v1",
+  "source_packet_id": "6648bb8920d933a66dda11af790f8505577d38b38c4af49601f5964660122c66",
+  "probe_id": "P003",
+  "model": "qwen3.5:27b",
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "context": 8192,
+  "max_tokens": 512,
+  "temperature": 0,
+  "seed": 2026,
+  "think": false,
+  "execution_order": [
+    "A01",
+    "A11",
+    "A10",
+    "A00"
+  ],
+  "image_sha256": "093a70567146562542e6d92feee6bff13b525717523cf8906ab853cce7cefe7e",
+  "rubric": {
+    "visual_specificity": "Identifies the mountainous landscape and at least one other grounded visual property (clouds, vast scale, or high-altitude plateau); a generic mention of nature alone is insufficient.",
+    "text_visual_connection": "Connects the depicted scenery to the assistant's favorable description of the documentary's presentation of natural landscapes. A generic statement that Tibet has scenery without this connection is insufficient."
+  },
+  "scope": "one selected development probe; original image and exact text span; not allocation-level or independent evaluation",
+  "script_sha256": "c26607e8736108c33be89f51b5d944a9acd08097836924839e1dd9f4504c7b65"
+}

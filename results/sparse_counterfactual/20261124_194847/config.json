@@ -1,0 +1,27 @@
+{
+  "model": "qwen3.5:27b",
+  "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "context": 8192,
+  "dataset": "TIGER-Lab/Mantis-Eval",
+  "sample_ids": [
+    "xh_11",
+    "xh_42",
+    "xh_28",
+    "wc_43"
+  ],
+  "modes": [
+    "discard",
+    "low",
+    "medium"
+  ],
+  "max_sides": {
+    "discard": null,
+    "low": 128,
+    "medium": 384
+  },
+  "seed": 2026,
+  "purpose": "within-task reconstruction pilot; not a learned online policy",
+  "reference": "discard",
+  "decision_score": "raw, tie-break by lower bytes",
+  "budget_reference": "cost of highest included resolution for all images"
+}

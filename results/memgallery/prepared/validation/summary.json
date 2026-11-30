@@ -1,0 +1,26 @@
+{
+  "image_references": 25,
+  "observations": 7,
+  "output_hashes": {
+    "config.json": "d2341b89ca66b29940e273ae051fa53c78ac7538b6944d4c4f7755b0636dce53",
+    "evaluation_queries.json": "d0e27504192cde6f70aab57f062c4eb4637bf3cc7668e5f9ed18d78b9f9fa005",
+    "image_manifest.csv": "3caec772fcc2be48a0016bf626b35dec93ad62151282192528cd7002d99912e3",
+    "observations.json": "85eeb7687fe37b83fbab221c21ed2aba76cd380ed4b5e812b87dc7cd2efded44",
+    "scope_review.csv": "1719b654ba9ad3ce1825907fb7edd906d211abafd7594ffd768e959223aa2e3f"
+  },
+  "pilot_candidates": [],
+  "queries": 30,
+  "split": "validation",
+  "structural_plan": {
+    "exhaustive_calls": 816,
+    "image_histogram": {
+      "3": 4,
+      "4": 2,
+      "5": 1
+    },
+    "queries": 30,
+    "scenarios": 5,
+    "sessions": 7
+  },
+  "unique_image_paths": 25
+}

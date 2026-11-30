@@ -1,0 +1,30 @@
+{
+  "protocol": "bamo-history-probe-semantic-audit-v1",
+  "packet_id": "6648bb8920d933a66dda11af790f8505577d38b38c4af49601f5964660122c66",
+  "criteria": {
+    "question_valid": "Question is standalone, unambiguous, history-specific, and does not disclose its answer.",
+    "answer_correct": "Reference answer is correct given the complete historical text and original images, without external facts.",
+    "scoring_key_valid": "Scoring keys identify the essential answer content without misleading omissions or unrelated terms.",
+    "evidence_grounded": "Every quoted span or claimed visual observation actually appears in its referenced source.",
+    "groups_sufficient": "Each proposed evidence group independently supports the complete answer; do not rely on other history.",
+    "members_necessary": "Within each group, each member contributes necessary evidence; no redundant member or artificial conjunction."
+  },
+  "history_sha256": "509b77b55e8f1f2159ad38f7eb2a459e1463a3e964c9c1d4a3ef74455fde95e4",
+  "sources": [
+    {
+      "run": "results/memgallery/history_probe_sfep_pilot_v3",
+      "config_sha256": "2d20c763e379ecd5009aa8d0a72548c33aaa6e3920d6d1c82f48bef76fdf30bc",
+      "probes_sha256": "4327fa4a4a4d19ec66b3d9c8f53efa7d23ef97ad7c9128e3dca8abc342d0de61",
+      "attempts_sha256": "2f6e19f13eb54ef0b4062b66fdf15be006196133725b21036f963a051fa7ed06"
+    }
+  ],
+  "probe_count": 6,
+  "requested_slots": 6,
+  "attempt_status_counts": {
+    "structural_and_lexical_pass": 6
+  },
+  "blinded_sha256": "768032f99578854d55d62288c1ebbfbbee898eb47db4e6b776532633fead7c8f",
+  "mapping_sha256": "e8b5da76f9102240d6516d04b3c9bc821848f110932593260bfef265371a68da",
+  "html_sha256": "0547fe91bd9a369170f81da959a366b22ce2b8caff26a73dd46ca6c225e2d430",
+  "scope": "SFEP development review; accepted subset only; preserve requested-slot denominator"
+}

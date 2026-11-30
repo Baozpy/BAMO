@@ -1,0 +1,11 @@
+method,scope,budgets,win,tie,loss,changed
+unary,all_nontrivial,87,3,78,6,25
+unary,low_nontrivial,30,3,25,2,6
+pairwise_tt,all_nontrivial,87,3,78,6,24
+pairwise_tt,low_nontrivial,30,3,25,2,5
+cross_modal,all_nontrivial,87,3,78,6,24
+cross_modal,low_nontrivial,30,3,25,2,5
+baseline_residual,all_nontrivial,87,4,71,12,29
+baseline_residual,low_nontrivial,30,4,24,2,7
+diagnostic_low_unary_high_lexical,all_nontrivial,87,3,82,2,6
+diagnostic_low_unary_high_lexical,low_nontrivial,30,3,25,2,6

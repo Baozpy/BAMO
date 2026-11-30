@@ -1,0 +1,85 @@
+{
+  "protocol": "bamo-history-online-acquisition-v1",
+  "batch": 13,
+  "scoring_rule": "Judge answer content using only the supplied fixed rubric and reference. Each criterion is yes/no/uncertain; credit paraphrases. Missing required content is no, ambiguity is uncertain. Do not infer or reward the allocation condition. Each of two criteria contributes 0.5.",
+  "answers": [
+    {
+      "response_id": "R001",
+      "probe_id": "Q05",
+      "question": "How does the visual content of the second image relate to the assistant's description of *The Third Pole*?",
+      "reference_answer": "The image displays a vast, high-altitude landscape with mountains and clouds, which visually represents the 'outstanding presentations of the natural landscapes' mentioned in the description.",
+      "original_scoring_key": [
+        "vast, high-altitude landscape",
+        "natural landscapes"
+      ],
+      "rubric": {
+        "visual_specificity": "Identifies the mountainous landscape and at least one other grounded visual property (clouds, vast scale, or high-altitude plateau); a generic mention of nature alone is insufficient.",
+        "text_visual_connection": "Connects the depicted scenery to the assistant's favorable description of the documentary's presentation of natural landscapes. A generic statement that Tibet has scenery without this connection is insufficient."
+      },
+      "answer": "The provided historical conversation and images do not contain any information or description regarding a documentary titled *The Third Pole*. The discussion focuses on the documentary *Here Are Treasures* (associated with image D8:IMG_004). Therefore, it is impossible to answer how the visual content of the second image relates to *The Third Pole* based on the available evidence."
+    },
+    {
+      "response_id": "R002",
+      "probe_id": "Q04",
+      "question": "What is the core principle suggested for the relationship between humans and nature?",
+      "reference_answer": "Harmonious coexistence and mutual dependence.",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "mutual dependence"
+      ],
+      "rubric": {
+        "harmony": "States harmonious coexistence between humans and nature.",
+        "dependence": "States mutual dependence or interdependence between humans and nature."
+      },
+      "answer": "The conversation suggests that the core principle for the relationship between humans and nature is harmony. It highlights how excessive human activity, like deforestation, harms the environment, while cultures developing in harmony with their landscapes demonstrate a resilient and balanced connection. This implies respecting natural limits and coexisting sustainably rather than exploiting resources."
+    },
+    {
+      "response_id": "R003",
+      "probe_id": "Q01",
+      "question": "What is the main theme of the documentary 'The Third Pole'?",
+      "reference_answer": "Harmonious coexistence between humans and nature on the Tibetan Plateau",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "humans and nature",
+        "Tibetan Plateau"
+      ],
+      "rubric": {
+        "theme": "States harmonious coexistence or harmony between humans and nature as the documentary theme.",
+        "setting": "Identifies the Tibetan Plateau as the setting of that theme."
+      },
+      "answer": "Based on the conversation, the main theme of \"The Third Pole\" involves outstanding presentations of the natural landscapes and cultural aspects of the Tibetan region."
+    },
+    {
+      "response_id": "R004",
+      "probe_id": "Q01",
+      "question": "What is the main theme of the documentary 'The Third Pole'?",
+      "reference_answer": "Harmonious coexistence between humans and nature on the Tibetan Plateau",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "humans and nature",
+        "Tibetan Plateau"
+      ],
+      "rubric": {
+        "theme": "States harmonious coexistence or harmony between humans and nature as the documentary theme.",
+        "setting": "Identifies the Tibetan Plateau as the setting of that theme."
+      },
+      "answer": "The main theme of \"The Third Pole\" is the harmonious coexistence between humans and nature on the Tibetan Plateau. It explores interdependence, resource use, cultural heritage, grassland life, water significance, and the connection between mountains and people."
+    },
+    {
+      "response_id": "R005",
+      "probe_id": "Q04",
+      "question": "What is the core principle suggested for the relationship between humans and nature?",
+      "reference_answer": "Harmonious coexistence and mutual dependence.",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "mutual dependence"
+      ],
+      "rubric": {
+        "harmony": "States harmonious coexistence between humans and nature.",
+        "dependence": "States mutual dependence or interdependence between humans and nature."
+      },
+      "answer": "The core principle suggested is harmonious coexistence and mutual dependence. Humans must respect natural laws and avoid disrupting the balance when utilizing nature, as disregarding these laws has historically led to painful lessons."
+    }
+  ],
+  "packet_id": "606a38756ec6b76a63296d6190d77962093086405e593d5190278e30bae0d86c"
+}

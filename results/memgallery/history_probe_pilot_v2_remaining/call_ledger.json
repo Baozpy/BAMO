@@ -1,0 +1,32 @@
+[
+  {
+    "episode_alias": "ep01",
+    "method": "direct_generation",
+    "status": "structural_pass",
+    "requested": 6,
+    "accepted": 6,
+    "prompt_sha256": "dd9cbcf97095982403184dc0bae400fc4ce983f73c5f50dcd8eabc505d4ec814",
+    "schema_sha256": "c607ea6d593d67022d9945e4f61b3fccfa2b2c0386c776274a8ceab6154987d8",
+    "prompt_bytes": 11254,
+    "image_bytes": 212031,
+    "prompt_tokens": 4767,
+    "generated_tokens": 653,
+    "done_reason": "stop",
+    "seconds": 168.628
+  },
+  {
+    "episode_alias": "ep01",
+    "method": "structured_evidence",
+    "status": "structural_pass",
+    "requested": 6,
+    "accepted": 6,
+    "prompt_sha256": "fcb59dbdaaac646fd34c8fca7f1d30921132a0e0dfdc696d777e898bfe93ff63",
+    "schema_sha256": "c607ea6d593d67022d9945e4f61b3fccfa2b2c0386c776274a8ceab6154987d8",
+    "prompt_bytes": 11365,
+    "image_bytes": 212031,
+    "prompt_tokens": 4785,
+    "generated_tokens": 700,
+    "done_reason": "stop",
+    "seconds": 172.183
+  }
+]

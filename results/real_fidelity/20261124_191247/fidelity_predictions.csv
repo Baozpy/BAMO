@@ -1,0 +1,49 @@
+sample_id,category,mode,num_original_images,num_retained_images,ground_truth,prediction,raw_answer,correct,valid_response,memory_bytes,total_pixels,prompt_tokens,generated_tokens,elapsed_seconds,load_seconds,done_reason
+cw_12,orientation of objects,discard,2,0,A,B,"{""answer"": ""B""}",0,1,0,0,138,7,9.256036166043486,6.594217042,stop
+cw_12,orientation of objects,medium,2,2,A,B,"{""answer"": ""B""}",0,1,38523,177792,323,7,4.97977458400419,0.003296375,stop
+cw_12,orientation of objects,low,2,2,A,B,"{""answer"": ""B""}",0,1,7363,19712,175,7,4.09677320800256,0.002865209,stop
+cw_12,orientation of objects,high,2,2,A,B,"{""answer"": ""B""}",0,1,96394,718130,856,7,9.630480541964062,0.003208083,stop
+xh_12,economic or social status indicators in images,medium,2,2,B,B,"{""answer"": ""B""}",1,1,80778,196608,312,7,4.311860957997851,0.003270417,stop
+xh_12,economic or social status indicators in images,discard,2,0,B,B,"{""answer"": ""B""}",1,1,0,0,103,7,2.024088833015412,0.002198791,stop
+xh_12,economic or social status indicators in images,low,2,2,B,B,"{""answer"": ""B""}",1,1,11702,21760,144,7,3.155448291974608,0.005967375,stop
+xh_12,economic or social status indicators in images,high,2,2,B,B,"{""answer"": ""B""}",1,1,462370,1397760,1464,7,16.281405957997777,0.010821208,stop
+xh_28,number of objects,medium,3,3,C,E,"{""answer"": ""E""}",0,1,78192,352896,471,7,6.816801666980609,0.003767708,stop
+xh_28,number of objects,discard,3,0,C,E,"{""answer"": ""E""}",0,1,0,0,104,7,2.028717500041239,0.002211125,stop
+xh_28,number of objects,low,3,3,C,E,"{""answer"": ""E""}",0,1,16377,39296,163,7,3.6325706250499934,0.006643625,stop
+xh_28,number of objects,high,3,3,C,E,"{""answer"": ""E""}",0,1,132629,932680,1024,7,11.151934417022858,0.006961125,stop
+wc_43,Image Reasoning,high,4,4,B,B,"{""answer"": ""B""}",1,1,436688,1048576,1132,7,10.845890291966498,0.0075735,stop
+wc_43,Image Reasoning,discard,4,0,B,C,"{""answer"": ""C""}",0,1,0,0,87,7,1.936783958983142,0.002024708,stop
+wc_43,Image Reasoning,medium,4,4,B,B,"{""answer"": ""B""}",1,1,294486,589824,684,7,9.448364374984521,0.006158375,stop
+wc_43,Image Reasoning,low,4,4,B,B,"{""answer"": ""B""}",1,1,38906,65536,172,7,4.495821083022747,0.002788041,stop
+xh_42,astronomical phenomena visible or inferred in images,discard,3,0,A,B,"{""answer"": ""B""}",0,1,0,0,95,7,2.1836156669887714,0.002714709,stop
+xh_42,astronomical phenomena visible or inferred in images,low,3,3,A,A,"{""answer"": ""A""}",1,1,6649,31744,142,7,3.5284102499717847,0.002663792,stop
+xh_42,astronomical phenomena visible or inferred in images,medium,3,3,A,A,"{""answer"": ""A""}",1,1,33230,285696,402,7,5.392305333982222,0.002409834,stop
+xh_42,astronomical phenomena visible or inferred in images,high,3,3,A,A,"{""answer"": ""A""}",1,1,180161,2031616,2098,7,21.368153916031588,0.009298584,stop
+xh_46,architectural_styles,low,2,2,C,C,"{""answer"": ""C""}",1,1,10991,21760,143,7,3.0708824589964934,0.00266775,stop
+xh_46,architectural_styles,discard,2,0,C,C,"{""answer"": ""C""}",1,1,0,0,102,7,2.2833067079773173,0.003677458,stop
+xh_46,architectural_styles,medium,2,2,C,C,"{""answer"": ""C""}",1,1,69568,196608,311,7,4.36230954201892,0.003194625,stop
+xh_46,architectural_styles,high,2,2,C,C,"{""answer"": ""C""}",1,1,399749,1398784,1463,7,15.892117083014455,0.014261375,stop
+wc_23,Common Sense,high,2,2,A,A,"{""answer"": ""A""}",1,1,543109,1290240,1383,7,14.749950666970108,0.015223375,stop
+wc_23,Common Sense,low,2,2,A,A,"{""answer"": ""A""}",1,1,11197,20096,155,7,3.0180004159919918,0.004553209,stop
+wc_23,Common Sense,medium,2,2,A,A,"{""answer"": ""A""}",1,1,81264,181248,315,7,4.436052291013766,0.003775791,stop
+wc_23,Common Sense,discard,2,0,A,A,"{""answer"": ""A""}",1,1,0,0,118,7,2.1677753329859115,0.004497833,stop
+xh_11,geographical location implications in images,low,3,3,A,A,"{""answer"": ""A""}",1,1,11835,32640,172,7,3.7990431660437025,0.001917042,stop
+xh_11,geographical location implications in images,medium,3,3,A,A,"{""answer"": ""A""}",1,1,80036,294912,424,7,5.548173624963965,0.002783541,stop
+xh_11,geographical location implications in images,high,3,3,A,A,"{""answer"": ""A""}",1,1,462742,2098176,2152,7,23.71506858401699,0.010396291,stop
+xh_11,geographical location implications in images,discard,3,0,A,C,"{""answer"": ""C""}",0,1,0,0,117,7,1.960233292018529,0.003254542,stop
+w_27,Logical Reasoning,low,2,2,A,A,"{""answer"": ""A""}",1,1,9592,24576,128,7,3.25989791698521,0.0077275,stop
+w_27,Logical Reasoning,high,2,2,A,A,"{""answer"": ""A""}",1,1,298515,1572864,1640,7,17.156414708995726,0.006748209,stop
+w_27,Logical Reasoning,medium,2,2,A,A,"{""answer"": ""A""}",1,1,56018,221184,320,7,4.385030334000476,0.006856042,stop
+w_27,Logical Reasoning,discard,2,0,A,C,"{""answer"": ""C""}",0,1,0,0,87,7,2.1479065000312403,0.003066042,stop
+w_33,Difference Description,low,2,2,C,C,"{""answer"": ""C""}",1,1,9530,32768,168,7,3.203208624967374,0.002082958,stop
+w_33,Difference Description,discard,2,0,C,D,"{""answer"": ""D""}",0,1,0,0,119,7,2.2983517089742236,0.001630375,stop
+w_33,Difference Description,medium,2,2,C,C,"{""answer"": ""C""}",1,1,66595,294912,424,7,6.0552198750083335,0.004727417,stop
+w_33,Difference Description,high,2,2,C,C,"{""answer"": ""C""}",1,1,367046,2097152,2184,7,24.508888499985915,0.009158375,stop
+w_15,Complex Reasoning,low,2,2,B,B,"{""answer"": ""B""}",1,1,15201,32768,139,7,3.287960374960676,0.004564708,stop
+w_15,Complex Reasoning,discard,2,0,B,C,"{""answer"": ""C""}",0,1,0,0,90,7,2.0789281249744818,0.002359291,stop
+w_15,Complex Reasoning,medium,2,2,B,B,"{""answer"": ""B""}",1,1,90723,294912,395,7,6.027299959037919,0.006441334,stop
+w_15,Complex Reasoning,high,2,2,B,B,"{""answer"": ""B""}",1,1,404321,2097152,2155,7,24.391369250020944,0.00996325,stop
+xh_4,color of objects,high,2,2,C,C,"{""answer"": ""C""}",1,1,442378,1395712,1465,7,16.605470624985173,0.013155208,stop
+xh_4,color of objects,discard,2,0,C,C,"{""answer"": ""C""}",1,1,0,0,104,7,2.198391458019614,0.002747209,stop
+xh_4,color of objects,medium,2,2,C,C,"{""answer"": ""C""}",1,1,79268,196608,313,7,4.362846083007753,0.003529459,stop
+xh_4,color of objects,low,2,2,C,C,"{""answer"": ""C""}",1,1,12076,21760,145,7,3.279626375006046,0.00324325,stop

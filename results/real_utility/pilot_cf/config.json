@@ -1,0 +1,26 @@
+{
+  "input": "/Users/bao/Documents/GitHub/BAMO/results/nlvr2_counterfactual/pilot",
+  "seed": 2026,
+  "epochs": 100,
+  "cf_weight": 0.5,
+  "rank_weight": 0.0,
+  "device": "cpu",
+  "feature_type": "handcrafted_image_statistics",
+  "split": {
+    "train": [
+      "train-2774-0-0",
+      "train-3205-0-1",
+      "train-4100-0-0",
+      "train-6623-1-1",
+      "train-8968-3-0"
+    ],
+    "val": [
+      "train-10171-0-0"
+    ],
+    "test": [
+      "train-11232-3-0",
+      "train-4933-2-0"
+    ]
+  },
+  "purpose": "pilot_only"
+}

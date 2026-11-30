@@ -1,0 +1,22 @@
+{
+  "protocol": "bamo-history-probe-pilot-v1",
+  "input_histories_sha256": "509b77b55e8f1f2159ad38f7eb2a459e1463a3e964c9c1d4a3ef74455fde95e4",
+  "model": "qwen3.5:27b",
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "context": 16384,
+  "max_tokens": 4096,
+  "temperature": 0,
+  "seed": 2026,
+  "think": false,
+  "methods": [
+    "uniform_evidence",
+    "direct_generation",
+    "structured_evidence"
+  ],
+  "probes_per_method": 6,
+  "episode_aliases": [
+    "ep01"
+  ],
+  "scope": "development only; structural validation does not establish evidence semantics; no target or reward inputs",
+  "script_sha256": "1bd436a91458329dfcf0d30ad8231ccf391c77ec452e5111fd31f408e0bd37f4"
+}

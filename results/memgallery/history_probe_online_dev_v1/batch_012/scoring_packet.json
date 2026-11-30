@@ -1,0 +1,85 @@
+{
+  "protocol": "bamo-history-online-acquisition-v1",
+  "batch": 12,
+  "scoring_rule": "Judge answer content using only the supplied fixed rubric and reference. Each criterion is yes/no/uncertain; credit paraphrases. Missing required content is no, ambiguity is uncertain. Do not infer or reward the allocation condition. Each of two criteria contributes 0.5.",
+  "answers": [
+    {
+      "response_id": "R001",
+      "probe_id": "Q05",
+      "question": "How does the visual content of the second image relate to the assistant's description of *The Third Pole*?",
+      "reference_answer": "The image displays a vast, high-altitude landscape with mountains and clouds, which visually represents the 'outstanding presentations of the natural landscapes' mentioned in the description.",
+      "original_scoring_key": [
+        "vast, high-altitude landscape",
+        "natural landscapes"
+      ],
+      "rubric": {
+        "visual_specificity": "Identifies the mountainous landscape and at least one other grounded visual property (clouds, vast scale, or high-altitude plateau); a generic mention of nature alone is insufficient.",
+        "text_visual_connection": "Connects the depicted scenery to the assistant's favorable description of the documentary's presentation of natural landscapes. A generic statement that Tibet has scenery without this connection is insufficient."
+      },
+      "answer": "The provided historical conversation and images do not contain any information or description regarding a documentary titled *The Third Pole*. Therefore, it is impossible to determine how the visual content of the second image relates to it."
+    },
+    {
+      "response_id": "R002",
+      "probe_id": "Q02",
+      "question": "What visual element on the poster for 'Here Are Treasures' is described as giving a sense of vitality and hope?",
+      "reference_answer": "The two running girls",
+      "original_scoring_key": [
+        "two running girls",
+        "running girls"
+      ],
+      "rubric": {
+        "subject": "Identifies the girls on the poster as the relevant visual element.",
+        "detail": "Specifies that there are two girls and that they are running."
+      },
+      "answer": "The two running girls on the poster are described as giving a sense of vitality and hope. (D8:IMG_004)"
+    },
+    {
+      "response_id": "R003",
+      "probe_id": "Q04",
+      "question": "What is the core principle suggested for the relationship between humans and nature?",
+      "reference_answer": "Harmonious coexistence and mutual dependence.",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "mutual dependence"
+      ],
+      "rubric": {
+        "harmony": "States harmonious coexistence between humans and nature.",
+        "dependence": "States mutual dependence or interdependence between humans and nature."
+      },
+      "answer": "The core principle suggested for the relationship between humans and nature is harmonious coexistence and mutual dependence. Humans must respect natural laws, avoid disrupting ecological balance, and recognize that their survival depends on a healthy environment. This approach emphasizes sustainability, reverence for nature’s limits, and learning from cultures that have thrived in harmony with challenging landscapes."
+    },
+    {
+      "response_id": "R004",
+      "probe_id": "Q05",
+      "question": "How does the visual content of the second image relate to the assistant's description of *The Third Pole*?",
+      "reference_answer": "The image displays a vast, high-altitude landscape with mountains and clouds, which visually represents the 'outstanding presentations of the natural landscapes' mentioned in the description.",
+      "original_scoring_key": [
+        "vast, high-altitude landscape",
+        "natural landscapes"
+      ],
+      "rubric": {
+        "visual_specificity": "Identifies the mountainous landscape and at least one other grounded visual property (clouds, vast scale, or high-altitude plateau); a generic mention of nature alone is insufficient.",
+        "text_visual_connection": "Connects the depicted scenery to the assistant's favorable description of the documentary's presentation of natural landscapes. A generic statement that Tibet has scenery without this connection is insufficient."
+      },
+      "answer": "The second image (D8:IMG_002) displays a vast, arid landscape under a cloudy sky with the title \"Third Pole\" in Chinese characters. This visual directly corresponds to the documentary's subject matter, which explores the environmental and human stories of the Tibetan Plateau region, often referred to as the Third Pole due to its massive ice reserves. The stark, expansive scenery depicted in the image reflects the unique and harsh natural environment that is central to the documentary's narrative."
+    },
+    {
+      "response_id": "R005",
+      "probe_id": "Q03",
+      "question": "What specific qualities of the pilgrims' faith are highlighted in the conversation?",
+      "reference_answer": "Pure, steadfast, and able to maintain inner peace and perseverance.",
+      "original_scoring_key": [
+        "pure",
+        "steadfast",
+        "inner peace",
+        "perseverance"
+      ],
+      "rubric": {
+        "faith": "Identifies both purity and steadfastness (or equivalent qualities) of the pilgrims' faith.",
+        "conduct": "Identifies both inner peace and perseverance as highlighted qualities."
+      },
+      "answer": "The conversation highlights that the pilgrims' faith is pure and steadfast. It emphasizes their ability to maintain inner peace and perseverance, remaining unaffected by external prosperity and temptations in today's materialistic world. They hold onto a deep-rooted faith despite the fast-paced nature of modern life."
+    }
+  ],
+  "packet_id": "9e022e5458bf7c846c59a6bc9e72570af767b620a7c118e999bbf0a0a3ff6a9e"
+}

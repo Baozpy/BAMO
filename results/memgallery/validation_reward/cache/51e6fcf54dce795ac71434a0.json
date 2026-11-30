@@ -1,0 +1,42 @@
+{
+  "answer": "The user's friend's name is Jenny. This was mentioned in the first round of the conversation when the user stated, \"My best friend Jenny's birthday is next week.\"",
+  "meta": {
+    "allocation": "F:LLLLL",
+    "answer_bytes": 3378,
+    "case_id": "51e6fcf54dce795ac71434a0",
+    "episode_id": "Fashion_Personal_Care_Lifestyle_Shopping::D7",
+    "image_bytes": 17875,
+    "image_hashes": [
+      "4d9e7a4e3c38679f404ee6ee8c0181823b0c0b391337206fe5dbe3082fe1854c",
+      "51ba1a3c334cf40759f8e27e09d63c377802d75c40c60e9db1935609b096c038",
+      "b2f941736854654185b42616003f95c7e959d33fb1abea883ecf7550e4479438",
+      "7ed6997472449e20df8fcac9579b3c1b651896542b9f87d4362b36668a0a6323",
+      "eee9952e2be699f1de2ffe122b9c11a2ffa4a016952acc9a5307d8846dcd1769"
+    ],
+    "memory_bytes": 22858,
+    "point": "FR",
+    "prompt_sha256": "5ff5fb69914d5b99f5bce85cb2cd92dbec6ace56fd6f84f1e4ddf561400bfa10",
+    "query_id": "Fashion_Personal_Care_Lifestyle_Shopping::qa_0033",
+    "retained_rounds": 16,
+    "total_rounds": 16,
+    "user_bytes": 1605
+  },
+  "raw_response": {
+    "created_at": "2026-11-28T10:20:09.281369Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 36,
+    "eval_duration": 5538790000,
+    "load_duration": 1873417,
+    "message": {
+      "content": "The user's friend's name is Jenny. This was mentioned in the first round of the conversation when the user stated, \"My best friend Jenny's birthday is next week.\"",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 1604,
+    "prompt_eval_duration": 13117537000,
+    "total_duration": 18696549750
+  },
+  "seconds": 18.700923083000816
+}

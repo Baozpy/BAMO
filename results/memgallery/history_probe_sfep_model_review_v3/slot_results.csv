@@ -1,0 +1,7 @@
+episode_alias,slot,requested_type,dependency,generation_status,review_id,semantic_status
+ep01,p01,text_singleton,SINGLETON,structural_and_lexical_pass,P006,fail
+ep01,p02,image_singleton,SINGLETON,structural_and_lexical_pass,P002,uncertain
+ep01,p03,cross_turn_and,AND,structural_and_lexical_pass,P005,fail
+ep01,p04,cross_modal_and,AND,structural_and_lexical_pass,P003,pass
+ep01,p05,text_or,OR,structural_and_lexical_pass,P001,fail
+ep01,p06,text_or,OR,structural_and_lexical_pass,P004,fail

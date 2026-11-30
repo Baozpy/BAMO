@@ -1,0 +1,168 @@
+{
+  "protocol": "budget-kg-robustness-v1",
+  "input_sha256": "c5fdf0f644f3b5f6eeeccb6a896b6e6136c6c96ea0421a791f21a75a2253d4e0",
+  "script_sha256": "3ead06d5742fd5b602dfb9d5515adf1e745d54438aa6a7d81870b0265ca08122",
+  "base_sha256": "1bd17aa9a22b39128d60579dc7ae1f5189a9cb8f6a5fb8c1ceb751437be6a7f1",
+  "seed": 2026,
+  "random_repeats": 64,
+  "noise_repeats": 16,
+  "variants": {
+    "reference": {
+      "prior": "global_pairwise",
+      "scales": [
+        0.15,
+        0.18,
+        0.1,
+        0.05
+      ],
+      "budget_grid": "original",
+      "noise": 0.0,
+      "nodes": 31
+    },
+    "flat_prior": {
+      "prior": "flat",
+      "scales": [
+        0.15,
+        0.18,
+        0.1,
+        0.05
+      ],
+      "budget_grid": "original",
+      "noise": 0.0,
+      "nodes": 31
+    },
+    "additive_prior": {
+      "prior": "global_additive",
+      "scales": [
+        0.15,
+        0.18,
+        0.1,
+        0.05
+      ],
+      "budget_grid": "original",
+      "noise": 0.0,
+      "nodes": 31
+    },
+    "dense_prior": {
+      "prior": "dense_high_order",
+      "scales": [
+        0.15,
+        0.18,
+        0.1,
+        0.05
+      ],
+      "budget_grid": "original",
+      "noise": 0.0,
+      "nodes": 31
+    },
+    "additive_kernel": {
+      "prior": "global_pairwise",
+      "scales": [
+        0.15,
+        0.18,
+        0.0,
+        0.05
+      ],
+      "budget_grid": "original",
+      "noise": 0.0,
+      "nodes": 31
+    },
+    "independent_kernel": {
+      "prior": "global_pairwise",
+      "scales": [
+        0.0,
+        0.0,
+        0.0,
+        0.18
+      ],
+      "budget_grid": "original",
+      "noise": 0.0,
+      "nodes": 31
+    },
+    "weak_correlation": {
+      "prior": "global_pairwise",
+      "scales": [
+        0.15,
+        0.18,
+        0.1,
+        0.15
+      ],
+      "budget_grid": "original",
+      "noise": 0.0,
+      "nodes": 31
+    },
+    "small_scale": {
+      "prior": "global_pairwise",
+      "scales": [
+        0.075,
+        0.09,
+        0.05,
+        0.025
+      ],
+      "budget_grid": "original",
+      "noise": 0.0,
+      "nodes": 31
+    },
+    "large_scale": {
+      "prior": "global_pairwise",
+      "scales": [
+        0.3,
+        0.36,
+        0.2,
+        0.1
+      ],
+      "budget_grid": "original",
+      "noise": 0.0,
+      "nodes": 31
+    },
+    "cost_breakpoints": {
+      "prior": "global_pairwise",
+      "scales": [
+        0.15,
+        0.18,
+        0.1,
+        0.05
+      ],
+      "budget_grid": "breakpoints",
+      "noise": 0.0,
+      "nodes": 31
+    },
+    "quadrature_61": {
+      "prior": "global_pairwise",
+      "scales": [
+        0.15,
+        0.18,
+        0.1,
+        0.05
+      ],
+      "budget_grid": "original",
+      "noise": 0.0,
+      "nodes": 61
+    },
+    "noise_010": {
+      "prior": "global_pairwise",
+      "scales": [
+        0.15,
+        0.18,
+        0.1,
+        0.05
+      ],
+      "budget_grid": "original",
+      "noise": 0.1,
+      "nodes": 31
+    },
+    "noise_020": {
+      "prior": "global_pairwise",
+      "scales": [
+        0.15,
+        0.18,
+        0.1,
+        0.05
+      ],
+      "budget_grid": "original",
+      "noise": 0.2,
+      "nodes": 31
+    }
+  },
+  "caveat": "Post-hoc development replay. Noise scenarios simulate additive Gaussian measurement error, not actual annotation uncertainty. Exact labels are not assumed under noise; full-label oracle is not guaranteed. Breakpoint grid changes the evaluation estimand. No model selection."
+}

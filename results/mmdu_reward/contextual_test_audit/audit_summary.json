@@ -1,0 +1,20 @@
+{
+  "lock_sha256": "f6d14ac65188fd6ca888cafecb95744d1ee91a98cb3a7d2753ca8e336c3f8257",
+  "selected": "dense_high_order",
+  "verified_decisions": 340,
+  "primary_decisions": 16,
+  "failed": 5,
+  "mean_regret": 0.09375,
+  "decomposition": {
+    "modality_loss": 0.0,
+    "count_loss": 0.015625,
+    "identity_loss": 0.078125
+  },
+  "salience_headroom_cases": 1,
+  "perturbations": 107,
+  "dense_minus_salience_range": [
+    0.0625,
+    0.09375
+  ],
+  "caveat": "Post-hoc, descriptive; no raw-image review; one-cell sensitivity is not joint annotation uncertainty."
+}

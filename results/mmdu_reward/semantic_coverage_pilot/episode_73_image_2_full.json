@@ -1,0 +1,64 @@
+{
+  "signature": {
+    "prompt_sha256": "48cae50ca272f45ec5a57ceea1ea6c7517226ec646ee24d392dc55a6db9f78a4",
+    "image_sha256": []
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "label": "partial",
+        "turn": 1,
+        "role": "assistant",
+        "quote": "Moving on to Image2, the architectural style appears to be that of early 20th-century brick construction typically found in European cities."
+      },
+      {
+        "fact_id": "f2",
+        "label": "partial",
+        "turn": 1,
+        "role": "assistant",
+        "quote": "This style often involves a sense of permanence and stability with its use of durable materials like brick, complemented by large windows that allow ample natural light."
+      },
+      {
+        "fact_id": "f3",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f4",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f5",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f6",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "48cae50ca272f45ec5a57ceea1ea6c7517226ec646ee24d392dc55a6db9f78a4",
+        "done_reason": "stop",
+        "input_tokens": 1698,
+        "output_tokens": 254,
+        "seconds": 56.91929616700145,
+        "raw": "{\n\"judgments\": [\n{\"fact_id\": \"f1\", \"label\": \"partial\", \"turn\": 1, \"role\": \"assistant\", \"quote\": \"Moving on to Image2, the architectural style appears to be that of early 20th-century brick construction typically found in European cities.\"},\n{\"fact_id\": \"f2\", \"label\": \"partial\", \"turn\": 1, \"role\": \"assistant\", \"quote\": \"This style often involves a sense of permanence and stability with its use of durable materials like brick, complemented by large windows that allow ample natural light.\"},\n{\"fact_id\": \"f3\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"},\n{\"fact_id\": \"f4\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"},\n{\"fact_id\": \"f5\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"},\n{\"fact_id\": \"f6\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"}\n]\n}"
+      }
+    ]
+  }
+}

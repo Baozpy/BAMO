@@ -1,0 +1,42 @@
+{
+  "signature": {
+    "prompt_sha256": "ec988337dba0de9b44e8fca176e3cad28096a32975a4a8fcbbad672c698f0b20",
+    "image_sha256": [
+      "ee552a79f7cd4facfbec9c3a22c03bd97896e79fd3f9adff0891f77352e53644"
+    ]
+  },
+  "parsed": [
+    {
+      "fact_id": "f1",
+      "category": "entity",
+      "fact": "A decorative bowl with a bird-shaped handle is visible."
+    },
+    {
+      "fact_id": "f2",
+      "category": "attribute",
+      "fact": "The bowl has a shiny, metallic surface."
+    },
+    {
+      "fact_id": "f3",
+      "category": "attribute",
+      "fact": "The bowl features intricate patterns on its exterior."
+    },
+    {
+      "fact_id": "f4",
+      "category": "relation",
+      "fact": "The bird-shaped handle is attached to the side of the bowl."
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 2026,
+      "prompt_sha256": "ec988337dba0de9b44e8fca176e3cad28096a32975a4a8fcbbad672c698f0b20",
+      "raw": "{\n  \"facts\": [\n    {\n      \"category\": \"entity\",\n      \"fact\": \"A decorative bowl with a bird-shaped handle is visible.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The bowl has a shiny, metallic surface.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The bowl features intricate patterns on its exterior.\"\n    },\n    {\n      \"category\": \"relation\",\n      \"fact\": \"The bird-shaped handle is attached to the side of the bowl.\"\n    }\n  ]\n}",
+      "done_reason": "stop",
+      "input_tokens": 215,
+      "output_tokens": 135,
+      "seconds": 34.951826374999655
+    }
+  ]
+}

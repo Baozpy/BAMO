@@ -1,0 +1,227 @@
+{
+  "protocol": "mmdu-contextual-bank-v1",
+  "split": "test",
+  "batch": 0,
+  "plan_sha256": "6b3b76206eb3298d4327c78fba923070ac1139c5fa18e3936b76c855bcf7065f",
+  "manifest": [
+    {
+      "episode_id": "48",
+      "path_group": "48",
+      "cutoff_turn": 7,
+      "n": 3,
+      "images": [
+        {
+          "image_id": 1,
+          "source_path": "/mmdu_pics/Bk1GhY01Sk9BqhCwKhe4_1.jpg",
+          "resolved_path": "/Users/bao/Documents/GitHub/Analysis_VLM_memory_decay/MMDU-main/_mmdu_pics/mmdu_pics/Bk1GhY01Sk9BqhCwKhe4_1.jpg",
+          "sha256": "f3aaa71d38c194e5bdb4766981ecce009c7b748a761cb77a36139126b80dea54",
+          "width": 800,
+          "height": 1067,
+          "representations": {
+            "D": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "L": {
+              "bytes": 5785,
+              "sha256": "cd0c05200216b43b8139c3a7c4b034e55c01830499c2f7bacc576f5c09fb004d"
+            },
+            "M": {
+              "bytes": 40468,
+              "sha256": "27f2380196cdd2fd856e90cfb369d8d92a4886342352c4465af2e837567246fd"
+            }
+          }
+        },
+        {
+          "image_id": 2,
+          "source_path": "/mmdu_pics/Bk1GhZk1S0ZBIz_vZuKQ_1.jpg",
+          "resolved_path": "/Users/bao/Documents/GitHub/Analysis_VLM_memory_decay/MMDU-main/_mmdu_pics/mmdu_pics/Bk1GhZk1S0ZBIz_vZuKQ_1.jpg",
+          "sha256": "a0266e0c3215e29fdd6db30d3812fd0496ca6a174c39bbf2767e965fa71fcb02",
+          "width": 6940,
+          "height": 4912,
+          "representations": {
+            "D": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "L": {
+              "bytes": 5885,
+              "sha256": "532cb7e60daeb367d8942c64821fd1017fd870f6cf7109834e56dc5744205814"
+            },
+            "M": {
+              "bytes": 39629,
+              "sha256": "c4695804dc596ad0be49d392526bd8bc3265d276b74743b5a0bdeba509478e0a"
+            }
+          }
+        },
+        {
+          "image_id": 3,
+          "source_path": "/mmdu_pics/Bk1GkjQ1STmDWZ0NRKQq_3.jpg",
+          "resolved_path": "/Users/bao/Documents/GitHub/Analysis_VLM_memory_decay/MMDU-main/_mmdu_pics/mmdu_pics/Bk1GkjQ1STmDWZ0NRKQq_3.jpg",
+          "sha256": "85d0172965769d6ec4c4b1434df4ed20ecabe18ac292ebd74ffd237b34a7419c",
+          "width": 1280,
+          "height": 960,
+          "representations": {
+            "D": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "L": {
+              "bytes": 5431,
+              "sha256": "fcbef4f085ffcbc7d80ae341f2bd71f46d4431a95422bc1da5c1a191b5a0931d"
+            },
+            "M": {
+              "bytes": 47362,
+              "sha256": "406814d55063bf7bc421c146b711a11de278447bf8be33aac98dcc7ec09c94c1"
+            }
+          }
+        }
+      ],
+      "query_turns": [
+        9,
+        17
+      ],
+      "states": [
+        [
+          "question_only",
+          "DDD"
+        ],
+        [
+          "full",
+          "DDD"
+        ],
+        [
+          "question_only",
+          "DDL"
+        ],
+        [
+          "full",
+          "DDL"
+        ],
+        [
+          "question_only",
+          "DLD"
+        ],
+        [
+          "full",
+          "DLD"
+        ],
+        [
+          "question_only",
+          "DLL"
+        ],
+        [
+          "full",
+          "DLL"
+        ],
+        [
+          "question_only",
+          "LDD"
+        ],
+        [
+          "full",
+          "LDD"
+        ],
+        [
+          "question_only",
+          "LDL"
+        ],
+        [
+          "full",
+          "LDL"
+        ],
+        [
+          "question_only",
+          "LLD"
+        ],
+        [
+          "full",
+          "LLD"
+        ],
+        [
+          "question_only",
+          "LLL"
+        ],
+        [
+          "full",
+          "LLL"
+        ]
+      ],
+      "text_increment_bytes": 20399,
+      "question_only_bytes": 869,
+      "low_bytes": [
+        5785,
+        5885,
+        5431
+      ]
+    }
+  ],
+  "order": [
+    "f3ae0cc17bc0892154555513",
+    "38a44dfae76d27c62da43ad5",
+    "c7ddced08dc2745ecc2f6c10",
+    "1d4069f8fab543bef019c802",
+    "14de682fb002a5f4439ed86f",
+    "f0ad7ec38d69780f795a02ff",
+    "45b56e7b1bbfb1a04f139e5d",
+    "f9d78a67ba65dbc77afa41de",
+    "782bcf29a2f7ebfb78dbba46",
+    "52526bde2c986d58e76e1543",
+    "d21f2aeef787dbbf20db5242",
+    "baf41d2a4df208328f20cd4b",
+    "8e81b4597864fcdab8b9374d",
+    "6966937c53905f12ba26d941",
+    "a495a306c74cce8094c41540",
+    "20d26b1ed857198a0a6ac64a",
+    "c2e9448613b456aef05609b4",
+    "dc1a5afbdcca97e5bdcff7c9",
+    "5ee4324ccdc22d7314c33a19",
+    "c19ed819be67575905c29356",
+    "4d8e84f3a835e80613a17392",
+    "006be0da0adcbe6d0f7a25dc",
+    "2530a8cbcb145a3d91605f8b",
+    "ef96a70f702fa8b4a6f6e3de",
+    "3500ab55d99c4f17c150c2d0",
+    "8e6d1d63a056b744727a90b4",
+    "d9c6d06fb6230a277ce44679",
+    "0c6dc1e3b12994ef04e68a73",
+    "8589faf878f5035ced9e8cb7",
+    "b1da41966f06a12e7657a89d",
+    "7f7a2dc0e0cce2a0323121b0",
+    "497acce72c9a10ffd9b9d159"
+  ],
+  "prompt_hashes": {
+    "f3ae0cc17bc0892154555513": "449c549101c2bbd36a41daf8122cabb9067db93879645924ca720d9080da8c08",
+    "38a44dfae76d27c62da43ad5": "c1e247c1b25e46ac1cec34eab62e7ae8f38c7cda96fa83ee4ac346e60e181945",
+    "c7ddced08dc2745ecc2f6c10": "29cd212d5b7b24bf9a8ccd2f5eeda056c1a19c9b4cc1990536f7ed528599082c",
+    "1d4069f8fab543bef019c802": "55d41f9d1f84e6e3c37c328fdb54f12f05fe9af97077da82bad551137a299690",
+    "14de682fb002a5f4439ed86f": "e65d26fd3e6e54ccabcbb2de36556336f551ba0d343a2dd3cf0229a193df715b",
+    "f0ad7ec38d69780f795a02ff": "9c5c3f8af2125c15b16ffc97f1e02bc6398f7a49e8c2c4d12c17213653895a50",
+    "45b56e7b1bbfb1a04f139e5d": "7c77c2b0f9b2138450e03202f13f525ab43b772e27dc003f2cff4f9cfbe157e3",
+    "f9d78a67ba65dbc77afa41de": "9bbcead8b460cc84d35996ca6dcc254a21779839168a284ed5a9f12193f85727",
+    "782bcf29a2f7ebfb78dbba46": "20188f0f9e226a75a3ff5ca8b3c4301aadff2f9699edf368e87ec510a2f19627",
+    "52526bde2c986d58e76e1543": "62f8260bf4cade96ea00530b79c2b709b3a5f164bad9d853cb32fe6e4f0ef42d",
+    "d21f2aeef787dbbf20db5242": "490f2796ccc52f38d5a19ca858f616cda8a20da6750caf91d4f0044ade131c7b",
+    "baf41d2a4df208328f20cd4b": "5dcc1ec7f4f974754df09bb5711c48cca43df6f73f6b8f174368b1e8b86b5efe",
+    "8e81b4597864fcdab8b9374d": "d420429b0766985e30eab86286998e5bd30f53ba30fb8c70d06802bc00843e0b",
+    "6966937c53905f12ba26d941": "48c83518e34bbfd79327f3f0b41917c23046892472b809faac6341d6e8a1e716",
+    "a495a306c74cce8094c41540": "e91ffe1f672135a2291c3316d604a1078c35ca8a67db9d3ee9f60a19fa69de6f",
+    "20d26b1ed857198a0a6ac64a": "632c2fa2bdd0e3cd00dd4e250509644a6e3f0558da90ecb67adedbf09f4febba",
+    "c2e9448613b456aef05609b4": "e85240b38addecd0342229a07e98dd5360c558d0a6a335543aef74993c78c7e1",
+    "dc1a5afbdcca97e5bdcff7c9": "c9475a766334f60aa27a58798a099d70bce8cce653a3c868ee97c4473be5a220",
+    "5ee4324ccdc22d7314c33a19": "774b1ea265a659e7319187f9dbc12dad1862dbe74daded57b5f286c1ed610966",
+    "c19ed819be67575905c29356": "42a59920782f0addf9ddd1aab7c5be2f09af6efc49236b3ad35033aa3d2aa82b",
+    "4d8e84f3a835e80613a17392": "bcc2d25e2c382fb42420c326286b1ece6a3ab2d12300b52ae04bd3aa741891ec",
+    "006be0da0adcbe6d0f7a25dc": "561e38ea122ec3eba5454ae6179a73d62b6f4bdaec3bf99d184dcdd0956293f0",
+    "2530a8cbcb145a3d91605f8b": "1fcbd75deb21ab4c46d9765090d13d146dd35fdc6dff3fc35a1c6d89ea12b534",
+    "ef96a70f702fa8b4a6f6e3de": "b6c3172d9113f1cbc5790dd1f6893936a29db9d451ec5a530e665e1b65aa6ca8",
+    "3500ab55d99c4f17c150c2d0": "0306fd10a8bac9dc4c885c91cf7fc2661892ebc547d44a947a11fb9b7cafd71b",
+    "8e6d1d63a056b744727a90b4": "8dd469039129ac9a44a0ecd997c21198f320b3a364d9ff9691b0edb50fc1e8f8",
+    "d9c6d06fb6230a277ce44679": "1f0fc15a4995c7e8d4c3f2f02d7ed55c7acd9291e9320e6a9afbe34e236bf76b",
+    "0c6dc1e3b12994ef04e68a73": "ceae5de4054a7ed4739e52823295f96bafe48ee05575eacf3ff06e32bff04a21",
+    "8589faf878f5035ced9e8cb7": "90e34b1fd4c1e9c9851444f1bf88a0e3bc9f89a84ada158cb1b90f1f91c818e4",
+    "b1da41966f06a12e7657a89d": "8819319d601e6eac40a797896995b08f6cb5cf44375f128349a02d8e08d2646a",
+    "7f7a2dc0e0cce2a0323121b0": "1118353f45f844f6a67bf34c839835c9328b169235e9827e8b0ececb1fd286a3",
+    "497acce72c9a10ffd9b9d159": "0ca0bf533c274a62617b9445eeb142bd7ea81fd0a5c3b3ca35a4bd5e155451cb"
+  }
+}

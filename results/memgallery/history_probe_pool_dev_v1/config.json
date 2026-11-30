@@ -1,0 +1,126 @@
+{
+  "protocol": "bamo-history-probe-pool-dev-v1",
+  "episode": "Architecture_Art_Culture_Exhibition_Technology::D8",
+  "history_sha256": "509b77b55e8f1f2159ad38f7eb2a459e1463a3e964c9c1d4a3ef74455fde95e4",
+  "observations_sha256": "b0161836402901ed560de7afef63ff5a6a5841265bee19a584bf6d0981ac993c",
+  "train_audit_sha256": "cdef8abd298112fe9be9133cfd17a6a129f3591a9d79cece97840eb700bc3c13",
+  "renderer_sha256": {
+    "build_memgallery_structured_pilot": "f29e43fcba4d3f740a56078cfde1f9ebe4d00fe2c042cef6c2250e4556330473",
+    "build_memgallery_endpoint_pilot": "256fde8b8495b65b54722d101832bac65f0cf0e589e00da3ecbd192a47f8a70d"
+  },
+  "script_sha256": "c56081a8833fc45c727ac3ce9ab11d7f4fa2263212d5578e86b2ed7613345454",
+  "semantic_review": {
+    "v2": {
+      "packet_id": "2dc00016dd61aa8003a31cf00e2465f2f81c0ccf1e96b51fe6270abd1d0d2f8c",
+      "reviewer": "chatgpt_model_assisted_development_review",
+      "decisions_sha256": "019a5e2465292551b061b8b88369fc48cda46e3a6177d2dec8c3c9a78df5b5bd",
+      "passed": [
+        "P004",
+        "P006",
+        "P008",
+        "P010",
+        "P015",
+        "P016"
+      ],
+      "requested": 18
+    },
+    "v3": {
+      "packet_id": "6648bb8920d933a66dda11af790f8505577d38b38c4af49601f5964660122c66",
+      "reviewer": "chatgpt-model-assisted-sfep-development",
+      "decisions_sha256": "ad2d10f039f37863674f493a0af1dd41a004dbc3274e5578f7e4aa51cea401f4",
+      "passed": [
+        "P003"
+      ],
+      "requested": 6
+    }
+  },
+  "deduplicated_v2": {
+    "P008": "P004",
+    "P016": "P006"
+  },
+  "requested_generation_slots": 24,
+  "semantic_passes": 7,
+  "unique_selected": 5,
+  "arm_count": 20,
+  "cell_count": 100,
+  "model": "qwen3.5:27b",
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "options": {
+    "temperature": 0,
+    "seed": 2026,
+    "num_ctx": 8192,
+    "num_predict": 512
+  },
+  "answer_endpoint": "/api/chat",
+  "think": false,
+  "block_rounds": [
+    [
+      "D8:1",
+      "D8:2",
+      "D8:3"
+    ],
+    [
+      "D8:4",
+      "D8:5",
+      "D8:6",
+      "D8:7"
+    ],
+    [
+      "D8:8",
+      "D8:9",
+      "D8:10",
+      "D8:11",
+      "D8:12",
+      "D8:13",
+      "D8:14"
+    ]
+  ],
+  "images": {
+    "b7338118f3c98bab7a9bd4850165a5337caced998c5b960750a8bddf5cee22e0": {
+      "bytes": 4451,
+      "dimensions": [
+        128,
+        88
+      ],
+      "member": "L/Architecture_Art_Culture_Exhibition_Technology/D8_IMG_001.jpg"
+    },
+    "28e3db1c75a8223662ff7ca89e3092555e73eed891fc5765b0b64784855a3ae9": {
+      "bytes": 3443,
+      "dimensions": [
+        128,
+        79
+      ],
+      "member": "L/Architecture_Art_Culture_Exhibition_Technology/D8_IMG_002.jpg"
+    },
+    "89b33aee2af4dca1b6ccf11aff7481d0aefeb3b5ab67d34827b0d6ee51944c6c": {
+      "bytes": 5918,
+      "dimensions": [
+        128,
+        75
+      ],
+      "member": "L/Architecture_Art_Culture_Exhibition_Technology/D8_IMG_003.jpg"
+    },
+    "b092f9fe834ce921e00bf08af462ffc9e02717572bc55adcc4bc69919daef190": {
+      "bytes": 6685,
+      "dimensions": [
+        85,
+        128
+      ],
+      "member": "L/Architecture_Art_Culture_Exhibition_Technology/D8_IMG_004.jpg"
+    },
+    "fd9ddb3d193c997e170076fb77e947a5a697e80e879576e0cdeb04fd410ce344": {
+      "bytes": 4915,
+      "dimensions": [
+        128,
+        81
+      ],
+      "member": "L/Architecture_Art_Culture_Exhibition_Technology/D8_IMG_005.jpg"
+    }
+  },
+  "scope": "post-audit single development episode; fixed mixed-method pool; no generator comparison, no benchmark rewards or QA used, no independent evaluation",
+  "manifest_hashes": {
+    "probes.json": "35d469a1c0f7e2901fb9bf91b6f9676bc22d99071233ec293e98c08109fdc59d",
+    "allocations.json": "d0ea3f90987c6f6f922e8829a421bced4f56817ae53ccf7c5552042f49224da2",
+    "cells.json": "14df10bd25348cb80703cbdd32696eb504317f95cb7b94f0d5ce5d1ea53fdedf"
+  }
+}

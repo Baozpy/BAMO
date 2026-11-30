@@ -1,0 +1,53 @@
+sample_id,category,mode,num_original_images,num_retained_images,ground_truth,prediction,raw_answer,correct,valid_response,memory_bytes,total_pixels,prompt_tokens,generated_tokens,elapsed_seconds,load_seconds
+cw_12,orientation of objects,discard,2,0,A,C,C,0,1,0,0,131,2,3.577853499969933,0.002802417
+cw_12,orientation of objects,medium,2,2,A,B,B,0,1,38523,177792,316,2,0.340935125015676,0.001777667
+cw_12,orientation of objects,low,2,2,A,B,B,0,1,7363,19712,168,2,0.2913188340025954,0.001195958
+cw_12,orientation of objects,high,2,2,A,B,B,0,1,96394,718130,849,2,0.3755361250368878,0.005402458
+xh_12,economic or social status indicators in images,medium,2,2,B,B,B,1,1,80778,196608,305,2,0.40473804203793406,0.005854542
+xh_12,economic or social status indicators in images,discard,2,0,B,A,A,0,1,0,0,96,2,0.4519216659828089,0.001444791
+xh_12,economic or social status indicators in images,low,2,2,B,B,B,1,1,11702,21760,137,2,0.46538129198597744,0.004217416
+xh_12,economic or social status indicators in images,high,2,2,B,B,B,1,1,462370,1397760,1457,2,0.4869615830248222,0.009258
+xh_28,number of objects,medium,3,3,C,E,E,0,1,78192,352896,464,2,6.077478332968894,0.004222208
+xh_28,number of objects,discard,3,0,C,E,E,0,1,0,0,97,2,1.4292796250083484,0.002986
+xh_28,number of objects,low,3,3,C,E,E,0,1,16377,39296,156,2,2.9711651250254363,0.002394291
+xh_28,number of objects,high,3,3,C,,"To determine the total number of cups of coffee, we count the cups in each image:
+
+- **Image 1:** There is 1 cup of coffee",0,0,132629,932680,1017,32,16.211466083012056,0.003079125
+wc_43,Image Reasoning,high,4,4,B,B,B,1,1,436688,1048576,1125,2,9.942575082997791,0.010045542
+wc_43,Image Reasoning,discard,4,0,B,E,E,0,1,0,0,80,2,1.2540065830107778,0.001502875
+wc_43,Image Reasoning,medium,4,4,B,B,B,1,1,294486,589824,677,2,8.806155333004426,0.008677667
+wc_43,Image Reasoning,low,4,4,B,B,B,1,1,38906,65536,165,2,3.5263767919968814,0.006611916
+xh_42,astronomical phenomena visible or inferred in images,discard,3,0,A,A,A,1,1,0,0,88,2,1.228040499961935,0.004973458
+xh_42,astronomical phenomena visible or inferred in images,low,3,3,A,A,A,1,1,6649,31744,135,2,2.816767332958989,0.004462083
+xh_42,astronomical phenomena visible or inferred in images,medium,3,3,A,A,A,1,1,33230,285696,395,2,4.942366499977652,0.011386083
+xh_42,astronomical phenomena visible or inferred in images,high,3,3,A,A,A,1,1,180161,2031616,2091,2,19.35001779103186,0.007623708
+xh_46,architectural_styles,low,2,2,C,C,C,1,1,10991,21760,136,2,2.399590291955974,0.005092042
+xh_46,architectural_styles,discard,2,0,C,C,C,1,1,0,0,95,2,1.2301239999942482,0.004156708
+xh_46,architectural_styles,medium,2,2,C,C,C,1,1,69568,196608,304,2,3.5248386249877512,0.005623291
+xh_46,architectural_styles,high,2,2,C,,"To determine which architectural style is not observed, let's analyze the styles present in each image and compare them to the options.
+
+- **Image 1 Analysis",0,0,399749,1398784,1456,32,18.78957833396271,0.010861333
+wc_23,Common Sense,high,2,2,A,A,A,1,1,543109,1290240,1376,2,13.039530957990792,0.013502834
+wc_23,Common Sense,low,2,2,A,A,A,1,1,11197,20096,148,2,2.318474082974717,0.002122334
+wc_23,Common Sense,medium,2,2,A,A,A,1,1,81264,181248,308,2,3.3866291669546627,0.006657
+wc_23,Common Sense,discard,2,0,A,A,A,1,1,0,0,111,2,1.314818084007129,0.001246084
+xh_11,geographical location implications in images,low,3,3,A,A,A,1,1,11835,32640,165,2,3.074077084020246,0.002174625
+xh_11,geographical location implications in images,medium,3,3,A,A,A,1,1,80036,294912,417,2,4.641360707988497,0.00644625
+xh_11,geographical location implications in images,high,3,3,A,A,A,1,1,462742,2098176,2145,2,20.795801666972693,0.012775375
+xh_11,geographical location implications in images,discard,3,0,A,C,C,0,1,0,0,110,2,1.2764085410162807,0.010255667
+w_27,Logical Reasoning,low,2,2,A,A,A,1,1,9592,24576,121,2,2.4088162499829195,0.001775083
+w_27,Logical Reasoning,high,2,2,A,A,A,1,1,298515,1572864,1633,2,14.873481417016592,0.005983167
+w_27,Logical Reasoning,medium,2,2,A,A,A,1,1,56018,221184,313,2,3.4783190420130268,0.007334625
+w_27,Logical Reasoning,discard,2,0,A,C,C,0,1,0,0,80,2,1.3099042500252835,0.013188709
+w_33,Difference Description,low,2,2,C,A,A,0,1,9530,32768,161,2,2.409864875022322,0.00204675
+w_33,Difference Description,discard,2,0,C,E,E,0,1,0,0,112,2,1.2853508329717442,0.003076583
+w_33,Difference Description,medium,2,2,C,C,C,1,1,66595,294912,417,2,5.033518208016176,0.005453708
+w_33,Difference Description,high,2,2,C,C,C,1,1,367046,2097152,2177,2,20.22953479195712,0.009262333
+w_15,Complex Reasoning,low,2,2,B,B,B,1,1,15201,32768,132,2,2.497739707992878,0.004702208
+w_15,Complex Reasoning,discard,2,0,B,C,C,0,1,0,0,83,2,1.2137879590154625,0.001526125
+w_15,Complex Reasoning,medium,2,2,B,B,B,1,1,90723,294912,388,2,4.9431472920114174,0.0068125
+w_15,Complex Reasoning,high,2,2,B,B,B,1,1,404321,2097152,2148,2,20.73730620800052,0.012898458
+xh_4,color of objects,high,2,2,C,C,C,1,1,442378,1395712,1458,2,13.917269665980712,0.012414334
+xh_4,color of objects,discard,2,0,C,C,C,1,1,0,0,97,2,1.2333971250336617,0.001869084
+xh_4,color of objects,medium,2,2,C,C,C,1,1,79268,196608,306,2,3.387576374982018,0.009330917
+xh_4,color of objects,low,2,2,C,C,C,1,1,12076,21760,138,2,2.361789333052002,0.012027708

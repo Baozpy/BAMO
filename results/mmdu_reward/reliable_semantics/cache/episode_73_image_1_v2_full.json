@@ -1,0 +1,55 @@
+{
+  "signature": {
+    "prompt_sha256": "7cb03e89e85095288e99f1442c6834de3e6fca1d8377b5c5dd9be65045ae6588",
+    "image_sha256": []
+  },
+  "parsed": [
+    {
+      "fact_id": "f1",
+      "label": "unknown",
+      "turn": null,
+      "role": null,
+      "quote": ""
+    },
+    {
+      "fact_id": "f2",
+      "label": "partial",
+      "turn": 1,
+      "role": "assistant",
+      "quote": "Starting with Image1, the architectural style can be identified as contemporary or modern. The building has a distinct futuristic appeal with its sharp, angled roofs and clean lines."
+    },
+    {
+      "fact_id": "f3",
+      "label": "contradicted",
+      "turn": 1,
+      "role": "assistant",
+      "quote": "The materials used, such as metal and glass, reinforce a sleek, industrial aesthetic."
+    },
+    {
+      "fact_id": "f4",
+      "label": "unknown",
+      "turn": null,
+      "role": null,
+      "quote": ""
+    },
+    {
+      "fact_id": "f5",
+      "label": "unknown",
+      "turn": null,
+      "role": null,
+      "quote": ""
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 2026,
+      "prompt_sha256": "7cb03e89e85095288e99f1442c6834de3e6fca1d8377b5c5dd9be65045ae6588",
+      "raw": "{\n\"judgments\": [\n{\"fact_id\": \"f1\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"},\n{\"fact_id\": \"f2\", \"label\": \"partial\", \"turn\": 1, \"role\": \"assistant\", \"quote\": \"Starting with Image1, the architectural style can be identified as contemporary or modern. The building has a distinct futuristic appeal with its sharp, angled roofs and clean lines.\"},\n{\"fact_id\": \"f3\", \"label\": \"contradicted\", \"turn\": 1, \"role\": \"assistant\", \"quote\": \"The materials used, such as metal and glass, reinforce a sleek, industrial aesthetic.\"},\n{\"fact_id\": \"f4\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"},\n{\"fact_id\": \"f5\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"}\n]\n}",
+      "done_reason": "stop",
+      "input_tokens": 1655,
+      "output_tokens": 218,
+      "seconds": 56.851962834000005
+    }
+  ]
+}

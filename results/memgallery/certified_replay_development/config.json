@@ -1,0 +1,46 @@
+{
+  "protocol": "finite anonymous probe replay; NOT history-only generalization",
+  "train_sha256": "cdef8abd298112fe9be9133cfd17a6a129f3591a9d79cece97840eb700bc3c13",
+  "validation_sha256": "adc3e0c2f057c28d632fb4a974b4afe0dce54b38042b346b6faa09b85be40659",
+  "rho": 0.5,
+  "diagnostic_radii": [
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "fractions": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "random_seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035,
+    2036,
+    2037,
+    2038,
+    2039,
+    2040,
+    2041,
+    2042,
+    2043,
+    2044,
+    2045
+  ],
+  "budget_weights": "exact byte-interval lengths; scenario macro",
+  "acquisition_cost": "one label per cell; no new model calls",
+  "test_accessed": false,
+  "additional_controls": "budget exposure and upper-only ablations added after preliminary development replay"
+}

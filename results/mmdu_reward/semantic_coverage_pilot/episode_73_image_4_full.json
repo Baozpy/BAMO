@@ -1,0 +1,64 @@
+{
+  "signature": {
+    "prompt_sha256": "a366b3ea5e8c0dbf5a51084637950c2ec8d59ba3b372077f0d1748dda9a3ec75",
+    "image_sha256": []
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "label": "partial",
+        "turn": 1,
+        "role": "assistant",
+        "quote": "Lastly, Image4 portrays a structure with Gothic Revival influences, common in colonial or neo-gothic architecture. The pointed arches, intricate brickwork, and decorative patterns allude to historical architectural styles that sought to revive Gothic elements."
+      },
+      {
+        "fact_id": "f2",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f3",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f4",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f5",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f6",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "a366b3ea5e8c0dbf5a51084637950c2ec8d59ba3b372077f0d1748dda9a3ec75",
+        "done_reason": "stop",
+        "input_tokens": 1713,
+        "output_tokens": 242,
+        "seconds": 49.75358020799831,
+        "raw": "{\n\"judgments\": [\n{\"fact_id\": \"f1\", \"label\": \"partial\", \"turn\": 1, \"role\": \"assistant\", \"quote\": \"Lastly, Image4 portrays a structure with Gothic Revival influences, common in colonial or neo-gothic architecture. The pointed arches, intricate brickwork, and decorative patterns allude to historical architectural styles that sought to revive Gothic elements.\"},\n{\"fact_id\": \"f2\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"},\n{\"fact_id\": \"f3\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"},\n{\"fact_id\": \"f4\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"},\n{\"fact_id\": \"f5\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"},\n{\"fact_id\": \"f6\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"}\n]\n}"
+      }
+    ]
+  }
+}

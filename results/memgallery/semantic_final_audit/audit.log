@@ -1,0 +1,25 @@
+{
+  "archive_sha256": "58cc232985119cf6477e22321e8d7b94a8174e679ef7e55c1769f35af62694b6",
+  "design_sha256": "375d3b6021864bd14186845431929ede8c8f07aa27c168648def3258ae0a9c74",
+  "verified_csv_rows": 6435,
+  "episodes": 10,
+  "train_reward_cells": 552,
+  "validation_reward_cells": 378,
+  "units": 99,
+  "early_only": 27,
+  "middle_only": 19,
+  "recent_only": 47,
+  "multi_block": 6,
+  "quotes": 145,
+  "attempts": 10,
+  "seconds": 1596.1286561250163,
+  "input_tokens": 14398,
+  "output_tokens": 9608,
+  "model_calls": 0,
+  "policy_match": true,
+  "quote_validation": true
+}
+{'split': 'train', 'scoring': 'all', 'method': 'semantic_coverage_low', 'baseline': 'text_first_lexical_coverage', 'budgets': 87, 'changed': 3, 'win': 2, 'tie': 84, 'loss': 1}
+{'split': 'train', 'scoring': 'all', 'method': 'semantic_unary_low', 'baseline': 'adaptive_unary_low', 'budgets': 87, 'changed': 0, 'win': 0, 'tie': 87, 'loss': 0}
+{'split': 'validation', 'scoring': 'all', 'method': 'semantic_coverage_low', 'baseline': 'text_first_lexical_coverage', 'budgets': 81, 'changed': 4, 'win': 0, 'tie': 80, 'loss': 1}
+{'split': 'validation', 'scoring': 'all', 'method': 'semantic_unary_low', 'baseline': 'adaptive_unary_low', 'budgets': 81, 'changed': 0, 'win': 0, 'tie': 81, 'loss': 0}

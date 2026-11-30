@@ -1,0 +1,54 @@
+{
+  "signature": {
+    "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+    "image_sha256": [
+      "720984d107de11a80b7ea59321eb3c30256c164b462d3672e7556fcba45e2039"
+    ]
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "category": "attribute",
+        "fact": "The lace is white in color."
+      },
+      {
+        "fact_id": "f2",
+        "category": "attribute",
+        "fact": "The background is black."
+      },
+      {
+        "fact_id": "f3",
+        "category": "entity",
+        "fact": "The image shows a piece of intricate lace fabric."
+      },
+      {
+        "fact_id": "f4",
+        "category": "attribute",
+        "fact": "The lace features floral patterns."
+      },
+      {
+        "fact_id": "f5",
+        "category": "attribute",
+        "fact": "The lace has scalloped edges."
+      },
+      {
+        "fact_id": "f6",
+        "category": "relation",
+        "fact": "The white lace is positioned against a black background."
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+        "done_reason": "stop",
+        "input_tokens": 150,
+        "output_tokens": 179,
+        "seconds": 47.956824749999214,
+        "raw": "{\n  \"facts\": [\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The lace is white in color.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The background is black.\"\n    },\n    {\n      \"category\": \"entity\",\n      \"fact\": \"The image shows a piece of intricate lace fabric.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The lace features floral patterns.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The lace has scalloped edges.\"\n    },\n    {\n      \"category\": \"relation\",\n      \"fact\": \"The white lace is positioned against a black background.\"\n    }\n  ]\n}"
+      }
+    ]
+  }
+}

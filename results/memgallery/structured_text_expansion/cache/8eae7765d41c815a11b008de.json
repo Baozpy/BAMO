@@ -1,0 +1,43 @@
+{
+  "answer": "4",
+  "meta": {
+    "allocation": "001:LLLLL",
+    "answer_bytes": 1047,
+    "case_id": "8eae7765d41c815a11b008de",
+    "episode_id": "Python_Botany_AI_Student_Life::D3",
+    "image_bytes": 29429,
+    "image_hashes": [
+      "84b105fa81a33e5ffb9472e3043243e90ac175b140f03c94e6f4e5a162e9d5c9",
+      "654069366277533a4c4597f987bd9ea35e05362d38b4dba4e2a2cb39fdadf15a",
+      "241de34213fab07a230dd5503abb126251b34003b2844d2aeda443c6791227ba",
+      "f86c62cb42afb415dc210da7a6afbea55e91da35cd8a043e7dae5591789fdf69",
+      "d5f735765669f514514255c7cf9c53d05faa1fdd993b660b99fc3041fdaacdbd"
+    ],
+    "memory_bytes": 31369,
+    "point": "VR",
+    "prompt_sha256": "d690cd4e445bdbb6367c8455e056061e0d68facd4f516be2c11639326fb7ed7e",
+    "query_id": "Python_Botany_AI_Student_Life::qa_0047",
+    "retained_rounds": 9,
+    "total_rounds": 18,
+    "user_bytes": 893
+  },
+  "raw_response": {
+    "created_at": "2026-11-27T12:16:58.054751Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 2,
+    "eval_duration": 126003000,
+    "load_duration": 2715833,
+    "message": {
+      "content": "4",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 394,
+    "prompt_eval_count": 920,
+    "prompt_eval_duration": 4223417000,
+    "total_duration": 4359327000
+  },
+  "seconds": 4.362233332998585,
+  "source_case_id": "702d49462e5b941d1dc4d45b"
+}

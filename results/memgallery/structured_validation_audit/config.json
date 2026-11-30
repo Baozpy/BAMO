@@ -1,0 +1,24 @@
+{
+  "input_hashes": {
+    "reward_zip": "ce8e1b0be4c3b7b4e3ace1dc5b2cac60ac13ff96f240f03536fa5d232a3431b6",
+    "audit_zip": "5489d3bab2153767a0c365c2153734b917619bd1c6939993ec90f8f24c30d054",
+    "source_zip": "3b9e9535286b584611d5431c6bb1c30e28cdb497a97a796cf54cab002b040409",
+    "design_zip": "b70cb1e5e51a61b91344d6acf29f707a8c16bd40bb50be8c511f4ec16b5b4395"
+  },
+  "stats": {
+    "total": 378,
+    "imported": 246,
+    "new": 132,
+    "new_score_counts": {
+      "0": 75,
+      "1": 32,
+      "0.5": 25
+    },
+    "new_seconds": 1690.2370096251543,
+    "new_prompt_tokens": 97052,
+    "new_generated_tokens": 7544
+  },
+  "aggregation": "equal scenarios, equal sessions within scenario, nontrivial budgets; byte integral over zero to full memory cost",
+  "primary": "byte_weighted_regret; fixed adaptive versus lexical",
+  "scoring": "AI-assisted reference matching; old scores reused verbatim; partial lists and incomplete committed mappings score 0.5; explicit refusals zero except prior rubric for considered material and correct subanswers; exact committed VS set; F1 sensitivity"
+}

@@ -1,0 +1,54 @@
+{
+  "signature": {
+    "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+    "image_sha256": [
+      "edf024f08eeeef5c978297c0905357febfea1a139a3dc41837e3b5e00ba9ebff"
+    ]
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "category": "attribute",
+        "fact": "The image displays three large circular medallions arranged horizontally."
+      },
+      {
+        "fact_id": "f2",
+        "category": "attribute",
+        "fact": "The dominant colors in the pattern are red, black, and beige."
+      },
+      {
+        "fact_id": "f3",
+        "category": "entity",
+        "fact": "Intricate floral or geometric designs fill the space between the medallions."
+      },
+      {
+        "fact_id": "f4",
+        "category": "attribute",
+        "fact": "Each circular medallion has a scalloped black border."
+      },
+      {
+        "fact_id": "f5",
+        "category": "scene",
+        "fact": "The image shows a close-up section of a textile or rug pattern."
+      },
+      {
+        "fact_id": "f6",
+        "category": "relation",
+        "fact": "Smaller repeating motifs are visible in the background surrounding the main medallions."
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+        "done_reason": "stop",
+        "input_tokens": 150,
+        "output_tokens": 218,
+        "seconds": 96.359042125001,
+        "raw": "{\n  \"facts\": [\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The image displays three large circular medallions arranged horizontally.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The dominant colors in the pattern are red, black, and beige.\"\n    },\n    {\n      \"category\": \"entity\",\n      \"fact\": \"Intricate floral or geometric designs fill the space between the medallions.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"Each circular medallion has a scalloped black border.\"\n    },\n    {\n      \"category\": \"scene\",\n      \"fact\": \"The image shows a close-up section of a textile or rug pattern.\"\n    },\n    {\n      \"category\": \"relation\",\n      \"fact\": \"Smaller repeating motifs are visible in the background surrounding the main medallions.\"\n    }\n  ]\n}"
+      }
+    ]
+  }
+}

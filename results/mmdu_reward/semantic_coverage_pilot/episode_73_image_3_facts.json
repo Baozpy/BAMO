@@ -1,0 +1,54 @@
+{
+  "signature": {
+    "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+    "image_sha256": [
+      "80f7912f8f3778dd247a251881208a00848797b844e9df491b632940249294f0"
+    ]
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "category": "entity",
+        "fact": "A wooden church with a steep roof is visible."
+      },
+      {
+        "fact_id": "f2",
+        "category": "attribute",
+        "fact": "The church has a small tower on top."
+      },
+      {
+        "fact_id": "f3",
+        "category": "scene",
+        "fact": "The sky is blue with scattered clouds."
+      },
+      {
+        "fact_id": "f4",
+        "category": "entity",
+        "fact": "Green trees are present in the foreground."
+      },
+      {
+        "fact_id": "f5",
+        "category": "relation",
+        "fact": "A flagpole stands near the church."
+      },
+      {
+        "fact_id": "f6",
+        "category": "attribute",
+        "fact": "The building appears to be constructed from wood."
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+        "done_reason": "stop",
+        "input_tokens": 150,
+        "output_tokens": 185,
+        "seconds": 34.228334249999534,
+        "raw": "{\n    \"facts\": [\n        {\n            \"category\": \"entity\",\n            \"fact\": \"A wooden church with a steep roof is visible.\"\n        },\n        {\n            \"category\": \"attribute\",\n            \"fact\": \"The church has a small tower on top.\"\n        },\n        {\n            \"category\": \"scene\",\n            \"fact\": \"The sky is blue with scattered clouds.\"\n        },\n        {\n            \"category\": \"entity\",\n            \"fact\": \"Green trees are present in the foreground.\"\n        },\n        {\n            \"category\": \"relation\",\n            \"fact\": \"A flagpole stands near the church.\"\n        },\n        {\n            \"category\": \"attribute\",\n            \"fact\": \"The building appears to be constructed from wood.\"\n        }\n    ]\n}"
+      }
+    ]
+  }
+}

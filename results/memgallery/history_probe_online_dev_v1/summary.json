@@ -1,0 +1,200 @@
+{
+  "protocol": "bamo-history-online-acquisition-v1",
+  "attempted_calls": 75,
+  "exact_cells": 75,
+  "partial_cells": 0,
+  "status_counts": {
+    "queued": 0,
+    "started": 0,
+    "failed": 0,
+    "answered": 0,
+    "scored": 75
+  },
+  "weighted_gap": 0.0,
+  "max_pointwise_gap": 0.0,
+  "weighted_upper": 0.0520704593234376,
+  "answer_seconds": 1275.2250000000004,
+  "scope": "single fixed development pool; bounds conditional on scoring correctness; no target transfer guarantee",
+  "budget_states": [
+    {
+      "budget_bytes": 0,
+      "weight": 0.04003949799324712,
+      "selected_arm": "A00",
+      "allocation": "000:DDDDD",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 1257,
+      "weight": 0.004491304070841562,
+      "selected_arm": "A01",
+      "allocation": "100:DDDDD",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 1398,
+      "weight": 0.04003949799324712,
+      "selected_arm": "A02",
+      "allocation": "010:DDDDD",
+      "upper": 0.4,
+      "lower": 0.4,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 2655,
+      "weight": 0.021405364082308722,
+      "selected_arm": "A03",
+      "allocation": "110:DDDDD",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 3327,
+      "weight": 0.04003949799324712,
+      "selected_arm": "A03",
+      "allocation": "110:DDDDD",
+      "upper": 0.35,
+      "lower": 0.35,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 4584,
+      "weight": 0.004491304070841562,
+      "selected_arm": "A03",
+      "allocation": "110:DDDDD",
+      "upper": 0.45,
+      "lower": 0.45,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 4725,
+      "weight": 0.04003949799324712,
+      "selected_arm": "A03",
+      "allocation": "110:DDDDD",
+      "upper": 0.5,
+      "lower": 0.5,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 5982,
+      "weight": 0.02510033764413582,
+      "selected_arm": "A07",
+      "allocation": "111:DDDDD",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 6770,
+      "weight": 0.03210804612346308,
+      "selected_arm": "A07",
+      "allocation": "111:DDDDD",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 7778,
+      "weight": 0.014779894247308403,
+      "selected_arm": "A07",
+      "allocation": "111:DDDDD",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 8242,
+      "weight": 0.03194878002166019,
+      "selected_arm": "A07",
+      "allocation": "111:DDDDD",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 9245,
+      "weight": 0.005733579664904122,
+      "selected_arm": "A07",
+      "allocation": "111:DDDDD",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 9425,
+      "weight": 0.018697840351659552,
+      "selected_arm": "A12",
+      "allocation": "111:DLDDD",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 10012,
+      "weight": 0.013410205771803529,
+      "selected_arm": "A12",
+      "allocation": "111:DLDDD",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 10433,
+      "weight": 0.014779894247308403,
+      "selected_arm": "A12",
+      "allocation": "111:DLDDD",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 10897,
+      "weight": 0.03194878002166019,
+      "selected_arm": "A15",
+      "allocation": "111:DDDDL",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 11900,
+      "weight": 0.024431420016563673,
+      "selected_arm": "A15",
+      "allocation": "111:DDDDL",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 12667,
+      "weight": 0.511944957635217,
+      "selected_arm": "A15",
+      "allocation": "111:DDDDL",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 28739,
+      "weight": 0.08457030005733579,
+      "selected_arm": "A15",
+      "allocation": "111:DDDDL",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    },
+    {
+      "budget_bytes": 31394,
+      "weight": 0.0,
+      "selected_arm": "A15",
+      "allocation": "111:DDDDL",
+      "upper": 0.0,
+      "lower": 0.0,
+      "gap": 0.0
+    }
+  ]
+}

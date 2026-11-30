@@ -1,0 +1,74 @@
+{
+  "full_audit_sha256": "fedcc4aa1f3b502e216b73a90f93bcb38ccb5a8aa67e25f1d8d5b08494c9410c",
+  "full_sha256": "c403972503b95cab223ff5443ae2a04e1a34c4439e18c6bbd7d32ef35c4c2562",
+  "limitations": "Post-hoc one development session; auxiliary review; frontier only over seven observed allocations.",
+  "metrics": [
+    {
+      "allocation": "F:DDD",
+      "correct": 8,
+      "cost": 3951,
+      "dominated_by": "",
+      "pareto": 1,
+      "seconds": 214.35276208100913,
+      "utility": 0.8888888888888888
+    },
+    {
+      "allocation": "F:DDL",
+      "correct": 8,
+      "cost": 10164,
+      "dominated_by": "F:DDD;F:DLD;F:LDD",
+      "pareto": 0,
+      "seconds": 115.12762891800958,
+      "utility": 0.8888888888888888
+    },
+    {
+      "allocation": "F:DLD",
+      "correct": 8,
+      "cost": 8132,
+      "dominated_by": "F:DDD;F:LDD",
+      "pareto": 0,
+      "seconds": 106.36908845999278,
+      "utility": 0.8888888888888888
+    },
+    {
+      "allocation": "F:LDD",
+      "correct": 9,
+      "cost": 7250,
+      "dominated_by": "",
+      "pareto": 1,
+      "seconds": 94.6356675000061,
+      "utility": 1.0
+    },
+    {
+      "allocation": "F:LLL",
+      "correct": 9,
+      "cost": 17644,
+      "dominated_by": "F:LDD",
+      "pareto": 0,
+      "seconds": 168.92222183399645,
+      "utility": 1.0
+    },
+    {
+      "allocation": "R:DDD",
+      "correct": 4,
+      "cost": 1867,
+      "dominated_by": "",
+      "pareto": 1,
+      "seconds": 130.10291737399893,
+      "utility": 0.4444444444444444
+    },
+    {
+      "allocation": "R:LLL",
+      "correct": 6,
+      "cost": 15560,
+      "dominated_by": "F:DDD;F:DDL;F:DLD;F:LDD",
+      "pareto": 0,
+      "seconds": 112.59200708299977,
+      "utility": 0.6666666666666666
+    }
+  ],
+  "new_correct": 25,
+  "seconds": 316.13238487800845,
+  "singleton_sha256": "9616a3423acce264852bd2998357175ac057595f4922c775cedaad1f3fe20677",
+  "verified_cases": 27
+}

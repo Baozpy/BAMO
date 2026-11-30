@@ -1,0 +1,21 @@
+{
+  "protocol": "cross-episode-acquisition-loeo-v1",
+  "audit_sha256": "c5fdf0f644f3b5f6eeeccb6a896b6e6136c6c96ea0421a791f21a75a2253d4e0",
+  "metadata_sha256": "17fa858d49a9bd66d40d45a438570a028f8a601b6f36d4f38656e8bd2ba2f13a",
+  "script_sha256": "f3134fd8fa7d977e726c1b53d7b3edf7961d6093434256a183def083c11688ae",
+  "base_sha256": "1bd17aa9a22b39128d60579dc7ae1f5189a9cb8f6a5fb8c1ceb751437be6a7f1",
+  "contextual_sha256": "21588660d275d82644ac677d92414e4ce22a702030e884a2d247c3aa83ea72a2",
+  "scales": [
+    0.15,
+    0.18,
+    0.1,
+    0.1,
+    0.05
+  ],
+  "seed": 2026,
+  "random_repeats": 64,
+  "primary": "pool_kg (inductive)",
+  "secondary": "target_kg (target metadata allowed, transductive)",
+  "prior": "global_pairwise from original 12 training episodes",
+  "caveat": "Previously inspected development episodes; target rewards never acquired; equal cost per allocation; deterministic cached labels; prior_only is a zero-label reference at every checkpoint."
+}

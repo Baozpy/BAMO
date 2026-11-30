@@ -1,0 +1,46 @@
+[
+  {
+    "arm": "A01",
+    "allocation": "001:DLDDD",
+    "status": "completed",
+    "memory_bytes": 6770,
+    "prompt_sha256": "65eb3eb592f14ffa5521667470e727c8169137491c3fa4c5ae5e9ad877eb4238",
+    "prompt_tokens": 976,
+    "generated_tokens": 100,
+    "done_reason": "stop",
+    "seconds": 31.864
+  },
+  {
+    "arm": "A11",
+    "allocation": "111:DLDDD",
+    "status": "completed",
+    "memory_bytes": 9425,
+    "prompt_sha256": "c1b931cf10f8461dacb0da4f4b4ceb16654dbbe707fdcae7f6f8e2c5cbce9c1d",
+    "prompt_tokens": 1521,
+    "generated_tokens": 81,
+    "done_reason": "stop",
+    "seconds": 24.476
+  },
+  {
+    "arm": "A10",
+    "allocation": "111:DDDDD",
+    "status": "completed",
+    "memory_bytes": 5982,
+    "prompt_sha256": "7ded6c1488e2eb833b45a6633ba9d878f8e4a9671503fc1821141429d1991ddb",
+    "prompt_tokens": 1500,
+    "generated_tokens": 69,
+    "done_reason": "stop",
+    "seconds": 22.303
+  },
+  {
+    "arm": "A00",
+    "allocation": "001:DDDDD",
+    "status": "completed",
+    "memory_bytes": 3327,
+    "prompt_sha256": "89aa7033d3b19a483b78f533e1a25c90e6d2fcd1a31da05589b341067a4c8271",
+    "prompt_tokens": 955,
+    "generated_tokens": 68,
+    "done_reason": "stop",
+    "seconds": 18.054
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "signature": {
+    "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+    "image_sha256": [
+      "b9bf0f4d7f484671d11f80eeb7477dfc08690c4c536f906a628173901f744d47"
+    ]
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "category": "scene",
+        "fact": "The image displays an intricate geometric pattern."
+      },
+      {
+        "fact_id": "f2",
+        "category": "attribute",
+        "fact": "The pattern features a central star-like design."
+      },
+      {
+        "fact_id": "f3",
+        "category": "attribute",
+        "fact": "Colors in the pattern include blue, green, orange, and white."
+      },
+      {
+        "fact_id": "f4",
+        "category": "relation",
+        "fact": "Multiple circular motifs are arranged symmetrically around the center."
+      },
+      {
+        "fact_id": "f5",
+        "category": "attribute",
+        "fact": "The design includes interlocking shapes forming a tessellation."
+      },
+      {
+        "fact_id": "f6",
+        "category": "scene",
+        "fact": "The overall composition suggests a decorative tile or mosaic surface."
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+        "done_reason": "stop",
+        "input_tokens": 150,
+        "output_tokens": 197,
+        "seconds": 76.4497438340004,
+        "raw": "{\n  \"facts\": [\n    {\n      \"category\": \"scene\",\n      \"fact\": \"The image displays an intricate geometric pattern.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The pattern features a central star-like design.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"Colors in the pattern include blue, green, orange, and white.\"\n    },\n    {\n      \"category\": \"relation\",\n      \"fact\": \"Multiple circular motifs are arranged symmetrically around the center.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The design includes interlocking shapes forming a tessellation.\"\n    },\n    {\n      \"category\": \"scene\",\n      \"fact\": \"The overall composition suggests a decorative tile or mosaic surface.\"\n    }\n  ]\n}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "protocol": "bamo-sfep-p003-image-quality-v1",
+  "review_id": "P003",
+  "model": "qwen3.5:27b",
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "prompt_sha256": {
+    "A01": "65eb3eb592f14ffa5521667470e727c8169137491c3fa4c5ae5e9ad877eb4238",
+    "A11": "c1b931cf10f8461dacb0da4f4b4ceb16654dbbe707fdcae7f6f8e2c5cbce9c1d"
+  },
+  "options": {
+    "temperature": 0,
+    "seed": 2026,
+    "num_ctx": 8192,
+    "num_predict": 512
+  },
+  "low_image": {
+    "bytes": 3443,
+    "dimensions": [
+      128,
+      79
+    ],
+    "sha256": "28e3db1c75a8223662ff7ca89e3092555e73eed891fc5765b0b64784855a3ae9"
+  },
+  "original_image": {
+    "sha256": "093a70567146562542e6d92feee6bff13b525717523cf8906ab853cce7cefe7e",
+    "bytes": 59094,
+    "dimensions": [
+      1273,
+      788
+    ],
+    "format": "JPEG"
+  },
+  "prior_rewards": {
+    "A00": 0.0,
+    "A11": 0.5,
+    "A10": 0.0,
+    "A01": 0.0
+  },
+  "prior_criteria": {
+    "A00": {
+      "visual_specificity": "no",
+      "text_visual_connection": "no"
+    },
+    "A11": {
+      "visual_specificity": "no",
+      "text_visual_connection": "yes"
+    },
+    "A10": {
+      "visual_specificity": "no",
+      "text_visual_connection": "no"
+    },
+    "A01": {
+      "visual_specificity": "no",
+      "text_visual_connection": "no"
+    }
+  },
+  "prior_costs": {
+    "A00": 3327,
+    "A10": 5982,
+    "A01": 6770,
+    "A11": 9425
+  },
+  "original_costs": {
+    "A01": 62421,
+    "A11": 65076
+  },
+  "prior_packet_id": "358e3c55ad85c1b1d983f8ae2cc797d5be29fde3c856b8ecb63f73dd01613dbb",
+  "prior_summary_sha256": "2ae7db559a5225ee7fa9ff724b230106d4b31273066c90b08c9f524fe39cc458",
+  "prior_scores_sha256": "b5f7abfa6e8070bccc2767eecc96c1f0745dd3806c3b4aa2112c7ef2ae2a0842",
+  "prior_config_sha256": "9e01432a6043fae05a1f413312541d9e396dadb8722d3e932b44914df838e83a",
+  "script_sha256": "01368b2f51d9c01d7c07356c4a34ce4e516c474dd0bf20e60263962324922593",
+  "scope": "single selected development probe; only attached image representation changed versus prior L conditions; historical controls reused, not contemporaneous; original bytes charged; not independent benchmark",
+  "execution_order": [
+    "A11",
+    "A01"
+  ]
+}

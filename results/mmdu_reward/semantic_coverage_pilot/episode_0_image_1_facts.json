@@ -1,0 +1,49 @@
+{
+  "signature": {
+    "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+    "image_sha256": [
+      "ee552a79f7cd4facfbec9c3a22c03bd97896e79fd3f9adff0891f77352e53644"
+    ]
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "category": "entity",
+        "fact": "The image shows a decorative bowl."
+      },
+      {
+        "fact_id": "f2",
+        "category": "attribute",
+        "fact": "The bowl has a shiny, metallic surface."
+      },
+      {
+        "fact_id": "f3",
+        "category": "attribute",
+        "fact": "The bowl features intricate designs and patterns."
+      },
+      {
+        "fact_id": "f4",
+        "category": "relation",
+        "fact": "The bowl is placed on a flat surface."
+      },
+      {
+        "fact_id": "f5",
+        "category": "scene",
+        "fact": "The background is plain and light-colored."
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+        "done_reason": "stop",
+        "input_tokens": 150,
+        "output_tokens": 154,
+        "seconds": 27.206946457999948,
+        "raw": "{\n  \"facts\": [\n    {\n      \"category\": \"entity\",\n      \"fact\": \"The image shows a decorative bowl.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The bowl has a shiny, metallic surface.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The bowl features intricate designs and patterns.\"\n    },\n    {\n      \"category\": \"relation\",\n      \"fact\": \"The bowl is placed on a flat surface.\"\n    },\n    {\n      \"category\": \"scene\",\n      \"fact\": \"The background is plain and light-colored.\"\n    }\n  ]\n}"
+      }
+    ]
+  }
+}

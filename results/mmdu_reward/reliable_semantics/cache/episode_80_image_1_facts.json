@@ -1,0 +1,52 @@
+{
+  "signature": {
+    "prompt_sha256": "ec988337dba0de9b44e8fca176e3cad28096a32975a4a8fcbbad672c698f0b20",
+    "image_sha256": [
+      "e555c0c7793bf52a28d68e4798d9d3db2dc10b5300c7bd3f1894195a6ca54d2b"
+    ]
+  },
+  "parsed": [
+    {
+      "fact_id": "f1",
+      "category": "entity",
+      "fact": "A small building with a sloped roof is visible."
+    },
+    {
+      "fact_id": "f2",
+      "category": "attribute",
+      "fact": "The building has a brownish exterior wall."
+    },
+    {
+      "fact_id": "f3",
+      "category": "relation",
+      "fact": "The building is situated behind a metal guardrail."
+    },
+    {
+      "fact_id": "f4",
+      "category": "scene",
+      "fact": "A paved road curves through the foreground."
+    },
+    {
+      "fact_id": "f5",
+      "category": "entity",
+      "fact": "Green trees and bushes surround the area."
+    },
+    {
+      "fact_id": "f6",
+      "category": "attribute",
+      "fact": "The sky is bright and overcast."
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 2026,
+      "prompt_sha256": "ec988337dba0de9b44e8fca176e3cad28096a32975a4a8fcbbad672c698f0b20",
+      "raw": "{\n  \"facts\": [\n    {\n      \"category\": \"entity\",\n      \"fact\": \"A small building with a sloped roof is visible.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The building has a brownish exterior wall.\"\n    },\n    {\n      \"category\": \"relation\",\n      \"fact\": \"The building is situated behind a metal guardrail.\"\n    },\n    {\n      \"category\": \"scene\",\n      \"fact\": \"A paved road curves through the foreground.\"\n    },\n    {\n      \"category\": \"entity\",\n      \"fact\": \"Green trees and bushes surround the area.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The sky is bright and overcast.\"\n    }\n  ]\n}",
+      "done_reason": "stop",
+      "input_tokens": 215,
+      "output_tokens": 187,
+      "seconds": 69.58667220799907
+    }
+  ]
+}

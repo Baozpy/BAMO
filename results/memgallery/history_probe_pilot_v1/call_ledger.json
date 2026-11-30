@@ -1,0 +1,44 @@
+[
+  {
+    "episode_alias": "ep01",
+    "method": "uniform_evidence",
+    "status": "failed",
+    "prompt_sha256": "d1662935f1801938ce24dcc7a239966d391d6dd26889b71ca37d2b04e1781d9f",
+    "prompt_bytes": 9191,
+    "image_bytes": 212031,
+    "accepted": 0,
+    "prompt_tokens": 3821,
+    "generated_tokens": 841,
+    "done_reason": "stop",
+    "error": "Uniform evidence violates anchor",
+    "seconds": 190.081
+  },
+  {
+    "episode_alias": "ep01",
+    "method": "direct_generation",
+    "status": "failed",
+    "prompt_sha256": "8588b731d51652ab15bcce243d4b376dfe5a714a6adc586e319be677b68a17e7",
+    "prompt_bytes": 9123,
+    "image_bytes": 212031,
+    "accepted": 0,
+    "prompt_tokens": 3778,
+    "generated_tokens": 817,
+    "done_reason": "stop",
+    "error": "Bad fields at slot 0",
+    "seconds": 176.884
+  },
+  {
+    "episode_alias": "ep01",
+    "method": "structured_evidence",
+    "status": "failed",
+    "prompt_sha256": "d3d24f73b071c4903109e7f05e0ebfd47cfe6dfdc82747ab40fe8dfb8b0fe97c",
+    "prompt_bytes": 9284,
+    "image_bytes": 212031,
+    "accepted": 0,
+    "prompt_tokens": 3804,
+    "generated_tokens": 1247,
+    "done_reason": "stop",
+    "error": "Text support not verbatim: r011:assistant",
+    "seconds": 252.486
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "reward_zip_sha256": "3b9e9535286b584611d5431c6bb1c30e28cdb497a97a796cf54cab002b040409",
+  "score_key_sha256": "87036ae0daec0529b7c0abe7f5a45a56d7c70a49f753684e944217c664c12d17",
+  "decision_plan_sha256": "5d23cdb11d1ced763c261e0f648d6313c5a957b7574f24367f8e47b70c0eacc2",
+  "model_lock_sha256": "0aab9475404c0c2b5ae9f4d5f50b344ad818523140660443d0e7434099dad255",
+  "protocol": "fixed decisions; average budgets within session, sessions within scenario, scenarios equally; primary excludes single-feasible budgets; no fitting",
+  "scoring": "AI-assisted fixed score key, not independent human scores",
+  "sensitivity": [
+    "exclude_flagged uses corresponding locked sensitivity weights",
+    "fixed_primary_exclude_flagged uses primary decisions and clean labels",
+    "image_set_f1 uses primary decisions"
+  ]
+}

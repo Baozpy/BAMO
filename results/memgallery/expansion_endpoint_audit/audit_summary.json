@@ -1,0 +1,776 @@
+{
+  "source_sha256": "891d4c948910a4af2ba52d2b6f4cb9fa3949c90d7d6546044669f34eae51b2be",
+  "verification": {
+    "config": "exact match",
+    "planned_prompts": 372,
+    "cache": 120,
+    "failed": 0,
+    "reviewed_responses": 120
+  },
+  "all": {
+    "allocations": {
+      "F:DDD": {
+        "n": 30,
+        "utility": 0.8333333333333334,
+        "correct": 24,
+        "partial": 2,
+        "wrong": 4,
+        "seconds": 384.80768917000387,
+        "input_tokens": 38854,
+        "output_tokens": 1321
+      },
+      "F:LLL": {
+        "n": 30,
+        "utility": 0.9333333333333333,
+        "correct": 27,
+        "partial": 2,
+        "wrong": 1,
+        "seconds": 423.25775087904185,
+        "input_tokens": 42160,
+        "output_tokens": 1390
+      },
+      "R:DDD": {
+        "n": 30,
+        "utility": 0.4166666666666667,
+        "correct": 11,
+        "partial": 3,
+        "wrong": 16,
+        "seconds": 372.2313798299874,
+        "input_tokens": 23596,
+        "output_tokens": 1521
+      },
+      "R:LLL": {
+        "n": 30,
+        "utility": 0.5833333333333334,
+        "correct": 16,
+        "partial": 3,
+        "wrong": 11,
+        "seconds": 390.1846152050057,
+        "input_tokens": 26902,
+        "output_tokens": 1385
+      }
+    },
+    "recent_visual_gain": 0.16666666666666669,
+    "full_visual_gain": 0.09999999999999998,
+    "interaction": -0.06666666666666671,
+    "text_gain_no_image": 0.4166666666666667,
+    "text_gain_all_image": 0.35
+  },
+  "exclude_flagged_queries": {
+    "allocations": {
+      "F:DDD": {
+        "n": 27,
+        "utility": 0.8888888888888888,
+        "correct": 23,
+        "partial": 2,
+        "wrong": 2,
+        "seconds": 356.5229868370079,
+        "input_tokens": 34800,
+        "output_tokens": 1252
+      },
+      "F:LLL": {
+        "n": 27,
+        "utility": 0.9629629629629629,
+        "correct": 25,
+        "partial": 2,
+        "wrong": 0,
+        "seconds": 379.11024337803246,
+        "input_tokens": 37777,
+        "output_tokens": 1287
+      },
+      "R:DDD": {
+        "n": 27,
+        "utility": 0.46296296296296297,
+        "correct": 11,
+        "partial": 3,
+        "wrong": 13,
+        "seconds": 331.5486048719904,
+        "input_tokens": 21117,
+        "output_tokens": 1337
+      },
+      "R:LLL": {
+        "n": 27,
+        "utility": 0.6111111111111112,
+        "correct": 15,
+        "partial": 3,
+        "wrong": 9,
+        "seconds": 347.63506945501285,
+        "input_tokens": 24094,
+        "output_tokens": 1227
+      }
+    },
+    "recent_visual_gain": 0.1481481481481482,
+    "full_visual_gain": 0.07407407407407407,
+    "interaction": -0.07407407407407413,
+    "text_gain_no_image": 0.4259259259259259,
+    "text_gain_all_image": 0.35185185185185175
+  },
+  "image_set_f1": {
+    "allocations": {
+      "F:DDD": {
+        "n": 30,
+        "utility": 0.85,
+        "correct": 24,
+        "partial": 3,
+        "wrong": 3,
+        "seconds": 384.80768917000387,
+        "input_tokens": 38854,
+        "output_tokens": 1321
+      },
+      "F:LLL": {
+        "n": 30,
+        "utility": 0.96,
+        "correct": 27,
+        "partial": 2,
+        "wrong": 0,
+        "seconds": 423.25775087904185,
+        "input_tokens": 42160,
+        "output_tokens": 1390
+      },
+      "R:DDD": {
+        "n": 30,
+        "utility": 0.43333333333333335,
+        "correct": 11,
+        "partial": 4,
+        "wrong": 15,
+        "seconds": 372.2313798299874,
+        "input_tokens": 23596,
+        "output_tokens": 1521
+      },
+      "R:LLL": {
+        "n": 30,
+        "utility": 0.6,
+        "correct": 16,
+        "partial": 4,
+        "wrong": 10,
+        "seconds": 390.1846152050057,
+        "input_tokens": 26902,
+        "output_tokens": 1385
+      }
+    },
+    "recent_visual_gain": 0.16666666666666663,
+    "full_visual_gain": 0.10999999999999999,
+    "interaction": -0.05666666666666664,
+    "text_gain_no_image": 0.41666666666666663,
+    "text_gain_all_image": 0.36
+  },
+  "by_type": {
+    "FR": {
+      "allocations": {
+        "F:DDD": {
+          "n": 8,
+          "utility": 0.9375,
+          "correct": 7,
+          "partial": 1,
+          "wrong": 0,
+          "seconds": 101.96302045900666,
+          "input_tokens": 10366,
+          "output_tokens": 366
+        },
+        "F:LLL": {
+          "n": 8,
+          "utility": 0.9375,
+          "correct": 7,
+          "partial": 1,
+          "wrong": 0,
+          "seconds": 118.19809095900564,
+          "input_tokens": 11228,
+          "output_tokens": 513
+        },
+        "R:DDD": {
+          "n": 8,
+          "utility": 0.5,
+          "correct": 3,
+          "partial": 2,
+          "wrong": 3,
+          "seconds": 89.9835823320027,
+          "input_tokens": 6281,
+          "output_tokens": 361
+        },
+        "R:LLL": {
+          "n": 8,
+          "utility": 0.5,
+          "correct": 3,
+          "partial": 2,
+          "wrong": 3,
+          "seconds": 121.44237033100217,
+          "input_tokens": 7143,
+          "output_tokens": 473
+        }
+      },
+      "recent_visual_gain": 0.0,
+      "full_visual_gain": 0.0,
+      "interaction": 0.0,
+      "text_gain_no_image": 0.4375,
+      "text_gain_all_image": 0.4375
+    },
+    "MR": {
+      "allocations": {
+        "F:DDD": {
+          "n": 10,
+          "utility": 0.95,
+          "correct": 9,
+          "partial": 1,
+          "wrong": 0,
+          "seconds": 147.75656058601453,
+          "input_tokens": 12834,
+          "output_tokens": 613
+        },
+        "F:LLL": {
+          "n": 10,
+          "utility": 0.95,
+          "correct": 9,
+          "partial": 1,
+          "wrong": 0,
+          "seconds": 158.70168704300886,
+          "input_tokens": 13907,
+          "output_tokens": 606
+        },
+        "R:DDD": {
+          "n": 10,
+          "utility": 0.65,
+          "correct": 6,
+          "partial": 1,
+          "wrong": 3,
+          "seconds": 124.60660766499495,
+          "input_tokens": 7714,
+          "output_tokens": 538
+        },
+        "R:LLL": {
+          "n": 10,
+          "utility": 0.65,
+          "correct": 6,
+          "partial": 1,
+          "wrong": 3,
+          "seconds": 134.90782916700846,
+          "input_tokens": 8787,
+          "output_tokens": 534
+        }
+      },
+      "recent_visual_gain": 0.0,
+      "full_visual_gain": 0.0,
+      "interaction": 0.0,
+      "text_gain_no_image": 0.29999999999999993,
+      "text_gain_all_image": 0.29999999999999993
+    },
+    "TR": {
+      "allocations": {
+        "F:DDD": {
+          "n": 2,
+          "utility": 1,
+          "correct": 2,
+          "partial": 0,
+          "wrong": 0,
+          "seconds": 31.8404812499939,
+          "input_tokens": 2983,
+          "output_tokens": 60
+        },
+        "F:LLL": {
+          "n": 2,
+          "utility": 1,
+          "correct": 2,
+          "partial": 0,
+          "wrong": 0,
+          "seconds": 37.91300829200918,
+          "input_tokens": 3233,
+          "output_tokens": 62
+        },
+        "R:DDD": {
+          "n": 2,
+          "utility": 0,
+          "correct": 0,
+          "partial": 0,
+          "wrong": 2,
+          "seconds": 35.409244124995894,
+          "input_tokens": 1893,
+          "output_tokens": 105
+        },
+        "R:LLL": {
+          "n": 2,
+          "utility": 0,
+          "correct": 0,
+          "partial": 0,
+          "wrong": 2,
+          "seconds": 27.963700207998045,
+          "input_tokens": 2143,
+          "output_tokens": 96
+        }
+      },
+      "recent_visual_gain": 0,
+      "full_visual_gain": 0,
+      "interaction": 0,
+      "text_gain_no_image": 1,
+      "text_gain_all_image": 1
+    },
+    "VR": {
+      "allocations": {
+        "F:DDD": {
+          "n": 3,
+          "utility": 1,
+          "correct": 3,
+          "partial": 0,
+          "wrong": 0,
+          "seconds": 22.684052917000372,
+          "input_tokens": 3712,
+          "output_tokens": 41
+        },
+        "F:LLL": {
+          "n": 3,
+          "utility": 1,
+          "correct": 3,
+          "partial": 0,
+          "wrong": 0,
+          "seconds": 33.87651095799811,
+          "input_tokens": 4092,
+          "output_tokens": 50
+        },
+        "R:DDD": {
+          "n": 3,
+          "utility": 0.3333333333333333,
+          "correct": 1,
+          "partial": 0,
+          "wrong": 2,
+          "seconds": 32.385239458002616,
+          "input_tokens": 2282,
+          "output_tokens": 122
+        },
+        "R:LLL": {
+          "n": 3,
+          "utility": 0.6666666666666666,
+          "correct": 2,
+          "partial": 0,
+          "wrong": 1,
+          "seconds": 32.08186904100148,
+          "input_tokens": 2662,
+          "output_tokens": 68
+        }
+      },
+      "recent_visual_gain": 0.3333333333333333,
+      "full_visual_gain": 0,
+      "interaction": -0.3333333333333333,
+      "text_gain_no_image": 0.6666666666666667,
+      "text_gain_all_image": 0.33333333333333337
+    },
+    "VS": {
+      "allocations": {
+        "F:DDD": {
+          "n": 7,
+          "utility": 0.42857142857142855,
+          "correct": 3,
+          "partial": 0,
+          "wrong": 4,
+          "seconds": 80.56357395798841,
+          "input_tokens": 8959,
+          "output_tokens": 241
+        },
+        "F:LLL": {
+          "n": 7,
+          "utility": 0.8571428571428571,
+          "correct": 6,
+          "partial": 0,
+          "wrong": 1,
+          "seconds": 74.56845362702006,
+          "input_tokens": 9700,
+          "output_tokens": 159
+        },
+        "R:DDD": {
+          "n": 7,
+          "utility": 0.14285714285714285,
+          "correct": 1,
+          "partial": 0,
+          "wrong": 6,
+          "seconds": 89.84670624999126,
+          "input_tokens": 5426,
+          "output_tokens": 395
+        },
+        "R:LLL": {
+          "n": 7,
+          "utility": 0.7142857142857143,
+          "correct": 5,
+          "partial": 0,
+          "wrong": 2,
+          "seconds": 73.78884645799553,
+          "input_tokens": 6167,
+          "output_tokens": 214
+        }
+      },
+      "recent_visual_gain": 0.5714285714285714,
+      "full_visual_gain": 0.42857142857142855,
+      "interaction": -0.14285714285714285,
+      "text_gain_no_image": 0.2857142857142857,
+      "text_gain_all_image": 0.1428571428571428
+    }
+  },
+  "image_id_retrieval": {
+    "allocations": {
+      "F:DDD": {
+        "n": 7,
+        "utility": 0.42857142857142855,
+        "correct": 3,
+        "partial": 0,
+        "wrong": 4,
+        "seconds": 80.56357395798841,
+        "input_tokens": 8959,
+        "output_tokens": 241
+      },
+      "F:LLL": {
+        "n": 7,
+        "utility": 0.8571428571428571,
+        "correct": 6,
+        "partial": 0,
+        "wrong": 1,
+        "seconds": 74.56845362702006,
+        "input_tokens": 9700,
+        "output_tokens": 159
+      },
+      "R:DDD": {
+        "n": 7,
+        "utility": 0.14285714285714285,
+        "correct": 1,
+        "partial": 0,
+        "wrong": 6,
+        "seconds": 89.84670624999126,
+        "input_tokens": 5426,
+        "output_tokens": 395
+      },
+      "R:LLL": {
+        "n": 7,
+        "utility": 0.7142857142857143,
+        "correct": 5,
+        "partial": 0,
+        "wrong": 2,
+        "seconds": 73.78884645799553,
+        "input_tokens": 6167,
+        "output_tokens": 214
+      }
+    },
+    "recent_visual_gain": 0.5714285714285714,
+    "full_visual_gain": 0.42857142857142855,
+    "interaction": -0.14285714285714285,
+    "text_gain_no_image": 0.2857142857142857,
+    "text_gain_all_image": 0.1428571428571428
+  },
+  "non_id_qa": {
+    "allocations": {
+      "F:DDD": {
+        "n": 23,
+        "utility": 0.9565217391304348,
+        "correct": 21,
+        "partial": 2,
+        "wrong": 0,
+        "seconds": 304.24411521201546,
+        "input_tokens": 29895,
+        "output_tokens": 1080
+      },
+      "F:LLL": {
+        "n": 23,
+        "utility": 0.9565217391304348,
+        "correct": 21,
+        "partial": 2,
+        "wrong": 0,
+        "seconds": 348.6892972520218,
+        "input_tokens": 32460,
+        "output_tokens": 1231
+      },
+      "R:DDD": {
+        "n": 23,
+        "utility": 0.5,
+        "correct": 10,
+        "partial": 3,
+        "wrong": 10,
+        "seconds": 282.38467357999616,
+        "input_tokens": 18170,
+        "output_tokens": 1126
+      },
+      "R:LLL": {
+        "n": 23,
+        "utility": 0.5434782608695652,
+        "correct": 11,
+        "partial": 3,
+        "wrong": 9,
+        "seconds": 316.39576874701015,
+        "input_tokens": 20735,
+        "output_tokens": 1171
+      }
+    },
+    "recent_visual_gain": 0.04347826086956519,
+    "full_visual_gain": 0.0,
+    "interaction": -0.04347826086956519,
+    "text_gain_no_image": 0.4565217391304348,
+    "text_gain_all_image": 0.4130434782608696
+  },
+  "by_episode": {
+    "Architecture_Art_Culture_Exhibition_Technology::D8": {
+      "allocations": {
+        "F:DDD": {
+          "n": 4,
+          "utility": 0.75,
+          "correct": 3,
+          "partial": 0,
+          "wrong": 1,
+          "seconds": 50.98644583399437,
+          "input_tokens": 5956,
+          "output_tokens": 96
+        },
+        "F:LLL": {
+          "n": 4,
+          "utility": 0.75,
+          "correct": 3,
+          "partial": 0,
+          "wrong": 1,
+          "seconds": 81.02771629201015,
+          "input_tokens": 6456,
+          "output_tokens": 225
+        },
+        "R:DDD": {
+          "n": 4,
+          "utility": 0.125,
+          "correct": 0,
+          "partial": 1,
+          "wrong": 3,
+          "seconds": 60.42633979099628,
+          "input_tokens": 3776,
+          "output_tokens": 197
+        },
+        "R:LLL": {
+          "n": 4,
+          "utility": 0.125,
+          "correct": 0,
+          "partial": 1,
+          "wrong": 3,
+          "seconds": 66.38765762499679,
+          "input_tokens": 4276,
+          "output_tokens": 217
+        }
+      },
+      "recent_visual_gain": 0.0,
+      "full_visual_gain": 0.0,
+      "interaction": 0.0,
+      "text_gain_no_image": 0.625,
+      "text_gain_all_image": 0.625
+    },
+    "Baking_Dessert_Daily_Life_Skill::D13": {
+      "allocations": {
+        "F:DDD": {
+          "n": 4,
+          "utility": 0.75,
+          "correct": 2,
+          "partial": 2,
+          "wrong": 0,
+          "seconds": 68.17444395900384,
+          "input_tokens": 5225,
+          "output_tokens": 232
+        },
+        "F:LLL": {
+          "n": 4,
+          "utility": 0.75,
+          "correct": 2,
+          "partial": 2,
+          "wrong": 0,
+          "seconds": 86.16903775100945,
+          "input_tokens": 5553,
+          "output_tokens": 341
+        },
+        "R:DDD": {
+          "n": 4,
+          "utility": 0.5,
+          "correct": 1,
+          "partial": 2,
+          "wrong": 1,
+          "seconds": 52.66045224999834,
+          "input_tokens": 3069,
+          "output_tokens": 241
+        },
+        "R:LLL": {
+          "n": 4,
+          "utility": 0.5,
+          "correct": 1,
+          "partial": 2,
+          "wrong": 1,
+          "seconds": 71.85662604200479,
+          "input_tokens": 3397,
+          "output_tokens": 307
+        }
+      },
+      "recent_visual_gain": 0.0,
+      "full_visual_gain": 0.0,
+      "interaction": 0.0,
+      "text_gain_no_image": 0.25,
+      "text_gain_all_image": 0.25
+    },
+    "Education_Career_Research_Lifestyle::D12": {
+      "allocations": {
+        "F:DDD": {
+          "n": 12,
+          "utility": 0.8333333333333334,
+          "correct": 10,
+          "partial": 0,
+          "wrong": 2,
+          "seconds": 146.17595337600505,
+          "input_tokens": 15455,
+          "output_tokens": 587
+        },
+        "F:LLL": {
+          "n": 12,
+          "utility": 1,
+          "correct": 12,
+          "partial": 0,
+          "wrong": 0,
+          "seconds": 137.10473208501935,
+          "input_tokens": 16679,
+          "output_tokens": 501
+        },
+        "R:DDD": {
+          "n": 12,
+          "utility": 0.5833333333333334,
+          "correct": 7,
+          "partial": 0,
+          "wrong": 5,
+          "seconds": 132.74243949798984,
+          "input_tokens": 9275,
+          "output_tokens": 563
+        },
+        "R:LLL": {
+          "n": 12,
+          "utility": 0.75,
+          "correct": 9,
+          "partial": 0,
+          "wrong": 3,
+          "seconds": 135.76495412299846,
+          "input_tokens": 10499,
+          "output_tokens": 523
+        }
+      },
+      "recent_visual_gain": 0.16666666666666663,
+      "full_visual_gain": 0.16666666666666663,
+      "interaction": 0.0,
+      "text_gain_no_image": 0.25,
+      "text_gain_all_image": 0.25
+    },
+    "Nature_Economics_Programming_Student_Life::D6": {
+      "allocations": {
+        "F:DDD": {
+          "n": 4,
+          "utility": 0.75,
+          "correct": 3,
+          "partial": 0,
+          "wrong": 1,
+          "seconds": 54.75580674999219,
+          "input_tokens": 4651,
+          "output_tokens": 165
+        },
+        "F:LLL": {
+          "n": 4,
+          "utility": 1,
+          "correct": 4,
+          "partial": 0,
+          "wrong": 0,
+          "seconds": 43.30234308299987,
+          "input_tokens": 5107,
+          "output_tokens": 100
+        },
+        "R:DDD": {
+          "n": 4,
+          "utility": 0.25,
+          "correct": 1,
+          "partial": 0,
+          "wrong": 3,
+          "seconds": 52.68652995800221,
+          "input_tokens": 2843,
+          "output_tokens": 217
+        },
+        "R:LLL": {
+          "n": 4,
+          "utility": 0.75,
+          "correct": 3,
+          "partial": 0,
+          "wrong": 1,
+          "seconds": 43.218269250006415,
+          "input_tokens": 3299,
+          "output_tokens": 87
+        }
+      },
+      "recent_visual_gain": 0.5,
+      "full_visual_gain": 0.25,
+      "interaction": -0.25,
+      "text_gain_no_image": 0.5,
+      "text_gain_all_image": 0.25
+    },
+    "Python_Botany_AI_Student_Life::D3": {
+      "allocations": {
+        "F:DDD": {
+          "n": 6,
+          "utility": 1,
+          "correct": 6,
+          "partial": 0,
+          "wrong": 0,
+          "seconds": 64.71503925100842,
+          "input_tokens": 7567,
+          "output_tokens": 241
+        },
+        "F:LLL": {
+          "n": 6,
+          "utility": 1,
+          "correct": 6,
+          "partial": 0,
+          "wrong": 0,
+          "seconds": 75.65392166800302,
+          "input_tokens": 8365,
+          "output_tokens": 223
+        },
+        "R:DDD": {
+          "n": 6,
+          "utility": 0.3333333333333333,
+          "correct": 2,
+          "partial": 0,
+          "wrong": 4,
+          "seconds": 73.71561833300075,
+          "input_tokens": 4633,
+          "output_tokens": 303
+        },
+        "R:LLL": {
+          "n": 6,
+          "utility": 0.5,
+          "correct": 3,
+          "partial": 0,
+          "wrong": 3,
+          "seconds": 72.95710816499923,
+          "input_tokens": 5431,
+          "output_tokens": 251
+        }
+      },
+      "recent_visual_gain": 0.16666666666666669,
+      "full_visual_gain": 0,
+      "interaction": -0.16666666666666669,
+      "text_gain_no_image": 0.6666666666666667,
+      "text_gain_all_image": 0.5
+    }
+  },
+  "episode_macro": {
+    "F:DDD": 0.8166666666666667,
+    "F:LLL": 0.9,
+    "R:DDD": 0.35833333333333334,
+    "R:LLL": 0.525
+  },
+  "paired_changes": {
+    "recent_visual_gain": {
+      "unchanged": 25,
+      "improved": 5
+    },
+    "full_visual_gain": {
+      "unchanged": 27,
+      "improved": 3
+    }
+  },
+  "pareto_count": 12,
+  "inference_report": {
+    "cached_calls": 0,
+    "cases": 120,
+    "new_calls": 120,
+    "scoring": "pending auxiliary review; no rewards assigned",
+    "seconds": 1570.4814350840388,
+    "simulation": false,
+    "stage": "endpoints"
+  },
+  "caveat": "AI-assisted adjudication, fixed to this archive; five training sessions, not independent evaluation. Explicit refusals receive zero even when they mention candidate IDs. No latency or memory footprint claim from bytes."
+}

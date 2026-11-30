@@ -1,0 +1,64 @@
+{
+  "signature": {
+    "prompt_sha256": "44198cd90dcb46022cb04069c03c0a3f9c62ad4c1aa1a12210f2f9cb91c14170",
+    "image_sha256": []
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "label": "partial",
+        "turn": 1,
+        "role": "assistant",
+        "quote": "In Image3, the building demonstrates a quintessentially rustic, vernacular architecture often seen in rural settings. This style features a steep, gabled roof and wooden construction"
+      },
+      {
+        "fact_id": "f2",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f3",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f4",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f5",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f6",
+        "label": "supported",
+        "turn": 1,
+        "role": "assistant",
+        "quote": "In Image3, the building demonstrates a quintessentially rustic, vernacular architecture often seen in rural settings. This style features a steep, gabled roof and wooden construction"
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "44198cd90dcb46022cb04069c03c0a3f9c62ad4c1aa1a12210f2f9cb91c14170",
+        "done_reason": "stop",
+        "input_tokens": 1691,
+        "output_tokens": 264,
+        "seconds": 54.12602883300133,
+        "raw": "{\n\"judgments\": [\n{\"fact_id\": \"f1\", \"label\": \"partial\", \"turn\": 1, \"role\": \"assistant\", \"quote\": \"In Image3, the building demonstrates a quintessentially rustic, vernacular architecture often seen in rural settings. This style features a steep, gabled roof and wooden construction\"},\n{\"fact_id\": \"f2\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"},\n{\"fact_id\": \"f3\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"},\n{\"fact_id\": \"f4\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"},\n{\"fact_id\": \"f5\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"},\n{\"fact_id\": \"f6\", \"label\": \"supported\", \"turn\": 1, \"role\": \"assistant\", \"quote\": \"In Image3, the building demonstrates a quintessentially rustic, vernacular architecture often seen in rural settings. This style features a steep, gabled roof and wooden construction\"}\n]\n}"
+      }
+    ]
+  }
+}

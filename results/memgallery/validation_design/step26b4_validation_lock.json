@@ -1,0 +1,314 @@
+{
+  "aggregation": "Mean regret over budgets within session, mean over sessions within scenario, then equal-weight mean over scenarios. Oracle restricted to observed sparse candidates. Report scenario-level differences and oracle headroom.",
+  "allocation_rule": "R retains last ceil(T/2) paired turns; F retains all paired turns; visual masks empty, each singleton, all. Fixed image-ID/round metadata; exact 128px JPEG90 payloads. Storage cost is UTF-8 retained user+assistant bytes plus JPEG bytes.",
+  "budgets": "All unique observed costs, excluding budgets with only one feasible allocation in primary; report all breakpoints secondary.",
+  "candidates": [
+    {
+      "allocations": [
+        "R:DDDD",
+        "R:LDDD",
+        "R:DLDD",
+        "R:DDLD",
+        "R:DDDL",
+        "R:LLLL",
+        "F:DDDD",
+        "F:LDDD",
+        "F:DLDD",
+        "F:DDLD",
+        "F:DDDL",
+        "F:LLLL"
+      ],
+      "endpoint_calls": 16,
+      "episode_id": "Academic_Animal_Pet_Research_Life::D2",
+      "images": 4,
+      "scenario": "Academic_Animal_Pet_Research_Life",
+      "session_id": "D2",
+      "singleton_calls": 32,
+      "structural_queries": 4,
+      "text_bytes": 4182
+    },
+    {
+      "allocations": [
+        "R:DDD",
+        "R:LDD",
+        "R:DLD",
+        "R:DDL",
+        "R:LLL",
+        "F:DDD",
+        "F:LDD",
+        "F:DLD",
+        "F:DDL",
+        "F:LLL"
+      ],
+      "endpoint_calls": 16,
+      "episode_id": "Astronomy_Physics_Scientific_Experiments_Cosmology::D2",
+      "images": 3,
+      "scenario": "Astronomy_Physics_Scientific_Experiments_Cosmology",
+      "session_id": "D2",
+      "singleton_calls": 24,
+      "structural_queries": 4,
+      "text_bytes": 6751
+    },
+    {
+      "allocations": [
+        "R:DDD",
+        "R:LDD",
+        "R:DLD",
+        "R:DDL",
+        "R:LLL",
+        "F:DDD",
+        "F:LDD",
+        "F:DLD",
+        "F:DDL",
+        "F:LLL"
+      ],
+      "endpoint_calls": 20,
+      "episode_id": "Astronomy_Physics_Scientific_Experiments_Cosmology::D6",
+      "images": 3,
+      "scenario": "Astronomy_Physics_Scientific_Experiments_Cosmology",
+      "session_id": "D6",
+      "singleton_calls": 30,
+      "structural_queries": 5,
+      "text_bytes": 6348
+    },
+    {
+      "allocations": [
+        "R:DDDDD",
+        "R:LDDDD",
+        "R:DLDDD",
+        "R:DDLDD",
+        "R:DDDLD",
+        "R:DDDDL",
+        "R:LLLLL",
+        "F:DDDDD",
+        "F:LDDDD",
+        "F:DLDDD",
+        "F:DDLDD",
+        "F:DDDLD",
+        "F:DDDDL",
+        "F:LLLLL"
+      ],
+      "endpoint_calls": 16,
+      "episode_id": "Fashion_Personal_Care_Lifestyle_Shopping::D7",
+      "images": 5,
+      "scenario": "Fashion_Personal_Care_Lifestyle_Shopping",
+      "session_id": "D7",
+      "singleton_calls": 40,
+      "structural_queries": 4,
+      "text_bytes": 4983
+    },
+    {
+      "allocations": [
+        "R:DDD",
+        "R:LDD",
+        "R:DLD",
+        "R:DDL",
+        "R:LLL",
+        "F:DDD",
+        "F:LDD",
+        "F:DLD",
+        "F:DDL",
+        "F:LLL"
+      ],
+      "endpoint_calls": 16,
+      "episode_id": "Music_Dance_Theater_Performance_Learning::D10",
+      "images": 3,
+      "scenario": "Music_Dance_Theater_Performance_Learning",
+      "session_id": "D10",
+      "singleton_calls": 24,
+      "structural_queries": 4,
+      "text_bytes": 5145
+    },
+    {
+      "allocations": [
+        "R:DDDD",
+        "R:LDDD",
+        "R:DLDD",
+        "R:DDLD",
+        "R:DDDL",
+        "R:LLLL",
+        "F:DDDD",
+        "F:LDDD",
+        "F:DLDD",
+        "F:DDLD",
+        "F:DDDL",
+        "F:LLLL"
+      ],
+      "endpoint_calls": 20,
+      "episode_id": "Parenting_Commuting_Hobbies_Travel_Gear::D3",
+      "images": 4,
+      "scenario": "Parenting_Commuting_Hobbies_Travel_Gear",
+      "session_id": "D3",
+      "singleton_calls": 40,
+      "structural_queries": 5,
+      "text_bytes": 4643
+    },
+    {
+      "allocations": [
+        "R:DDD",
+        "R:LDD",
+        "R:DLD",
+        "R:DDL",
+        "R:LLL",
+        "F:DDD",
+        "F:LDD",
+        "F:DLD",
+        "F:DDL",
+        "F:LLL"
+      ],
+      "endpoint_calls": 16,
+      "episode_id": "Parenting_Commuting_Hobbies_Travel_Gear::D8",
+      "images": 3,
+      "scenario": "Parenting_Commuting_Hobbies_Travel_Gear",
+      "session_id": "D8",
+      "singleton_calls": 24,
+      "structural_queries": 4,
+      "text_bytes": 2696
+    }
+  ],
+  "counts": {
+    "endpoint_calls": 120,
+    "images": 25,
+    "queries": 30,
+    "scenarios": 5,
+    "sessions": 7,
+    "singleton_calls": 214
+  },
+  "dataset_revision": "af912daba984e896e253016b7c7e334ef92c2a6f",
+  "inference": "Same Qwen3.5:27B digest, context 8192, predict 512, temperature 0, seed 2026, think false; same prompt protocol as development.",
+  "inventory_sha256": "9dce21801e8887943f12792e0b9b077a1d8b5f955ea41aeff7509c3a66f96d57",
+  "limitations": "Structural candidates only; no validation QA text, images or rewards read by this script. Development choices are fixed for validation, not a claim of independent final test.",
+  "methods": [
+    "text_only",
+    "text_first_cost",
+    "text_first_recency",
+    "text_first_occurrence",
+    "visual_first",
+    "uniform_feasible",
+    "direct_ridge",
+    "conditional_global_mix",
+    "distribution_aware"
+  ],
+  "models": {
+    "all": {
+      "direct": [
+        0.41863486211531503,
+        0.2883898682237735,
+        0.017836680310202847,
+        0.04803809001497007,
+        0.02939395469183481,
+        0.007317970280506491,
+        0.047151929017516754,
+        0.0527639010337474,
+        -0.017478559273655134,
+        0.021147959441936086
+      ],
+      "global_mix": 0.25,
+      "heads": {
+        "VS": [
+          0.21120383063761175,
+          0.11809123686784334,
+          0.11280128523189444,
+          0.051092927208509935,
+          0.1067127056339583,
+          0.0071984263461824,
+          -0.013086279499936926,
+          0.0271261416669343,
+          0.0827599195170471,
+          0.12717852915453323
+        ],
+        "other": [
+          0.506455694877779,
+          0.33153155343409973,
+          -0.014705885050909527,
+          0.05346262901102459,
+          -0.011712670041604228,
+          0.007187842527877237,
+          0.0557373495303987,
+          0.05846926186153169,
+          -0.044866463159873915,
+          -0.01550593635054542
+        ]
+      },
+      "mix_beta": [
+        0.4088306435143488,
+        -0.0748346043960694,
+        -0.07405298642419306,
+        0.00269687697972752,
+        -0.06736661114513294,
+        -0.009151579167759605
+      ]
+    },
+    "exclude_flagged": {
+      "direct": [
+        0.45754442911887966,
+        0.31606128878719414,
+        0.012265796251758528,
+        0.04974521898761112,
+        0.02824918373521302,
+        0.007904810615780373,
+        0.036071926485219126,
+        0.04224849182107149,
+        -0.016687282101158,
+        0.015165693169767718
+      ],
+      "global_mix": 0.16999999999999998,
+      "heads": {
+        "VS": [
+          0.30528579980841475,
+          0.11428425599159568,
+          0.1473803425889541,
+          0.049385514842167196,
+          0.17435682408750683,
+          0.011585974208638689,
+          -0.04246873454637066,
+          -0.008712016696241245,
+          0.11224202743099464,
+          0.1656210232044696
+        ],
+        "other": [
+          0.506455694877779,
+          0.33153155343409973,
+          -0.014705885050909527,
+          0.05346262901102459,
+          -0.011712670041604228,
+          0.007187842527877237,
+          0.0557373495303987,
+          0.05846926186153169,
+          -0.044866463159873915,
+          -0.01550593635054542
+        ]
+      },
+      "mix_beta": [
+        0.3665454628747308,
+        -0.13531595791570716,
+        -0.05982232601203517,
+        -0.05391663147167324,
+        -0.00800708526570274,
+        -0.0273878717422419
+      ]
+    }
+  },
+  "primary_baseline": "text_first_recency",
+  "primary_model": "distribution_aware",
+  "primary_scoring": "exact final image ID set; non-ID reward in {0,0.5,1}",
+  "protocol": "locked validation; no model refit on validation",
+  "ridge": 0.1,
+  "schema_version": 1,
+  "scope_rule": "Review before inference. Exclude unresolved missing evidence, missing timestamps, inconsistent image mapping or unusable reference; flag ambiguous but usable queries. Retain all other queries; session must have at least four retained queries. No reward-driven filtering.",
+  "sensitivity_scoring": [
+    "exclude preflagged entire queries with same exclusions for all allocations",
+    "image set F1"
+  ],
+  "split_sha256": "f3f969e3b7621b477db86385420f8a8c51c25c64e920ad1d4478e37cb7785c6d",
+  "training_code_sha256": "1a7928e0a9f79c9ee65254601bf9d6c54a69c8d351b0b8e6595c8841818ec96e",
+  "training_episodes": [
+    "Architecture_Art_Culture_Exhibition_Technology::D8",
+    "Baking_Dessert_Daily_Life_Skill::D13",
+    "Education_Career_Research_Lifestyle::D12",
+    "Nature_Economics_Programming_Student_Life::D6",
+    "Python_Botany_AI_Student_Life::D3"
+  ],
+  "training_observation_sha256": "b0161836402901ed560de7afef63ff5a6a5841265bee19a584bf6d0981ac993c",
+  "training_reward_sha256": "aa2313dd31a92a2ac87992b4dcd7748efcba340708cee1addcf56fd0e0f4ab50"
+}

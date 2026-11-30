@@ -1,0 +1,5 @@
+# Step 26C.6 quote validation patch
+
+Replace only the evaluator in the original semantic_utility_design directory. The history design and training dependency are unchanged. Use a new output directory (`results/memgallery/semantic_utility_v2`) because the extraction configuration locks the script hash and validation policy. The original failed extraction remains available for audit.
+
+Exact matches are accepted first. Otherwise, a unique substring match under a one-to-one typographic mapping (curly apostrophes/quotes and nonbreaking spaces) is required in the specified round and role. The exact original substring is stored. No fuzzy matching or relocation is allowed. All raw responses remain available. Up to three attempts per episode are allowed on response validation failures, with deterministic retry seeds and validation feedback, and audited request hashes. An episode remains unaccepted if all attempts fail. This is not a semantic entailment check. No real Ollama calls were made during testing.

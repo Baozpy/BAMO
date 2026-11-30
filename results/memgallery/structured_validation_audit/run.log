@@ -1,0 +1,58 @@
+{"total": 378, "imported": 246, "new": 132, "new_score_counts": {"0": 75, "1": 32, "0.5": 25}, "new_seconds": 1690.2370096251543, "new_prompt_tokens": 97052, "new_generated_tokens": 7544}
+all
+text_first_cost                     regret=0.043655 low=0.085640 byte=0.023299
+text_first_lexical_coverage         regret=0.039292 low=0.070015 byte=0.027921
+text_first_max_bytes                regret=0.039292 low=0.070015 byte=0.027921
+text_first_recency                  regret=0.045739 low=0.085640 byte=0.031024
+diagnostic_low_unary_high_lexical   regret=0.042966 low=0.077083 byte=0.034931
+cross_modal                         regret=0.045049 low=0.077083 byte=0.036237
+pairwise_tt                         regret=0.045049 low=0.077083 byte=0.036237
+unary                               regret=0.045049 low=0.077083 byte=0.036237
+baseline_residual                   regret=0.048603 low=0.081250 byte=0.037414
+early_first                         regret=0.063937 low=0.134077 byte=0.044855
+legacy_text_first_recency           regret=0.107506 low=0.243155 byte=0.062733
+text_only_recency                   regret=0.097552 low=0.085640 byte=0.112190
+visual_first                        regret=0.181393 low=0.085640 byte=0.159692
+exclude_flagged
+text_first_cost                     regret=0.057847 low=0.131200 byte=0.029816
+text_first_lexical_coverage         regret=0.047512 low=0.098909 byte=0.034679
+text_first_max_bytes                regret=0.047512 low=0.098909 byte=0.034679
+text_first_recency                  regret=0.060625 low=0.131200 byte=0.040116
+diagnostic_low_unary_high_lexical   regret=0.052410 low=0.108333 byte=0.046168
+early_first                         regret=0.063199 low=0.140575 byte=0.047793
+cross_modal                         regret=0.055188 low=0.108333 byte=0.047910
+pairwise_tt                         regret=0.055188 low=0.108333 byte=0.047910
+unary                               regret=0.055188 low=0.108333 byte=0.047910
+baseline_residual                   regret=0.057353 low=0.112500 byte=0.049451
+legacy_text_first_recency           regret=0.130672 low=0.309177 byte=0.079416
+text_only_recency                   regret=0.100600 low=0.131200 byte=0.101340
+visual_first                        regret=0.216703 low=0.131200 byte=0.197822
+fixed_primary_exclude_flagged
+text_first_cost                     regret=0.057847 low=0.131200 byte=0.029816
+text_first_lexical_coverage         regret=0.047512 low=0.098909 byte=0.034679
+text_first_max_bytes                regret=0.047512 low=0.098909 byte=0.034679
+text_first_recency                  regret=0.060625 low=0.131200 byte=0.040116
+diagnostic_low_unary_high_lexical   regret=0.052410 low=0.108333 byte=0.046168
+early_first                         regret=0.063199 low=0.140575 byte=0.047793
+cross_modal                         regret=0.055188 low=0.108333 byte=0.047910
+pairwise_tt                         regret=0.055188 low=0.108333 byte=0.047910
+unary                               regret=0.055188 low=0.108333 byte=0.047910
+baseline_residual                   regret=0.059436 low=0.112500 byte=0.049451
+legacy_text_first_recency           regret=0.130672 low=0.309177 byte=0.079416
+text_only_recency                   regret=0.100600 low=0.131200 byte=0.101340
+visual_first                        regret=0.216703 low=0.131200 byte=0.197822
+image_set_f1
+text_first_cost                     regret=0.043655 low=0.085640 byte=0.023299
+text_first_lexical_coverage         regret=0.039292 low=0.070015 byte=0.027921
+text_first_max_bytes                regret=0.039292 low=0.070015 byte=0.027921
+text_first_recency                  regret=0.045739 low=0.085640 byte=0.031024
+diagnostic_low_unary_high_lexical   regret=0.042966 low=0.077083 byte=0.034931
+cross_modal                         regret=0.045049 low=0.077083 byte=0.036237
+pairwise_tt                         regret=0.045049 low=0.077083 byte=0.036237
+unary                               regret=0.045049 low=0.077083 byte=0.036237
+baseline_residual                   regret=0.048603 low=0.081250 byte=0.037414
+early_first                         regret=0.065187 low=0.137202 byte=0.045175
+legacy_text_first_recency           regret=0.107923 low=0.244196 byte=0.062806
+text_only_recency                   regret=0.097552 low=0.085640 byte=0.112190
+visual_first                        regret=0.178059 low=0.085640 byte=0.156699
+Saved: bamo_step26c5_validation_audit

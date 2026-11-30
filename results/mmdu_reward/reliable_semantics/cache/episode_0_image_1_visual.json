@@ -1,0 +1,42 @@
+{
+  "signature": {
+    "prompt_sha256": "40c25b6d1180be38b9c66f1ead1cb6948a37e50235d773bb05c8ee7278e82381",
+    "image_sha256": [
+      "ee552a79f7cd4facfbec9c3a22c03bd97896e79fd3f9adff0891f77352e53644"
+    ]
+  },
+  "parsed": [
+    {
+      "fact_id": "f1",
+      "label": "supported",
+      "reason": "A decorative bowl with a distinct bird-shaped handle is clearly visible in the image."
+    },
+    {
+      "fact_id": "f2",
+      "label": "supported",
+      "reason": "The surface shows strong highlights and reflections, indicating a shiny, metallic material."
+    },
+    {
+      "fact_id": "f3",
+      "label": "partial",
+      "reason": "Visible textures suggest patterns, but low resolution prevents confirming intricate details."
+    },
+    {
+      "fact_id": "f4",
+      "label": "supported",
+      "reason": "The bird figure is visibly connected to the side of the bowl's body."
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 2026,
+      "prompt_sha256": "40c25b6d1180be38b9c66f1ead1cb6948a37e50235d773bb05c8ee7278e82381",
+      "raw": "{\n  \"judgments\": [\n    {\n      \"fact_id\": \"f1\",\n      \"label\": \"supported\",\n      \"reason\": \"A decorative bowl with a distinct bird-shaped handle is clearly visible in the image.\"\n    },\n    {\n      \"fact_id\": \"f2\",\n      \"label\": \"supported\",\n      \"reason\": \"The surface shows strong highlights and reflections, indicating a shiny, metallic material.\"\n    },\n    {\n      \"fact_id\": \"f3\",\n      \"label\": \"partial\",\n      \"reason\": \"Visible textures suggest patterns, but low resolution prevents confirming intricate details.\"\n    },\n    {\n      \"fact_id\": \"f4\",\n      \"label\": \"supported\",\n      \"reason\": \"The bird figure is visibly connected to the side of the bowl's body.\"\n    }\n  ]\n}",
+      "done_reason": "stop",
+      "input_tokens": 298,
+      "output_tokens": 193,
+      "seconds": 44.586693082997954
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{"total": 552, "allocations": 92, "episodes": 5, "new": 84, "imported_expansion": 172, "new_score_counts": {"0": 44, "1": 28, "0.5": 12}, "new_seconds": 1024.5398823329015, "new_prompt_tokens": 58564, "new_generated_tokens": 4227}
+all
+diagnostic_low_unary_high_lexical regret=0.028380 low=0.063889 byte=0.020742
+text_first_lexical_coverage   regret=0.033566 low=0.081944 byte=0.026218
+text_first_max_bytes          regret=0.034340 low=0.084722 byte=0.027580
+cross_modal                   regret=0.036223 low=0.063889 byte=0.024910
+pairwise_tt                   regret=0.036223 low=0.063889 byte=0.024910
+unary                         regret=0.036223 low=0.063889 byte=0.024910
+text_first_recency            regret=0.041718 low=0.109722 byte=0.031281
+text_only_recency             regret=0.042699 low=0.109722 byte=0.030836
+early_first                   regret=0.048308 low=0.116667 byte=0.028812
+baseline_residual             regret=0.048555 low=0.058333 byte=0.076726
+text_first_cost               regret=0.060346 low=0.109722 byte=0.074462
+legacy_text_first_recency     regret=0.103437 low=0.286111 byte=0.051792
+visual_first                  regret=0.196775 low=0.109722 byte=0.104920
+exclude_flagged
+baseline_residual             regret=0.030800 low=0.066944 byte=0.034040
+diagnostic_low_unary_high_lexical regret=0.030820 low=0.072500 byte=0.023748
+pairwise_tt                   regret=0.036703 low=0.072500 byte=0.027384
+unary                         regret=0.036703 low=0.072500 byte=0.027384
+text_first_lexical_coverage   regret=0.038101 low=0.097222 byte=0.031338
+cross_modal                   regret=0.038437 low=0.072500 byte=0.037815
+text_first_max_bytes          regret=0.040728 low=0.105833 byte=0.034082
+text_first_recency            regret=0.047126 low=0.128056 byte=0.037312
+text_only_recency             regret=0.048302 low=0.128056 byte=0.037286
+early_first                   regret=0.052224 low=0.129167 byte=0.031831
+text_first_cost               regret=0.061832 low=0.128056 byte=0.070053
+legacy_text_first_recency     regret=0.115764 low=0.326389 byte=0.058980
+visual_first                  regret=0.221883 low=0.128056 byte=0.121043
+Five-fold held-out reward/point/flag perturbation passed.

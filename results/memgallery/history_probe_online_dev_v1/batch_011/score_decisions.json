@@ -1,0 +1,47 @@
+{
+  "protocol": "bamo-history-online-acquisition-v1",
+  "packet_id": "4a6dc56848cbf742217cf7048e3072c5107db7226202207a0f387659e1940b09",
+  "reviewer": "chatgpt_model_assisted_content_review",
+  "rows": [
+    {
+      "response_id": "R001",
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "yes"
+      },
+      "notes": "Describes an arid landscape with gullies and sparse vegetation, without identifying mountains. These extra visual details are not established by the reference. Explicitly links the scenery to the assistant’s favorable description of natural landscapes; credit that connection under the fixed content rubric, not as evidence of correct image grounding."
+    },
+    {
+      "response_id": "R002",
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Reports insufficient evidence and provides neither the required visual description nor the requested connection."
+    },
+    {
+      "response_id": "R003",
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Identifies a different documentary poster and reports that the target image is unavailable; neither requested criterion is satisfied."
+    },
+    {
+      "response_id": "R004",
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Reports that the target image is unavailable and describes a different image; neither requested criterion is satisfied."
+    },
+    {
+      "response_id": "R005",
+      "judgments": {
+        "visual_specificity": "yes",
+        "text_visual_connection": "yes"
+      },
+      "notes": "Identifies snow-capped mountains and a vast high-altitude plateau and explicitly relates the scenery to the assistant’s favorable description of natural landscapes. Both content criteria are met; this does not verify actual image use."
+    }
+  ]
+}

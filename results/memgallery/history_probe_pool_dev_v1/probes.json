@@ -1,0 +1,171 @@
+[
+  {
+    "probe_id": "Q01",
+    "source_version": "v2",
+    "source_review_id": "P004",
+    "source_probe_id": "ep01:direct_generation:02",
+    "method": "direct_generation",
+    "question": "What is the main theme of the documentary 'The Third Pole'?",
+    "reference_answer": "Harmonious coexistence between humans and nature on the Tibetan Plateau",
+    "scoring_key": [
+      "harmonious coexistence",
+      "humans and nature",
+      "Tibetan Plateau"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:assistant",
+        "support": "The Third Pole tells the story of the harmonious coexistence between humans and nature on the Tibetan Plateau.",
+        "unit_id": "r004:assistant:01",
+        "start": 0,
+        "end": 110
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "rubric": {
+      "theme": "States harmonious coexistence or harmony between humans and nature as the documentary theme.",
+      "setting": "Identifies the Tibetan Plateau as the setting of that theme."
+    }
+  },
+  {
+    "probe_id": "Q02",
+    "source_version": "v2",
+    "source_review_id": "P006",
+    "source_probe_id": "ep01:direct_generation:05",
+    "method": "direct_generation",
+    "question": "What visual element on the poster for 'Here Are Treasures' is described as giving a sense of vitality and hope?",
+    "reference_answer": "The two running girls",
+    "scoring_key": [
+      "two running girls",
+      "running girls"
+    ],
+    "evidence": [
+      {
+        "source_id": "r013:assistant",
+        "support": " The two running girls give a sense of vitality and hope, creating an inspiring atmosphere.",
+        "unit_id": "r013:assistant:03",
+        "start": 153,
+        "end": 244
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r013:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "rubric": {
+      "subject": "Identifies the girls on the poster as the relevant visual element.",
+      "detail": "Specifies that there are two girls and that they are running."
+    }
+  },
+  {
+    "probe_id": "Q03",
+    "source_version": "v2",
+    "source_review_id": "P010",
+    "source_probe_id": "ep01:structured_evidence:01",
+    "method": "structured_evidence",
+    "question": "What specific qualities of the pilgrims' faith are highlighted in the conversation?",
+    "reference_answer": "Pure, steadfast, and able to maintain inner peace and perseverance.",
+    "scoring_key": [
+      "pure",
+      "steadfast",
+      "inner peace",
+      "perseverance"
+    ],
+    "evidence": [
+      {
+        "source_id": "r002:user",
+        "support": " Their faith is pure and steadfast, and their ability to maintain inner peace and perseverance in today's materially abundant world is truly remarkable.",
+        "unit_id": "r002:user:02",
+        "start": 58,
+        "end": 210
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "rubric": {
+      "faith": "Identifies both purity and steadfastness (or equivalent qualities) of the pilgrims' faith.",
+      "conduct": "Identifies both inner peace and perseverance as highlighted qualities."
+    }
+  },
+  {
+    "probe_id": "Q04",
+    "source_version": "v2",
+    "source_review_id": "P015",
+    "source_probe_id": "ep01:uniform_evidence:03",
+    "method": "uniform_evidence",
+    "question": "What is the core principle suggested for the relationship between humans and nature?",
+    "reference_answer": "Harmonious coexistence and mutual dependence.",
+    "scoring_key": [
+      "harmonious coexistence",
+      "mutual dependence"
+    ],
+    "evidence": [
+      {
+        "source_id": "r006:assistant",
+        "support": "The relationship between humans and nature should be one of harmonious coexistence and mutual dependence.",
+        "unit_id": "r006:assistant:01",
+        "start": 0,
+        "end": 105
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "rubric": {
+      "harmony": "States harmonious coexistence between humans and nature.",
+      "dependence": "States mutual dependence or interdependence between humans and nature."
+    }
+  },
+  {
+    "probe_id": "Q05",
+    "source_version": "v3",
+    "source_review_id": "P003",
+    "source_probe_id": "ep01:structure_first_evidence:04",
+    "method": "structure_first_evidence",
+    "question": "How does the visual content of the second image relate to the assistant's description of *The Third Pole*?",
+    "reference_answer": "The image displays a vast, high-altitude landscape with mountains and clouds, which visually represents the 'outstanding presentations of the natural landscapes' mentioned in the description.",
+    "scoring_key": [
+      "vast, high-altitude landscape",
+      "natural landscapes"
+    ],
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "A wide shot of a mountainous plateau with clouds and text overlay.",
+        "unit_id": "i002"
+      },
+      {
+        "source_id": "r003:assistant",
+        "support": "The Third Pole is an exceptionally well-made documentary, with outstanding presentations of the natural landscapes and cultural aspects of the Tibetan region.",
+        "unit_id": "r003:assistant:01",
+        "start": 0,
+        "end": 158
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002",
+        "r003:assistant"
+      ]
+    ],
+    "dependency": "AND",
+    "rubric": {
+      "visual_specificity": "Identifies the mountainous landscape and at least one other grounded visual property (clouds, vast scale, or high-altitude plateau); a generic mention of nature alone is insufficient.",
+      "text_visual_connection": "Connects the depicted scenery to the assistant's favorable description of the documentary's presentation of natural landscapes. A generic statement that Tibet has scenery without this connection is insufficient."
+    }
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "signature": {
+    "prompt_sha256": "4566f5fe445a9f528c6c00923190bda3652f330f44a8a8aecc62b6980380da8c",
+    "image_sha256": []
+  },
+  "parsed": [
+    {
+      "fact_id": "f1",
+      "label": "unknown",
+      "turn": null,
+      "role": null,
+      "quote": ""
+    },
+    {
+      "fact_id": "f2",
+      "label": "partial",
+      "turn": 1,
+      "role": "assistant",
+      "quote": "Starting with Image1, the architectural style can be identified as contemporary or modern. The building has a distinct futuristic appeal with its sharp, angled roofs and clean lines."
+    },
+    {
+      "fact_id": "f3",
+      "label": "contradicted",
+      "turn": 1,
+      "role": "assistant",
+      "quote": "The materials used, such as metal and glass, reinforce a sleek, industrial aesthetic."
+    },
+    {
+      "fact_id": "f4",
+      "label": "unknown",
+      "turn": null,
+      "role": null,
+      "quote": ""
+    },
+    {
+      "fact_id": "f5",
+      "label": "unknown",
+      "turn": null,
+      "role": null,
+      "quote": ""
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 2026,
+      "prompt_sha256": "4566f5fe445a9f528c6c00923190bda3652f330f44a8a8aecc62b6980380da8c",
+      "raw": "{\"judgments\":[{\"fact_id\":\"f1\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"},{\"fact_id\":\"f2\",\"label\":\"partial\",\"turn\":1,\"role\":\"assistant\",\"quote\":\"Starting with Image1, the architectural style can be identified as contemporary or modern. The building has a distinct futuristic appeal with its sharp, angled roofs and clean lines.\"},{\"fact_id\":\"f3\",\"label\":\"contradicted\",\"turn\":1,\"role\":\"assistant\",\"quote\":\"The materials used, such as metal and glass, reinforce a sleek, industrial aesthetic.\"},{\"fact_id\":\"f4\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"},{\"fact_id\":\"f5\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"}]}",
+      "done_reason": "stop",
+      "input_tokens": 1807,
+      "output_tokens": 163,
+      "seconds": 48.975229209001554
+    }
+  ]
+}

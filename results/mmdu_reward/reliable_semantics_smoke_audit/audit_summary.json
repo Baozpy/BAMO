@@ -1,0 +1,29 @@
+{
+  "input_zip_sha256": "021f6a2dadc5e877051cb5ecc75a5533fbdab33e5766b7160e1d8ea776478bb5",
+  "images": 3,
+  "facts": 15,
+  "requests": 18,
+  "attempts": 18,
+  "seconds": 775.9528257510065,
+  "visual_auto_counts": {
+    "supported": 12,
+    "partial": 2,
+    "uncertain": 1
+  },
+  "visual_auxiliary_counts": {
+    "supported": 6,
+    "partial": 6,
+    "uncertain": 3
+  },
+  "visual_exact_agreement": 5,
+  "v2_v3_agreement": 30,
+  "v3_auxiliary_agreement": 29,
+  "old_same_images_counts": {
+    "supported": 8,
+    "partial": 7,
+    "uncertain": 2
+  },
+  "automatic_full_weighted_macro": 0.18148148148148147,
+  "auxiliary_full_weighted_macro": 0.2125,
+  "caveat": "AI-assisted paired-image review; development set only; no independent human labels. New and old propositions differ. No reward-based evaluation. Costs exclude failed invocations."
+}

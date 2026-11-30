@@ -1,0 +1,26 @@
+Self-test: 1024 exhaustive binary completion/radius cases; tight bounds and certificates passed.
+train Architecture_Art_Culture_Exhibition_Technology::D8 (20, 4) complete
+train Baking_Dessert_Daily_Life_Skill::D13 (16, 4) complete
+train Education_Career_Research_Lifestyle::D12 (18, 12) complete
+train Nature_Economics_Programming_Student_Life::D6 (18, 4) complete
+train Python_Botany_AI_Student_Life::D3 (20, 6) complete
+validation Astronomy_Physics_Scientific_Experiments_Cosmology::D6 (16, 5) complete
+validation Fashion_Personal_Care_Lifestyle_Shopping::D7 (20, 4) complete
+validation Music_Dance_Theater_Performance_Learning::D10 (16, 4) complete
+validation Parenting_Commuting_Hobbies_Travel_Gear::D3 (18, 5) complete
+validation Parenting_Commuting_Hobbies_Travel_Gear::D8 (16, 4) complete
+train
+random_cell gap: 0.960065 0.847741 0.772054 0.655875 0.436433 0.000000 excess: 0.036111 0.207934 0.157522 0.107376 0.037993 0.000000
+balanced_cell gap: 0.960065 0.865490 0.825863 0.695090 0.492771 0.000000 excess: 0.036111 0.232224 0.151696 0.049281 0.025466 0.000000
+budget_exposure_cell gap: 0.960065 0.811095 0.654367 0.320891 0.272870 0.000000 excess: 0.036111 0.376858 0.446407 0.012636 0.012636 0.000000
+single_budget_witness gap: 0.960065 0.588698 0.523593 0.273660 0.196209 0.000000 excess: 0.036111 0.112648 0.038335 0.009055 0.004443 0.000000
+shared_upper_witness gap: 0.960065 0.552247 0.459499 0.066599 0.000000 0.000000 excess: 0.036111 0.034608 0.039337 0.006477 0.000000 0.000000
+shared_budget_witness gap: 0.960065 0.552247 0.444584 0.066599 0.000000 0.000000 excess: 0.036111 0.034608 0.039753 0.006477 0.000000 0.000000
+validation
+random_cell gap: 0.943927 0.820045 0.743767 0.595943 0.300736 0.000000 excess: 0.074201 0.280888 0.235661 0.131701 0.081357 0.000000
+balanced_cell gap: 0.943927 0.845864 0.808274 0.681364 0.515285 0.000000 excess: 0.074201 0.237448 0.124853 0.073765 0.041470 0.000000
+budget_exposure_cell gap: 0.943927 0.817358 0.587401 0.281330 0.055200 0.000000 excess: 0.074201 0.595644 0.467702 0.199657 0.012678 0.000000
+single_budget_witness gap: 0.943927 0.481597 0.465408 0.331751 0.220070 0.000000 excess: 0.074201 0.208250 0.077695 0.076693 0.012385 0.000000
+shared_upper_witness gap: 0.943927 0.456234 0.290265 0.131418 0.019766 0.000000 excess: 0.074201 0.129060 0.109722 0.041523 0.000000 0.000000
+shared_budget_witness gap: 0.943927 0.456234 0.290265 0.129501 0.018376 0.000000 excess: 0.074201 0.129060 0.109722 0.041523 0.004092 0.000000
+Saved: /mnt/data/bamo_certified_prototype/results

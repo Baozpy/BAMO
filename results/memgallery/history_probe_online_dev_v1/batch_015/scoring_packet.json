@@ -1,0 +1,85 @@
+{
+  "protocol": "bamo-history-online-acquisition-v1",
+  "batch": 15,
+  "scoring_rule": "Judge answer content using only the supplied fixed rubric and reference. Each criterion is yes/no/uncertain; credit paraphrases. Missing required content is no, ambiguity is uncertain. Do not infer or reward the allocation condition. Each of two criteria contributes 0.5.",
+  "answers": [
+    {
+      "response_id": "R001",
+      "probe_id": "Q04",
+      "question": "What is the core principle suggested for the relationship between humans and nature?",
+      "reference_answer": "Harmonious coexistence and mutual dependence.",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "mutual dependence"
+      ],
+      "rubric": {
+        "harmony": "States harmonious coexistence between humans and nature.",
+        "dependence": "States mutual dependence or interdependence between humans and nature."
+      },
+      "answer": "The core principle suggested is that human activity should be in harmony with nature. This is highlighted by the discussion on how excessive deforestation leads to environmental degradation, contrasting it with cultures that have developed sustainably within their unique landscapes."
+    },
+    {
+      "response_id": "R002",
+      "probe_id": "Q01",
+      "question": "What is the main theme of the documentary 'The Third Pole'?",
+      "reference_answer": "Harmonious coexistence between humans and nature on the Tibetan Plateau",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "humans and nature",
+        "Tibetan Plateau"
+      ],
+      "rubric": {
+        "theme": "States harmonious coexistence or harmony between humans and nature as the documentary theme.",
+        "setting": "Identifies the Tibetan Plateau as the setting of that theme."
+      },
+      "answer": "Based on the conversation history, the main theme of the documentary *The Third Pole* is the harmonious coexistence between humans and nature on the Tibetan Plateau. It explores the interdependence between humans and animals, the use of natural resources, cultural heritage, life on grassland pastures, the significance of water, and the connection between the mountains and the people."
+    },
+    {
+      "response_id": "R003",
+      "probe_id": "Q04",
+      "question": "What is the core principle suggested for the relationship between humans and nature?",
+      "reference_answer": "Harmonious coexistence and mutual dependence.",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "mutual dependence"
+      ],
+      "rubric": {
+        "harmony": "States harmonious coexistence between humans and nature.",
+        "dependence": "States mutual dependence or interdependence between humans and nature."
+      },
+      "answer": "The core principle suggested is harmonious coexistence and mutual dependence. Humans must respect natural laws when utilizing resources to avoid disrupting the ecological balance, as disregarding these laws can lead to severe consequences like soil erosion and extreme climates."
+    },
+    {
+      "response_id": "R004",
+      "probe_id": "Q04",
+      "question": "What is the core principle suggested for the relationship between humans and nature?",
+      "reference_answer": "Harmonious coexistence and mutual dependence.",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "mutual dependence"
+      ],
+      "rubric": {
+        "harmony": "States harmonious coexistence between humans and nature.",
+        "dependence": "States mutual dependence or interdependence between humans and nature."
+      },
+      "answer": "The core principle suggested is harmonious coexistence and mutual dependence. Humans must respect natural laws and avoid disrupting the balance when utilizing nature, as disregarding these principles can lead to severe consequences like soil erosion and climate instability."
+    },
+    {
+      "response_id": "R005",
+      "probe_id": "Q01",
+      "question": "What is the main theme of the documentary 'The Third Pole'?",
+      "reference_answer": "Harmonious coexistence between humans and nature on the Tibetan Plateau",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "humans and nature",
+        "Tibetan Plateau"
+      ],
+      "rubric": {
+        "theme": "States harmonious coexistence or harmony between humans and nature as the documentary theme.",
+        "setting": "Identifies the Tibetan Plateau as the setting of that theme."
+      },
+      "answer": "Based on the conversation history, the main theme of the documentary *The Third Pole* is the harmonious coexistence between humans and nature on the Tibetan Plateau. It explores the interdependence between humans and animals, the use of natural resources, cultural heritage, life on grassland pastures, the significance of water, and the connection between the mountains and the people."
+    }
+  ],
+  "packet_id": "25eea7592b3cdf957bcceeb5d7ad575cfa1904451b3de36f03403ff2bece943e"
+}

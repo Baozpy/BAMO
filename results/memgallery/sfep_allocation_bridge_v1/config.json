@@ -1,0 +1,172 @@
+{
+  "protocol": "bamo-sfep-p003-allocation-bridge-v1",
+  "episode": "Architecture_Art_Culture_Exhibition_Technology::D8",
+  "review_id": "P003",
+  "source_semantic_packet": "6648bb8920d933a66dda11af790f8505577d38b38c4af49601f5964660122c66",
+  "model": "qwen3.5:27b",
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "answer_endpoint": "/api/chat",
+  "context": 8192,
+  "max_tokens": 512,
+  "seed": 2026,
+  "temperature": 0,
+  "think": false,
+  "original_span_summary_sha256": "ea608f4f0d2ac1031a466d5bf427b7413d7436e996fcc554315673edb23c78e9",
+  "observations_sha256": "b0161836402901ed560de7afef63ff5a6a5841265bee19a584bf6d0981ac993c",
+  "train_audit_sha256": "cdef8abd298112fe9be9133cfd17a6a129f3591a9d79cece97840eb700bc3c13",
+  "original_image_sha256": "093a70567146562542e6d92feee6bff13b525717523cf8906ab853cce7cefe7e",
+  "low_jpeg_sha256": "28e3db1c75a8223662ff7ca89e3092555e73eed891fc5765b0b64784855a3ae9",
+  "low_jpeg_bytes": 3443,
+  "low_jpeg_dimensions": [
+    128,
+    79
+  ],
+  "image_archive_member": "L/Architecture_Art_Culture_Exhibition_Technology/D8_IMG_002.jpg",
+  "block_rounds": [
+    [
+      "D8:1",
+      "D8:2",
+      "D8:3"
+    ],
+    [
+      "D8:4",
+      "D8:5",
+      "D8:6",
+      "D8:7"
+    ],
+    [
+      "D8:8",
+      "D8:9",
+      "D8:10",
+      "D8:11",
+      "D8:12",
+      "D8:13",
+      "D8:14"
+    ]
+  ],
+  "target_round": "D8:3",
+  "allocations": {
+    "A00": "001:DDDDD",
+    "A10": "111:DDDDD",
+    "A01": "001:DLDDD",
+    "A11": "111:DLDDD"
+  },
+  "metadata": {
+    "A00": {
+      "memory_bytes": 3327,
+      "user_bytes": 1291,
+      "answer_bytes": 2036,
+      "image_bytes": 0,
+      "retained_rounds": 7,
+      "total_rounds": 14,
+      "image_hashes": []
+    },
+    "A10": {
+      "memory_bytes": 5982,
+      "user_bytes": 2222,
+      "answer_bytes": 3760,
+      "image_bytes": 0,
+      "retained_rounds": 14,
+      "total_rounds": 14,
+      "image_hashes": []
+    },
+    "A01": {
+      "memory_bytes": 6770,
+      "user_bytes": 1291,
+      "answer_bytes": 2036,
+      "image_bytes": 3443,
+      "retained_rounds": 7,
+      "total_rounds": 14,
+      "image_hashes": [
+        "28e3db1c75a8223662ff7ca89e3092555e73eed891fc5765b0b64784855a3ae9"
+      ]
+    },
+    "A11": {
+      "memory_bytes": 9425,
+      "user_bytes": 2222,
+      "answer_bytes": 3760,
+      "image_bytes": 3443,
+      "retained_rounds": 14,
+      "total_rounds": 14,
+      "image_hashes": [
+        "28e3db1c75a8223662ff7ca89e3092555e73eed891fc5765b0b64784855a3ae9"
+      ]
+    }
+  },
+  "memory_bytes": {
+    "A00": 3327,
+    "A10": 5982,
+    "A01": 6770,
+    "A11": 9425
+  },
+  "retained_rounds": {
+    "A00": [
+      "D8:8",
+      "D8:9",
+      "D8:10",
+      "D8:11",
+      "D8:12",
+      "D8:13",
+      "D8:14"
+    ],
+    "A10": [
+      "D8:1",
+      "D8:2",
+      "D8:3",
+      "D8:4",
+      "D8:5",
+      "D8:6",
+      "D8:7",
+      "D8:8",
+      "D8:9",
+      "D8:10",
+      "D8:11",
+      "D8:12",
+      "D8:13",
+      "D8:14"
+    ],
+    "A01": [
+      "D8:8",
+      "D8:9",
+      "D8:10",
+      "D8:11",
+      "D8:12",
+      "D8:13",
+      "D8:14"
+    ],
+    "A11": [
+      "D8:1",
+      "D8:2",
+      "D8:3",
+      "D8:4",
+      "D8:5",
+      "D8:6",
+      "D8:7",
+      "D8:8",
+      "D8:9",
+      "D8:10",
+      "D8:11",
+      "D8:12",
+      "D8:13",
+      "D8:14"
+    ]
+  },
+  "renderer_sha256": {
+    "build_memgallery_structured_pilot": "f29e43fcba4d3f740a56078cfde1f9ebe4d00fe2c042cef6c2250e4556330473",
+    "build_memgallery_endpoint_pilot": "256fde8b8495b65b54722d101832bac65f0cf0e589e00da3ecbd192a47f8a70d"
+  },
+  "prompt_sha256": {
+    "A00": "89aa7033d3b19a483b78f533e1a25c90e6d2fcd1a31da05589b341067a4c8271",
+    "A10": "7ded6c1488e2eb833b45a6633ba9d878f8e4a9671503fc1821141429d1991ddb",
+    "A01": "65eb3eb592f14ffa5521667470e727c8169137491c3fa4c5ae5e9ad877eb4238",
+    "A11": "c1b931cf10f8461dacb0da4f4b4ceb16654dbbe707fdcae7f6f8e2c5cbce9c1d"
+  },
+  "scope": "single selected development probe; recent text fixed; additional early and middle text jointly retained; exact audited low JPEG; original-style renderer and same diagnostic chat endpoint; not an independent benchmark evaluation",
+  "execution_order": [
+    "A01",
+    "A11",
+    "A10",
+    "A00"
+  ],
+  "script_sha256": "a2321681aa63f1c8627e5a243e9af7d3c999d572cb9aefb9f80fe8fa169848d3"
+}

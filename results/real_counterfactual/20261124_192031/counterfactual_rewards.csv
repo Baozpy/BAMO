@@ -1,0 +1,129 @@
+sample_id,category,action_1,action_2,ground_truth,prediction,raw_answer,valid_response,reward,memory_bytes,prompt_tokens,elapsed_seconds,done_reason,generated_tokens
+cw_12,orientation of objects,discard,discard,A,C,"{""answer"": ""C""}",1,0,0,138,2.66397433396196,stop,7
+cw_12,orientation of objects,discard,low,A,B,"{""answer"": ""B""}",1,0,3804,162,3.787856250011828,stop,7
+cw_12,orientation of objects,discard,medium,A,B,"{""answer"": ""B""}",1,0,19839,226,4.00084362499183,stop,7
+cw_12,orientation of objects,discard,high,A,B,"{""answer"": ""B""}",1,0,44357,430,6.027314666018356,stop,7
+cw_12,orientation of objects,low,discard,A,B,"{""answer"": ""B""}",1,0,3559,166,3.581307000014931,stop,7
+cw_12,orientation of objects,low,low,A,B,"{""answer"": ""B""}",1,0,7363,180,3.703775958972983,stop,7
+cw_12,orientation of objects,low,medium,A,B,"{""answer"": ""B""}",1,0,23398,244,4.4065010829945095,stop,7
+cw_12,orientation of objects,low,high,A,B,"{""answer"": ""B""}",1,0,47916,448,6.130081166047603,stop,7
+cw_12,orientation of objects,medium,discard,A,B,"{""answer"": ""B""}",1,0,18684,250,3.8432818749570288,stop,7
+cw_12,orientation of objects,medium,low,A,B,"{""answer"": ""B""}",1,0,22488,264,4.686362082953565,stop,7
+cw_12,orientation of objects,medium,medium,A,B,"{""answer"": ""B""}",1,0,38523,328,4.91185662499629,stop,7
+cw_12,orientation of objects,medium,high,A,B,"{""answer"": ""B""}",1,0,63041,532,6.829734582977835,stop,7
+cw_12,orientation of objects,high,discard,A,B,"{""answer"": ""B""}",1,0,52037,579,6.771857917017769,stop,7
+cw_12,orientation of objects,high,low,A,B,"{""answer"": ""B""}",1,0,55841,593,7.414441500033718,stop,7
+cw_12,orientation of objects,high,medium,A,B,"{""answer"": ""B""}",1,0,71876,657,8.61814500001492,stop,7
+cw_12,orientation of objects,high,high,A,B,"{""answer"": ""B""}",1,0,96394,861,10.177113833022304,stop,7
+xh_12,economic or social status indicators in images,discard,discard,B,B,"{""answer"": ""B""}",1,1,0,103,1.9166957500274293,stop,7
+xh_12,economic or social status indicators in images,discard,low,B,B,"{""answer"": ""B""}",1,1,6117,131,2.678516916988883,stop,7
+xh_12,economic or social status indicators in images,discard,medium,B,A,"{""answer"": ""A""}",1,0,42941,215,3.301982417004183,stop,7
+xh_12,economic or social status indicators in images,discard,high,B,A,"{""answer"": ""A""}",1,0,242178,791,9.359328667051159,stop,7
+xh_12,economic or social status indicators in images,low,discard,B,B,"{""answer"": ""B""}",1,1,5585,131,2.879524332995061,stop,7
+xh_12,economic or social status indicators in images,low,low,B,B,"{""answer"": ""B""}",1,1,11702,149,3.3338890000013635,stop,7
+xh_12,economic or social status indicators in images,low,medium,B,B,"{""answer"": ""B""}",1,1,48526,233,3.795937250019051,stop,7
+xh_12,economic or social status indicators in images,low,high,B,B,"{""answer"": ""B""}",1,1,247763,809,10.19072325003799,stop,7
+xh_12,economic or social status indicators in images,medium,discard,B,B,"{""answer"": ""B""}",1,1,37837,215,3.2304530830006115,stop,7
+xh_12,economic or social status indicators in images,medium,low,B,B,"{""answer"": ""B""}",1,1,43954,233,3.8703768749837764,stop,7
+xh_12,economic or social status indicators in images,medium,medium,B,B,"{""answer"": ""B""}",1,1,80778,317,4.518098833039403,stop,7
+xh_12,economic or social status indicators in images,medium,high,B,B,"{""answer"": ""B""}",1,1,280015,893,10.482780958001968,stop,7
+xh_12,economic or social status indicators in images,high,discard,B,B,"{""answer"": ""B""}",1,1,220192,791,9.261911749956198,stop,7
+xh_12,economic or social status indicators in images,high,low,B,B,"{""answer"": ""B""}",1,1,226309,809,9.594246958033182,stop,7
+xh_12,economic or social status indicators in images,high,medium,B,B,"{""answer"": ""B""}",1,1,263133,893,10.283735874982085,stop,7
+xh_12,economic or social status indicators in images,high,high,B,B,"{""answer"": ""B""}",1,1,462370,1469,16.370258209004533,stop,7
+xh_46,architectural_styles,discard,discard,C,C,"{""answer"": ""C""}",1,1,0,102,2.018454000004567,stop,7
+xh_46,architectural_styles,discard,low,C,C,"{""answer"": ""C""}",1,1,6071,130,2.709768999950029,stop,7
+xh_46,architectural_styles,discard,medium,C,C,"{""answer"": ""C""}",1,1,43663,214,3.23734458303079,stop,7
+xh_46,architectural_styles,discard,high,C,C,"{""answer"": ""C""}",1,1,273069,790,9.278667540987954,stop,7
+xh_46,architectural_styles,low,discard,C,B,"{""answer"": ""B""}",1,0,4920,130,2.603403542016167,stop,7
+xh_46,architectural_styles,low,low,C,C,"{""answer"": ""C""}",1,1,10991,148,3.3344399589695968,stop,7
+xh_46,architectural_styles,low,medium,C,C,"{""answer"": ""C""}",1,1,48583,232,3.941717291949317,stop,7
+xh_46,architectural_styles,low,high,C,C,"{""answer"": ""C""}",1,1,277989,808,9.807728166982997,stop,7
+xh_46,architectural_styles,medium,discard,C,B,"{""answer"": ""B""}",1,0,25905,214,3.4205068749724887,stop,7
+xh_46,architectural_styles,medium,low,C,C,"{""answer"": ""C""}",1,1,31976,232,3.890593708027154,stop,7
+xh_46,architectural_styles,medium,medium,C,C,"{""answer"": ""C""}",1,1,69568,316,4.38841750001302,stop,7
+xh_46,architectural_styles,medium,high,C,C,"{""answer"": ""C""}",1,1,298974,892,11.022235207958147,stop,7
+xh_46,architectural_styles,high,discard,C,B,"{""answer"": ""B""}",1,0,126680,790,10.065694499993697,stop,7
+xh_46,architectural_styles,high,low,C,C,"{""answer"": ""C""}",1,1,132751,808,10.095076708996203,stop,7
+xh_46,architectural_styles,high,medium,C,C,"{""answer"": ""C""}",1,1,170343,892,11.1997599999886,stop,7
+xh_46,architectural_styles,high,high,C,C,"{""answer"": ""C""}",1,1,399749,1468,17.71656020899536,stop,7
+wc_23,Common Sense,discard,discard,A,A,"{""answer"": ""A""}",1,1,0,118,2.1385305839939974,stop,7
+wc_23,Common Sense,discard,low,A,A,"{""answer"": ""A""}",1,1,6024,142,2.7964609999908134,stop,7
+wc_23,Common Sense,discard,medium,A,A,"{""answer"": ""A""}",1,1,46434,218,3.5796141670434736,stop,7
+wc_23,Common Sense,discard,high,A,B,"{""answer"": ""B""}",1,0,328244,710,8.552694917016197,stop,7
+wc_23,Common Sense,low,discard,A,A,"{""answer"": ""A""}",1,1,5173,146,2.953643832996022,stop,7
+wc_23,Common Sense,low,low,A,A,"{""answer"": ""A""}",1,1,11197,160,4.2764583340031095,stop,7
+wc_23,Common Sense,low,medium,A,A,"{""answer"": ""A""}",1,1,51607,236,4.954514541954268,stop,7
+wc_23,Common Sense,low,high,A,A,"{""answer"": ""A""}",1,1,333417,728,10.04867704102071,stop,7
+wc_23,Common Sense,medium,discard,A,A,"{""answer"": ""A""}",1,1,34830,230,3.5620895830215886,stop,7
+wc_23,Common Sense,medium,low,A,A,"{""answer"": ""A""}",1,1,40854,244,4.671614125021733,stop,7
+wc_23,Common Sense,medium,medium,A,A,"{""answer"": ""A""}",1,1,81264,320,5.683261792000849,stop,7
+wc_23,Common Sense,medium,high,A,A,"{""answer"": ""A""}",1,1,363074,812,10.599763582984451,stop,7
+wc_23,Common Sense,high,discard,A,A,"{""answer"": ""A""}",1,1,214865,806,10.025572000013199,stop,7
+wc_23,Common Sense,high,low,A,A,"{""answer"": ""A""}",1,1,220889,820,10.784177209017798,stop,7
+wc_23,Common Sense,high,medium,A,A,"{""answer"": ""A""}",1,1,261299,896,12.105848707957193,stop,7
+wc_23,Common Sense,high,high,A,A,"{""answer"": ""A""}",1,1,543109,1388,17.17710575001547,stop,7
+w_27,Logical Reasoning,discard,discard,A,C,"{""answer"": ""C""}",1,0,0,87,1.9248629579669796,stop,7
+w_27,Logical Reasoning,discard,low,A,A,"{""answer"": ""A""}",1,1,4194,115,2.91315208299784,stop,7
+w_27,Logical Reasoning,discard,medium,A,A,"{""answer"": ""A""}",1,1,24344,211,3.648295832972508,stop,7
+w_27,Logical Reasoning,discard,high,A,A,"{""answer"": ""A""}",1,1,130191,871,10.5194330830127,stop,7
+w_27,Logical Reasoning,low,discard,A,A,"{""answer"": ""A""}",1,1,5398,115,2.9932148749940097,stop,7
+w_27,Logical Reasoning,low,low,A,A,"{""answer"": ""A""}",1,1,9592,133,3.659949916007463,stop,7
+w_27,Logical Reasoning,low,medium,A,A,"{""answer"": ""A""}",1,1,29742,229,4.222153916954994,stop,7
+w_27,Logical Reasoning,low,high,A,A,"{""answer"": ""A""}",1,1,135589,889,11.460153708001599,stop,7
+w_27,Logical Reasoning,medium,discard,A,B,"{""answer"": ""B""}",1,0,31674,211,3.5609394590137526,stop,7
+w_27,Logical Reasoning,medium,low,A,A,"{""answer"": ""A""}",1,1,35868,229,4.283111665979959,stop,7
+w_27,Logical Reasoning,medium,medium,A,A,"{""answer"": ""A""}",1,1,56018,325,4.643833874957636,stop,7
+w_27,Logical Reasoning,medium,high,A,A,"{""answer"": ""A""}",1,1,161865,985,11.859077166998759,stop,7
+w_27,Logical Reasoning,high,discard,A,B,"{""answer"": ""B""}",1,0,168324,871,10.621076083974913,stop,7
+w_27,Logical Reasoning,high,low,A,A,"{""answer"": ""A""}",1,1,172518,889,11.077121875016019,stop,7
+w_27,Logical Reasoning,high,medium,A,A,"{""answer"": ""A""}",1,1,192668,985,11.871490416990127,stop,7
+w_27,Logical Reasoning,high,high,A,A,"{""answer"": ""A""}",1,1,298515,1645,18.740257459052373,stop,7
+w_33,Difference Description,discard,discard,C,D,"{""answer"": ""D""}",1,0,0,119,2.1990147089818493,stop,7
+w_33,Difference Description,discard,low,C,A,"{""answer"": ""A""}",1,0,4811,151,3.0543455840088427,stop,7
+w_33,Difference Description,discard,medium,C,A,"{""answer"": ""A""}",1,0,34437,279,4.5939787499955855,stop,7
+w_33,Difference Description,discard,high,C,A,"{""answer"": ""A""}",1,0,187930,1159,14.608014083001763,stop,7
+w_33,Difference Description,low,discard,C,A,"{""answer"": ""A""}",1,0,4719,151,3.055890916963108,stop,7
+w_33,Difference Description,low,low,C,C,"{""answer"": ""C""}",1,1,9530,173,4.282235625025351,stop,7
+w_33,Difference Description,low,medium,C,C,"{""answer"": ""C""}",1,1,39156,301,5.871096374990884,stop,7
+w_33,Difference Description,low,high,C,C,"{""answer"": ""C""}",1,1,192649,1181,16.01662700000452,stop,7
+w_33,Difference Description,medium,discard,C,D,"{""answer"": ""D""}",1,0,32158,279,4.317959500011057,stop,7
+w_33,Difference Description,medium,low,C,B,"{""answer"": ""B""}",1,0,36969,301,5.750589167000726,stop,7
+w_33,Difference Description,medium,medium,C,C,"{""answer"": ""C""}",1,1,66595,429,7.31827654101653,stop,7
+w_33,Difference Description,medium,high,C,C,"{""answer"": ""C""}",1,1,220088,1309,18.056515374977607,stop,7
+w_33,Difference Description,high,discard,C,D,"{""answer"": ""D""}",1,0,179116,1159,15.299520957982168,stop,7
+w_33,Difference Description,high,low,C,C,"{""answer"": ""C""}",1,1,183927,1181,15.936594249971677,stop,7
+w_33,Difference Description,high,medium,C,C,"{""answer"": ""C""}",1,1,213553,1309,17.489263124996796,stop,7
+w_33,Difference Description,high,high,C,C,"{""answer"": ""C""}",1,1,367046,2189,27.784416958049405,stop,7
+w_15,Complex Reasoning,discard,discard,B,C,"{""answer"": ""C""}",1,0,0,90,2.0447356670047157,stop,7
+w_15,Complex Reasoning,discard,low,B,B,"{""answer"": ""B""}",1,1,8345,122,2.8533207909786142,stop,7
+w_15,Complex Reasoning,discard,medium,B,B,"{""answer"": ""B""}",1,1,49518,250,4.492707125027664,stop,7
+w_15,Complex Reasoning,discard,high,B,B,"{""answer"": ""B""}",1,1,220003,1130,14.50703274999978,stop,7
+w_15,Complex Reasoning,low,discard,B,B,"{""answer"": ""B""}",1,1,6856,122,2.872851666994393,stop,7
+w_15,Complex Reasoning,low,low,B,B,"{""answer"": ""B""}",1,1,15201,144,3.6692201659898274,stop,7
+w_15,Complex Reasoning,low,medium,B,B,"{""answer"": ""B""}",1,1,56374,272,4.923559040995315,stop,7
+w_15,Complex Reasoning,low,high,B,B,"{""answer"": ""B""}",1,1,226859,1152,15.0727532079909,stop,7
+w_15,Complex Reasoning,medium,discard,B,B,"{""answer"": ""B""}",1,1,41205,250,3.889327624987345,stop,7
+w_15,Complex Reasoning,medium,low,B,B,"{""answer"": ""B""}",1,1,49550,272,4.53742308303481,stop,7
+w_15,Complex Reasoning,medium,medium,B,B,"{""answer"": ""B""}",1,1,90723,400,6.040331040974706,stop,7
+w_15,Complex Reasoning,medium,high,B,B,"{""answer"": ""B""}",1,1,261208,1280,15.462881499959622,stop,7
+w_15,Complex Reasoning,high,discard,B,A,"{""answer"": ""A""}",1,0,184318,1130,13.32600870798342,stop,7
+w_15,Complex Reasoning,high,low,B,B,"{""answer"": ""B""}",1,1,192663,1152,14.13160483300453,stop,7
+w_15,Complex Reasoning,high,medium,B,B,"{""answer"": ""B""}",1,1,233836,1280,15.257983750023413,stop,7
+w_15,Complex Reasoning,high,high,B,B,"{""answer"": ""B""}",1,1,404321,2160,24.762298916990403,stop,7
+xh_4,color of objects,discard,discard,C,C,"{""answer"": ""C""}",1,1,0,104,1.9782837079837918,stop,7
+xh_4,color of objects,discard,low,C,C,"{""answer"": ""C""}",1,1,5389,132,2.6535279160016216,stop,7
+xh_4,color of objects,discard,medium,C,C,"{""answer"": ""C""}",1,1,35810,216,3.3352678330265917,stop,7
+xh_4,color of objects,discard,high,C,C,"{""answer"": ""C""}",1,1,209977,792,9.33656579098897,stop,7
+xh_4,color of objects,low,discard,C,C,"{""answer"": ""C""}",1,1,6687,132,2.591754458961077,stop,7
+xh_4,color of objects,low,low,C,C,"{""answer"": ""C""}",1,1,12076,150,3.377707791980356,stop,7
+xh_4,color of objects,low,medium,C,C,"{""answer"": ""C""}",1,1,42497,234,3.9409092919668183,stop,7
+xh_4,color of objects,low,high,C,C,"{""answer"": ""C""}",1,1,216664,810,9.89859316701768,stop,7
+xh_4,color of objects,medium,discard,C,C,"{""answer"": ""C""}",1,1,43458,216,3.129335291974712,stop,7
+xh_4,color of objects,medium,low,C,C,"{""answer"": ""C""}",1,1,48847,234,3.9080146250198595,stop,7
+xh_4,color of objects,medium,medium,C,C,"{""answer"": ""C""}",1,1,79268,318,4.442774374969304,stop,7
+xh_4,color of objects,medium,high,C,C,"{""answer"": ""C""}",1,1,253435,894,10.597113833995536,stop,7
+xh_4,color of objects,high,discard,C,C,"{""answer"": ""C""}",1,1,232401,792,9.310712209029589,stop,7
+xh_4,color of objects,high,low,C,C,"{""answer"": ""C""}",1,1,237790,810,9.642000457970425,stop,7
+xh_4,color of objects,high,medium,C,C,"{""answer"": ""C""}",1,1,268211,894,10.246967750019394,stop,7
+xh_4,color of objects,high,high,C,C,"{""answer"": ""C""}",1,1,442378,1470,15.971566124993842,stop,7

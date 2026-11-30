@@ -1,0 +1,24 @@
+{
+  "protocol": "Development LOSO only; 215 audited reference trajectories; 10 new trajectories; no validation/test data; source-only acquisition",
+  "baseline": "text_first_recency",
+  "kappas": [
+    0.0,
+    1.0,
+    1.64
+  ],
+  "primary_kappa": 1.0,
+  "tie_tolerance": 1e-12,
+  "fractions": [
+    0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "score_sha256": "aa2313dd31a92a2ac87992b4dcd7748efcba340708cee1addcf56fd0e0f4ab50",
+  "observation_sha256": "b0161836402901ed560de7afef63ff5a6a5841265bee19a584bf6d0981ac993c",
+  "replay_sha256": "5c114dd7ddc46bbf15a60c632b9b03bde5d7ecf5472f56e8293e18aea8f8aa48",
+  "script_sha256": "9c68bd23fdbb90b2f2a9914a06ff4600b54b3c55be2377c1cd15c33dc6746c04",
+  "caveat": "Gaussian working posterior, uncalibrated LCB, no safety guarantee; block mean proxy; sparse observed oracle; nominal count budgets."
+}

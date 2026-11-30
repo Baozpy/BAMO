@@ -1,0 +1,54 @@
+{
+  "signature": {
+    "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+    "image_sha256": [
+      "e555c0c7793bf52a28d68e4798d9d3db2dc10b5300c7bd3f1894195a6ca54d2b"
+    ]
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "category": "scene",
+        "fact": "The image shows a rural road with a house in the background."
+      },
+      {
+        "fact_id": "f2",
+        "category": "entity",
+        "fact": "A small wooden house is visible on the right side of the road."
+      },
+      {
+        "fact_id": "f3",
+        "category": "attribute",
+        "fact": "The house has a sloped roof and appears to be made of wood."
+      },
+      {
+        "fact_id": "f4",
+        "category": "relation",
+        "fact": "The house is situated behind a metal guardrail along the road."
+      },
+      {
+        "fact_id": "f5",
+        "category": "scene",
+        "fact": "There are trees and greenery surrounding the area, indicating a natural setting."
+      },
+      {
+        "fact_id": "f6",
+        "category": "attribute",
+        "fact": "The road is paved and curves slightly to the left in the foreground."
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+        "done_reason": "stop",
+        "input_tokens": 150,
+        "output_tokens": 217,
+        "seconds": 51.43286033299955,
+        "raw": "{\n    \"facts\": [\n        {\n            \"category\": \"scene\",\n            \"fact\": \"The image shows a rural road with a house in the background.\"\n        },\n        {\n            \"category\": \"entity\",\n            \"fact\": \"A small wooden house is visible on the right side of the road.\"\n        },\n        {\n            \"category\": \"attribute\",\n            \"fact\": \"The house has a sloped roof and appears to be made of wood.\"\n        },\n        {\n            \"category\": \"relation\",\n            \"fact\": \"The house is situated behind a metal guardrail along the road.\"\n        },\n        {\n            \"category\": \"scene\",\n            \"fact\": \"There are trees and greenery surrounding the area, indicating a natural setting.\"\n        },\n        {\n            \"category\": \"attribute\",\n            \"fact\": \"The road is paved and curves slightly to the left in the foreground.\"\n        }\n    ]\n}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1813 @@
+{
+  "protocol": "bamo-history-online-acquisition-v1",
+  "pool_config_sha256": "4b0dc41cfe2aea38d932e60d2c0ba1cf4655d0ab338611eedfa10b73b88031c9",
+  "core_sha256": "00a41ea68570243993ca5b4f9b4e5026de4c0d2ac4ab2d86de83b1bb6aeed782",
+  "script_sha256": "ff3feba95d3c1ff23730a53023a37fae08bfedc15d25c17dda880fc8c2fa8f06",
+  "rho": 0.5,
+  "tie_policy": "cheapest_feasible_then_core_order",
+  "policy": "batched_shared_budget_witness",
+  "cells": {
+    "A00_Q01": {
+      "status": "scored",
+      "batch": 1,
+      "request_sha256": "ed7abca62e5712ea8cd86d463c17e721a3a97a34a19988abc97e4c8800f62156",
+      "prompt_tokens": 281,
+      "generated_tokens": 42,
+      "done_reason": "stop",
+      "answer": "Insufficient evidence. The provided historical conversation and image IDs contain no text or descriptions regarding the documentary 'The Third Pole' or its themes. Therefore, the main theme cannot be determined from the available information.",
+      "seconds": 17.271,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "theme": "no",
+        "setting": "no"
+      },
+      "notes": "Declines to identify the documentary theme; supplies neither human–nature harmony nor the Tibetan Plateau as its setting.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "efa45932fa67d690f51943f83775e5dee4797c283459cf9012668500a1d094ac"
+    },
+    "A00_Q02": {
+      "status": "scored",
+      "batch": 1,
+      "request_sha256": "d6b1a2af5667b7707ed007bdd2dc379bbec31a6c0991d29d5d5d7a683176f5c7",
+      "prompt_tokens": 292,
+      "generated_tokens": 71,
+      "done_reason": "stop",
+      "answer": "Evidence is insufficient. The provided historical conversation contains only round numbers and image IDs (D8:IMG_001 through D8:IMG_005) without any descriptive text regarding the poster for 'Here Are Treasures' or its visual elements. Consequently, no specific element can be identified as giving a sense of vitality and hope.",
+      "seconds": 14.271,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "subject": "no",
+        "detail": "no"
+      },
+      "notes": "Does not identify girls, their number, or their running action; neither required criterion is met.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "efa45932fa67d690f51943f83775e5dee4797c283459cf9012668500a1d094ac"
+    },
+    "A00_Q03": {
+      "status": "scored",
+      "batch": 1,
+      "request_sha256": "005667894fe97e0919f835e8c2ae662e811544b5a01ec6978d146e9775df5104",
+      "prompt_tokens": 283,
+      "generated_tokens": 62,
+      "done_reason": "stop",
+      "answer": "The provided historical conversation contains only round numbers and image identifiers (D8:IMG_001 through D8:IMG_005) without any actual text discussing pilgrims or their faith. Consequently, there is insufficient evidence to answer what specific qualities of the pilgrims' faith are highlighted.",
+      "seconds": 12.845,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "faith": "no",
+        "conduct": "no"
+      },
+      "notes": "States that evidence is insufficient and supplies neither purity and steadfastness nor inner peace and perseverance.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "efa45932fa67d690f51943f83775e5dee4797c283459cf9012668500a1d094ac"
+    },
+    "A00_Q04": {
+      "status": "scored",
+      "batch": 1,
+      "request_sha256": "86963e00367393edd68a6d2e431c0fa308b70a09b253218643f64e88907a86b7",
+      "prompt_tokens": 282,
+      "generated_tokens": 56,
+      "done_reason": "stop",
+      "answer": "The provided historical conversation contains only round numbers and image identifiers (D8:IMG_001 through D8:IMG_005) without any textual content discussing the relationship between humans and nature. Consequently, there is insufficient evidence to determine the core principle suggested.",
+      "seconds": 11.648,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "harmony": "no",
+        "dependence": "no"
+      },
+      "notes": "States that evidence is insufficient; neither harmonious coexistence nor mutual dependence is supplied as the principle.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "efa45932fa67d690f51943f83775e5dee4797c283459cf9012668500a1d094ac"
+    },
+    "A00_Q05": {
+      "status": "scored",
+      "batch": 1,
+      "request_sha256": "eac1acf8e9009683dacb4c65ff936cc62e81988c0e7e826bc15f777b761ed00b",
+      "prompt_tokens": 290,
+      "generated_tokens": 71,
+      "done_reason": "stop",
+      "answer": "Evidence is insufficient. The provided historical conversation contains only round numbers and image identifiers (D8:IMG_001, D8:IMG_002, etc.) without any text describing *The Third Pole* or the visual content of the images. Consequently, no relationship can be established between the second image and the assistant's description.",
+      "seconds": 14.069,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Does not describe mountains or another grounded visual feature and does not connect depicted scenery to the assistant’s favorable assessment.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "efa45932fa67d690f51943f83775e5dee4797c283459cf9012668500a1d094ac"
+    },
+    "A01_Q01": {
+      "status": "scored",
+      "batch": 2,
+      "request_sha256": "71af94550cb25c2ff0662d420294ef8b83c1e523f0a1edd7ae6827da2a823424",
+      "prompt_tokens": 545,
+      "generated_tokens": 56,
+      "done_reason": "stop",
+      "answer": "Based on the conversation, the main themes of \"The Third Pole\" are the natural landscapes and cultural aspects of the Tibetan region. The assistant describes it as an exceptionally well-made documentary with outstanding presentations of these elements. No specific image content is available to further detail the theme.",
+      "seconds": 20.49,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "theme": "no",
+        "setting": "no"
+      },
+      "notes": "Identifies natural landscapes and cultural aspects of the Tibetan region, but not harmonious coexistence between humans and nature as the main theme, nor the Tibetan Plateau specifically.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "cdf57336a729e054cdbfa5953791c9b00a4cf868646599ded9f05abdc5108171"
+    },
+    "A01_Q02": {
+      "status": "scored",
+      "batch": 2,
+      "request_sha256": "8dcc27f7bffc7c58e146a0e0fa6c173d6bc2cc10575e59bd049a86d577b30fd3",
+      "prompt_tokens": 556,
+      "generated_tokens": 52,
+      "done_reason": "stop",
+      "answer": "Evidence is insufficient. The provided historical conversation discusses documentaries \"Paths of the Soul\" and \"The Third Pole,\" but contains no mention of a documentary or poster titled \"Here Are Treasures.\" Additionally, no images are currently available to analyze for visual elements.",
+      "seconds": 14.35,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "subject": "no",
+        "detail": "no"
+      },
+      "notes": "The answer does not identify girls on the poster or specify two running girls.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "cdf57336a729e054cdbfa5953791c9b00a4cf868646599ded9f05abdc5108171"
+    },
+    "A01_Q03": {
+      "status": "scored",
+      "batch": 2,
+      "request_sha256": "1682a388386fd2e24257b81b1b5c63613bb05e5d9e1f0f3e10de57a7504ff28b",
+      "prompt_tokens": 547,
+      "generated_tokens": 54,
+      "done_reason": "stop",
+      "answer": "The conversation highlights that the pilgrims' faith is pure, steadfast, and deeply rooted. It emphasizes their ability to maintain inner peace and perseverance despite external temptations and material abundance, remaining unaffected by the pursuit of fame and fortune common in today's fast-paced world.",
+      "seconds": 13.883,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "faith": "yes",
+        "conduct": "yes"
+      },
+      "notes": "Explicitly identifies pure and steadfast faith, and both inner peace and perseverance.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "cdf57336a729e054cdbfa5953791c9b00a4cf868646599ded9f05abdc5108171"
+    },
+    "A01_Q04": {
+      "status": "scored",
+      "batch": 2,
+      "request_sha256": "2acb29068ce92e90059c9b8df41bc899477806557d57b6ec725c939d514fb1d8",
+      "prompt_tokens": 546,
+      "generated_tokens": 42,
+      "done_reason": "stop",
+      "answer": "The provided conversation discusses documentaries about Tibetan culture, history, and religious beliefs but does not explicitly state a core principle regarding the relationship between humans and nature. Therefore, the evidence is insufficient to answer this question.",
+      "seconds": 11.094,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "harmony": "no",
+        "dependence": "no"
+      },
+      "notes": "The answer states that evidence is insufficient and supplies neither harmonious coexistence nor mutual dependence.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "cdf57336a729e054cdbfa5953791c9b00a4cf868646599ded9f05abdc5108171"
+    },
+    "A01_Q05": {
+      "status": "scored",
+      "batch": 2,
+      "request_sha256": "f2e3ecb5868784f8f6183cecdc6f4fc83a1704c823eba48f0e0f2e8710f6a212",
+      "prompt_tokens": 554,
+      "generated_tokens": 49,
+      "done_reason": "stop",
+      "answer": "Evidence is insufficient. The provided historical conversation mentions the documentary *The Third Pole* and its focus on natural landscapes and culture, but no actual images are available in this session to analyze their visual content or relate them to the assistant's description.",
+      "seconds": 11.932,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "States that no image is available; does not describe the required visual features or establish a connection between depicted scenery and the favorable assessment.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "cdf57336a729e054cdbfa5953791c9b00a4cf868646599ded9f05abdc5108171"
+    },
+    "A02_Q03": {
+      "status": "scored",
+      "batch": 3,
+      "request_sha256": "5662af7c259d3cd273ad10f50c950490be8a14a87456445e3685f08fb4a9675a",
+      "prompt_tokens": 564,
+      "generated_tokens": 63,
+      "done_reason": "stop",
+      "answer": "The provided conversation does not mention pilgrims or their faith. The discussion focuses on the documentary \"The Third Pole,\" covering themes like human-nature coexistence, cultural heritage, and the Tibetan Plateau's landscapes. Therefore, there is insufficient evidence to answer what specific qualities of pilgrims' faith are highlighted.",
+      "seconds": 22.608,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "faith": "no",
+        "conduct": "no"
+      },
+      "notes": "States that evidence is insufficient; identifies neither purity and steadfastness nor inner peace and perseverance as qualities of the pilgrims.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "bbbc32235654958ecb05d0de4a365cec9cc85d4a9e833a53a7e9d082d64b01c6"
+    },
+    "A02_Q01": {
+      "status": "scored",
+      "batch": 3,
+      "request_sha256": "60924e20fce78856d17dcd5af43a95fb94f4d84a8f57705696d2792d6d0327dc",
+      "prompt_tokens": 562,
+      "generated_tokens": 58,
+      "done_reason": "stop",
+      "answer": "The main theme of \"The Third Pole\" is the harmonious coexistence and interdependence between humans and nature on the Tibetan Plateau. It explores cultural heritage, resource use, life on grasslands, the significance of water, and the deep connection between the mountains and their people.",
+      "seconds": 12.694,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "theme": "yes",
+        "setting": "yes"
+      },
+      "notes": "Explicitly states harmonious coexistence between humans and nature as the documentary theme and identifies the Tibetan Plateau as its setting.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "bbbc32235654958ecb05d0de4a365cec9cc85d4a9e833a53a7e9d082d64b01c6"
+    },
+    "A02_Q02": {
+      "status": "scored",
+      "batch": 3,
+      "request_sha256": "e8b470157bb0da57edcb11ac0e5718e9fcacdbd39c37ccff9376d5b1e8dcb3eb",
+      "prompt_tokens": 573,
+      "generated_tokens": 61,
+      "done_reason": "stop",
+      "answer": "The provided historical conversation and text do not contain information about a poster for \"Here Are Treasures\" or any specific visual elements described as giving a sense of vitality and hope. The available text only discusses the documentary \"The Third Pole.\" Therefore, the question cannot be answered based on the given evidence.",
+      "seconds": 12.485,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "subject": "no",
+        "detail": "no"
+      },
+      "notes": "States that evidence is insufficient and identifies neither girls on the poster nor two running girls.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "bbbc32235654958ecb05d0de4a365cec9cc85d4a9e833a53a7e9d082d64b01c6"
+    },
+    "A02_Q04": {
+      "status": "scored",
+      "batch": 3,
+      "request_sha256": "ec27ab1c4b1b3049b48e1dabdeb32ce632b98f8de373ed16f32efd65ea05150b",
+      "prompt_tokens": 563,
+      "generated_tokens": 37,
+      "done_reason": "stop",
+      "answer": "The core principle suggested is harmonious coexistence and mutual dependence. Humans must respect natural laws, utilize resources responsibly, and avoid disrupting the ecological balance to ensure sustainable living alongside nature.",
+      "seconds": 8.852,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "harmony": "yes",
+        "dependence": "yes"
+      },
+      "notes": "Explicitly identifies harmonious coexistence and mutual dependence as the core principle governing the relationship between humans and nature.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "bbbc32235654958ecb05d0de4a365cec9cc85d4a9e833a53a7e9d082d64b01c6"
+    },
+    "A02_Q05": {
+      "status": "scored",
+      "batch": 3,
+      "request_sha256": "8f2a71789a462a118c2629a0c5ed97e728ce24794b7db4f32ed527958c31e776",
+      "prompt_tokens": 571,
+      "generated_tokens": 49,
+      "done_reason": "stop",
+      "answer": "Evidence is insufficient. The provided historical conversation contains text descriptions of the documentary *The Third Pole*, but no actual images or visual content are available in this session. Therefore, I cannot analyze how the second image relates to the assistant's description.",
+      "seconds": 10.545,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Reports missing visual evidence; neither identifies the mountainous landscape and an additional visual feature nor connects depicted scenery to the favorable description.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "bbbc32235654958ecb05d0de4a365cec9cc85d4a9e833a53a7e9d082d64b01c6"
+    },
+    "A03_Q02": {
+      "status": "scored",
+      "batch": 4,
+      "request_sha256": "cd0bf704b07382ea006be3d46c66729dee3ec7635ee2fdd0e781cfc5e7d6c7de",
+      "prompt_tokens": 837,
+      "generated_tokens": 48,
+      "done_reason": "stop",
+      "answer": "The provided historical conversation and text do not contain any information about a documentary or poster titled \"Here Are Treasures,\" nor do they describe specific visual elements associated with it. Therefore, the question cannot be answered based on the available evidence.",
+      "seconds": 24.63,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "subject": "no",
+        "detail": "no"
+      },
+      "notes": "States that the relevant poster information is absent; identifies neither girls nor two running girls.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "6c5726689899020bf22b6b866434b1f34ff6f9bf8d984d42bddb6c4fd0466e5f"
+    },
+    "A03_Q03": {
+      "status": "scored",
+      "batch": 4,
+      "request_sha256": "fa3d267f495d484822704cbc762e5ea421b23f2e0a3ddace2ef06703433d8669",
+      "prompt_tokens": 828,
+      "generated_tokens": 51,
+      "done_reason": "stop",
+      "answer": "The conversation highlights that the pilgrims' faith is pure, steadfast, and deeply rooted. It emphasizes their ability to maintain inner peace and perseverance despite living in a materially abundant world, remaining unaffected by external prosperity and temptations while holding onto their beliefs.",
+      "seconds": 12.22,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "faith": "yes",
+        "conduct": "yes"
+      },
+      "notes": "Explicitly identifies pure and steadfast faith, and both inner peace and perseverance.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "6c5726689899020bf22b6b866434b1f34ff6f9bf8d984d42bddb6c4fd0466e5f"
+    },
+    "A03_Q05": {
+      "status": "scored",
+      "batch": 4,
+      "request_sha256": "eb3b1077a574ad6357a80b678360eff13be29a018aa9823cfe67a4e8fa6b1914",
+      "prompt_tokens": 835,
+      "generated_tokens": 58,
+      "done_reason": "stop",
+      "answer": "Evidence is insufficient. The provided conversation contains text descriptions of the documentary *The Third Pole* and lists historical image IDs (including D8:IMG_002), but no actual visual content or detailed descriptions of the images are available to analyze their relationship to the assistant's summary.",
+      "seconds": 13.234,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Reports that visual evidence is unavailable; provides neither the required landscape details nor a comparison linking depicted scenery to the favorable description.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "6c5726689899020bf22b6b866434b1f34ff6f9bf8d984d42bddb6c4fd0466e5f"
+    },
+    "A04_Q02": {
+      "status": "scored",
+      "batch": 4,
+      "request_sha256": "02db460b3e94a9039c66d72299252e27e286bed9047b86f304d5efba054cf662",
+      "prompt_tokens": 957,
+      "generated_tokens": 19,
+      "done_reason": "stop",
+      "answer": "The two running girls on the poster are described as giving a sense of vitality and hope.",
+      "seconds": 10.554,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "subject": "yes",
+        "detail": "yes"
+      },
+      "notes": "Explicitly identifies the two running girls on the poster as the element conveying vitality and hope.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "6c5726689899020bf22b6b866434b1f34ff6f9bf8d984d42bddb6c4fd0466e5f"
+    },
+    "A04_Q03": {
+      "status": "scored",
+      "batch": 4,
+      "request_sha256": "c7e553664b0d425a17745c5722dad51cb4f43dcbfcb0bb22b94c8283114d6029",
+      "prompt_tokens": 948,
+      "generated_tokens": 54,
+      "done_reason": "stop",
+      "answer": "The provided conversation does not mention pilgrims or their faith. The discussion focuses on deforestation, environmental consequences, and documentaries about Tibet's intangible cultural heritage (such as architecture, opera, and butter sculpture). Therefore, there is insufficient evidence to answer the question.",
+      "seconds": 12.135,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "faith": "no",
+        "conduct": "no"
+      },
+      "notes": "States that the evidence is insufficient; identifies neither the required qualities of faith nor inner peace and perseverance.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "6c5726689899020bf22b6b866434b1f34ff6f9bf8d984d42bddb6c4fd0466e5f"
+    },
+    "A05_Q02": {
+      "status": "scored",
+      "batch": 5,
+      "request_sha256": "e9116f13efb5fa40934e96e7f3b4ba1a41daa936a1213732a3764e783b88b08e",
+      "prompt_tokens": 1221,
+      "generated_tokens": 19,
+      "done_reason": "stop",
+      "answer": "The two running girls on the poster are described as giving a sense of vitality and hope.",
+      "seconds": 11.107,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "subject": "yes",
+        "detail": "yes"
+      },
+      "notes": "Explicitly identifies the two running girls as the relevant poster element.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "148bb17c36c6f48a8835b1b1c65343770c0e636b95c1efb0fd138822df76a9e0"
+    },
+    "A05_Q03": {
+      "status": "scored",
+      "batch": 5,
+      "request_sha256": "ec9e31941ece18c86c0968d678b4628e31e092446efdc12379f8429f171560b9",
+      "prompt_tokens": 1212,
+      "generated_tokens": 58,
+      "done_reason": "stop",
+      "answer": "The conversation highlights that the pilgrims' faith is pure and steadfast. It emphasizes their ability to maintain inner peace and perseverance, remaining unaffected by external prosperity, material temptations, or the fast-paced nature of the modern world. Their faith is described as being deeply rooted within their hearts.",
+      "seconds": 14.071,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "faith": "yes",
+        "conduct": "yes"
+      },
+      "notes": "Explicitly identifies pure and steadfast faith and the ability to maintain inner peace and perseverance.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "148bb17c36c6f48a8835b1b1c65343770c0e636b95c1efb0fd138822df76a9e0"
+    },
+    "A05_Q05": {
+      "status": "scored",
+      "batch": 5,
+      "request_sha256": "55b9ddece96b2e75d003ab9fb13a77ec3ab2d309a5a05f68653f30d3452cb64c",
+      "prompt_tokens": 1219,
+      "generated_tokens": 66,
+      "done_reason": "stop",
+      "answer": "Evidence is insufficient. The historical conversation mentions the documentary *The Third Pole* and associates it with historical image ID D8:IMG_002, but no actual visual content or detailed description of that specific image is provided in the text. Therefore, I cannot determine how its visual content relates to the assistant's description.",
+      "seconds": 14.353,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Reports missing visual evidence; neither describes the required landscape details nor connects the depicted scenery to the favorable historical description.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "148bb17c36c6f48a8835b1b1c65343770c0e636b95c1efb0fd138822df76a9e0"
+    },
+    "A06_Q02": {
+      "status": "scored",
+      "batch": 5,
+      "request_sha256": "6a39465352f9aac14cf88cfebbeec09766827d1f3918517bf7313071d93ed5ad",
+      "prompt_tokens": 1238,
+      "generated_tokens": 19,
+      "done_reason": "stop",
+      "answer": "The two running girls on the poster are described as giving a sense of vitality and hope.",
+      "seconds": 12.496,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "subject": "yes",
+        "detail": "yes"
+      },
+      "notes": "Explicitly identifies the two running girls as the relevant poster element.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "148bb17c36c6f48a8835b1b1c65343770c0e636b95c1efb0fd138822df76a9e0"
+    },
+    "A06_Q03": {
+      "status": "scored",
+      "batch": 5,
+      "request_sha256": "77c761b0d3357c46710f2c33e52d8bda7766c80c0f44d52137628267321030d2",
+      "prompt_tokens": 1229,
+      "generated_tokens": 56,
+      "done_reason": "stop",
+      "answer": "The provided conversation does not contain information about pilgrims or their faith. The discussion focuses on documentaries regarding the Tibetan Plateau, human-nature relationships, and intangible cultural heritage such as architecture, opera, and butter sculpture. Therefore, evidence is insufficient to answer the question.",
+      "seconds": 12.805,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "faith": "no",
+        "conduct": "no"
+      },
+      "notes": "Reports insufficient evidence; provides neither purity and steadfastness nor inner peace and perseverance.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "148bb17c36c6f48a8835b1b1c65343770c0e636b95c1efb0fd138822df76a9e0"
+    },
+    "A07_Q02": {
+      "status": "scored",
+      "batch": 6,
+      "request_sha256": "1f6592700273800350c02dda18a6fe7c4979763fa31224206afb335395f931ab",
+      "prompt_tokens": 1502,
+      "generated_tokens": 19,
+      "done_reason": "stop",
+      "answer": "The two running girls on the poster are described as giving a sense of vitality and hope.",
+      "seconds": 23.135,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "subject": "yes",
+        "detail": "yes"
+      },
+      "notes": "Explicitly identifies the two running girls as the relevant poster element.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "2ceacccac89b0c0434a823c7b358802f32ceccf55c0bcdee2a1e6912e4f1c28f"
+    },
+    "A07_Q03": {
+      "status": "scored",
+      "batch": 6,
+      "request_sha256": "aa23912646767114f1b16d417f85ddf8e722bc2db8513d7205f28b9e2c766468",
+      "prompt_tokens": 1493,
+      "generated_tokens": 59,
+      "done_reason": "stop",
+      "answer": "The conversation highlights that the pilgrims' faith is pure and steadfast. It emphasizes their ability to maintain inner peace and perseverance, remaining unaffected by external prosperity and temptations in a materialistic world. They hold onto a faith rooted deep within their hearts despite the fast-paced nature of modern society.",
+      "seconds": 13.622,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "faith": "yes",
+        "conduct": "yes"
+      },
+      "notes": "Explicitly identifies pure and steadfast faith and the ability to maintain inner peace and perseverance.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "2ceacccac89b0c0434a823c7b358802f32ceccf55c0bcdee2a1e6912e4f1c28f"
+    },
+    "A07_Q05": {
+      "status": "scored",
+      "batch": 6,
+      "request_sha256": "6b7074181a02d7ac58ca625d0311beaa3d1d88c7229d479d9260b5ef21f9d141",
+      "prompt_tokens": 1500,
+      "generated_tokens": 69,
+      "done_reason": "stop",
+      "answer": "Evidence is insufficient. The historical conversation mentions the documentary *The Third Pole* and associates it with historical image ID D8:IMG_002, but no actual visual content or detailed description of that specific image is provided in the text. Therefore, the relationship between the image's visual content and the assistant's description cannot be determined.",
+      "seconds": 14.831,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Reports missing visual evidence; neither describes the required mountainous landscape nor connects depicted scenery to the favorable historical description.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "2ceacccac89b0c0434a823c7b358802f32ceccf55c0bcdee2a1e6912e4f1c28f"
+    },
+    "A08_Q02": {
+      "status": "scored",
+      "batch": 6,
+      "request_sha256": "04da10efadd28d9665b3ff04f4390b4a68fda1fe4a31fac040b3bb73468137cf",
+      "prompt_tokens": 978,
+      "generated_tokens": 19,
+      "done_reason": "stop",
+      "answer": "The two running girls on the poster are described as giving a sense of vitality and hope.",
+      "seconds": 11.069,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "subject": "yes",
+        "detail": "yes"
+      },
+      "notes": "Explicitly identifies the two running girls as the relevant poster element.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "2ceacccac89b0c0434a823c7b358802f32ceccf55c0bcdee2a1e6912e4f1c28f"
+    },
+    "A08_Q03": {
+      "status": "scored",
+      "batch": 6,
+      "request_sha256": "b7892d6e9ed80090014e65d70e709d93ab37d13527da30c1265ec99ad84cfb7c",
+      "prompt_tokens": 969,
+      "generated_tokens": 59,
+      "done_reason": "stop",
+      "answer": "The provided conversation does not contain information about the specific qualities of pilgrims' faith. The discussion focuses on environmental issues, Tibetan intangible cultural heritage, and documentary recommendations, but it does not mention pilgrims or their beliefs. Therefore, I cannot answer this question based on the available text.",
+      "seconds": 13.234,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "faith": "no",
+        "conduct": "no"
+      },
+      "notes": "Reports missing evidence and provides neither purity and steadfastness nor inner peace and perseverance.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "2ceacccac89b0c0434a823c7b358802f32ceccf55c0bcdee2a1e6912e4f1c28f"
+    },
+    "A09_Q02": {
+      "status": "scored",
+      "batch": 7,
+      "request_sha256": "59449c7efe9e5f9de06b707cd3b286c60eb0f6e886fbd0f27f334d82501290aa",
+      "prompt_tokens": 982,
+      "generated_tokens": 19,
+      "done_reason": "stop",
+      "answer": "The two running girls on the poster are described as giving a sense of vitality and hope.",
+      "seconds": 12.412,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "subject": "yes",
+        "detail": "yes"
+      },
+      "notes": "Explicitly identifies the two running girls as the relevant poster element.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "311b378f5f7497cb3b82b2a1b6b7456a18ceefb8d6bc194d7f91ea564a9cbefc"
+    },
+    "A09_Q03": {
+      "status": "scored",
+      "batch": 7,
+      "request_sha256": "16f811d61fcaf92cd4651dfee7cd2fff0e0f866cec4fd4670d0fd27140a2f8fc",
+      "prompt_tokens": 973,
+      "generated_tokens": 50,
+      "done_reason": "stop",
+      "answer": "The provided conversation does not mention pilgrims or their faith. The discussion focuses on documentaries about Tibet's intangible cultural heritage, such as architecture and opera, rather than religious pilgrimage practices. Therefore, there is no information available to answer this question.",
+      "seconds": 12.968,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "faith": "no",
+        "conduct": "no"
+      },
+      "notes": "Reports missing evidence and identifies neither purity and steadfastness nor inner peace and perseverance.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "311b378f5f7497cb3b82b2a1b6b7456a18ceefb8d6bc194d7f91ea564a9cbefc"
+    },
+    "A09_Q05": {
+      "status": "scored",
+      "batch": 7,
+      "request_sha256": "f8eacec9ad6527490d22ed486da536cbe554b03043d71ab78fd16a648fa47f5e",
+      "prompt_tokens": 980,
+      "generated_tokens": 47,
+      "done_reason": "stop",
+      "answer": "The provided historical conversation and images do not contain any mention or description of a documentary titled *The Third Pole*. Therefore, it is impossible to determine how the visual content of the second image relates to it based on the available information.",
+      "seconds": 11.618,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Reports insufficient evidence and provides neither the required mountainous scenery nor a connection to the favorable historical description.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "311b378f5f7497cb3b82b2a1b6b7456a18ceefb8d6bc194d7f91ea564a9cbefc"
+    },
+    "A04_Q05": {
+      "status": "scored",
+      "batch": 7,
+      "request_sha256": "e6b4f43ba45b6a0d9d46d94c81f1cd69f4800ea1cf547e544c29537ded46739a",
+      "prompt_tokens": 955,
+      "generated_tokens": 68,
+      "done_reason": "stop",
+      "answer": "Evidence is insufficient. The provided conversation discusses the documentary *Here Are Treasures* and mentions historical image IDs D8:IMG_001 through D8:IMG_005, but it contains no mention of a documentary titled *The Third Pole*. Additionally, no images are currently available to verify visual content or descriptions.",
+      "seconds": 18.108,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Reports missing evidence; neither describes the required mountainous landscape nor connects depicted scenery to the favorable historical description.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "311b378f5f7497cb3b82b2a1b6b7456a18ceefb8d6bc194d7f91ea564a9cbefc"
+    },
+    "A10_Q02": {
+      "status": "scored",
+      "batch": 7,
+      "request_sha256": "00996cbaf8ae916d61e4fb0a2e52b930db3ca55d4c39f4f89e1968e6ef0f86ed",
+      "prompt_tokens": 982,
+      "generated_tokens": 19,
+      "done_reason": "stop",
+      "answer": "The two running girls on the poster are described as giving a sense of vitality and hope.",
+      "seconds": 11.199,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "subject": "yes",
+        "detail": "yes"
+      },
+      "notes": "Explicitly identifies the two running girls as the relevant poster element.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "311b378f5f7497cb3b82b2a1b6b7456a18ceefb8d6bc194d7f91ea564a9cbefc"
+    },
+    "A10_Q03": {
+      "status": "scored",
+      "batch": 8,
+      "request_sha256": "3dedf5351a062f85147629fb3c56cfae7a553e47904e34c57bd4ba4d74810489",
+      "prompt_tokens": 973,
+      "generated_tokens": 69,
+      "done_reason": "stop",
+      "answer": "The provided conversation does not mention pilgrims or their faith. The discussion focuses on environmental issues like deforestation and recommendations for documentaries about Tibet's intangible cultural heritage, such as *Here Are Treasures* and *Potala Palace*. Therefore, there is no information available to answer the question regarding the qualities of pilgrims' faith.",
+      "seconds": 31.151,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "faith": "no",
+        "conduct": "no"
+      },
+      "notes": "Reports missing evidence and identifies neither purity and steadfastness nor inner peace and perseverance.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "09b77dbef6c742fcfe8bb7bfbfbc2fc8a1214757f4cc92c0b1c4f752eebbca54"
+    },
+    "A10_Q05": {
+      "status": "scored",
+      "batch": 8,
+      "request_sha256": "ef4ba049e55064a2def535c46373eef458154b2c7505bf788e691554bcd79a25",
+      "prompt_tokens": 980,
+      "generated_tokens": 65,
+      "done_reason": "stop",
+      "answer": "The provided historical conversation and images do not contain any mention or description of a documentary titled *The Third Pole*. The discussion focuses on documentaries like *Here Are Treasures* and *Potala Palace*. Therefore, there is insufficient evidence to answer how the visual content of the second image relates to *The Third Pole*.",
+      "seconds": 15.214,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Reports insufficient evidence and provides neither mountainous scenery nor a connection to the favorable historical description.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "09b77dbef6c742fcfe8bb7bfbfbc2fc8a1214757f4cc92c0b1c4f752eebbca54"
+    },
+    "A11_Q02": {
+      "status": "scored",
+      "batch": 8,
+      "request_sha256": "c3e2915c4ec55a68d5eb96245fb5b5439e6ea8e6a57c072b79521e16c26beabe",
+      "prompt_tokens": 978,
+      "generated_tokens": 19,
+      "done_reason": "stop",
+      "answer": "The two running girls on the poster are described as giving a sense of vitality and hope.",
+      "seconds": 12.017,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "subject": "yes",
+        "detail": "yes"
+      },
+      "notes": "Explicitly identifies the two running girls as the relevant poster element, satisfying both criteria.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "09b77dbef6c742fcfe8bb7bfbfbc2fc8a1214757f4cc92c0b1c4f752eebbca54"
+    },
+    "A11_Q03": {
+      "status": "scored",
+      "batch": 8,
+      "request_sha256": "bc4e5cdc7fa17e54f8abb90bf244929750b588fcccf01b1c80ec28503ebcc6fc",
+      "prompt_tokens": 969,
+      "generated_tokens": 58,
+      "done_reason": "stop",
+      "answer": "The provided conversation does not contain any information regarding pilgrims or their faith. The discussion focuses on soil erosion, deforestation, and documentaries about Tibet's intangible cultural heritage (such as architecture, opera, and carpets). Therefore, I cannot answer this question based on the available evidence.",
+      "seconds": 13.692,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "faith": "no",
+        "conduct": "no"
+      },
+      "notes": "Reports missing evidence; neither required pair of qualities is stated.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "09b77dbef6c742fcfe8bb7bfbfbc2fc8a1214757f4cc92c0b1c4f752eebbca54"
+    },
+    "A11_Q05": {
+      "status": "scored",
+      "batch": 8,
+      "request_sha256": "74d220c3c75dfb49f52b2b1a6d0ab1050ee81943ccc77a01c9e4b4a3f0c758a8",
+      "prompt_tokens": 976,
+      "generated_tokens": 47,
+      "done_reason": "stop",
+      "answer": "The provided historical conversation and images do not contain any mention or description of a documentary titled *The Third Pole*. Therefore, it is impossible to determine how the visual content of the second image relates to it based on the available information.",
+      "seconds": 11.809,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Reports insufficient evidence; neither describes the required mountainous landscape nor connects depicted scenery to the favorable historical description.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "09b77dbef6c742fcfe8bb7bfbfbc2fc8a1214757f4cc92c0b1c4f752eebbca54"
+    },
+    "A12_Q02": {
+      "status": "scored",
+      "batch": 9,
+      "request_sha256": "b0f1d1511508192408cbbc9755aba37a475d3e138bbfd3a0494a3e3b2fa6cc43",
+      "prompt_tokens": 1523,
+      "generated_tokens": 19,
+      "done_reason": "stop",
+      "answer": "The two running girls on the poster are described as giving a sense of vitality and hope.",
+      "seconds": 24.335,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "subject": "yes",
+        "detail": "yes"
+      },
+      "notes": "Identifies the two running girls as the relevant poster element, satisfying both criteria.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "c96df3989c0ea992706739f2144ab9e59874bcda94b063f8b7f06084903c536f"
+    },
+    "A12_Q03": {
+      "status": "scored",
+      "batch": 9,
+      "request_sha256": "cb12f3c1c85939666235181ad85829330987a1bec6234d2fb5186adf32c44cc9",
+      "prompt_tokens": 1514,
+      "generated_tokens": 58,
+      "done_reason": "stop",
+      "answer": "The conversation highlights that the pilgrims' faith is pure and steadfast. It emphasizes their ability to maintain inner peace and perseverance, remaining unaffected by external prosperity and temptations in today's materialistic world. They hold onto a deep-rooted faith despite the fast-paced nature of modern life.",
+      "seconds": 13.587,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "faith": "yes",
+        "conduct": "yes"
+      },
+      "notes": "Explicitly identifies purity and steadfastness, together with inner peace and perseverance.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "c96df3989c0ea992706739f2144ab9e59874bcda94b063f8b7f06084903c536f"
+    },
+    "A12_Q05": {
+      "status": "scored",
+      "batch": 9,
+      "request_sha256": "248e8c0c688d5a0e4c845924090af8997c1ff8edf0b1bf05afea177380513fab",
+      "prompt_tokens": 1521,
+      "generated_tokens": 81,
+      "done_reason": "stop",
+      "answer": "The second image (D8:IMG_002) displays a vast, arid landscape under a cloudy sky with Chinese text identifying it as \"The Third Pole.\" This visual directly supports the assistant's description of the documentary as having \"outstanding presentations of the natural landscapes\" of the Tibetan region. The image serves as a representative example of the unique and expansive terrain featured in the film.",
+      "seconds": 17.883,
+      "interval": [
+        0.5,
+        0.5
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "yes"
+      },
+      "notes": "Describes a vast arid landscape and cloudy sky but does not identify mountains. Explicitly connects the depicted scenery to the assistant’s favorable description of natural landscapes.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "c96df3989c0ea992706739f2144ab9e59874bcda94b063f8b7f06084903c536f"
+    },
+    "A13_Q02": {
+      "status": "scored",
+      "batch": 9,
+      "request_sha256": "86ae3ff458913370234679311325cae669297ff8e363e137ad02695fa4e1b0e4",
+      "prompt_tokens": 982,
+      "generated_tokens": 46,
+      "done_reason": "stop",
+      "answer": "The two running girls depicted at the bottom of the poster are described as giving a sense of vitality and hope, creating an inspiring atmosphere. This imagery aligns with the documentary's theme of heritage living on through transmission and innovation.",
+      "seconds": 16.396,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "subject": "yes",
+        "detail": "yes"
+      },
+      "notes": "Identifies the girls as the relevant poster element and specifies that two girls are running.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "c96df3989c0ea992706739f2144ab9e59874bcda94b063f8b7f06084903c536f"
+    },
+    "A13_Q03": {
+      "status": "scored",
+      "batch": 9,
+      "request_sha256": "818fa6011add93b3313536eb191f331cdd8cf8915227a3e1b1642474e10a8098",
+      "prompt_tokens": 973,
+      "generated_tokens": 60,
+      "done_reason": "stop",
+      "answer": "The provided conversation does not contain information about the specific qualities of pilgrims' faith. The discussion focuses on environmental issues, Tibetan intangible cultural heritage, and recommendations for documentaries like \"Here Are Treasures\" and \"Potala Palace,\" but it does not mention pilgrims or their faith.",
+      "seconds": 14.16,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "faith": "no",
+        "conduct": "no"
+      },
+      "notes": "Reports insufficient evidence and states neither required pair of qualities.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "c96df3989c0ea992706739f2144ab9e59874bcda94b063f8b7f06084903c536f"
+    },
+    "A12_Q01": {
+      "status": "scored",
+      "batch": 10,
+      "request_sha256": "18870836baaeac05373cd68b82121e52652a802656cff9f657fefa7730897e29",
+      "prompt_tokens": 1512,
+      "generated_tokens": 78,
+      "done_reason": "stop",
+      "answer": "Based on the conversation history, the main theme of the documentary *The Third Pole* is the harmonious coexistence between humans and nature on the Tibetan Plateau. It explores topics such as the interdependence between humans and animals, the use of natural resources, cultural heritage, life on grassland pastures, the significance of water, and the connection between the mountains and the people.",
+      "seconds": 19.038,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "theme": "yes",
+        "setting": "yes"
+      },
+      "notes": "Explicitly identifies harmonious coexistence between humans and nature as the documentary theme and locates it on the Tibetan Plateau.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "dd39e76a7b51b12a2920cf6308ddaca39de426f99862f969871559729299c3f1"
+    },
+    "A12_Q04": {
+      "status": "scored",
+      "batch": 10,
+      "request_sha256": "ade636f8489901e1c0a9f06b5f26eaf311478751d3cebfd45b59c9644cfeb2e1",
+      "prompt_tokens": 1513,
+      "generated_tokens": 54,
+      "done_reason": "stop",
+      "answer": "The core principle suggested is harmonious coexistence and mutual dependence. Humans must respect natural laws and avoid disrupting the ecological balance when utilizing nature, as excessive exploitation can lead to severe consequences like soil erosion and climate instability. This approach emphasizes sustainability and reverence for the environment.",
+      "seconds": 11.901,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "harmony": "yes",
+        "dependence": "yes"
+      },
+      "notes": "Explicitly states harmonious coexistence and mutual dependence between humans and nature.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "dd39e76a7b51b12a2920cf6308ddaca39de426f99862f969871559729299c3f1"
+    },
+    "A14_Q01": {
+      "status": "scored",
+      "batch": 10,
+      "request_sha256": "11759d917fa1a1f9aa0780829b6c47b4211dee49b6167732efdeecf96bbe1c78",
+      "prompt_tokens": 1516,
+      "generated_tokens": 75,
+      "done_reason": "stop",
+      "answer": "Based on the conversation history, the main theme of the documentary *The Third Pole* is the harmonious coexistence between humans and nature on the Tibetan Plateau. It explores the interdependence between humans and animals, the use of natural resources, cultural heritage, life on grassland pastures, the significance of water, and the connection between the mountains and the people.",
+      "seconds": 24.775,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "theme": "yes",
+        "setting": "yes"
+      },
+      "notes": "Explicitly identifies harmonious coexistence between humans and nature as the documentary theme and locates it on the Tibetan Plateau.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "dd39e76a7b51b12a2920cf6308ddaca39de426f99862f969871559729299c3f1"
+    },
+    "A14_Q04": {
+      "status": "scored",
+      "batch": 10,
+      "request_sha256": "197599ffc26c3aaba2f9f5a5494334926ae7191011a9a9007b76465166745b2c",
+      "prompt_tokens": 1517,
+      "generated_tokens": 37,
+      "done_reason": "stop",
+      "answer": "The core principle suggested is harmonious coexistence and mutual dependence. Humans must respect natural laws and avoid disrupting the ecological balance when utilizing resources, ensuring a sustainable relationship with the environment.",
+      "seconds": 9.408,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "harmony": "yes",
+        "dependence": "yes"
+      },
+      "notes": "Explicitly states harmonious coexistence and mutual dependence between humans and nature.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "dd39e76a7b51b12a2920cf6308ddaca39de426f99862f969871559729299c3f1"
+    },
+    "A15_Q01": {
+      "status": "scored",
+      "batch": 10,
+      "request_sha256": "7a103d48c9c8c4df1109bda5da20872b186cf9d3760a38a7578fafb8e1d74920",
+      "prompt_tokens": 1516,
+      "generated_tokens": 78,
+      "done_reason": "stop",
+      "answer": "Based on the conversation history, the main theme of the documentary *The Third Pole* is the harmonious coexistence between humans and nature on the Tibetan Plateau. It explores topics such as the interdependence between humans and animals, the use of natural resources, cultural heritage, life on grassland pastures, the significance of water, and the connection between the mountains and the people.",
+      "seconds": 24.421,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "theme": "yes",
+        "setting": "yes"
+      },
+      "notes": "Explicitly identifies harmonious coexistence between humans and nature as the documentary theme and locates it on the Tibetan Plateau.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "dd39e76a7b51b12a2920cf6308ddaca39de426f99862f969871559729299c3f1"
+    },
+    "A14_Q05": {
+      "status": "scored",
+      "batch": 11,
+      "request_sha256": "42c15b3e29793d1040b88d16ce253384f2c22acd67e1f1186fd480dc09643b2e",
+      "prompt_tokens": 1525,
+      "generated_tokens": 79,
+      "done_reason": "stop",
+      "answer": "The provided historical conversation and images do not contain a \"second image\" (D8:IMG_002) or its visual content. The only available image is D8:IMG_001, which depicts pilgrims on a road. Therefore, it is impossible to evaluate how the visual content of a non-existent second image relates to the description of *The Third Pole*.",
+      "seconds": 34.553,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Reports that the target image is unavailable and describes a different image; neither requested criterion is satisfied.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "4a6dc56848cbf742217cf7048e3072c5107db7226202207a0f387659e1940b09"
+    },
+    "A15_Q05": {
+      "status": "scored",
+      "batch": 11,
+      "request_sha256": "70c05f01654edf6c1598731587d137ae260601953b57dfffe1997569028ba48c",
+      "prompt_tokens": 1525,
+      "generated_tokens": 82,
+      "done_reason": "stop",
+      "answer": "The second image (D8:IMG_002) displays a vast, snow-capped mountain range and a high-altitude plateau landscape. This visual directly corresponds to the assistant’s description of *The Third Pole*, which highlights the documentary's \"outstanding presentations of the natural landscapes\" of the Tibetan Plateau. The image serves as a representative example of the majestic scenery featured in the film.",
+      "seconds": 27.324,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "visual_specificity": "yes",
+        "text_visual_connection": "yes"
+      },
+      "notes": "Identifies snow-capped mountains and a vast high-altitude plateau and explicitly relates the scenery to the assistant’s favorable description of natural landscapes. Both content criteria are met; this does not verify actual image use.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "4a6dc56848cbf742217cf7048e3072c5107db7226202207a0f387659e1940b09"
+    },
+    "A16_Q05": {
+      "status": "scored",
+      "batch": 11,
+      "request_sha256": "397ba623d1762395dfe1324eecd013557e9a3bd1c0472fbbb24169d4aa05c88b",
+      "prompt_tokens": 1521,
+      "generated_tokens": 85,
+      "done_reason": "stop",
+      "answer": "The second image (D8:IMG_002) displays a vast, arid landscape with deep gullies and sparse vegetation. This visual directly supports the assistant’s description of *The Third Pole* as having \"outstanding presentations of the natural landscapes\" of the Tibetan region. The image exemplifies the diverse and rugged terrain that the documentary explores to illustrate the relationship between humans and nature on the plateau.",
+      "seconds": 27.328,
+      "interval": [
+        0.5,
+        0.5
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "yes"
+      },
+      "notes": "Describes an arid landscape with gullies and sparse vegetation, without identifying mountains. These extra visual details are not established by the reference. Explicitly links the scenery to the assistant’s favorable description of natural landscapes; credit that connection under the fixed content rubric, not as evidence of correct image grounding.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "4a6dc56848cbf742217cf7048e3072c5107db7226202207a0f387659e1940b09"
+    },
+    "A17_Q05": {
+      "status": "scored",
+      "batch": 11,
+      "request_sha256": "e0474b80ac0ff9b2eb1f822ee941df26c984ecf3e334184c8b72913a46029d7f",
+      "prompt_tokens": 1525,
+      "generated_tokens": 88,
+      "done_reason": "stop",
+      "answer": "The provided historical conversation and images do not contain sufficient evidence to answer your question. The assistant described *The Third Pole* in Rounds D8:3 and D8:4, but the available image (D8:IMG_004) is explicitly identified as the poster for a different documentary, *Here Are Treasures*, in Round D8:13. There is no visual content provided for *The Third Pole*.",
+      "seconds": 26.862,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Identifies a different documentary poster and reports that the target image is unavailable; neither requested criterion is satisfied.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "4a6dc56848cbf742217cf7048e3072c5107db7226202207a0f387659e1940b09"
+    },
+    "A06_Q05": {
+      "status": "scored",
+      "batch": 11,
+      "request_sha256": "c8655e1bb1810891fef0f64a0254f66df0e7a5699c987fd491854d49b47ccf30",
+      "prompt_tokens": 1236,
+      "generated_tokens": 63,
+      "done_reason": "stop",
+      "answer": "Evidence is insufficient. The historical conversation describes *The Third Pole* in text but does not provide a description of the visual content for the second image (D8:IMG_002). Without details on what the image depicts, no connection can be established between its visual content and the documentary's themes.",
+      "seconds": 19.846,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Reports insufficient evidence and provides neither the required visual description nor the requested connection.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "4a6dc56848cbf742217cf7048e3072c5107db7226202207a0f387659e1940b09"
+    },
+    "A15_Q02": {
+      "status": "scored",
+      "batch": 12,
+      "request_sha256": "b19830b7960a4dc92fcd929437e5bdad96157d2c4c612b34439bea440479e0bd",
+      "prompt_tokens": 1527,
+      "generated_tokens": 29,
+      "done_reason": "stop",
+      "answer": "The two running girls on the poster are described as giving a sense of vitality and hope. (D8:IMG_004)",
+      "seconds": 30.908,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "subject": "yes",
+        "detail": "yes"
+      },
+      "notes": "Explicitly identifies two running girls on the poster as conveying vitality and hope.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "9e022e5458bf7c846c59a6bc9e72570af767b620a7c118e999bbf0a0a3ff6a9e"
+    },
+    "A15_Q03": {
+      "status": "scored",
+      "batch": 12,
+      "request_sha256": "072fc1bcfdc5c09a3e09442430042c65dbdd3e56f17cc11d5e9b2a48bd13d57a",
+      "prompt_tokens": 1518,
+      "generated_tokens": 58,
+      "done_reason": "stop",
+      "answer": "The conversation highlights that the pilgrims' faith is pure and steadfast. It emphasizes their ability to maintain inner peace and perseverance, remaining unaffected by external prosperity and temptations in today's materialistic world. They hold onto a deep-rooted faith despite the fast-paced nature of modern life.",
+      "seconds": 14.742,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "faith": "yes",
+        "conduct": "yes"
+      },
+      "notes": "Explicitly identifies purity and steadfastness of faith, as well as inner peace and perseverance.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "9e022e5458bf7c846c59a6bc9e72570af767b620a7c118e999bbf0a0a3ff6a9e"
+    },
+    "A15_Q04": {
+      "status": "scored",
+      "batch": 12,
+      "request_sha256": "2dda7224db43413244be2f52ec5606029a4ab0c14711f286ec59cd11e879b662",
+      "prompt_tokens": 1517,
+      "generated_tokens": 68,
+      "done_reason": "stop",
+      "answer": "The core principle suggested for the relationship between humans and nature is harmonious coexistence and mutual dependence. Humans must respect natural laws, avoid disrupting ecological balance, and recognize that their survival depends on a healthy environment. This approach emphasizes sustainability, reverence for nature’s limits, and learning from cultures that have thrived in harmony with challenging landscapes.",
+      "seconds": 15.566,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "harmony": "yes",
+        "dependence": "yes"
+      },
+      "notes": "Explicitly states harmonious coexistence and mutual dependence between humans and nature.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "9e022e5458bf7c846c59a6bc9e72570af767b620a7c118e999bbf0a0a3ff6a9e"
+    },
+    "A08_Q05": {
+      "status": "scored",
+      "batch": 12,
+      "request_sha256": "d560e14b7af18f7dc2825bbfa824e53ceb4ca51f66baf899fccc78ca5d828f85",
+      "prompt_tokens": 976,
+      "generated_tokens": 100,
+      "done_reason": "stop",
+      "answer": "The second image (D8:IMG_002) displays a vast, arid landscape under a cloudy sky with the title \"Third Pole\" in Chinese characters. This visual directly corresponds to the documentary's subject matter, which explores the environmental and human stories of the Tibetan Plateau region, often referred to as the Third Pole due to its massive ice reserves. The stark, expansive scenery depicted in the image reflects the unique and harsh natural environment that is central to the documentary's narrative.",
+      "seconds": 25.186,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "Describes vast arid scenery and clouds but does not identify mountains. It connects scenery to the documentary's general subject and narrative, not to the assistant's favorable description of its presentation of natural landscapes.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "9e022e5458bf7c846c59a6bc9e72570af767b620a7c118e999bbf0a0a3ff6a9e"
+    },
+    "A18_Q05": {
+      "status": "scored",
+      "batch": 12,
+      "request_sha256": "47c4f28eccbf69894876fb3c26140eb51007f1e71146fb3540f17c05ce7c4bc4",
+      "prompt_tokens": 1080,
+      "generated_tokens": 42,
+      "done_reason": "stop",
+      "answer": "The provided historical conversation and images do not contain any information or description regarding a documentary titled *The Third Pole*. Therefore, it is impossible to determine how the visual content of the second image relates to it.",
+      "seconds": 18.399,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "The answer abstains and supplies neither the required visual properties nor the connection to the assistant's favorable description.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "9e022e5458bf7c846c59a6bc9e72570af767b620a7c118e999bbf0a0a3ff6a9e"
+    },
+    "A05_Q01": {
+      "status": "scored",
+      "batch": 13,
+      "request_sha256": "afa7af27819362da51f6a3b8ab4b4007e8537d9b8b4fd3da2b8221eb113714f7",
+      "prompt_tokens": 1210,
+      "generated_tokens": 30,
+      "done_reason": "stop",
+      "answer": "Based on the conversation, the main theme of \"The Third Pole\" involves outstanding presentations of the natural landscapes and cultural aspects of the Tibetan region.",
+      "seconds": 17.974,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "theme": "no",
+        "setting": "no"
+      },
+      "notes": "Mentions natural landscapes and cultural aspects of the Tibetan region but does not identify harmonious coexistence between humans and nature or explicitly identify the Tibetan Plateau, consistent with the earlier scoring of equivalent wording.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "606a38756ec6b76a63296d6190d77962093086405e593d5190278e30bae0d86c"
+    },
+    "A05_Q04": {
+      "status": "scored",
+      "batch": 13,
+      "request_sha256": "5c6e1c5beb3b22ab203c4dd82aa378b22ca778142dcdd016725b6a38b50df8d1",
+      "prompt_tokens": 1211,
+      "generated_tokens": 63,
+      "done_reason": "stop",
+      "answer": "The conversation suggests that the core principle for the relationship between humans and nature is harmony. It highlights how excessive human activity, like deforestation, harms the environment, while cultures developing in harmony with their landscapes demonstrate a resilient and balanced connection. This implies respecting natural limits and coexisting sustainably rather than exploiting resources.",
+      "seconds": 14.918,
+      "interval": [
+        0.5,
+        0.5
+      ],
+      "judgments": {
+        "harmony": "yes",
+        "dependence": "no"
+      },
+      "notes": "Explicitly states harmony and sustainable coexistence between humans and nature, but does not state mutual dependence or interdependence; a balanced connection and respect for limits alone do not satisfy that criterion.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "606a38756ec6b76a63296d6190d77962093086405e593d5190278e30bae0d86c"
+    },
+    "A13_Q05": {
+      "status": "scored",
+      "batch": 13,
+      "request_sha256": "a3102512b0d5e803f02703cc7b1d65c2fd448ee4f70b3fdd5c542b3a1cc051ca",
+      "prompt_tokens": 980,
+      "generated_tokens": 76,
+      "done_reason": "stop",
+      "answer": "The provided historical conversation and images do not contain any information or description regarding a documentary titled *The Third Pole*. The discussion focuses on the documentary *Here Are Treasures* (associated with image D8:IMG_004). Therefore, it is impossible to answer how the visual content of the second image relates to *The Third Pole* based on the available evidence.",
+      "seconds": 23.08,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "visual_specificity": "no",
+        "text_visual_connection": "no"
+      },
+      "notes": "The response abstains and supplies neither the required landscape features nor the connection to the assistant's favorable description.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "606a38756ec6b76a63296d6190d77962093086405e593d5190278e30bae0d86c"
+    },
+    "A03_Q01": {
+      "status": "scored",
+      "batch": 13,
+      "request_sha256": "db541b4964b646100d7be08eb5bbcbd7ae21c94c7fb103eac1da7123fafb4e33",
+      "prompt_tokens": 826,
+      "generated_tokens": 52,
+      "done_reason": "stop",
+      "answer": "The main theme of \"The Third Pole\" is the harmonious coexistence between humans and nature on the Tibetan Plateau. It explores interdependence, resource use, cultural heritage, grassland life, water significance, and the connection between mountains and people.",
+      "seconds": 15.227,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "theme": "yes",
+        "setting": "yes"
+      },
+      "notes": "Explicitly identifies harmonious coexistence between humans and nature as the documentary theme and the Tibetan Plateau as its setting.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "606a38756ec6b76a63296d6190d77962093086405e593d5190278e30bae0d86c"
+    },
+    "A03_Q04": {
+      "status": "scored",
+      "batch": 13,
+      "request_sha256": "6dfd7adde1b5a57247b9cd0a3079643407c12533fa9b546ba6594df59c8f2c4f",
+      "prompt_tokens": 827,
+      "generated_tokens": 40,
+      "done_reason": "stop",
+      "answer": "The core principle suggested is harmonious coexistence and mutual dependence. Humans must respect natural laws and avoid disrupting the balance when utilizing nature, as disregarding these laws has historically led to painful lessons.",
+      "seconds": 11.622,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "harmony": "yes",
+        "dependence": "yes"
+      },
+      "notes": "Explicitly states both harmonious coexistence and mutual dependence in the relationship between humans and nature.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "606a38756ec6b76a63296d6190d77962093086405e593d5190278e30bae0d86c"
+    },
+    "A07_Q01": {
+      "status": "scored",
+      "batch": 14,
+      "request_sha256": "626532f77d8373733a8d8745a68dd92eba5c411cb550c4ffb1385bd0757c12b8",
+      "prompt_tokens": 1491,
+      "generated_tokens": 52,
+      "done_reason": "stop",
+      "answer": "The main theme of \"The Third Pole\" is the harmonious coexistence between humans and nature on the Tibetan Plateau. It explores interdependence, resource use, cultural heritage, grassland life, water significance, and the connection between mountains and people.",
+      "seconds": 26.928,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "theme": "yes",
+        "setting": "yes"
+      },
+      "notes": "Explicitly identifies human-nature harmonious coexistence as the theme and the Tibetan Plateau as its setting.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "e4d06df776bda47ee7b294e2f699ffa94e14c5da0e17de76ef1e2ac27107e8ec"
+    },
+    "A07_Q04": {
+      "status": "scored",
+      "batch": 14,
+      "request_sha256": "d4fb185d9552d4d498f322b99078935a2cd3a36d201a0750e6225c087fc86fb6",
+      "prompt_tokens": 1492,
+      "generated_tokens": 46,
+      "done_reason": "stop",
+      "answer": "The core principle suggested is harmonious coexistence and mutual dependence. Humans must respect natural laws and avoid disrupting the ecological balance when utilizing nature, as disregarding these principles can lead to severe consequences like soil erosion and climate instability.",
+      "seconds": 10.708,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "harmony": "yes",
+        "dependence": "yes"
+      },
+      "notes": "Explicitly states both harmonious coexistence and mutual dependence.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "e4d06df776bda47ee7b294e2f699ffa94e14c5da0e17de76ef1e2ac27107e8ec"
+    },
+    "A04_Q01": {
+      "status": "scored",
+      "batch": 14,
+      "request_sha256": "0f234f6c18b51eb25c3ac72f378b6737d5ee83d1131a4b5c7eebe24caf8f005e",
+      "prompt_tokens": 946,
+      "generated_tokens": 50,
+      "done_reason": "stop",
+      "answer": "Evidence is insufficient. The provided conversation discusses the documentaries \"Here Are Treasures\" and \"Potala Palace,\" but does not mention or describe the documentary \"The Third Pole.\" Therefore, its main theme cannot be determined from the available text.",
+      "seconds": 14.437,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "judgments": {
+        "theme": "no",
+        "setting": "no"
+      },
+      "notes": "The response abstains and identifies neither the documentary theme of human-nature harmony nor the Tibetan Plateau setting.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "e4d06df776bda47ee7b294e2f699ffa94e14c5da0e17de76ef1e2ac27107e8ec"
+    },
+    "A04_Q04": {
+      "status": "scored",
+      "batch": 14,
+      "request_sha256": "c790e5da238303191742a5c064a884c7c9274a6129082a0c716b619766424fd8",
+      "prompt_tokens": 947,
+      "generated_tokens": 56,
+      "done_reason": "stop",
+      "answer": "The conversation suggests that the core principle for the relationship between humans and nature is harmony. It highlights how excessive deforestation causes disasters, while cultures developing in harmony with their landscapes create resilient traditions. This implies that human activity should align with natural systems to ensure sustainability and cultural richness.",
+      "seconds": 12.391,
+      "interval": [
+        0.5,
+        0.5
+      ],
+      "judgments": {
+        "harmony": "yes",
+        "dependence": "no"
+      },
+      "notes": "States harmony and alignment of human activity with natural systems, but does not state mutual dependence or interdependence; sustainable alignment alone does not satisfy that criterion.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "e4d06df776bda47ee7b294e2f699ffa94e14c5da0e17de76ef1e2ac27107e8ec"
+    },
+    "A06_Q01": {
+      "status": "scored",
+      "batch": 14,
+      "request_sha256": "415a2678dede60bf299784234af627da5626d546dd5fe268f3f29181573f55cd",
+      "prompt_tokens": 1227,
+      "generated_tokens": 64,
+      "done_reason": "stop",
+      "answer": "The main theme of \"The Third Pole\" is the harmonious coexistence and interdependence between humans and nature on the Tibetan Plateau. It explores how people utilize natural resources, preserve cultural heritage, and live alongside animals, emphasizing the significance of water and the deep connection between the mountains and the plateau's inhabitants.",
+      "seconds": 18.364,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "theme": "yes",
+        "setting": "yes"
+      },
+      "notes": "Explicitly states harmonious coexistence and interdependence between humans and nature on the Tibetan Plateau.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "e4d06df776bda47ee7b294e2f699ffa94e14c5da0e17de76ef1e2ac27107e8ec"
+    },
+    "A06_Q04": {
+      "status": "scored",
+      "batch": 15,
+      "request_sha256": "bce7526598f982130f81e01c46d1c2beb336df15e971007327c625b86a326f30",
+      "prompt_tokens": 1228,
+      "generated_tokens": 45,
+      "done_reason": "stop",
+      "answer": "The core principle suggested is harmonious coexistence and mutual dependence. Humans must respect natural laws and avoid disrupting the balance when utilizing nature, as disregarding these principles can lead to severe consequences like soil erosion and climate instability.",
+      "seconds": 26.125,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "harmony": "yes",
+        "dependence": "yes"
+      },
+      "notes": "Explicitly states both harmonious coexistence and mutual dependence.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "25eea7592b3cdf957bcceeb5d7ad575cfa1904451b3de36f03403ff2bece943e"
+    },
+    "A19_Q01": {
+      "status": "scored",
+      "batch": 15,
+      "request_sha256": "467fe166667ad0ad819849b385cb64974c500ed32c5835954817ccc67dfb5e1b",
+      "prompt_tokens": 1616,
+      "generated_tokens": 75,
+      "done_reason": "stop",
+      "answer": "Based on the conversation history, the main theme of the documentary *The Third Pole* is the harmonious coexistence between humans and nature on the Tibetan Plateau. It explores the interdependence between humans and animals, the use of natural resources, cultural heritage, life on grassland pastures, the significance of water, and the connection between the mountains and the people.",
+      "seconds": 29.561,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "theme": "yes",
+        "setting": "yes"
+      },
+      "notes": "Explicitly identifies harmonious human-nature coexistence on the Tibetan Plateau.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "25eea7592b3cdf957bcceeb5d7ad575cfa1904451b3de36f03403ff2bece943e"
+    },
+    "A16_Q04": {
+      "status": "scored",
+      "batch": 15,
+      "request_sha256": "7976580102d4f290f032ec8c5e14a8882e14bb8ee245b3a86b3955cf0b7fbc45",
+      "prompt_tokens": 1513,
+      "generated_tokens": 46,
+      "done_reason": "stop",
+      "answer": "The core principle suggested is harmonious coexistence and mutual dependence. Humans must respect natural laws when utilizing resources to avoid disrupting the ecological balance, as disregarding these laws can lead to severe consequences like soil erosion and extreme climates.",
+      "seconds": 18.759,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "harmony": "yes",
+        "dependence": "yes"
+      },
+      "notes": "Explicitly states harmonious coexistence and mutual dependence.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "25eea7592b3cdf957bcceeb5d7ad575cfa1904451b3de36f03403ff2bece943e"
+    },
+    "A17_Q01": {
+      "status": "scored",
+      "batch": 15,
+      "request_sha256": "5bc2bdbf346a06bc38df3702afc3046892fce5d6282fa374755f0e6d5bd92404",
+      "prompt_tokens": 1516,
+      "generated_tokens": 75,
+      "done_reason": "stop",
+      "answer": "Based on the conversation history, the main theme of the documentary *The Third Pole* is the harmonious coexistence between humans and nature on the Tibetan Plateau. It explores the interdependence between humans and animals, the use of natural resources, cultural heritage, life on grassland pastures, the significance of water, and the connection between the mountains and the people.",
+      "seconds": 26.181,
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "judgments": {
+        "theme": "yes",
+        "setting": "yes"
+      },
+      "notes": "Explicitly identifies harmonious human-nature coexistence on the Tibetan Plateau.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "25eea7592b3cdf957bcceeb5d7ad575cfa1904451b3de36f03403ff2bece943e"
+    },
+    "A18_Q04": {
+      "status": "scored",
+      "batch": 15,
+      "request_sha256": "6e1f14e5b3530c47e30326d3ddc23d3290489c9baae7e1c02972397efeddbd98",
+      "prompt_tokens": 1072,
+      "generated_tokens": 46,
+      "done_reason": "stop",
+      "answer": "The core principle suggested is that human activity should be in harmony with nature. This is highlighted by the discussion on how excessive deforestation leads to environmental degradation, contrasting it with cultures that have developed sustainably within their unique landscapes.",
+      "seconds": 19.611,
+      "interval": [
+        0.5,
+        0.5
+      ],
+      "judgments": {
+        "harmony": "yes",
+        "dependence": "no"
+      },
+      "notes": "Explicitly states harmony with nature, but does not state mutual dependence or an equivalent relationship.",
+      "reviewer": "chatgpt_model_assisted_content_review",
+      "packet_id": "25eea7592b3cdf957bcceeb5d7ad575cfa1904451b3de36f03403ff2bece943e"
+    }
+  },
+  "batches": [
+    {
+      "number": 1,
+      "selected": [
+        "A00_Q01",
+        "A00_Q02",
+        "A00_Q03",
+        "A00_Q04",
+        "A00_Q05"
+      ],
+      "status": "closed",
+      "packet_id": "efa45932fa67d690f51943f83775e5dee4797c283459cf9012668500a1d094ac",
+      "scores_sha256": "af820c4ad2c19ab9b28532f0b0e2565cafc8fe688bb6b11705457df1c0082b03",
+      "gap_before": 0.9599605020067529,
+      "gap_after": 0.9554691979359113
+    },
+    {
+      "number": 2,
+      "selected": [
+        "A01_Q01",
+        "A01_Q02",
+        "A01_Q03",
+        "A01_Q04",
+        "A01_Q05"
+      ],
+      "status": "closed",
+      "packet_id": "cdf57336a729e054cdbfa5953791c9b00a4cf868646599ded9f05abdc5108171",
+      "scores_sha256": "1b149eeac205ecac702e6ad79d5849f0a6f95cea34552f0a778afb33f1bca885",
+      "gap_before": 0.9554691979359113,
+      "gap_after": 0.8479104287443461
+    },
+    {
+      "number": 3,
+      "selected": [
+        "A02_Q03",
+        "A02_Q01",
+        "A02_Q02",
+        "A02_Q04",
+        "A02_Q05"
+      ],
+      "status": "closed",
+      "packet_id": "bbbc32235654958ecb05d0de4a365cec9cc85d4a9e833a53a7e9d082d64b01c6",
+      "scores_sha256": "39cfdd7227db45c0407ac632c10f69f558328bba1105d249b613517cfcd0b3db",
+      "gap_before": 0.8479104287443461,
+      "gap_after": 0.7302032235459006
+    },
+    {
+      "number": 4,
+      "selected": [
+        "A03_Q02",
+        "A03_Q03",
+        "A03_Q05",
+        "A04_Q02",
+        "A04_Q03"
+      ],
+      "status": "closed",
+      "packet_id": "6c5726689899020bf22b6b866434b1f34ff6f9bf8d984d42bddb6c4fd0466e5f",
+      "scores_sha256": "a5a20b9ec1ea9e31bfe4a7edb185db27e50b552120544e5b01f281267b81c3b9",
+      "gap_before": 0.7302032235459006,
+      "gap_after": 0.7160508377396956
+    },
+    {
+      "number": 5,
+      "selected": [
+        "A05_Q02",
+        "A05_Q03",
+        "A05_Q05",
+        "A06_Q02",
+        "A06_Q03"
+      ],
+      "status": "closed",
+      "packet_id": "148bb17c36c6f48a8835b1b1c65343770c0e636b95c1efb0fd138822df76a9e0",
+      "scores_sha256": "6d70465a970822c43a38b89feb879305e054e1f3c100bef9aebf88949414abc7",
+      "gap_before": 0.7160508377396956,
+      "gap_after": 0.7115977575332867
+    },
+    {
+      "number": 6,
+      "selected": [
+        "A07_Q02",
+        "A07_Q03",
+        "A07_Q05",
+        "A08_Q02",
+        "A08_Q03"
+      ],
+      "status": "closed",
+      "packet_id": "2ceacccac89b0c0434a823c7b358802f32ceccf55c0bcdee2a1e6912e4f1c28f",
+      "scores_sha256": "ee0f99889ab3beb18e88729617a547ef71e205d133adff9104c9f1008ee0b8dc",
+      "gap_before": 0.7115977575332867,
+      "gap_after": 0.7058769191565268
+    },
+    {
+      "number": 7,
+      "selected": [
+        "A09_Q02",
+        "A09_Q03",
+        "A09_Q05",
+        "A04_Q05",
+        "A10_Q02"
+      ],
+      "status": "closed",
+      "packet_id": "311b378f5f7497cb3b82b2a1b6b7456a18ceefb8d6bc194d7f91ea564a9cbefc",
+      "scores_sha256": "a5c1f89e7d1357c072c49faab69bcb8792e71bfaa83f99beb9f007083874f9f5",
+      "gap_before": 0.7058769191565268,
+      "gap_after": 0.6959418997260625
+    },
+    {
+      "number": 8,
+      "selected": [
+        "A10_Q03",
+        "A10_Q05",
+        "A11_Q02",
+        "A11_Q03",
+        "A11_Q05"
+      ],
+      "status": "closed",
+      "packet_id": "09b77dbef6c742fcfe8bb7bfbfbc2fc8a1214757f4cc92c0b1c4f752eebbca54",
+      "scores_sha256": "7ea302dc8a682227075c3407a2c2e631433a4a06606c76deef02df64b145002f",
+      "gap_before": 0.6959418997260625,
+      "gap_after": 0.692173663757406
+    },
+    {
+      "number": 9,
+      "selected": [
+        "A12_Q02",
+        "A12_Q03",
+        "A12_Q05",
+        "A13_Q02",
+        "A13_Q03"
+      ],
+      "status": "closed",
+      "packet_id": "c96df3989c0ea992706739f2144ab9e59874bcda94b063f8b7f06084903c536f",
+      "scores_sha256": "8d1b8e8c7d95e22e52012c4070829b07ddf1ab02eadbcbbfde813e3cce8be89d",
+      "gap_before": 0.692173663757406,
+      "gap_after": 0.6539736892399822
+    },
+    {
+      "number": 10,
+      "selected": [
+        "A12_Q01",
+        "A12_Q04",
+        "A14_Q01",
+        "A14_Q04",
+        "A15_Q01"
+      ],
+      "status": "closed",
+      "packet_id": "dd39e76a7b51b12a2920cf6308ddaca39de426f99862f969871559729299c3f1",
+      "scores_sha256": "6f1acab878a0893d78fd4d2f21478ca751a59b272dd3bf1c7239fffad2b84674",
+      "gap_before": 0.6539736892399822,
+      "gap_after": 0.3390711600942855
+    },
+    {
+      "number": 11,
+      "selected": [
+        "A14_Q05",
+        "A15_Q05",
+        "A16_Q05",
+        "A17_Q05",
+        "A06_Q05"
+      ],
+      "status": "closed",
+      "packet_id": "4a6dc56848cbf742217cf7048e3072c5107db7226202207a0f387659e1940b09",
+      "scores_sha256": "768e9e7611733dbc657e5d6d49420cdf1ecbdc309ad00e8e1d38a309721fa417",
+      "gap_before": 0.3390711600942855,
+      "gap_after": 0.33358922087023
+    },
+    {
+      "number": 12,
+      "selected": [
+        "A15_Q02",
+        "A15_Q03",
+        "A15_Q04",
+        "A08_Q05",
+        "A18_Q05"
+      ],
+      "status": "closed",
+      "packet_id": "9e022e5458bf7c846c59a6bc9e72570af767b620a7c118e999bbf0a0a3ff6a9e",
+      "scores_sha256": "34cac01aaee2ab820726bc14ec808b7edc3dfcb0c55dcfa6446bf6483a7159b3",
+      "gap_before": 0.33358922087023,
+      "gap_after": 0.13398101548066513
+    },
+    {
+      "number": 13,
+      "selected": [
+        "A05_Q01",
+        "A05_Q04",
+        "A13_Q05",
+        "A03_Q01",
+        "A03_Q04"
+      ],
+      "status": "closed",
+      "packet_id": "606a38756ec6b76a63296d6190d77962093086405e593d5190278e30bae0d86c",
+      "scores_sha256": "84c0b60af60e8163dce49a8d0463dc645534b16482bfd14b771b9a650b643f57",
+      "gap_before": 0.13398101548066513,
+      "gap_after": 0.07603682232273681
+    },
+    {
+      "number": 14,
+      "selected": [
+        "A07_Q01",
+        "A07_Q04",
+        "A04_Q01",
+        "A04_Q04",
+        "A06_Q01"
+      ],
+      "status": "closed",
+      "packet_id": "e4d06df776bda47ee7b294e2f699ffa94e14c5da0e17de76ef1e2ac27107e8ec",
+      "scores_sha256": "2b6234212fe33c89f8abbfe606aff110d0123ead55df160794e334b045330679",
+      "gap_before": 0.07603682232273681,
+      "gap_after": 0.0020019748996623556
+    },
+    {
+      "number": 15,
+      "selected": [
+        "A06_Q04",
+        "A19_Q01",
+        "A16_Q04",
+        "A17_Q01",
+        "A18_Q04"
+      ],
+      "status": "closed",
+      "packet_id": "25eea7592b3cdf957bcceeb5d7ad575cfa1904451b3de36f03403ff2bece943e",
+      "scores_sha256": "7a93feb32e8a2fd8d697c9ce747fca0f03791d5300ee11aebd0fa34ef34934fa",
+      "gap_before": 0.0020019748996623556,
+      "gap_after": 0.0
+    }
+  ]
+}

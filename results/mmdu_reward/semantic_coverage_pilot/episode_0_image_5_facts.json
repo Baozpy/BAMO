@@ -1,0 +1,54 @@
+{
+  "signature": {
+    "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+    "image_sha256": [
+      "d07087d31f3aa49044493ca80337800fec1c50bdb30b6cf38e02ba5ab198ea6c"
+    ]
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "category": "attribute",
+        "fact": "The image displays a repeating geometric pattern."
+      },
+      {
+        "fact_id": "f2",
+        "category": "attribute",
+        "fact": "The pattern consists of square tiles arranged in a grid."
+      },
+      {
+        "fact_id": "f3",
+        "category": "attribute",
+        "fact": "Each tile features an eight-pointed star design."
+      },
+      {
+        "fact_id": "f4",
+        "category": "attribute",
+        "fact": "The color palette includes shades of blue, brown, and beige."
+      },
+      {
+        "fact_id": "f5",
+        "category": "scene",
+        "fact": "The image shows a close-up view of a tiled surface."
+      },
+      {
+        "fact_id": "f6",
+        "category": "attribute",
+        "fact": "The tiles are arranged in alternating rows of different colors."
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+        "done_reason": "stop",
+        "input_tokens": 150,
+        "output_tokens": 198,
+        "seconds": 75.46286841700021,
+        "raw": "{\n  \"facts\": [\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The image displays a repeating geometric pattern.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The pattern consists of square tiles arranged in a grid.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"Each tile features an eight-pointed star design.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The color palette includes shades of blue, brown, and beige.\"\n    },\n    {\n      \"category\": \"scene\",\n      \"fact\": \"The image shows a close-up view of a tiled surface.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The tiles are arranged in alternating rows of different colors.\"\n    }\n  ]\n}"
+      }
+    ]
+  }
+}

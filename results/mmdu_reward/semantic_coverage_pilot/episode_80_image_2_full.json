@@ -1,0 +1,64 @@
+{
+  "signature": {
+    "prompt_sha256": "d7867010ff54a4c1426186517a7e6118e3462a54235e3a7fe96ac6d65c8e466c",
+    "image_sha256": []
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "label": "partial",
+        "turn": 1,
+        "role": "assistant",
+        "quote": "In contrast, Image2 depicts a much wider road, suggesting a more substantial traffic flow."
+      },
+      {
+        "fact_id": "f2",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f3",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f4",
+        "label": "supported",
+        "turn": 1,
+        "role": "assistant",
+        "quote": "Although the setting is still considerably green with trees and shrubs on either side"
+      },
+      {
+        "fact_id": "f5",
+        "label": "partial",
+        "turn": 2,
+        "role": "assistant",
+        "quote": "Image2 displays a more robust array of signs, indicating a well-used and major road."
+      },
+      {
+        "fact_id": "f6",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "d7867010ff54a4c1426186517a7e6118e3462a54235e3a7fe96ac6d65c8e466c",
+        "done_reason": "stop",
+        "input_tokens": 1445,
+        "output_tokens": 249,
+        "seconds": 52.54626254199866,
+        "raw": "{\n\"judgments\": [\n{\"fact_id\": \"f1\", \"label\": \"partial\", \"turn\": 1, \"role\": \"assistant\", \"quote\": \"In contrast, Image2 depicts a much wider road, suggesting a more substantial traffic flow.\"},\n{\"fact_id\": \"f2\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"},\n{\"fact_id\": \"f3\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"},\n{\"fact_id\": \"f4\", \"label\": \"supported\", \"turn\": 1, \"role\": \"assistant\", \"quote\": \"Although the setting is still considerably green with trees and shrubs on either side\"},\n{\"fact_id\": \"f5\", \"label\": \"partial\", \"turn\": 2, \"role\": \"assistant\", \"quote\": \"Image2 displays a more robust array of signs, indicating a well-used and major road.\"},\n{\"fact_id\": \"f6\", \"label\": \"unknown\", \"turn\": null, \"role\": null, \"quote\": \"\"}\n]\n}"
+      }
+    ]
+  }
+}

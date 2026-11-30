@@ -1,0 +1,38 @@
+{
+  "train": 128,
+  "val": 32,
+  "test": 12,
+  "train_size": 8,
+  "test_sizes": [
+    8,
+    12,
+    16
+  ],
+  "labels": [
+    16,
+    64,
+    128
+  ],
+  "decision_labels": 64,
+  "queries": 32,
+  "audit_allocations": 128,
+  "epochs": 200,
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "data_seed": 6026,
+  "milp_seconds": 3.0,
+  "output": "results/factor_search/sample_efficiency",
+  "self_test": false,
+  "reference_count": 32,
+  "budgets": [
+    0.15,
+    0.3,
+    0.5
+  ],
+  "shift_mass": 0.25,
+  "training_bank": "nested allocation subsets; common empirical query distribution",
+  "scaling": "sparsemax(logits * reference_count / candidate_count)"
+}

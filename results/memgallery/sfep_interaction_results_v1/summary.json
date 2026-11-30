@@ -1,0 +1,19 @@
+{
+  "protocol": "bamo-sfep-p003-interaction-v1",
+  "packet_id": "235445dda70228fd938ae5fd7bdd2bfe854d94a1b3164292f3ae5fb700bd7de5",
+  "reviewer": "chatgpt_model_assisted_content_review",
+  "rewards": {
+    "A00": 0.0,
+    "A01": 0.5,
+    "A10": 0.0,
+    "A11": 1.0
+  },
+  "memory_sensitivity": 1.0,
+  "joint_advantage": 0.5,
+  "interaction": 0.5,
+  "text_gain_without_image": 0.0,
+  "image_gain_without_text": 0.5,
+  "text_gain_with_image": 0.5,
+  "image_gain_with_text": 1.0,
+  "scope": "single development probe, descriptive only; rubric differs from benchmark scoring"
+}

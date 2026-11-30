@@ -1,0 +1,47 @@
+{
+  "signature": {
+    "prompt_sha256": "ec988337dba0de9b44e8fca176e3cad28096a32975a4a8fcbbad672c698f0b20",
+    "image_sha256": [
+      "ccc98fa827c19f7243501fffcb0926d8e49b96a50894ba8bc117956f06b3407d"
+    ]
+  },
+  "parsed": [
+    {
+      "fact_id": "f1",
+      "category": "scene",
+      "fact": "The sky is blue."
+    },
+    {
+      "fact_id": "f2",
+      "category": "attribute",
+      "fact": "The buildings have triangular roofs."
+    },
+    {
+      "fact_id": "f3",
+      "category": "attribute",
+      "fact": "The walls are made of wood panels."
+    },
+    {
+      "fact_id": "f4",
+      "category": "relation",
+      "fact": "The buildings are arranged in a row."
+    },
+    {
+      "fact_id": "f5",
+      "category": "attribute",
+      "fact": "Each building has a dark vertical door."
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 2026,
+      "prompt_sha256": "ec988337dba0de9b44e8fca176e3cad28096a32975a4a8fcbbad672c698f0b20",
+      "raw": "{\n  \"facts\": [\n    {\n      \"category\": \"scene\",\n      \"fact\": \"The sky is blue.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The buildings have triangular roofs.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The walls are made of wood panels.\"\n    },\n    {\n      \"category\": \"relation\",\n      \"fact\": \"The buildings are arranged in a row.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"Each building has a dark vertical door.\"\n    }\n  ]\n}",
+      "done_reason": "stop",
+      "input_tokens": 211,
+      "output_tokens": 148,
+      "seconds": 41.151689541999076
+    }
+  ]
+}

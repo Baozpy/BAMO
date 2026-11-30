@@ -1,0 +1,38 @@
+{
+  "protocol": "bamo-probe-aware-acquisition-development-v1",
+  "rho": 0.5,
+  "fractions": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "methods": [
+    "shared_budget_witness",
+    "anchor_witness",
+    "anchor_spread_witness",
+    "anchor_diversity_witness"
+  ],
+  "archive_sha256": {
+    "train": "cdef8abd298112fe9be9133cfd17a6a129f3591a9d79cece97840eb700bc3c13",
+    "validation": "adc3e0c2f057c28d632fb4a974b4afe0dce54b38042b346b6faa09b85be40659"
+  },
+  "core_sha256": "00a41ea68570243993ca5b4f9b4e5026de4c0d2ac4ab2d86de83b1bb6aeed782",
+  "script_sha256": "4e50a16e998f46f592305c1dc99d24ab4bef849078822cc985a3041575e38839",
+  "scope": "LOQO on cached benchmark-derived anonymous support probes; not history-generated deployment evaluation",
+  "budget": "unique revealed reward cells; all anchor observations charged",
+  "selection": "fixed support pool; anchor prefix followed by witness, weights 1 or 1+spread or 1+0.5*(spread+diversity)",
+  "model_calls": 0,
+  "test_accessed": false,
+  "reference_reproduced": true,
+  "output_hashes": {
+    "summary.csv": "1d19f1b31de7f8d6ca05924a22cf1175de35b06ed63d788d4e562e768945bc60",
+    "scenario_summary.csv": "aa35bb9fd37209a1b701168ce356c019fdbfdd0d8610b522381453c0a8512365",
+    "episode_summary.csv": "22a54e31ea56db41d86e97663283597bc0f87eb50091e57499a51e121e8fc509",
+    "screening_profiles.csv": "35f8090bffc464e8fef479b67b7a9960c84133990f7a0dad554b0ffb72eb7bb0",
+    "acquisition_trace.csv": "2675c2b0c65111c53436e36ea6addbf14f7e25131686d4033002de21d65ae978",
+    "replay.csv": "11b4a6253f6e6d3a29fa4193dcfa8a788ea95e2586a1a80946fd7116dea61668"
+  }
+}

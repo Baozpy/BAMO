@@ -1,0 +1,47 @@
+{
+  "signature": {
+    "prompt_sha256": "babbca47d95f40d2feb904f49d595c894d61d49ddbe9978adf1f268539ece573",
+    "image_sha256": [
+      "ccc98fa827c19f7243501fffcb0926d8e49b96a50894ba8bc117956f06b3407d"
+    ]
+  },
+  "parsed": [
+    {
+      "fact_id": "f1",
+      "label": "supported",
+      "reason": "The sky visible above the buildings is clearly blue."
+    },
+    {
+      "fact_id": "f2",
+      "label": "supported",
+      "reason": "Each building features a distinct triangular roof shape."
+    },
+    {
+      "fact_id": "f3",
+      "label": "supported",
+      "reason": "The walls show vertical lines and texture consistent with wood paneling."
+    },
+    {
+      "fact_id": "f4",
+      "label": "supported",
+      "reason": "Multiple buildings are aligned side-by-side in a horizontal row."
+    },
+    {
+      "fact_id": "f5",
+      "label": "supported",
+      "reason": "Each visible building facade contains a dark, vertical rectangular door."
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 2026,
+      "prompt_sha256": "babbca47d95f40d2feb904f49d595c894d61d49ddbe9978adf1f268539ece573",
+      "raw": "{\n  \"judgments\": [\n    {\n      \"fact_id\": \"f1\",\n      \"label\": \"supported\",\n      \"reason\": \"The sky visible above the buildings is clearly blue.\"\n    },\n    {\n      \"fact_id\": \"f2\",\n      \"label\": \"supported\",\n      \"reason\": \"Each building features a distinct triangular roof shape.\"\n    },\n    {\n      \"fact_id\": \"f3\",\n      \"label\": \"supported\",\n      \"reason\": \"The walls show vertical lines and texture consistent with wood paneling.\"\n    },\n    {\n      \"fact_id\": \"f4\",\n      \"label\": \"supported\",\n      \"reason\": \"Multiple buildings are aligned side-by-side in a horizontal row.\"\n    },\n    {\n      \"fact_id\": \"f5\",\n      \"label\": \"supported\",\n      \"reason\": \"Each visible building facade contains a dark, vertical rectangular door.\"\n    }\n  ]\n}",
+      "done_reason": "stop",
+      "input_tokens": 306,
+      "output_tokens": 220,
+      "seconds": 43.76831908299937
+    }
+  ]
+}

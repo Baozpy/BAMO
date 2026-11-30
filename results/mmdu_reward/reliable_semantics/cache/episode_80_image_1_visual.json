@@ -1,0 +1,52 @@
+{
+  "signature": {
+    "prompt_sha256": "57ffbea8dae0d0a6621b64d30ed340b0a3d4c375287d7f21032af9fc9b6e73c4",
+    "image_sha256": [
+      "e555c0c7793bf52a28d68e4798d9d3db2dc10b5300c7bd3f1894195a6ca54d2b"
+    ]
+  },
+  "parsed": [
+    {
+      "fact_id": "f1",
+      "label": "supported",
+      "reason": "A small structure with a visible sloped roof is clearly present in the background."
+    },
+    {
+      "fact_id": "f2",
+      "label": "partial",
+      "reason": "The wall appears brownish, but low resolution prevents confirming exact color or material details."
+    },
+    {
+      "fact_id": "f3",
+      "label": "supported",
+      "reason": "A metal guardrail is clearly visible in the foreground, positioned between the road and the building."
+    },
+    {
+      "fact_id": "f4",
+      "label": "supported",
+      "reason": "A paved asphalt road with a white line curves through the bottom of the frame."
+    },
+    {
+      "fact_id": "f5",
+      "label": "supported",
+      "reason": "Dense green foliage, including trees and bushes, surrounds the building and lines the road."
+    },
+    {
+      "fact_id": "f6",
+      "label": "uncertain",
+      "reason": "The sky is not visible in the image; only the tree canopy and ground are shown."
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 2026,
+      "prompt_sha256": "57ffbea8dae0d0a6621b64d30ed340b0a3d4c375287d7f21032af9fc9b6e73c4",
+      "raw": "{\n  \"judgments\": [\n    {\n      \"fact_id\": \"f1\",\n      \"label\": \"supported\",\n      \"reason\": \"A small structure with a visible sloped roof is clearly present in the background.\"\n    },\n    {\n      \"fact_id\": \"f2\",\n      \"label\": \"partial\",\n      \"reason\": \"The wall appears brownish, but low resolution prevents confirming exact color or material details.\"\n    },\n    {\n      \"fact_id\": \"f3\",\n      \"label\": \"supported\",\n      \"reason\": \"A metal guardrail is clearly visible in the foreground, positioned between the road and the building.\"\n    },\n    {\n      \"fact_id\": \"f4\",\n      \"label\": \"supported\",\n      \"reason\": \"A paved asphalt road with a white line curves through the bottom of the frame.\"\n    },\n    {\n      \"fact_id\": \"f5\",\n      \"label\": \"supported\",\n      \"reason\": \"Dense green foliage, including trees and bushes, surrounds the building and lines the road.\"\n    },\n    {\n      \"fact_id\": \"f6\",\n      \"label\": \"uncertain\",\n      \"reason\": \"The sky is not visible in the image; only the tree canopy and ground are shown.\"\n    }\n  ]\n}",
+      "done_reason": "stop",
+      "input_tokens": 348,
+      "output_tokens": 299,
+      "seconds": 65.79860604200076
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "episodes": [
+    {
+      "episode_id": "Architecture_Art_Culture_Exhibition_Technology::D8",
+      "scenario": "Architecture_Art_Culture_Exhibition_Technology",
+      "images": 5,
+      "queries": 4,
+      "pending_image_queries": 1,
+      "recent_text_bytes": 3327,
+      "full_text_bytes": 5982,
+      "query_ids": [
+        "Architecture_Art_Culture_Exhibition_Technology::qa_0042",
+        "Architecture_Art_Culture_Exhibition_Technology::qa_0044",
+        "Architecture_Art_Culture_Exhibition_Technology::qa_0045",
+        "Architecture_Art_Culture_Exhibition_Technology::qa_0046"
+      ]
+    },
+    {
+      "episode_id": "Baking_Dessert_Daily_Life_Skill::D13",
+      "scenario": "Baking_Dessert_Daily_Life_Skill",
+      "images": 3,
+      "queries": 4,
+      "pending_image_queries": 1,
+      "recent_text_bytes": 1982,
+      "full_text_bytes": 4191,
+      "query_ids": [
+        "Baking_Dessert_Daily_Life_Skill::qa_0099",
+        "Baking_Dessert_Daily_Life_Skill::qa_0100",
+        "Baking_Dessert_Daily_Life_Skill::qa_0101",
+        "Baking_Dessert_Daily_Life_Skill::qa_0102"
+      ]
+    },
+    {
+      "episode_id": "Education_Career_Research_Lifestyle::D12",
+      "scenario": "Education_Career_Research_Lifestyle",
+      "images": 4,
+      "queries": 12,
+      "pending_image_queries": 3,
+      "recent_text_bytes": 2051,
+      "full_text_bytes": 4510,
+      "query_ids": [
+        "Education_Career_Research_Lifestyle::qa_0091",
+        "Education_Career_Research_Lifestyle::qa_0092",
+        "Education_Career_Research_Lifestyle::qa_0093",
+        "Education_Career_Research_Lifestyle::qa_0094",
+        "Education_Career_Research_Lifestyle::qa_0095",
+        "Education_Career_Research_Lifestyle::qa_0096",
+        "Education_Career_Research_Lifestyle::qa_0097",
+        "Education_Career_Research_Lifestyle::qa_0098",
+        "Education_Career_Research_Lifestyle::qa_0099",
+        "Education_Career_Research_Lifestyle::qa_0100",
+        "Education_Career_Research_Lifestyle::qa_0101",
+        "Education_Career_Research_Lifestyle::qa_0102"
+      ]
+    },
+    {
+      "episode_id": "Nature_Economics_Programming_Student_Life::D6",
+      "scenario": "Nature_Economics_Programming_Student_Life",
+      "images": 4,
+      "queries": 4,
+      "pending_image_queries": 2,
+      "recent_text_bytes": 1952,
+      "full_text_bytes": 4151,
+      "query_ids": [
+        "Nature_Economics_Programming_Student_Life::qa_0069",
+        "Nature_Economics_Programming_Student_Life::qa_0070",
+        "Nature_Economics_Programming_Student_Life::qa_0071",
+        "Nature_Economics_Programming_Student_Life::qa_0072"
+      ]
+    },
+    {
+      "episode_id": "Python_Botany_AI_Student_Life::D3",
+      "scenario": "Python_Botany_AI_Student_Life",
+      "images": 5,
+      "queries": 6,
+      "pending_image_queries": 0,
+      "recent_text_bytes": 1940,
+      "full_text_bytes": 3993,
+      "query_ids": [
+        "Python_Botany_AI_Student_Life::qa_0044",
+        "Python_Botany_AI_Student_Life::qa_0045",
+        "Python_Botany_AI_Student_Life::qa_0046",
+        "Python_Botany_AI_Student_Life::qa_0047",
+        "Python_Botany_AI_Student_Life::qa_0061",
+        "Python_Botany_AI_Student_Life::qa_0063"
+      ]
+    },
+    {
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D11",
+      "scenario": "Real_Estate_Home_Decor_DIY_Lifestyle",
+      "images": 5,
+      "queries": 4,
+      "pending_image_queries": 2,
+      "recent_text_bytes": 1451,
+      "full_text_bytes": 3554,
+      "query_ids": [
+        "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0069",
+        "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0070",
+        "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0071",
+        "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0072"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "episode_id": "Architecture_Art_Culture_Exhibition_Technology::D2",
+      "candidate_queries": 2,
+      "reason": "Fewer than four remaining candidate queries after scope review"
+    },
+    {
+      "episode_id": "Education_Career_Research_Lifestyle::D9",
+      "candidate_queries": 3,
+      "reason": "Fewer than four remaining candidate queries after scope review"
+    },
+    {
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D1",
+      "candidate_queries": 3,
+      "reason": "Fewer than four remaining candidate queries after scope review"
+    }
+  ],
+  "endpoint_calls_upper_bound": 136
+}
+6 sessions; 34 candidate queries (9 pending visual review); 26 images; no inference.

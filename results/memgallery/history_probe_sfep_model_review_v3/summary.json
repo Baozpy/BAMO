@@ -1,0 +1,44 @@
+[
+  {
+    "method": "structure_first_evidence",
+    "requested": 6,
+    "accepted": 6,
+    "passed": 1,
+    "failed": 4,
+    "uncertain": 1,
+    "abstained": 0,
+    "rejected": 0,
+    "effective_yield": 0.16666666666666666,
+    "accepted_semantic_pass_fraction": 0.16666666666666666,
+    "criterion_no": {
+      "question_valid": 1,
+      "answer_correct": 0,
+      "scoring_key_valid": 1,
+      "evidence_grounded": 0,
+      "groups_sufficient": 4,
+      "members_necessary": 2
+    },
+    "criterion_uncertain": {
+      "question_valid": 0,
+      "answer_correct": 1,
+      "scoring_key_valid": 0,
+      "evidence_grounded": 1,
+      "groups_sufficient": 1,
+      "members_necessary": 0
+    },
+    "requested_dependency_counts": {
+      "SINGLETON": 2,
+      "AND": 2,
+      "OR": 2
+    },
+    "accepted_dependency_counts": {
+      "OR": 2,
+      "SINGLETON": 2,
+      "AND": 2
+    },
+    "passed_dependency_counts": {
+      "AND": 1
+    },
+    "all_slots_pass": false
+  }
+]

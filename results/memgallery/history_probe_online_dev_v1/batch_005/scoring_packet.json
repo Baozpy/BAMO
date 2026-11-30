@@ -1,0 +1,87 @@
+{
+  "protocol": "bamo-history-online-acquisition-v1",
+  "batch": 5,
+  "scoring_rule": "Judge answer content using only the supplied fixed rubric and reference. Each criterion is yes/no/uncertain; credit paraphrases. Missing required content is no, ambiguity is uncertain. Do not infer or reward the allocation condition. Each of two criteria contributes 0.5.",
+  "answers": [
+    {
+      "response_id": "R001",
+      "probe_id": "Q05",
+      "question": "How does the visual content of the second image relate to the assistant's description of *The Third Pole*?",
+      "reference_answer": "The image displays a vast, high-altitude landscape with mountains and clouds, which visually represents the 'outstanding presentations of the natural landscapes' mentioned in the description.",
+      "original_scoring_key": [
+        "vast, high-altitude landscape",
+        "natural landscapes"
+      ],
+      "rubric": {
+        "visual_specificity": "Identifies the mountainous landscape and at least one other grounded visual property (clouds, vast scale, or high-altitude plateau); a generic mention of nature alone is insufficient.",
+        "text_visual_connection": "Connects the depicted scenery to the assistant's favorable description of the documentary's presentation of natural landscapes. A generic statement that Tibet has scenery without this connection is insufficient."
+      },
+      "answer": "Evidence is insufficient. The historical conversation mentions the documentary *The Third Pole* and associates it with historical image ID D8:IMG_002, but no actual visual content or detailed description of that specific image is provided in the text. Therefore, I cannot determine how its visual content relates to the assistant's description."
+    },
+    {
+      "response_id": "R002",
+      "probe_id": "Q03",
+      "question": "What specific qualities of the pilgrims' faith are highlighted in the conversation?",
+      "reference_answer": "Pure, steadfast, and able to maintain inner peace and perseverance.",
+      "original_scoring_key": [
+        "pure",
+        "steadfast",
+        "inner peace",
+        "perseverance"
+      ],
+      "rubric": {
+        "faith": "Identifies both purity and steadfastness (or equivalent qualities) of the pilgrims' faith.",
+        "conduct": "Identifies both inner peace and perseverance as highlighted qualities."
+      },
+      "answer": "The provided conversation does not contain information about pilgrims or their faith. The discussion focuses on documentaries regarding the Tibetan Plateau, human-nature relationships, and intangible cultural heritage such as architecture, opera, and butter sculpture. Therefore, evidence is insufficient to answer the question."
+    },
+    {
+      "response_id": "R003",
+      "probe_id": "Q02",
+      "question": "What visual element on the poster for 'Here Are Treasures' is described as giving a sense of vitality and hope?",
+      "reference_answer": "The two running girls",
+      "original_scoring_key": [
+        "two running girls",
+        "running girls"
+      ],
+      "rubric": {
+        "subject": "Identifies the girls on the poster as the relevant visual element.",
+        "detail": "Specifies that there are two girls and that they are running."
+      },
+      "answer": "The two running girls on the poster are described as giving a sense of vitality and hope."
+    },
+    {
+      "response_id": "R004",
+      "probe_id": "Q03",
+      "question": "What specific qualities of the pilgrims' faith are highlighted in the conversation?",
+      "reference_answer": "Pure, steadfast, and able to maintain inner peace and perseverance.",
+      "original_scoring_key": [
+        "pure",
+        "steadfast",
+        "inner peace",
+        "perseverance"
+      ],
+      "rubric": {
+        "faith": "Identifies both purity and steadfastness (or equivalent qualities) of the pilgrims' faith.",
+        "conduct": "Identifies both inner peace and perseverance as highlighted qualities."
+      },
+      "answer": "The conversation highlights that the pilgrims' faith is pure and steadfast. It emphasizes their ability to maintain inner peace and perseverance, remaining unaffected by external prosperity, material temptations, or the fast-paced nature of the modern world. Their faith is described as being deeply rooted within their hearts."
+    },
+    {
+      "response_id": "R005",
+      "probe_id": "Q02",
+      "question": "What visual element on the poster for 'Here Are Treasures' is described as giving a sense of vitality and hope?",
+      "reference_answer": "The two running girls",
+      "original_scoring_key": [
+        "two running girls",
+        "running girls"
+      ],
+      "rubric": {
+        "subject": "Identifies the girls on the poster as the relevant visual element.",
+        "detail": "Specifies that there are two girls and that they are running."
+      },
+      "answer": "The two running girls on the poster are described as giving a sense of vitality and hope."
+    }
+  ],
+  "packet_id": "148bb17c36c6f48a8835b1b1c65343770c0e636b95c1efb0fd138822df76a9e0"
+}

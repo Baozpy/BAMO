@@ -1,0 +1,61 @@
+{
+  "method": "AI-assisted paired image audit; not blinded between resolutions; no independent human validation; text audit inherited; coverage conditional on extracted facts only",
+  "input_sha256": {
+    "bamo_semantic_review_images.zip": "8b5ac36890599d5be1d4e7a9b0ecd9d1f9f6d0d4f32707229542b0f7189c8636",
+    "bamo_semantic_coverage_pilot.zip": "c3b9c19bc6bfdb1b4af1daa641de25c5f0bc2bd1fc2ecd2d47ad4a4d565449e6",
+    "bamo_step25c2_text_audit.zip": "c5002ffa4896601e3d73a96e09a02bc8b8793f652fd865536d3a412d056dd37a"
+  },
+  "verified_image_hashes": 24,
+  "matching_low_costs": 12,
+  "facts": 71,
+  "low_counts": {
+    "supported": 51,
+    "partial": 16,
+    "uncertain": 4
+  },
+  "original_counts": {
+    "supported": 53,
+    "partial": 13,
+    "contradicted": 3,
+    "uncertain": 2
+  },
+  "strict_count": 51,
+  "macro": {
+    "question_only_soft_coverage": 0.0,
+    "full_soft_coverage": 0.24999999999999997,
+    "full_minus_question_soft_coverage": 0.24999999999999997,
+    "text_audit_full_coverage": 0.23611111111111113,
+    "joint_strict_full_coverage": 0.2965277777777778,
+    "joint_weighted_full_coverage": 0.25841750841750843,
+    "text_audit_question_only_coverage": 0.006944444444444444,
+    "joint_strict_question_only_coverage": 0.006944444444444444,
+    "joint_weighted_question_only_coverage": 0.006944444444444444
+  },
+  "spearman": {
+    "full_soft_coverage": 0.27921381666355366,
+    "text_audit_full_coverage": 0.29016337810134,
+    "joint_strict_full_coverage": 0.3714377671851176,
+    "joint_weighted_full_coverage": 0.3183269972065812
+  },
+  "episode_counts": {
+    "0": {
+      "partial": 4,
+      "supported": 24,
+      "uncertain": 1
+    },
+    "73": {
+      "partial": 7,
+      "supported": 14,
+      "uncertain": 3
+    },
+    "80": {
+      "partial": 5,
+      "supported": 13,
+      "uncertain": 0
+    }
+  },
+  "micro_strict_full": 0.29411764705882354,
+  "micro_weighted_full": 0.2669491525423729,
+  "micro_strict_question_only": 0.00980392156862745,
+  "micro_weighted_question_only": 0.00847457627118644
+}

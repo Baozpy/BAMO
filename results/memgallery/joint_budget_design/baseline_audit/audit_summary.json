@@ -1,0 +1,61 @@
+{
+  "source_sha256": "0e40421ede07beeb9df51a4420c4ac820eaf980e6060737e8c93d3c2489ab191",
+  "config": "memgallery-train-endpoint-v1",
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "groups": {
+    "Global_Travel_Sustainable_Fashion_Design::D5": {
+      "n": 9,
+      "full": 8,
+      "partial": 0,
+      "wrong": 1,
+      "utility": 0.8888888888888888,
+      "headroom": 0.11111111111111116
+    },
+    "all": {
+      "n": 18,
+      "full": 16,
+      "partial": 1,
+      "wrong": 1,
+      "utility": 0.9166666666666666,
+      "headroom": 0.08333333333333337
+    },
+    "text": {
+      "n": 12,
+      "full": 11,
+      "partial": 1,
+      "wrong": 0,
+      "utility": 0.9583333333333334,
+      "headroom": 0.04166666666666663
+    },
+    "Real_Estate_Home_Decor_DIY_Lifestyle::D6": {
+      "n": 4,
+      "full": 3,
+      "partial": 1,
+      "wrong": 0,
+      "utility": 0.875,
+      "headroom": 0.125
+    },
+    "visual_id": {
+      "n": 6,
+      "full": 5,
+      "partial": 0,
+      "wrong": 1,
+      "utility": 0.8333333333333334,
+      "headroom": 0.16666666666666663
+    },
+    "Baking_Dessert_Daily_Life_Skill::D3": {
+      "n": 5,
+      "full": 5,
+      "partial": 0,
+      "wrong": 0,
+      "utility": 1.0,
+      "headroom": 0.0
+    }
+  },
+  "episode_macro_utility": 0.9212962962962963,
+  "recorded_seconds": 174.19383150199428,
+  "prompt_tokens": 13073,
+  "generated_tokens": 570,
+  "score_method": "AI-assisted review, single condition, not independent human annotation",
+  "decision": "Stop expansion of fixed-user-history protocol for utility-learning pilot; preserve all cases and evaluate a separate joint text/visual budget protocol."
+}

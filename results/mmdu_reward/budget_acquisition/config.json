@@ -1,0 +1,26 @@
+{
+  "protocol": "budget-kg-replay-v1",
+  "input_sha256": "c5fdf0f644f3b5f6eeeccb6a896b6e6136c6c96ea0421a791f21a75a2253d4e0",
+  "script_sha256": "1bd17aa9a22b39128d60579dc7ae1f5189a9cb8f6a5fb8c1ceb751437be6a7f1",
+  "prior": "global_pairwise (fixed post-hoc simplicity choice)",
+  "kernel_scales": [
+    0.15,
+    0.18,
+    0.1,
+    0.05
+  ],
+  "quadrature_nodes": 31,
+  "seed": 2026,
+  "random_repeats": 64,
+  "checkpoints": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    8,
+    12,
+    16
+  ],
+  "caveat": "Previously inspected episodes; within-episode retrospective label reveal, not deployment or independent test. Equal cost per state, no model fitting or future query text. D-optimal one-step information gain is monotone in predictive variance under fixed noise; represented by variance."
+}

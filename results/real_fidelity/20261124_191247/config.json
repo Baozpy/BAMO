@@ -1,0 +1,42 @@
+{
+  "dataset": "TIGER-Lab/Mantis-Eval",
+  "model": "qwen3.5:27b",
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "seed": 2026,
+  "context_size": 8192,
+  "modes": {
+    "discard": null,
+    "low": 128,
+    "medium": 384,
+    "high": 1024
+  },
+  "selected_indices": [
+    208,
+    11,
+    27,
+    169,
+    41,
+    45,
+    149,
+    10,
+    103,
+    109,
+    91,
+    3
+  ],
+  "selected_ids": [
+    "cw_12",
+    "xh_12",
+    "xh_28",
+    "wc_43",
+    "xh_42",
+    "xh_46",
+    "wc_23",
+    "xh_11",
+    "w_27",
+    "w_33",
+    "w_15",
+    "xh_4"
+  ],
+  "purpose": "development_only"
+}

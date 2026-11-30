@@ -1,0 +1,35 @@
+{
+  "protocol": "mmdu-reliable-semantics-v1",
+  "plan_sha256": "6b3b76206eb3298d4327c78fba923070ac1139c5fa18e3936b76c855bcf7065f",
+  "observations_sha256": "ab26d5eeed61d383d239c259fb12adf9798856693cddcc77555bf4e8ffbf42ef",
+  "code_sha256": "85c8959f50a61f398084083c2097418055ac43dd67c996f1cdb440e942cbb929",
+  "dependencies": {
+    "build_mmdu_semantic_coverage.py": "0e4f31f553150589597eb3c334e8f34df72065bb2fb62bdd3a7b345ea8d92569",
+    "build_mmdu_reward_pilot_v2.py": "bfc7b98338d0cd1e7ac1a6597fda8fc7a35aaaf38e73394f44b159d2f77aa7ee",
+    "resume_mmdu_semantic_coverage.py": "2240fa92d1016170ba02f11fdf1215db12b7411fe6df3242b324b9db2872e9e6"
+  },
+  "model": "qwen3.5:27b",
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "seed": 2026,
+  "context": 8192,
+  "max_output": 1536,
+  "max_facts": 6,
+  "representation": "L",
+  "episode_ids": [
+    "80",
+    "73",
+    "0"
+  ],
+  "visual_weights": {
+    "supported": 1.0,
+    "partial": 0.5,
+    "uncertain": 0.0,
+    "contradicted": 0.0
+  },
+  "text_weights": {
+    "supported": 1.0,
+    "partial": 0.5,
+    "unknown": 0.0,
+    "contradicted": 0.0
+  }
+}

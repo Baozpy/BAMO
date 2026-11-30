@@ -1,0 +1,92 @@
+[
+  {
+    "method": "uniform_evidence",
+    "requested": 6,
+    "passed": 2,
+    "failed": 4,
+    "uncertain": 0,
+    "pass_fraction": 0.3333333333333333,
+    "criterion_no": {
+      "question_valid": 2,
+      "answer_correct": 0,
+      "scoring_key_valid": 2,
+      "evidence_grounded": 0,
+      "groups_sufficient": 1,
+      "members_necessary": 2
+    },
+    "criterion_uncertain": {
+      "question_valid": 0,
+      "answer_correct": 0,
+      "scoring_key_valid": 0,
+      "evidence_grounded": 0,
+      "groups_sufficient": 0,
+      "members_necessary": 0
+    },
+    "dependency_counts": {
+      "SINGLETON": 6
+    },
+    "passed_dependency_counts": {
+      "SINGLETON": 2
+    }
+  },
+  {
+    "method": "direct_generation",
+    "requested": 6,
+    "passed": 2,
+    "failed": 4,
+    "uncertain": 0,
+    "pass_fraction": 0.3333333333333333,
+    "criterion_no": {
+      "question_valid": 3,
+      "answer_correct": 0,
+      "scoring_key_valid": 3,
+      "evidence_grounded": 0,
+      "groups_sufficient": 0,
+      "members_necessary": 1
+    },
+    "criterion_uncertain": {
+      "question_valid": 0,
+      "answer_correct": 0,
+      "scoring_key_valid": 0,
+      "evidence_grounded": 0,
+      "groups_sufficient": 0,
+      "members_necessary": 0
+    },
+    "dependency_counts": {
+      "SINGLETON": 6
+    },
+    "passed_dependency_counts": {
+      "SINGLETON": 2
+    }
+  },
+  {
+    "method": "structured_evidence",
+    "requested": 6,
+    "passed": 2,
+    "failed": 4,
+    "uncertain": 0,
+    "pass_fraction": 0.3333333333333333,
+    "criterion_no": {
+      "question_valid": 2,
+      "answer_correct": 0,
+      "scoring_key_valid": 3,
+      "evidence_grounded": 0,
+      "groups_sufficient": 0,
+      "members_necessary": 0
+    },
+    "criterion_uncertain": {
+      "question_valid": 0,
+      "answer_correct": 1,
+      "scoring_key_valid": 0,
+      "evidence_grounded": 1,
+      "groups_sufficient": 1,
+      "members_necessary": 0
+    },
+    "dependency_counts": {
+      "SINGLETON": 6
+    },
+    "passed_dependency_counts": {
+      "SINGLETON": 2
+    }
+  }
+]

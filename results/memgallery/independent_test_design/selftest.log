@@ -1,0 +1,52 @@
+MEM-GALLERY | STRUCTURAL AUDIT | no inference or reward access
+{
+  "counts": {
+    "total_qa": 20,
+    "sessions": 4,
+    "rounds": 4,
+    "unique_history_image_ids": 12,
+    "scoped_qa": 20
+  },
+  "by_split": {
+    "train": {
+      "scenarios": 2,
+      "sessions": 2,
+      "candidate_sessions": 2,
+      "candidate_scenarios": 2,
+      "candidate_queries": 10,
+      "candidate_query_images": 2,
+      "candidate_text_query_only_sessions": 2,
+      "candidate_n_histogram": {
+        "3": 2
+      }
+    },
+    "validation": {
+      "scenarios": 1,
+      "sessions": 1,
+      "candidate_sessions": 1,
+      "candidate_scenarios": 1,
+      "candidate_queries": 5,
+      "candidate_query_images": 1,
+      "candidate_text_query_only_sessions": 1,
+      "candidate_n_histogram": {
+        "3": 1
+      }
+    },
+    "test": {
+      "scenarios": 1,
+      "sessions": 1,
+      "candidate_sessions": 1,
+      "candidate_scenarios": 1,
+      "candidate_queries": 5,
+      "candidate_query_images": 1,
+      "candidate_text_query_only_sessions": 1,
+      "candidate_n_histogram": {
+        "3": 1
+      }
+    }
+  }
+}
+Saved: /tmp/tmpu16u4cor/audit
+PREPARED | train | observations=2 queries=8 image_references=6
+Saved: /tmp/tmpu16u4cor/prepared/train; scope review pending; no image download or model calls
+Self-test passed: image path normalization, traversal rejection, source lock, inventory, split isolation, query isolation, no overwrite.

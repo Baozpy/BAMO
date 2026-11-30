@@ -1,0 +1,39 @@
+{
+  "answer": "The user's friend's name is Jenny. This was mentioned in the first round of the conversation when the user stated, \"My best friend Jenny's birthday is next week.\"",
+  "meta": {
+    "allocation": "111:DDDDL",
+    "answer_bytes": 3378,
+    "case_id": "5334f545c775af9a0f59a332",
+    "episode_id": "Fashion_Personal_Care_Lifestyle_Shopping::D7",
+    "image_bytes": 4437,
+    "image_hashes": [
+      "eee9952e2be699f1de2ffe122b9c11a2ffa4a016952acc9a5307d8846dcd1769"
+    ],
+    "memory_bytes": 9420,
+    "point": "FR",
+    "prompt_sha256": "1a6aa4ec355d31b343f3145d496aa59ef9fa39ed1e68e4bbfc0185ceb66a1c09",
+    "query_id": "Fashion_Personal_Care_Lifestyle_Shopping::qa_0033",
+    "retained_rounds": 16,
+    "total_rounds": 16,
+    "user_bytes": 1605
+  },
+  "raw_response": {
+    "created_at": "2026-11-28T11:06:37.206015Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 36,
+    "eval_duration": 5359551000,
+    "load_duration": 1867375,
+    "message": {
+      "content": "The user's friend's name is Jenny. This was mentioned in the first round of the conversation when the user stated, \"My best friend Jenny's birthday is next week.\"",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 1496,
+    "prompt_eval_duration": 12550805000,
+    "total_duration": 17941905292
+  },
+  "seconds": 17.94421716699435,
+  "source_case_id": "fb6387d977b5aca85b1758ee"
+}

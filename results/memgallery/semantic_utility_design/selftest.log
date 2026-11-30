@@ -1,0 +1,37 @@
+Architecture_Art_Culture_Exhibition_Technology::D8 units 8 attempts 1 seconds 0.0
+Astronomy_Physics_Scientific_Experiments_Cosmology::D6 units 8 attempts 1 seconds 0.0
+Baking_Dessert_Daily_Life_Skill::D13 units 8 attempts 1 seconds 0.0
+Education_Career_Research_Lifestyle::D12 units 8 attempts 1 seconds 0.0
+Fashion_Personal_Care_Lifestyle_Shopping::D7 units 8 attempts 1 seconds 0.0
+Music_Dance_Theater_Performance_Learning::D10 units 8 attempts 1 seconds 0.0
+Nature_Economics_Programming_Student_Life::D6 units 8 attempts 1 seconds 0.0
+Parenting_Commuting_Hobbies_Travel_Gear::D3 units 8 attempts 1 seconds 0.0
+Parenting_Commuting_Hobbies_Travel_Gear::D8 units 8 attempts 1 seconds 0.0
+Python_Botany_AI_Student_Life::D3 units 8 attempts 1 seconds 0.0
+Semantic extraction complete: new=10; cached=0; requests=10
+Semantic extraction complete: new=0; cached=10; requests=0
+MOCK semantic features train all
+adaptive_unary_low             regret=0.028380 low=0.063889 byte=0.020742
+semantic_coverage_low          regret=0.031455 low=0.069444 byte=0.021026
+semantic_unary_low             regret=0.028204 low=0.061111 byte=0.021451
+unary                          regret=0.036223 low=0.063889 byte=0.024910
+text_first_lexical_coverage    regret=0.033566 low=0.081944 byte=0.026218
+text_first_max_bytes           regret=0.034340 low=0.084722 byte=0.027580
+text_only_recency              regret=0.042699 low=0.109722 byte=0.030836
+text_first_recency             regret=0.041718 low=0.109722 byte=0.031281
+legacy_text_first_recency      regret=0.103437 low=0.286111 byte=0.051792
+text_first_cost                regret=0.060346 low=0.109722 byte=0.074462
+visual_first                   regret=0.196775 low=0.109722 byte=0.104920
+MOCK semantic features validation all
+text_first_cost                regret=0.043655 low=0.085640 byte=0.023299
+text_first_lexical_coverage    regret=0.039292 low=0.070015 byte=0.027921
+text_first_max_bytes           regret=0.039292 low=0.070015 byte=0.027921
+text_first_recency             regret=0.045739 low=0.085640 byte=0.031024
+adaptive_unary_low             regret=0.042966 low=0.077083 byte=0.034931
+semantic_coverage_low          regret=0.049877 low=0.095833 byte=0.035418
+unary                          regret=0.045049 low=0.077083 byte=0.036237
+semantic_unary_low             regret=0.054044 low=0.106250 byte=0.040080
+legacy_text_first_recency      regret=0.107506 low=0.243155 byte=0.062733
+text_only_recency              regret=0.097552 low=0.085640 byte=0.112190
+visual_first                   regret=0.181393 low=0.085640 byte=0.159692
+Self-test passed: 10 mock extractions, cache reuse, strict quote validation, prior metric reproduction, five-fold reward/flag isolation. Mock semantic scores are not empirical results.

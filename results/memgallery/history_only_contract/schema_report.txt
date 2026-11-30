@@ -1,0 +1,1286 @@
+
+================================================================================
+TRAIN RAW JSON STRUCTURE (types and field names, no scalar values)
+================================================================================
+{
+  "type": "dict",
+  "size": 3,
+  "fields": {
+    "character_profile": {
+      "type": "dict",
+      "size": 4,
+      "fields": {
+        "name": {
+          "type": "str"
+        },
+        "persona_summary": {
+          "type": "str"
+        },
+        "traits": {
+          "type": "list",
+          "size": 4,
+          "examples": [
+            {
+              "type": "str"
+            },
+            {
+              "type": "str"
+            }
+          ]
+        },
+        "conversation_style": {
+          "type": "str"
+        }
+      }
+    },
+    "multi_session_dialogues": {
+      "type": "list",
+      "size": 14,
+      "examples": [
+        {
+          "type": "dict",
+          "size": 3,
+          "fields": {
+            "session_id": {
+              "type": "str"
+            },
+            "date": {
+              "type": "str"
+            },
+            "dialogues": {
+              "type": "list",
+              "size": 10,
+              "examples": [
+                {
+                  "type": "dict",
+                  "size": 3,
+                  "fields": {
+                    "round": {
+                      "type": "str"
+                    },
+                    "user": {
+                      "type": "str"
+                    },
+                    "assistant": {
+                      "type": "str"
+                    }
+                  }
+                },
+                {
+                  "type": "dict",
+                  "size": 6,
+                  "fields": {
+                    "round": {
+                      "type": "str"
+                    },
+                    "user": {
+                      "type": "str"
+                    },
+                    "assistant": {
+                      "type": "str"
+                    },
+                    "image_id": {
+                      "type": "list",
+                      "size": 1,
+                      "examples": [
+                        {
+                          "type": "str"
+                        }
+                      ]
+                    },
+                    "input_image": {
+                      "type": "list",
+                      "size": 1,
+                      "examples": [
+                        {
+                          "type": "str"
+                        }
+                      ]
+                    },
+                    "image_caption": {
+                      "type": "list",
+                      "size": 1,
+                      "examples": [
+                        {
+                          "type": "str"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "dict",
+          "size": 3,
+          "fields": {
+            "session_id": {
+              "type": "str"
+            },
+            "date": {
+              "type": "str"
+            },
+            "dialogues": {
+              "type": "list",
+              "size": 11,
+              "examples": [
+                {
+                  "type": "dict",
+                  "size": 3,
+                  "fields": {
+                    "round": {
+                      "type": "str"
+                    },
+                    "user": {
+                      "type": "str"
+                    },
+                    "assistant": {
+                      "type": "str"
+                    }
+                  }
+                },
+                {
+                  "type": "dict",
+                  "size": 6,
+                  "fields": {
+                    "round": {
+                      "type": "str"
+                    },
+                    "user": {
+                      "type": "str"
+                    },
+                    "assistant": {
+                      "type": "str"
+                    },
+                    "image_id": {
+                      "type": "list",
+                      "size": 1,
+                      "examples": [
+                        {
+                          "type": "str"
+                        }
+                      ]
+                    },
+                    "input_image": {
+                      "type": "list",
+                      "size": 1,
+                      "examples": [
+                        {
+                          "type": "str"
+                        }
+                      ]
+                    },
+                    "image_caption": {
+                      "type": "list",
+                      "size": 1,
+                      "examples": [
+                        {
+                          "type": "str"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "<dynamic-key>": {
+      "type": "list",
+      "size": 74,
+      "examples": [
+        {
+          "type": "dict",
+          "size": 5,
+          "fields": {
+            "point": {
+              "type": "str"
+            },
+            "question": {
+              "type": "str"
+            },
+            "answer": {
+              "type": "str"
+            },
+            "session_id": {
+              "type": "list",
+              "size": 1,
+              "examples": [
+                {
+                  "type": "str"
+                }
+              ]
+            },
+            "clue": {
+              "type": "list",
+              "size": 1,
+              "examples": [
+                {
+                  "type": "str"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "dict",
+          "size": 5,
+          "fields": {
+            "point": {
+              "type": "str"
+            },
+            "question": {
+              "type": "str"
+            },
+            "answer": {
+              "type": "str"
+            },
+            "session_id": {
+              "type": "list",
+              "size": 1,
+              "examples": [
+                {
+                  "type": "str"
+                }
+              ]
+            },
+            "clue": {
+              "type": "list",
+              "size": 0,
+              "examples": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}
+
+================================================================================
+TRAIN AUDIT CONTRACT (allocation IDs and byte costs only; no rewards or query values)
+================================================================================
+{
+  "columns": [
+    "case_id",
+    "episode_id",
+    "query_id",
+    "allocation",
+    "point",
+    "prompt_sha256",
+    "image_hashes",
+    "answer_bytes",
+    "image_bytes",
+    "memory_bytes",
+    "user_bytes",
+    "retained_rounds",
+    "total_rounds",
+    "answer",
+    "source_case_id",
+    "seconds",
+    "prompt_tokens",
+    "generated_tokens",
+    "score",
+    "review_note",
+    "flagged",
+    "answer_sha256"
+  ],
+  "episode": "Architecture_Art_Culture_Exhibition_Technology::D8",
+  "allocations": [
+    [
+      "000:DDDDD",
+      0
+    ],
+    [
+      "100:DDDDD",
+      1257
+    ],
+    [
+      "010:DDDDD",
+      1398
+    ],
+    [
+      "110:DDDDD",
+      2655
+    ],
+    [
+      "001:DDDDD",
+      3327
+    ],
+    [
+      "101:DDDDD",
+      4584
+    ],
+    [
+      "011:DDDDD",
+      4725
+    ],
+    [
+      "111:DDDDD",
+      5982
+    ],
+    [
+      "001:DLDDD",
+      6770
+    ],
+    [
+      "001:LDDDD",
+      7778
+    ],
+    [
+      "001:DDDDL",
+      8242
+    ],
+    [
+      "001:DDLDD",
+      9245
+    ],
+    [
+      "111:DLDDD",
+      9425
+    ],
+    [
+      "001:DDDLD",
+      10012
+    ],
+    [
+      "111:LDDDD",
+      10433
+    ],
+    [
+      "111:DDDDL",
+      10897
+    ],
+    [
+      "111:DDLDD",
+      11900
+    ],
+    [
+      "111:DDDLD",
+      12667
+    ],
+    [
+      "001:LLLLL",
+      28739
+    ],
+    [
+      "111:LLLLL",
+      31394
+    ]
+  ]
+}
+
+================================================================================
+experiments/real/prepare_memgallery_observations.py
+================================================================================
+Functions / classes:
+13-15: check
+18-19: sha
+22-23: write_json
+26-29: write_csv
+32-46: load_lock
+49-56: eligible
+59-72: plan
+75-92: image_path
+95-98: get_text
+101-165: build
+168-204: self_test
+207-220: main
+
+Selected source (imports, module constants, relevant top-level definitions):
+
+# Original lines 3-3
+import argparse
+
+# Original lines 4-4
+import csv
+
+# Original lines 5-5
+import hashlib
+
+# Original lines 6-6
+import json
+
+# Original lines 7-7
+from pathlib import Path, PurePosixPath
+
+# Original lines 8-8
+import tempfile
+
+# Original lines 9-9
+from collections import Counter
+
+# Original lines 10-10
+import audit_memgallery_eligibility as audit
+
+# Original lines 32-46
+def load_lock(root):
+    lock = json.loads((root/'scenario_split.json').read_text())
+    summary = json.loads((root/'summary.json').read_text())
+    check(lock['hashes']==summary['input_hashes'] and lock['revision']==summary['revision'], 'Split and summary differ')
+    with (root/'session_inventory.csv').open(encoding='utf-8', newline='') as f:
+        rows = list(csv.DictReader(f))
+    keys = [(r['scenario'], r['session_id']) for r in rows]
+    check(len(keys)==len(set(keys)), 'Duplicate sessions in inventory')
+    check(all(lock['membership'].get(r['scenario'])==r['split'] for r in rows), 'Split membership mismatch')
+    check(len(rows)==summary['counts']['sessions'], 'Session inventory count mismatch')
+    for split in ('train','validation','test'):
+        c = [r for r in rows if r['split']==split and r['candidate']=='1']
+        check(len(c)==summary['by_split'][split]['candidate_sessions'], 'Candidate count mismatch')
+        check(sum(int(r['scoped_qa']) for r in c)==summary['by_split'][split]['candidate_queries'], 'Candidate query count mismatch')
+    return lock, rows
+
+# Original lines 75-92
+def image_path(p):
+    """Normalize dataset-relative image paths without allowing traversal."""
+    check(isinstance(p, str) and p and p == p.strip(), 'Invalid image path')
+    check(not any(c in p for c in ('\\', ':', '%', '?', '#')) and
+          not any(ord(c) < 32 or ord(c) == 127 for c in p),
+          f'Unsafe image path: {p!r}')
+    # Dialogue files live in data/dialog; ../image is the documented sibling.
+    if p.startswith('../image/'):
+        suffix = p[len('../image/'):]
+    elif p.startswith('data/image/'):
+        suffix = p[len('data/image/'):]
+    else:
+        raise ValueError(f'Unsupported image path prefix: {p}')
+    parts = suffix.split('/')
+    check(len(parts) >= 2 and all(part and part not in ('.', '..') for part in parts),
+          f'Unsafe image path: {p}')
+    x = PurePosixPath('data', 'image', *parts)
+    return x.as_posix()
+
+# Original lines 95-98
+def get_text(q, key, name):
+    v=q.get(key)
+    check(isinstance(v,str) and v.strip(), f'Missing/non-text {name} field {key!r}; available keys: {sorted(q)}. Set --{name}-key explicitly after inspecting schema.')
+    return v
+
+# Original lines 101-165
+def build(root, audit_dir, out, split, qkey='question', akey='answer'):
+    lock, rows=load_lock(audit_dir)
+    files=sorted(root.glob('*.json'))
+    check({p.name for p in files}==set(lock['hashes']), 'Source file set changed')
+    for p in files: check(sha(p)==lock['hashes'][p.name], f'Source hash mismatch: {p.name}')
+    chosen=eligible(rows,split)
+    check(bool(chosen),'No eligible sessions')
+    targets={(r['scenario'],r['session_id']):r for r in chosen}
+    observations=[]; queries=[]; review=[]; images=[]
+    for p in files:
+        if lock['membership'][p.stem]!=split: continue
+        # Reproduce structural inventory against source before opening QA text.
+        actual, _, _=audit.audit_file(p)
+        actual={r['session_id']:r for r in actual}
+        doc=json.loads(p.read_text(encoding='utf-8'))
+        for s in doc['multi_session_dialogues']:
+            sid=s['session_id']; key=(p.stem,sid)
+            if key not in targets: continue
+            inv=targets[key]
+            for f in ('images','rounds','text_bytes','answer_bytes','scoped_no_query_image','candidate_text_query_only'):
+                check(str(actual[sid][f])==inv[f],f'Inventory mismatch {key} {f}')
+            eid=f'{p.stem}::{sid}'
+            hist=[]; mem={}; local_rounds=set()
+            for r in s['dialogues']:
+                rid=r['round']; local_rounds.add(rid)
+                ids=r.get('image_id',[]); paths=r.get('input_image',[])
+                check(len(ids)==len(paths),f'Image mapping mismatch {eid} {rid}')
+                for iid, path in zip(ids,paths):
+                    path=image_path(path)
+                    if iid not in mem:
+                        mem[iid]=dict(image_id=iid,path=path,first_round=rid,rounds=[])
+                    check(mem[iid]['path']==path,'Inconsistent image path')
+                    mem[iid]['rounds'].append(rid)
+                hist.append(dict(round=rid,user=r['user'],assistant=r['assistant'],image_ids=ids))
+            observations.append(dict(episode_id=eid,scenario=p.stem,session_id=sid,history=hist,memories=list(mem.values())))
+            for v in mem.values(): images.append(dict(episode_id=eid,image_id=v['image_id'],source_path=v['path']))
+            n=0
+            for i,q in enumerate(doc['human-annotated QAs']):
+                if q['session_id']!=[sid] or not q['clue'] or not set(q['clue']).issubset(local_rounds) or q['point'] in {'AR','KR','CD'} or q.get('question_image'):
+                    continue
+                question=get_text(q,qkey,'question'); answer=get_text(q,akey,'answer')
+                qid=f'{p.stem}::qa_{i:04d}'
+                queries.append(dict(episode_id=eid,query_id=qid,question=question,reference_answer=answer,point=q['point'],clue_rounds=q['clue']))
+                evidence=[r for r in hist if r['round'] in q['clue']]
+                review.append(dict(episode_id=eid,query_id=qid,point=q['point'],question=question,reference_answer=answer,
+                                   clue_rounds=json.dumps(q['clue']),evidence_history=json.dumps(evidence,ensure_ascii=False),
+                                   session_history=json.dumps(hist,ensure_ascii=False),scope_status='',review_notes=''))
+                n+=1
+            check(n==int(inv['scoped_no_query_image']),f'Query count mismatch {eid}')
+    check(len(observations)==len(chosen),'Observation count mismatch')
+    check(len(queries)==len({q['query_id'] for q in queries}),'Duplicate query IDs')
+    # Split-specific immutable output. Do not silently overwrite reviews or results.
+    out=out/split
+    config=dict(revision=lock['revision'],split=split,split_sha256=sha(audit_dir/'scenario_split.json'),inventory_sha256=sha(audit_dir/'session_inventory.csv'),source_hashes=lock['hashes'],question_key=qkey,answer_key=akey,image_path_convention='repository-relative data/image/...; exact ../image/ prefix normalized',script_sha256=sha(Path(__file__)),audit_script_sha256=sha(Path(audit.__file__)),scope='structural candidates only; no query images; no inference; no semantic scope approval')
+    check(not out.exists() or not any(out.iterdir()),f'Output already exists: {out}; preserve existing review or use a new --output')
+    out.mkdir(parents=True,exist_ok=True)
+    write_json(out/'observations.json',observations)
+    write_json(out/'evaluation_queries.json',queries)
+    write_csv(out/'scope_review.csv',review)
+    write_csv(out/'image_manifest.csv',images)
+    stats,pilot=plan(rows)
+    write_json(out/'config.json',config)
+    write_json(out/'summary.json',dict(split=split,observations=len(observations),queries=len(queries),image_references=len(images),unique_image_paths=len({v['source_path'] for v in images}),structural_plan=stats[split],pilot_candidates=pilot if split=='train' else [],output_hashes={p.name:sha(p) for p in out.iterdir() if p.is_file()}))
+    print(f'PREPARED | {split} | observations={len(observations)} queries={len(queries)} image_references={len(images)}')
+    print(f'Saved: {out}; scope review pending; no image download or model calls')
+
+# Original lines 207-220
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--data',type=Path,default=Path('data/memgallery'))
+    p.add_argument('--audit',type=Path,default=Path('results/memgallery/structural_audit'))
+    p.add_argument('--output',type=Path,default=Path('results/memgallery/prepared'))
+    p.add_argument('--split',choices=['train','validation','test'],default='train')
+    p.add_argument('--question-key',default='question'); p.add_argument('--answer-key',default='answer')
+    p.add_argument('--plan',action='store_true'); p.add_argument('--self-test',action='store_true')
+    a=p.parse_args()
+    if a.self_test: self_test(); return
+    if a.plan:
+        _, rows=load_lock(a.audit); stats,pilot=plan(rows)
+        print(json.dumps(dict(by_split=stats,train_pilot=pilot),indent=2)); return
+    build(a.data/'data'/'dialog',a.audit,a.output,a.split,a.question_key,a.answer_key)
+
+================================================================================
+experiments/real/prepare_memgallery_observations_v1.py
+================================================================================
+Functions / classes:
+13-15: check
+18-19: sha
+22-23: write_json
+26-29: write_csv
+32-46: load_lock
+49-56: eligible
+59-72: plan
+75-79: image_path
+82-85: get_text
+88-152: build
+155-172: self_test
+175-188: main
+
+Selected source (imports, module constants, relevant top-level definitions):
+
+# Original lines 3-3
+import argparse
+
+# Original lines 4-4
+import csv
+
+# Original lines 5-5
+import hashlib
+
+# Original lines 6-6
+import json
+
+# Original lines 7-7
+from pathlib import Path, PurePosixPath
+
+# Original lines 8-8
+import tempfile
+
+# Original lines 9-9
+from collections import Counter
+
+# Original lines 10-10
+import audit_memgallery_eligibility as audit
+
+# Original lines 32-46
+def load_lock(root):
+    lock = json.loads((root/'scenario_split.json').read_text())
+    summary = json.loads((root/'summary.json').read_text())
+    check(lock['hashes']==summary['input_hashes'] and lock['revision']==summary['revision'], 'Split and summary differ')
+    with (root/'session_inventory.csv').open(encoding='utf-8', newline='') as f:
+        rows = list(csv.DictReader(f))
+    keys = [(r['scenario'], r['session_id']) for r in rows]
+    check(len(keys)==len(set(keys)), 'Duplicate sessions in inventory')
+    check(all(lock['membership'].get(r['scenario'])==r['split'] for r in rows), 'Split membership mismatch')
+    check(len(rows)==summary['counts']['sessions'], 'Session inventory count mismatch')
+    for split in ('train','validation','test'):
+        c = [r for r in rows if r['split']==split and r['candidate']=='1']
+        check(len(c)==summary['by_split'][split]['candidate_sessions'], 'Candidate count mismatch')
+        check(sum(int(r['scoped_qa']) for r in c)==summary['by_split'][split]['candidate_queries'], 'Candidate query count mismatch')
+    return lock, rows
+
+# Original lines 75-79
+def image_path(p):
+    check(isinstance(p,str) and p and '\\' not in p, 'Invalid image path')
+    x=PurePosixPath(p)
+    check(not x.is_absolute() and '..' not in x.parts and '://' not in p, f'Unsafe image path: {p}')
+    return p
+
+# Original lines 82-85
+def get_text(q, key, name):
+    v=q.get(key)
+    check(isinstance(v,str) and v.strip(), f'Missing/non-text {name} field {key!r}; available keys: {sorted(q)}. Set --{name}-key explicitly after inspecting schema.')
+    return v
+
+# Original lines 88-152
+def build(root, audit_dir, out, split, qkey='question', akey='answer'):
+    lock, rows=load_lock(audit_dir)
+    files=sorted(root.glob('*.json'))
+    check({p.name for p in files}==set(lock['hashes']), 'Source file set changed')
+    for p in files: check(sha(p)==lock['hashes'][p.name], f'Source hash mismatch: {p.name}')
+    chosen=eligible(rows,split)
+    check(bool(chosen),'No eligible sessions')
+    targets={(r['scenario'],r['session_id']):r for r in chosen}
+    observations=[]; queries=[]; review=[]; images=[]
+    for p in files:
+        if lock['membership'][p.stem]!=split: continue
+        # Reproduce structural inventory against source before opening QA text.
+        actual, _, _=audit.audit_file(p)
+        actual={r['session_id']:r for r in actual}
+        doc=json.loads(p.read_text(encoding='utf-8'))
+        for s in doc['multi_session_dialogues']:
+            sid=s['session_id']; key=(p.stem,sid)
+            if key not in targets: continue
+            inv=targets[key]
+            for f in ('images','rounds','text_bytes','answer_bytes','scoped_no_query_image','candidate_text_query_only'):
+                check(str(actual[sid][f])==inv[f],f'Inventory mismatch {key} {f}')
+            eid=f'{p.stem}::{sid}'
+            hist=[]; mem={}; local_rounds=set()
+            for r in s['dialogues']:
+                rid=r['round']; local_rounds.add(rid)
+                ids=r.get('image_id',[]); paths=r.get('input_image',[])
+                check(len(ids)==len(paths),f'Image mapping mismatch {eid} {rid}')
+                for iid, path in zip(ids,paths):
+                    path=image_path(path)
+                    if iid not in mem:
+                        mem[iid]=dict(image_id=iid,path=path,first_round=rid,rounds=[])
+                    check(mem[iid]['path']==path,'Inconsistent image path')
+                    mem[iid]['rounds'].append(rid)
+                hist.append(dict(round=rid,user=r['user'],assistant=r['assistant'],image_ids=ids))
+            observations.append(dict(episode_id=eid,scenario=p.stem,session_id=sid,history=hist,memories=list(mem.values())))
+            for v in mem.values(): images.append(dict(episode_id=eid,image_id=v['image_id'],source_path=v['path']))
+            n=0
+            for i,q in enumerate(doc['human-annotated QAs']):
+                if q['session_id']!=[sid] or not q['clue'] or not set(q['clue']).issubset(local_rounds) or q['point'] in {'AR','KR','CD'} or q.get('question_image'):
+                    continue
+                question=get_text(q,qkey,'question'); answer=get_text(q,akey,'answer')
+                qid=f'{p.stem}::qa_{i:04d}'
+                queries.append(dict(episode_id=eid,query_id=qid,question=question,reference_answer=answer,point=q['point'],clue_rounds=q['clue']))
+                evidence=[r for r in hist if r['round'] in q['clue']]
+                review.append(dict(episode_id=eid,query_id=qid,point=q['point'],question=question,reference_answer=answer,
+                                   clue_rounds=json.dumps(q['clue']),evidence_history=json.dumps(evidence,ensure_ascii=False),
+                                   session_history=json.dumps(hist,ensure_ascii=False),scope_status='',review_notes=''))
+                n+=1
+            check(n==int(inv['scoped_no_query_image']),f'Query count mismatch {eid}')
+    check(len(observations)==len(chosen),'Observation count mismatch')
+    check(len(queries)==len({q['query_id'] for q in queries}),'Duplicate query IDs')
+    # Split-specific immutable output. Do not silently overwrite reviews or results.
+    out=out/split
+    config=dict(revision=lock['revision'],split=split,split_sha256=sha(audit_dir/'scenario_split.json'),inventory_sha256=sha(audit_dir/'session_inventory.csv'),source_hashes=lock['hashes'],question_key=qkey,answer_key=akey,script_sha256=sha(Path(__file__)),audit_script_sha256=sha(Path(audit.__file__)),scope='structural candidates only; no query images; no inference; no semantic scope approval')
+    check(not out.exists() or not any(out.iterdir()),f'Output already exists: {out}; preserve existing review or use a new --output')
+    out.mkdir(parents=True,exist_ok=True)
+    write_json(out/'observations.json',observations)
+    write_json(out/'evaluation_queries.json',queries)
+    write_csv(out/'scope_review.csv',review)
+    write_csv(out/'image_manifest.csv',images)
+    stats,pilot=plan(rows)
+    write_json(out/'config.json',config)
+    write_json(out/'summary.json',dict(split=split,observations=len(observations),queries=len(queries),image_references=len(images),unique_image_paths=len({v['source_path'] for v in images}),structural_plan=stats[split],pilot_candidates=pilot if split=='train' else [],output_hashes={p.name:sha(p) for p in out.iterdir() if p.is_file()}))
+    print(f'PREPARED | {split} | observations={len(observations)} queries={len(queries)} image_references={len(images)}')
+    print(f'Saved: {out}; scope review pending; no image download or model calls')
+
+# Original lines 175-188
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--data',type=Path,default=Path('data/memgallery'))
+    p.add_argument('--audit',type=Path,default=Path('results/memgallery/structural_audit'))
+    p.add_argument('--output',type=Path,default=Path('results/memgallery/prepared'))
+    p.add_argument('--split',choices=['train','validation','test'],default='train')
+    p.add_argument('--question-key',default='question'); p.add_argument('--answer-key',default='answer')
+    p.add_argument('--plan',action='store_true'); p.add_argument('--self-test',action='store_true')
+    a=p.parse_args()
+    if a.self_test: self_test(); return
+    if a.plan:
+        _, rows=load_lock(a.audit); stats,pilot=plan(rows)
+        print(json.dumps(dict(by_split=stats,train_pilot=pilot),indent=2)); return
+    build(a.data/'data'/'dialog',a.audit,a.output,a.split,a.question_key,a.answer_key)
+
+================================================================================
+experiments/real/build_memgallery_structured_pilot.py
+================================================================================
+Functions / classes:
+21-23: blocks
+26-34: make_history
+37-92: prepare
+95-118: decision_plan
+121-160: run
+163-189: main
+41-41: size
+102-102: visual
+103-103: recent
+104-104: finish
+
+Selected source (imports, module constants, relevant top-level definitions):
+
+# Original lines 2-2
+import argparse
+
+# Original lines 3-3
+import csv
+
+# Original lines 4-4
+import json
+
+# Original lines 5-5
+import random
+
+# Original lines 6-6
+import re
+
+# Original lines 7-7
+import tempfile
+
+# Original lines 8-8
+import time
+
+# Original lines 9-9
+import zipfile
+
+# Original lines 10-10
+from pathlib import Path
+
+# Original lines 11-11
+from types import SimpleNamespace
+
+# Original lines 12-12
+import requests
+
+# Original lines 13-13
+import build_memgallery_expansion_reward as expansion
+
+# Original lines 14-14
+import build_memgallery_endpoint_pilot as base
+
+# Original lines 15-15
+import build_memgallery_joint_budget_pilot as joint
+
+# Original lines 17-17
+PROTOCOL = 'memgallery-structured-pilot-v1'
+
+# Original lines 18-18
+ROOT = 'results/memgallery/expansion_reward/'
+
+# Original lines 26-34
+def make_history(o, kept):
+    ids = {r['round'] for r in kept}; lines = []
+    for r in o['history']:
+        line = f"Round {r['round']}"
+        if r['round'] in ids: line += '\nUser: ' + r['user']
+        lines.append(line)
+        if r['image_ids']: lines.append('Historical image IDs: ' + ', '.join(r['image_ids']))
+        if r['round'] in ids: lines.append('Assistant: ' + r['assistant'])
+    return '\n\n'.join(lines)
+
+# Original lines 37-92
+def prepare(args):
+    old, old_cfg = expansion.prepare(args)
+    obs = {o['episode_id']: o for o in json.loads((args.prepared / 'observations.json').read_bytes())}
+    approved = sorted({c['episode_id'] for c in old})
+    def size(e): return sum(len(r['user'].encode()) + len(r['assistant'].encode()) for r in obs[e]['history'])
+    selected = sorted(approved, key=lambda e: (-size(e), e))[:2]
+    old_index = {(c['episode_id'], c['query_id'], c['allocation']): c for c in old}
+    source = {}; reps = {}
+    with zipfile.ZipFile(args.source_zip) as z:
+        base.check(z.testzip() is None and len(z.namelist()) == len(set(z.namelist())), 'Bad source archive')
+        cfg = json.loads(z.read(ROOT + 'config.json'))
+        base.check(cfg == dict(old_cfg, simulation=False, url=cfg['url']), 'Source config changed')
+        names = {p for p in z.namelist() if p.startswith(ROOT+'cache/') and p.endswith('.json')}
+        base.check(names == {ROOT+'cache/'+c['case_id']+'.json' for c in old}, 'Source cache inventory differs')
+        for c in old:
+            r = json.loads(z.read(ROOT+'cache/'+c['case_id']+'.json'))
+            base.check(r['meta'] == joint.meta(c) and r['answer'] == base.validate_response(r['raw_response']), 'Source record mismatch')
+            if c['episode_id'] in selected: source[c['case_id']] = r
+            if c['allocation'].startswith('F:') and c['allocation'].count('L') == 1:
+                reps[(c['episode_id'], c['allocation'].split(':')[1])] = c['images']
+    cases = []; reused = {}; plan = []
+    for e in selected:
+        o = obs[e]; bs = blocks(o); n = len(o['memories']); zero = 'D'*n
+        single = ['D'*i+'L'+'D'*(n-i-1) for i in range(n)]
+        old_masks = [zero, 'L'*n] + single
+        # All eight text masks without images; exact old R/F controls;
+        # every singleton with empty text and each older singleton block.
+        allocs = {(f'{i:03b}', zero) for i in range(8)} | {(t,v) for t in ('001','111') for v in old_masks} | {(t,v) for t in ('000','100','010') for v in single}
+        qs = sorted({c['query_id'] for c in old if c['episode_id'] == e})
+        inventory = []
+        for t,v in sorted(allocs):
+            kept = [r for k,b in zip(t,bs) if k=='1' for r in b]
+            text = make_history(o, kept); history = base.history(o,1)
+            images = [] if v == zero else ([reps[(e,s)][0] for s in single] if v == 'L'*n else reps[(e,v)])
+            u = sum(len(r['user'].encode()) for r in kept); a = sum(len(r['assistant'].encode()) for r in kept); ib = sum(map(len,images))
+            phase = 'text' if v==zero or t in ('001','111') else 'joint'
+            allocation = t+':'+v
+            inv = dict(allocation=allocation, phase=phase, memory_bytes=u+a+ib, text_bytes=u+a, image_bytes=ib, text_mask=t, visual_mask=v, retained_rounds=len(kept), lexical_coverage=len(set(re.findall(r'\b\w+\b', ' '.join(r['user']+' '+r['assistant'] for r in kept).lower()))))
+            inventory.append(inv)
+            for qid in qs:
+                ref = old_index[(e,qid,'F:'+zero)]
+                p = base.make_prompt(o,ref['question'],'1:'+v)
+                boundary = 'Historical conversation:\n'+history+'\n\nEvaluation question:'
+                base.check(p.count(boundary)==1,'History boundary mismatch')
+                p = p.replace(boundary,'Historical conversation:\n'+text+'\n\nEvaluation question:',1)
+                c = dict(ref,case_id=base.sha(base.canonical([PROTOCOL,e,qid,allocation]))[:24],allocation=allocation,prompt=p,prompt_sha256=base.sha(p.encode()),images=images,image_hashes=[base.sha(b) for b in images],user_bytes=u,answer_bytes=a,image_bytes=ib,memory_bytes=u+a+ib,retained_rounds=len(kept),total_rounds=len(o['history']),phase=phase)
+                if t in ('001','111'):
+                    prior = old_index[(e,qid,('R' if t=='001' else 'F')+':'+v)]
+                    base.check(base.payload(c)==base.payload(prior) and c['memory_bytes']==prior['memory_bytes'],'Cannot reuse nonidentical payload')
+                    reused[c['case_id']] = prior['case_id']
+                cases.append(c)
+        plan.append(dict(episode_id=e,queries=qs,block_rounds=[[r['round'] for r in b] for b in bs],block_bytes=[sum(len(r['user'].encode())+len(r['assistant'].encode()) for r in b) for b in bs],allocations=inventory))
+    base.check(len(cases)==500 and len(reused)==200 and sum(c['phase']=='text' for c in cases)==296,'Structured inventory differs')
+    random.Random(2630).shuffle(cases)
+    config = dict(protocol=PROTOCOL,split='train',model=base.MODEL,model_digest=base.DIGEST,context=8192,max_tokens=512,temperature=0,seed=2026,think=False,script_sha256=base.sha(Path(__file__).read_bytes()),source_config_sha256=base.sha(base.canonical(cfg)),source_zip_sha256=base.sha(args.source_zip.read_bytes()),case_hashes={c['case_id']:c['prompt_sha256'] for c in cases},image_hashes={c['case_id']:c['image_hashes'] for c in cases},reused_source_ids=reused,selection='Two largest full text byte counts among five approved train episodes; no reward-based selection',cost='Retained UTF-8 content plus exact L JPEG bytes; fixed round/image IDs and prompt overhead excluded',scoring=old_cfg['scoring'],flagged_query_ids=[q for q in old_cfg['flagged_query_ids'] if any(c['query_id']==q for c in cases)],plan=plan)
+    return cases,config,source
+
+# Original lines 163-189
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--prepared',type=Path,default=Path('results/memgallery/prepared/train'))
+    p.add_argument('--audit',type=Path,default=Path('results/memgallery/scope_audit/train'))
+    p.add_argument('--approval',type=Path,default=Path('results/memgallery/expansion_reward_design/expansion_approval.json'))
+    p.add_argument('--images',type=Path,default=Path.home()/'Downloads/bamo_memgallery_expansion_images.zip')
+    p.add_argument('--source-zip',type=Path,default=Path.home()/'Downloads/bamo_memgallery_expansion_singletons.zip')
+    p.add_argument('--output',type=Path,default=Path('results/memgallery/structured_pilot'))
+    p.add_argument('--url',default='http://127.0.0.1:11434');p.add_argument('--stage',choices=('text','joint'),default='text')
+    p.add_argument('--plan',action='store_true');p.add_argument('--self-test',action='store_true');a=p.parse_args();cases,cfg,source=prepare(a)
+    for ep in cfg['plan']:
+        print(ep['episode_id'], 'queries',len(ep['queries']),'block rounds',ep['block_rounds'],'block bytes',ep['block_bytes'],'allocations',len(ep['allocations']))
+    print('Text stage: 296 cells = 200 exact imports + 96 new; joint stage: 204 additional new; total 500.')
+    if a.plan:return
+    if a.self_test:
+        assert len({c['case_id'] for c in cases})==500
+        for c in cases:
+            assert c['memory_bytes']==c['user_bytes']+c['answer_bytes']+sum(map(len,c['images']))
+            assert len(c['images'])==c['allocation'].count('L')
+        with tempfile.TemporaryDirectory() as d:
+            b=SimpleNamespace(output=Path(d),url='http://mock',stage='text')
+            assert run(b,cases,cfg,source,True)==(96,200)
+            assert run(b,cases,cfg,source,True)==(0,0)
+            b.stage='joint';assert run(b,cases,cfg,source,True)==(204,0)
+            assert run(b,cases,cfg,source,True)==(0,0)
+        print('Self-test passed: 200 exact imports, 96+204 mock calls, fixed decisions, full cache reuse.');return
+    run(a,cases,cfg,source)
+
+================================================================================
+experiments/real/build_memgallery_structured_text_expansion.py
+================================================================================
+Functions / classes:
+21-23: blocks
+26-34: make_history
+37-92: prepare
+95-118: decision_plan
+121-160: run
+163-187: main
+41-41: size
+102-102: visual
+103-103: recent
+104-104: finish
+
+Selected source (imports, module constants, relevant top-level definitions):
+
+# Original lines 2-2
+import argparse
+
+# Original lines 3-3
+import csv
+
+# Original lines 4-4
+import json
+
+# Original lines 5-5
+import random
+
+# Original lines 6-6
+import re
+
+# Original lines 7-7
+import tempfile
+
+# Original lines 8-8
+import time
+
+# Original lines 9-9
+import zipfile
+
+# Original lines 10-10
+from pathlib import Path
+
+# Original lines 11-11
+from types import SimpleNamespace
+
+# Original lines 12-12
+import requests
+
+# Original lines 13-13
+import build_memgallery_expansion_reward as expansion
+
+# Original lines 14-14
+import build_memgallery_endpoint_pilot as base
+
+# Original lines 15-15
+import build_memgallery_joint_budget_pilot as joint
+
+# Original lines 17-17
+PROTOCOL = 'memgallery-structured-text-expansion-v1'
+
+# Original lines 18-18
+ROOT = 'results/memgallery/expansion_reward/'
+
+# Original lines 26-34
+def make_history(o, kept):
+    ids = {r['round'] for r in kept}; lines = []
+    for r in o['history']:
+        line = f"Round {r['round']}"
+        if r['round'] in ids: line += '\nUser: ' + r['user']
+        lines.append(line)
+        if r['image_ids']: lines.append('Historical image IDs: ' + ', '.join(r['image_ids']))
+        if r['round'] in ids: lines.append('Assistant: ' + r['assistant'])
+    return '\n\n'.join(lines)
+
+# Original lines 37-92
+def prepare(args):
+    old, old_cfg = expansion.prepare(args)
+    obs = {o['episode_id']: o for o in json.loads((args.prepared / 'observations.json').read_bytes())}
+    approved = sorted({c['episode_id'] for c in old})
+    def size(e): return sum(len(r['user'].encode()) + len(r['assistant'].encode()) for r in obs[e]['history'])
+    selected = sorted(approved, key=lambda e: (-size(e), e))[2:]
+    old_index = {(c['episode_id'], c['query_id'], c['allocation']): c for c in old}
+    source = {}; reps = {}
+    with zipfile.ZipFile(args.source_zip) as z:
+        base.check(z.testzip() is None and len(z.namelist()) == len(set(z.namelist())), 'Bad source archive')
+        cfg = json.loads(z.read(ROOT + 'config.json'))
+        base.check(cfg == dict(old_cfg, simulation=False, url=cfg['url']), 'Source config changed')
+        names = {p for p in z.namelist() if p.startswith(ROOT+'cache/') and p.endswith('.json')}
+        base.check(names == {ROOT+'cache/'+c['case_id']+'.json' for c in old}, 'Source cache inventory differs')
+        for c in old:
+            r = json.loads(z.read(ROOT+'cache/'+c['case_id']+'.json'))
+            base.check(r['meta'] == joint.meta(c) and r['answer'] == base.validate_response(r['raw_response']), 'Source record mismatch')
+            if c['episode_id'] in selected: source[c['case_id']] = r
+            if c['allocation'].startswith('F:') and c['allocation'].count('L') == 1:
+                reps[(c['episode_id'], c['allocation'].split(':')[1])] = c['images']
+    cases = []; reused = {}; plan = []
+    for e in selected:
+        o = obs[e]; bs = blocks(o); n = len(o['memories']); zero = 'D'*n
+        single = ['D'*i+'L'+'D'*(n-i-1) for i in range(n)]
+        old_masks = [zero, 'L'*n] + single
+        # All eight text masks without images; exact old R/F controls;
+        # no additional image combinations.
+        allocs = {(f'{i:03b}', zero) for i in range(8)} | {(t,v) for t in ('001','111') for v in old_masks}
+        qs = sorted({c['query_id'] for c in old if c['episode_id'] == e})
+        inventory = []
+        for t,v in sorted(allocs):
+            kept = [r for k,b in zip(t,bs) if k=='1' for r in b]
+            text = make_history(o, kept); history = base.history(o,1)
+            images = [] if v == zero else ([reps[(e,s)][0] for s in single] if v == 'L'*n else reps[(e,v)])
+            u = sum(len(r['user'].encode()) for r in kept); a = sum(len(r['assistant'].encode()) for r in kept); ib = sum(map(len,images))
+            phase = 'text' if v==zero or t in ('001','111') else 'joint'
+            allocation = t+':'+v
+            inv = dict(allocation=allocation, phase=phase, memory_bytes=u+a+ib, text_bytes=u+a, image_bytes=ib, text_mask=t, visual_mask=v, retained_rounds=len(kept), lexical_coverage=len(set(re.findall(r'\b\w+\b', ' '.join(r['user']+' '+r['assistant'] for r in kept).lower()))))
+            inventory.append(inv)
+            for qid in qs:
+                ref = old_index[(e,qid,'F:'+zero)]
+                p = base.make_prompt(o,ref['question'],'1:'+v)
+                boundary = 'Historical conversation:\n'+history+'\n\nEvaluation question:'
+                base.check(p.count(boundary)==1,'History boundary mismatch')
+                p = p.replace(boundary,'Historical conversation:\n'+text+'\n\nEvaluation question:',1)
+                c = dict(ref,case_id=base.sha(base.canonical([PROTOCOL,e,qid,allocation]))[:24],allocation=allocation,prompt=p,prompt_sha256=base.sha(p.encode()),images=images,image_hashes=[base.sha(b) for b in images],user_bytes=u,answer_bytes=a,image_bytes=ib,memory_bytes=u+a+ib,retained_rounds=len(kept),total_rounds=len(o['history']),phase=phase)
+                if t in ('001','111'):
+                    prior = old_index[(e,qid,('R' if t=='001' else 'F')+':'+v)]
+                    base.check(base.payload(c)==base.payload(prior) and c['memory_bytes']==prior['memory_bytes'],'Cannot reuse nonidentical payload')
+                    reused[c['case_id']] = prior['case_id']
+                cases.append(c)
+        plan.append(dict(episode_id=e,queries=qs,block_rounds=[[r['round'] for r in b] for b in bs],block_bytes=[sum(len(r['user'].encode())+len(r['assistant'].encode()) for r in b) for b in bs],allocations=inventory))
+    base.check(len(cases)==256 and len(reused)==172 and sum(c['phase']=='text' for c in cases)==256,'Structured inventory differs')
+    random.Random(2630).shuffle(cases)
+    config = dict(protocol=PROTOCOL,split='train',model=base.MODEL,model_digest=base.DIGEST,context=8192,max_tokens=512,temperature=0,seed=2026,think=False,script_sha256=base.sha(Path(__file__).read_bytes()),source_config_sha256=base.sha(base.canonical(cfg)),source_zip_sha256=base.sha(args.source_zip.read_bytes()),case_hashes={c['case_id']:c['prompt_sha256'] for c in cases},image_hashes={c['case_id']:c['image_hashes'] for c in cases},reused_source_ids=reused,selection='Remaining three of the five approved train episodes after excluding the two longest by full text bytes; no reward-based selection',cost='Retained UTF-8 content plus exact L JPEG bytes; fixed round/image IDs and prompt overhead excluded',scoring=old_cfg['scoring'],flagged_query_ids=[q for q in old_cfg['flagged_query_ids'] if any(c['query_id']==q for c in cases)],plan=plan)
+    return cases,config,source
+
+# Original lines 163-187
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--prepared',type=Path,default=Path('results/memgallery/prepared/train'))
+    p.add_argument('--audit',type=Path,default=Path('results/memgallery/scope_audit/train'))
+    p.add_argument('--approval',type=Path,default=Path('results/memgallery/expansion_reward_design/expansion_approval.json'))
+    p.add_argument('--images',type=Path,default=Path.home()/'Downloads/bamo_memgallery_expansion_images.zip')
+    p.add_argument('--source-zip',type=Path,default=Path.home()/'Downloads/bamo_memgallery_expansion_singletons.zip')
+    p.add_argument('--output',type=Path,default=Path('results/memgallery/structured_text_expansion'))
+    p.add_argument('--url',default='http://127.0.0.1:11434');p.add_argument('--stage',choices=('text',),default='text')
+    p.add_argument('--plan',action='store_true');p.add_argument('--self-test',action='store_true');a=p.parse_args();cases,cfg,source=prepare(a)
+    for ep in cfg['plan']:
+        print(ep['episode_id'], 'queries',len(ep['queries']),'block rounds',ep['block_rounds'],'block bytes',ep['block_bytes'],'allocations',len(ep['allocations']))
+    print('Text expansion: 256 cells = 172 exact imports + 84 new.')
+    if a.plan:return
+    if a.self_test:
+        assert len({c['case_id'] for c in cases})==256
+        for c in cases:
+            assert c['memory_bytes']==c['user_bytes']+c['answer_bytes']+sum(map(len,c['images']))
+            assert len(c['images'])==c['allocation'].count('L')
+        with tempfile.TemporaryDirectory() as d:
+            b=SimpleNamespace(output=Path(d),url='http://mock',stage='text')
+            assert run(b,cases,cfg,source,True)==(84,172)
+            assert run(b,cases,cfg,source,True)==(0,0)
+        print('Self-test passed: 172 exact imports, 84 mock calls, fixed decisions, full cache reuse.');return
+    run(a,cases,cfg,source)
+
+================================================================================
+experiments/real/build_memgallery_structured_validation.py
+================================================================================
+Functions / classes:
+27-101: prepare
+104-110: run
+113-144: main
+
+Selected source (imports, module constants, relevant top-level definitions):
+
+# Original lines 2-2
+import argparse
+
+# Original lines 3-3
+import json
+
+# Original lines 4-4
+import random
+
+# Original lines 5-5
+import re
+
+# Original lines 6-6
+import tempfile
+
+# Original lines 7-7
+import zipfile
+
+# Original lines 8-8
+from pathlib import Path
+
+# Original lines 9-9
+from types import SimpleNamespace
+
+# Original lines 10-10
+import numpy as np
+
+# Original lines 11-11
+import build_memgallery_endpoint_pilot as base
+
+# Original lines 12-12
+import build_memgallery_joint_budget_pilot as joint
+
+# Original lines 13-13
+import build_memgallery_validation_reward as validation
+
+# Original lines 14-14
+import build_memgallery_structured_text_expansion as structure
+
+# Original lines 15-15
+import train_memgallery_structured_utility as train
+
+# Original lines 17-17
+PROTOCOL = 'memgallery-structured-validation-v1'
+
+# Original lines 18-18
+ROOT = 'results/memgallery/validation_reward/'
+
+# Original lines 19-19
+SOURCE_SHA = '3b9e9535286b584611d5431c6bb1c30e28cdb497a97a796cf54cab002b040409'
+
+# Original lines 20-20
+MODEL_SHA = 'dbeb774b221690675c888c28e88fc47b0eae6ec74c1841ca9c01bcd6f40e0a8c'
+
+# Original lines 21-23
+DEPS = {validation:'41772e9547adda45a9472ee4d9ac8f0acb6ba93be1a2fcc6f73f2298932484f6',
+        structure:'5658d1090b24e4e80316b08159ecfc49037875984e8f4c390b0a552d62a4ed67',
+        train:'cb22b632d511be197a4947aff2eb1f5c7a2b6aa0616175e9b7f3cc0eabf8ee4f'}
+
+# Original lines 24-24
+check,sha=base.check,base.sha
+
+# Original lines 27-101
+def prepare(args):
+    for module,digest in DEPS.items():
+        check(sha(Path(module.__file__).read_bytes())==digest,'Dependency changed: '+module.__name__)
+    lb=args.structured_lock.read_bytes();check(sha(lb)==MODEL_SHA,'Structured model lock changed')
+    lock=json.loads(lb)
+    check(lock['training_input_hashes']==train.HASHES and lock['training_code_sha256']==DEPS[train] and lock['training_cells']==552 and lock['training_allocations']==92 and lock['alpha']==train.ALPHA,'Model provenance mismatch')
+    old,oc,odp=validation.prepare(args)
+    obs={o['episode_id']:o for o in json.loads((args.prepared/'observations.json').read_bytes())}
+    selected=sorted({c['episode_id'] for c in old})
+    check(len(selected)==5 and len({obs[e]['scenario'] for e in selected})==4,'Validation inventory changed')
+    check(not ({obs[e]['scenario'] for e in selected}&{e.split('::')[0] for e in lock['train_episodes']}),'Training/validation overlap')
+    ix={(c['episode_id'],c['query_id'],c['allocation']):c for c in old}
+    # Build allocation inventory and policy decisions from observations and costs.
+    cases=[];reused={};plan=[]
+    for e in selected:
+        o=obs[e];bs=structure.blocks(o);n=len(o['memories']);zero='D'*n
+        single=['D'*i+'L'+'D'*(n-i-1) for i in range(n)]
+        qs=sorted({c['query_id'] for c in old if c['episode_id']==e})
+        masks={(f'{i:03b}',zero) for i in range(8)} | {(t,v) for t in ('001','111') for v in [zero,'L'*n]+single}
+        inventory=[]
+        for t,v in sorted(masks):
+            kept=[r for k,b in zip(t,bs) if k=='1' for r in b]
+            text=structure.make_history(o,kept); history=base.history(o,1)
+            images=ix[e,qs[0],'F:'+v]['images']
+            u=sum(len(r['user'].encode()) for r in kept);a=sum(len(r['assistant'].encode()) for r in kept);ib=sum(map(len,images));alloc=t+':'+v
+            inventory.append(dict(allocation=alloc,phase='text',memory_bytes=u+a+ib,text_bytes=u+a,image_bytes=ib,text_mask=t,visual_mask=v,retained_rounds=len(kept),lexical_coverage=len(set(re.findall(r'\b\w+\b',' '.join(r['user']+' '+r['assistant'] for r in kept).lower())))))
+            for qid in qs:
+                ref=ix[e,qid,'F:'+zero]
+                p=base.make_prompt(o,ref['question'],'1:'+v)
+                boundary='Historical conversation:\n'+history+'\n\nEvaluation question:'
+                check(p.count(boundary)==1,'History boundary mismatch')
+                p=p.replace(boundary,'Historical conversation:\n'+text+'\n\nEvaluation question:',1)
+                c=dict(ref,case_id=sha(base.canonical([PROTOCOL,e,qid,alloc]))[:24],allocation=alloc,prompt=p,prompt_sha256=sha(p.encode()),images=images,image_hashes=[sha(b) for b in images],user_bytes=u,answer_bytes=a,image_bytes=ib,memory_bytes=u+a+ib,retained_rounds=len(kept),total_rounds=len(o['history']),phase='text')
+                if t in ('001','111'):
+                    prior=ix[e,qid,('R' if t=='001' else 'F')+':'+v]
+                    check(base.payload(c)==base.payload(prior) and c['memory_bytes']==prior['memory_bytes'],'Nonidentical prior payload')
+                    reused[c['case_id']]=prior['case_id']
+                cases.append(c)
+        plan.append(dict(episode_id=e,scenario=o['scenario'],queries=qs,block_rounds=[[r['round'] for r in b] for b in bs],block_bytes=[sum(len(r['user'].encode())+len(r['assistant'].encode()) for r in b) for b in bs],allocations=inventory))
+    check(len(cases)==len({c['case_id'] for c in cases})==378 and len(reused)==246 and sum(len(e['allocations']) for e in plan)==86,'Structured inventory mismatch')
+    cfg=dict(protocol=PROTOCOL,split='validation',model=base.MODEL,model_digest=base.DIGEST,context=8192,max_tokens=512,temperature=0,seed=2026,think=False,script_sha256=sha(Path(__file__).read_bytes()),dependency_sha256={m.__name__:d for m,d in DEPS.items()},structured_lock_sha256=MODEL_SHA,source_zip_sha256=SOURCE_SHA,case_hashes={c['case_id']:c['prompt_sha256'] for c in cases},image_hashes={c['case_id']:c['image_hashes'] for c in cases},reused_source_ids=reused,plan=plan,cost=oc['cost'],scoring=oc['scoring'],flagged_query_ids=oc['flagged_query_ids'])
+    baseline_plan=structure.decision_plan(cfg)
+    policy_plan=dict(protocol=PROTOCOL,model_lock_sha256=MODEL_SHA,models={})
+    for name in ('all','exclude_flagged'):
+        weights={k:np.asarray(v,float) for k,v in lock['models'][name].items()}
+        check(set(weights)==set(train.LEARNED),'Model inventory mismatch')
+        result={}
+        for ep in plan:
+            e=ep['episode_id'];meta={a['allocation']:a for a in ep['allocations']}
+            bp=[r for r in baseline_plan if r['episode_id']==e]
+            fs=train.features(dict(obs=obs[e],block_rounds=ep['block_rounds'],block_bytes=ep['block_bytes'],meta=meta))
+            policies=train.policy(meta,bp,fs,weights)
+            result[e]=dict(scenario=obs[e]['scenario'],full_text_bytes=sum(ep['block_bytes']),costs={a:m['memory_bytes'] for a,m in meta.items()},predictions={k:{a:round(float(fs[a][k]@w),10) for a in meta} for k,w in weights.items()},decisions=[dict(budget=b['budget'],feasible=b['feasible'],choices=cs) for b,cs in policies])
+        policy_plan['models'][name]=result
+    cfg['policy_plan_sha256']=sha(base.canonical(policy_plan))
+    # Read prior rewards only after the structured policy is computed. Validate the entire source.
+    check(sha(args.source_zip.read_bytes())==SOURCE_SHA,'Source archive changed')
+    source={}
+    with zipfile.ZipFile(args.source_zip) as z:
+        check(z.testzip() is None and len(z.namelist())==len(set(z.namelist())),'Invalid source archive')
+        oldcfg=json.loads(z.read(ROOT+'config.json'));oldplan=json.loads(z.read(ROOT+'decision_plan.json'))
+        check(not oldcfg['simulation'] and sha(base.canonical(oldplan))==oldcfg['decision_plan_sha256'],'Source decision lock mismatch')
+        expected=dict(oc,simulation=False,url=oldcfg['url']);expected['decision_plan_sha256']=oldcfg['decision_plan_sha256']
+        check(oldcfg==expected,'Source configuration changed')
+        for name,eps in odp['models'].items():
+            for e,ep in eps.items():
+                check(ep['decisions']==oldplan['models'][name][e]['decisions'],'Old policy decision mismatch')
+        names={p for p in z.namelist() if p.startswith(ROOT+'cache/') and p.endswith('.json')}
+        check(names=={ROOT+'cache/'+c['case_id']+'.json' for c in old},'Source cache inventory differs')
+        for c in old:
+            r=json.loads(z.read(ROOT+'cache/'+c['case_id']+'.json'))
+            check(r['meta']==joint.meta(c) and r['answer']==base.validate_response(r['raw_response']),'Source record mismatch')
+            source[c['case_id']]=r
+    random.Random(2650).shuffle(cases)
+    return cases,cfg,source,policy_plan
+
+# Original lines 113-144
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--prepared',type=Path,default=Path('results/memgallery/prepared/validation'))
+    p.add_argument('--lock',type=Path,default=Path('results/memgallery/validation_lock.json'))
+    p.add_argument('--approval',type=Path,default=Path('results/memgallery/validation_reward_design/validation_approval.json'))
+    p.add_argument('--images',type=Path,default=Path.home()/'Downloads/bamo_memgallery_validation_images.zip')
+    p.add_argument('--source-zip',type=Path,default=Path.home()/'Downloads/bamo_memgallery_validation_reward.zip')
+    p.add_argument('--structured-lock',type=Path,default=Path('results/memgallery/structured_validation_design/structured_model_lock.json'))
+    p.add_argument('--output',type=Path,default=Path('results/memgallery/structured_validation'))
+    p.add_argument('--url',default='http://127.0.0.1:11434');p.add_argument('--stage',choices=('text',),default='text')
+    m=p.add_mutually_exclusive_group();m.add_argument('--plan',action='store_true');m.add_argument('--self-test',action='store_true')
+    a=p.parse_args();cases,cfg,source,policy=prepare(a)
+    for ep in cfg['plan']:
+        print(ep['episode_id'],'queries',len(ep['queries']),'block rounds',ep['block_rounds'],'block bytes',ep['block_bytes'],'allocations',len(ep['allocations']))
+    print('Structured validation: 378 cells = 246 exact imports + 132 new; 86 allocations; no refitting.')
+    if a.plan:return
+    if a.self_test:
+        for c in cases:
+            assert c['memory_bytes']==c['user_bytes']+c['answer_bytes']+sum(map(len,c['images']))
+            assert len(c['images'])==c['allocation'].count('L')
+        for eps in policy['models'].values():
+            for ep in eps.values():
+                for d in ep['decisions']:
+                    assert set(d['feasible'])=={k for k,v in ep['costs'].items() if v<=d['budget']}
+                    assert set(d['choices'].values())<=set(d['feasible'])
+                    assert d['choices']['diagnostic_low_unary_high_lexical']==d['choices']['unary' if d['budget']<ep['full_text_bytes'] else 'text_first_lexical_coverage']
+        with tempfile.TemporaryDirectory() as d:
+            b=SimpleNamespace(output=Path(d),url='http://mock',stage='text')
+            assert run(b,cases,cfg,source,policy,True)==(132,246)
+            assert run(b,cases,cfg,source,policy,True)==(0,0)
+        print('Self-test passed: 246 exact imports, 132 mock calls, locked policies, full cache reuse.');return
+    run(a,cases,cfg,source,policy)
+
+================================================================================
+experiments/real/download_memgallery_pilot_images.py
+================================================================================
+Functions / classes:
+16-18: require
+21-22: sha
+25-27: read_csv
+30-37: safe_path
+40-62: verify
+65-73: encode
+76-118: export
+121-135: self_test
+138-158: main
+
+Selected source (imports, module constants, relevant top-level definitions):
+
+# Original lines 3-3
+import argparse
+
+# Original lines 4-4
+import csv
+
+# Original lines 5-5
+import hashlib
+
+# Original lines 6-6
+import io
+
+# Original lines 7-7
+import json
+
+# Original lines 8-8
+from pathlib import Path, PurePosixPath
+
+# Original lines 9-9
+import tempfile
+
+# Original lines 10-10
+import zipfile
+
+# Original lines 12-12
+REPO = 'Ethan-Bei/Mem-Gallery'
+
+# Original lines 13-13
+REVISION = 'af912daba984e896e253016b7c7e334ef92c2a6f'
+
+# Original lines 65-73
+def encode(raw):
+    from PIL import Image, ImageOps
+    with Image.open(io.BytesIO(raw)) as original:
+        rgb = ImageOps.exif_transpose(original).convert('RGB')
+        size = rgb.size
+        rgb.thumbnail((128, 128), Image.Resampling.LANCZOS)
+        low = io.BytesIO()
+        rgb.save(low, format='JPEG', quality=90)
+        return low.getvalue(), size, rgb.size
+
+# Original lines 138-158
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--prepared', type=Path, default=Path('results/memgallery/prepared/train'))
+    p.add_argument('--audit', type=Path, default=Path('results/memgallery/scope_audit/train'))
+    p.add_argument('--data', type=Path, default=Path('data/memgallery'))
+    p.add_argument('--output', type=Path, default=Path.home() / 'Downloads/bamo_memgallery_pilot_images.zip')
+    p.add_argument('--plan', action='store_true')
+    p.add_argument('--self-test', action='store_true')
+    p.add_argument('--local-only', action='store_true')
+    args = p.parse_args()
+    if args.self_test:
+        self_test()
+        return
+    plan, rows = verify(args.prepared, args.audit)
+    print(f'TRAIN PILOT | revision={REVISION} | episodes=3 images=9 | pending image review')
+    if args.plan:
+        for row in rows:
+            print(row['source_path'])
+        print('Plan verified; no downloads or inference.')
+        return
+    export(args.data, args.output, rows, plan, not args.local_only)

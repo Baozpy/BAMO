@@ -1,0 +1,64 @@
+{
+  "signature": {
+    "prompt_sha256": "36087a39503c74a3c972ff04cd67fc98188bd5f755b86288b3554c3096b63a1e",
+    "image_sha256": []
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f2",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f3",
+        "label": "supported",
+        "turn": 1,
+        "role": "assistant",
+        "quote": "The patterns and textures observable in the Image3 are intricate and delicate, suggestive of a high level of craftsmanship."
+      },
+      {
+        "fact_id": "f4",
+        "label": "supported",
+        "turn": 1,
+        "role": "assistant",
+        "quote": "The primary design showcases a floral motif, central to many traditional lace patterns."
+      },
+      {
+        "fact_id": "f5",
+        "label": "partial",
+        "turn": 1,
+        "role": "assistant",
+        "quote": "The edges of the lace appear to be scalloped, a common feature in high-quality lace which adds an elegant finish and suggests a completeness to the pattern."
+      },
+      {
+        "fact_id": "f6",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "36087a39503c74a3c972ff04cd67fc98188bd5f755b86288b3554c3096b63a1e",
+        "done_reason": "stop",
+        "input_tokens": 3694,
+        "output_tokens": 201,
+        "seconds": 83.23003987500124,
+        "raw": "{\"judgments\":[{\"fact_id\":\"f1\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"},{\"fact_id\":\"f2\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"},{\"fact_id\":\"f3\",\"label\":\"supported\",\"turn\":1,\"role\":\"assistant\",\"quote\":\"The patterns and textures observable in the Image3 are intricate and delicate, suggestive of a high level of craftsmanship.\"},{\"fact_id\":\"f4\",\"label\":\"supported\",\"turn\":1,\"role\":\"assistant\",\"quote\":\"The primary design showcases a floral motif, central to many traditional lace patterns.\"},{\"fact_id\":\"f5\",\"label\":\"partial\",\"turn\":1,\"role\":\"assistant\",\"quote\":\"The edges of the lace appear to be scalloped, a common feature in high-quality lace which adds an elegant finish and suggests a completeness to the pattern.\"},{\"fact_id\":\"f6\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"}]}"
+      }
+    ]
+  }
+}

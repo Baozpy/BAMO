@@ -1,0 +1,41 @@
+{
+  "answer": "Based on the conversation history:\n\n*   **D10:IMG_001** is identified as **ballet**.\n*   **D10:IMG_002** is identified as **modern dance**.\n*   **D10:IMG_003** is identified as **street dance**.",
+  "meta": {
+    "allocation": "111:LLL",
+    "answer_bytes": 3171,
+    "case_id": "515c2e3e2434b92884fb9f11",
+    "episode_id": "Music_Dance_Theater_Performance_Learning::D10",
+    "image_bytes": 14076,
+    "image_hashes": [
+      "18f011d85268260225d3b3bfe661e07379cfaae23b8a6d511cc5944c06b0d41e",
+      "917ed4b1eca7d18495e13786574b61983c951b653deb328e683c53c463ff679f",
+      "873e30c8cb94ba5f2e0971ebe5d01c88a99dc2bcd8aa0ddf96675b6ee446e34d"
+    ],
+    "memory_bytes": 19221,
+    "point": "VR",
+    "prompt_sha256": "c85d66b9e24da28bd8de096bddd93009b24d5ee60333c324ee82e3e66fb6198a",
+    "query_id": "Music_Dance_Theater_Performance_Learning::qa_0041",
+    "retained_rounds": 14,
+    "total_rounds": 14,
+    "user_bytes": 1974
+  },
+  "raw_response": {
+    "created_at": "2026-11-28T10:32:01.778526Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 70,
+    "eval_duration": 10824372000,
+    "load_duration": 3061334,
+    "message": {
+      "content": "Based on the conversation history:\n\n*   **D10:IMG_001** is identified as **ballet**.\n*   **D10:IMG_002** is identified as **modern dance**.\n*   **D10:IMG_003** is identified as **street dance**.",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 891,
+    "prompt_eval_count": 1415,
+    "prompt_eval_duration": 3964770000,
+    "total_duration": 14907481709
+  },
+  "seconds": 14.911585124995327,
+  "source_case_id": "fc8a7beb8aa6dae0593e484a"
+}

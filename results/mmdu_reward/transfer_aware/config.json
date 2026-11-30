@@ -1,0 +1,26 @@
+{
+  "protocol": "transfer-aware-full-supervision-loeo-v1",
+  "alpha_grid": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "length_grid": [
+    0.05,
+    0.15,
+    0.3
+  ],
+  "inputs": {
+    "bamo_contextual_test_audit.zip": "c5fdf0f644f3b5f6eeeccb6a896b6e6136c6c96ea0421a791f21a75a2253d4e0",
+    "bamo_contextual_audit.zip": "17fa858d49a9bd66d40d45a438570a028f8a601b6f36d4f38656e8bd2ba2f13a",
+    "evaluate_mmdu_transfer_aware.py": "093525eb2ce6e1d466339a237e40beeada0c454ff051fae530649556ac29f9b8",
+    "evaluate_mmdu_cross_episode_acquisition.py": "f3134fd8fa7d977e726c1b53d7b3edf7961d6093434256a183def083c11688ae",
+    "evaluate_mmdu_budget_acquisition.py": "1bd17aa9a22b39128d60579dc7ae1f5189a9cb8f6a5fb8c1ceb751437be6a7f1",
+    "train_mmdu_contextual_utility.py": "21588660d275d82644ac677d92414e4ce22a702030e884a2d247c3aa83ea72a2"
+  },
+  "distance": "RMS over six contextual columns across aligned 16-state cube",
+  "selection": "Inner source LOEO regret, ties prefer lower alpha then shared kernel, then listed kernel order. No nested selection for two-episode sensitivity.",
+  "caveat": "Post-hoc development replay; fixed candidate grid chosen after earlier development analysis; all source allocation labels available; no active acquisition or independent test. Target historical features allowed; target rewards evaluation only."
+}

@@ -1,0 +1,83 @@
+{
+  "protocol": "bamo-history-online-acquisition-v1",
+  "batch": 11,
+  "scoring_rule": "Judge answer content using only the supplied fixed rubric and reference. Each criterion is yes/no/uncertain; credit paraphrases. Missing required content is no, ambiguity is uncertain. Do not infer or reward the allocation condition. Each of two criteria contributes 0.5.",
+  "answers": [
+    {
+      "response_id": "R001",
+      "probe_id": "Q05",
+      "question": "How does the visual content of the second image relate to the assistant's description of *The Third Pole*?",
+      "reference_answer": "The image displays a vast, high-altitude landscape with mountains and clouds, which visually represents the 'outstanding presentations of the natural landscapes' mentioned in the description.",
+      "original_scoring_key": [
+        "vast, high-altitude landscape",
+        "natural landscapes"
+      ],
+      "rubric": {
+        "visual_specificity": "Identifies the mountainous landscape and at least one other grounded visual property (clouds, vast scale, or high-altitude plateau); a generic mention of nature alone is insufficient.",
+        "text_visual_connection": "Connects the depicted scenery to the assistant's favorable description of the documentary's presentation of natural landscapes. A generic statement that Tibet has scenery without this connection is insufficient."
+      },
+      "answer": "The second image (D8:IMG_002) displays a vast, arid landscape with deep gullies and sparse vegetation. This visual directly supports the assistant’s description of *The Third Pole* as having \"outstanding presentations of the natural landscapes\" of the Tibetan region. The image exemplifies the diverse and rugged terrain that the documentary explores to illustrate the relationship between humans and nature on the plateau."
+    },
+    {
+      "response_id": "R002",
+      "probe_id": "Q05",
+      "question": "How does the visual content of the second image relate to the assistant's description of *The Third Pole*?",
+      "reference_answer": "The image displays a vast, high-altitude landscape with mountains and clouds, which visually represents the 'outstanding presentations of the natural landscapes' mentioned in the description.",
+      "original_scoring_key": [
+        "vast, high-altitude landscape",
+        "natural landscapes"
+      ],
+      "rubric": {
+        "visual_specificity": "Identifies the mountainous landscape and at least one other grounded visual property (clouds, vast scale, or high-altitude plateau); a generic mention of nature alone is insufficient.",
+        "text_visual_connection": "Connects the depicted scenery to the assistant's favorable description of the documentary's presentation of natural landscapes. A generic statement that Tibet has scenery without this connection is insufficient."
+      },
+      "answer": "Evidence is insufficient. The historical conversation describes *The Third Pole* in text but does not provide a description of the visual content for the second image (D8:IMG_002). Without details on what the image depicts, no connection can be established between its visual content and the documentary's themes."
+    },
+    {
+      "response_id": "R003",
+      "probe_id": "Q05",
+      "question": "How does the visual content of the second image relate to the assistant's description of *The Third Pole*?",
+      "reference_answer": "The image displays a vast, high-altitude landscape with mountains and clouds, which visually represents the 'outstanding presentations of the natural landscapes' mentioned in the description.",
+      "original_scoring_key": [
+        "vast, high-altitude landscape",
+        "natural landscapes"
+      ],
+      "rubric": {
+        "visual_specificity": "Identifies the mountainous landscape and at least one other grounded visual property (clouds, vast scale, or high-altitude plateau); a generic mention of nature alone is insufficient.",
+        "text_visual_connection": "Connects the depicted scenery to the assistant's favorable description of the documentary's presentation of natural landscapes. A generic statement that Tibet has scenery without this connection is insufficient."
+      },
+      "answer": "The provided historical conversation and images do not contain sufficient evidence to answer your question. The assistant described *The Third Pole* in Rounds D8:3 and D8:4, but the available image (D8:IMG_004) is explicitly identified as the poster for a different documentary, *Here Are Treasures*, in Round D8:13. There is no visual content provided for *The Third Pole*."
+    },
+    {
+      "response_id": "R004",
+      "probe_id": "Q05",
+      "question": "How does the visual content of the second image relate to the assistant's description of *The Third Pole*?",
+      "reference_answer": "The image displays a vast, high-altitude landscape with mountains and clouds, which visually represents the 'outstanding presentations of the natural landscapes' mentioned in the description.",
+      "original_scoring_key": [
+        "vast, high-altitude landscape",
+        "natural landscapes"
+      ],
+      "rubric": {
+        "visual_specificity": "Identifies the mountainous landscape and at least one other grounded visual property (clouds, vast scale, or high-altitude plateau); a generic mention of nature alone is insufficient.",
+        "text_visual_connection": "Connects the depicted scenery to the assistant's favorable description of the documentary's presentation of natural landscapes. A generic statement that Tibet has scenery without this connection is insufficient."
+      },
+      "answer": "The provided historical conversation and images do not contain a \"second image\" (D8:IMG_002) or its visual content. The only available image is D8:IMG_001, which depicts pilgrims on a road. Therefore, it is impossible to evaluate how the visual content of a non-existent second image relates to the description of *The Third Pole*."
+    },
+    {
+      "response_id": "R005",
+      "probe_id": "Q05",
+      "question": "How does the visual content of the second image relate to the assistant's description of *The Third Pole*?",
+      "reference_answer": "The image displays a vast, high-altitude landscape with mountains and clouds, which visually represents the 'outstanding presentations of the natural landscapes' mentioned in the description.",
+      "original_scoring_key": [
+        "vast, high-altitude landscape",
+        "natural landscapes"
+      ],
+      "rubric": {
+        "visual_specificity": "Identifies the mountainous landscape and at least one other grounded visual property (clouds, vast scale, or high-altitude plateau); a generic mention of nature alone is insufficient.",
+        "text_visual_connection": "Connects the depicted scenery to the assistant's favorable description of the documentary's presentation of natural landscapes. A generic statement that Tibet has scenery without this connection is insufficient."
+      },
+      "answer": "The second image (D8:IMG_002) displays a vast, snow-capped mountain range and a high-altitude plateau landscape. This visual directly corresponds to the assistant’s description of *The Third Pole*, which highlights the documentary's \"outstanding presentations of the natural landscapes\" of the Tibetan Plateau. The image serves as a representative example of the majestic scenery featured in the film."
+    }
+  ],
+  "packet_id": "4a6dc56848cbf742217cf7048e3072c5107db7226202207a0f387659e1940b09"
+}

@@ -1,0 +1,75 @@
+{
+  "allocation_rule": "R/F crossed with all-discard, all-retain, and each visual singleton; endpoints first, fixed expansion independent of observed rewards.",
+  "episode_ids": [
+    "Architecture_Art_Culture_Exhibition_Technology::D8",
+    "Baking_Dessert_Daily_Life_Skill::D13",
+    "Education_Career_Research_Lifestyle::D12",
+    "Nature_Economics_Programming_Student_Life::D6",
+    "Python_Botany_AI_Student_Life::D3"
+  ],
+  "excluded": [
+    {
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D11",
+      "reason": "Below locked four-query eligibility threshold after visual review",
+      "retained_query_ids": [
+        "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0069",
+        "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0071",
+        "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0072"
+      ]
+    }
+  ],
+  "flagged_query_ids": [
+    "Architecture_Art_Culture_Exhibition_Technology::qa_0045",
+    "Education_Career_Research_Lifestyle::qa_0094",
+    "Education_Career_Research_Lifestyle::qa_0096"
+  ],
+  "image_manifest_sha256": "2549ed0043988002d994fa34ca3c7ac0c9f084637347d22cb5a96a3007eccbac",
+  "plan_sha256": "22819b2f65e142eb541dc7d4c8ab22c9a99b72a691cb83e03632b1cca972c50d",
+  "prepared_hashes": {
+    "config.json": "b7637662548f5c0713652ad147812d5a15409bf548d8092ed9eda83a5a6c6a3e",
+    "evaluation_queries.json": "c732a25116a4c19932d0ac602b4b67dcb59dd2de29c6363362584b58a7114b26",
+    "image_manifest.csv": "41eb80692911914cd52c032d490cb7308b63658d1daf6efa09947dac8e46ebfa",
+    "observations.json": "b0161836402901ed560de7afef63ff5a6a5841265bee19a584bf6d0981ac993c",
+    "scope_review.csv": "dc513c752d7289d376a0c1d7c531d8dc4f9d4d9c04a3ca8e377a75bfde618f5f",
+    "summary.json": "0f8a9e7bb73e7d3c3b5775bb5d5bbec566bc66f6cbe751d7980eccf513cd31fd"
+  },
+  "protocol": "memgallery-expansion-reward-v1",
+  "query_ids": [
+    "Architecture_Art_Culture_Exhibition_Technology::qa_0042",
+    "Architecture_Art_Culture_Exhibition_Technology::qa_0044",
+    "Architecture_Art_Culture_Exhibition_Technology::qa_0045",
+    "Architecture_Art_Culture_Exhibition_Technology::qa_0046",
+    "Baking_Dessert_Daily_Life_Skill::qa_0099",
+    "Baking_Dessert_Daily_Life_Skill::qa_0100",
+    "Baking_Dessert_Daily_Life_Skill::qa_0101",
+    "Baking_Dessert_Daily_Life_Skill::qa_0102",
+    "Education_Career_Research_Lifestyle::qa_0091",
+    "Education_Career_Research_Lifestyle::qa_0092",
+    "Education_Career_Research_Lifestyle::qa_0093",
+    "Education_Career_Research_Lifestyle::qa_0094",
+    "Education_Career_Research_Lifestyle::qa_0095",
+    "Education_Career_Research_Lifestyle::qa_0096",
+    "Education_Career_Research_Lifestyle::qa_0097",
+    "Education_Career_Research_Lifestyle::qa_0098",
+    "Education_Career_Research_Lifestyle::qa_0099",
+    "Education_Career_Research_Lifestyle::qa_0100",
+    "Education_Career_Research_Lifestyle::qa_0101",
+    "Education_Career_Research_Lifestyle::qa_0102",
+    "Nature_Economics_Programming_Student_Life::qa_0069",
+    "Nature_Economics_Programming_Student_Life::qa_0070",
+    "Nature_Economics_Programming_Student_Life::qa_0071",
+    "Nature_Economics_Programming_Student_Life::qa_0072",
+    "Python_Botany_AI_Student_Life::qa_0044",
+    "Python_Botany_AI_Student_Life::qa_0045",
+    "Python_Botany_AI_Student_Life::qa_0046",
+    "Python_Botany_AI_Student_Life::qa_0047",
+    "Python_Botany_AI_Student_Life::qa_0061",
+    "Python_Botany_AI_Student_Life::qa_0063"
+  ],
+  "review_sha256": "94a2ab9e6c2fc9688b632b1772dd7059abf72981129871aa0cc5a8650e0d9b32",
+  "revision": "af912daba984e896e253016b7c7e334ef92c2a6f",
+  "scoring": "Text QA 0/0.5/1; image-ID sets exact match (order irrelevant) primary; partial set F1 sensitivity; flagged questions separately reported.",
+  "selection": "All planned episodes with at least four retained queries after visual audit. No reward used. Contextual images are not assumed pixel-dependent.",
+  "split": "train",
+  "visual_review_sha256": "91c61aa30637d0910d51c57b2b2820bfdac112a68127ca5593913423cefa8365"
+}

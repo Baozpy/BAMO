@@ -1,0 +1,54 @@
+{
+  "signature": {
+    "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+    "image_sha256": [
+      "bfa3dc88f16666bffbbfbb94cffb2eb3c97b4eed0789c78da0af55a2be103175"
+    ]
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "category": "scene",
+        "fact": "The image shows a row of brick buildings."
+      },
+      {
+        "fact_id": "f2",
+        "category": "attribute",
+        "fact": "The buildings have multiple windows with white frames."
+      },
+      {
+        "fact_id": "f3",
+        "category": "entity",
+        "fact": "There is a tree on the left side of the image."
+      },
+      {
+        "fact_id": "f4",
+        "category": "relation",
+        "fact": "A paved road runs in front of the buildings."
+      },
+      {
+        "fact_id": "f5",
+        "category": "attribute",
+        "fact": "The sky is blue with scattered clouds."
+      },
+      {
+        "fact_id": "f6",
+        "category": "entity",
+        "fact": "A person is walking on the sidewalk near the center."
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+        "done_reason": "stop",
+        "input_tokens": 150,
+        "output_tokens": 192,
+        "seconds": 33.55247141600012,
+        "raw": "{\n  \"facts\": [\n    {\n      \"category\": \"scene\",\n      \"fact\": \"The image shows a row of brick buildings.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The buildings have multiple windows with white frames.\"\n    },\n    {\n      \"category\": \"entity\",\n      \"fact\": \"There is a tree on the left side of the image.\"\n    },\n    {\n      \"category\": \"relation\",\n      \"fact\": \"A paved road runs in front of the buildings.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The sky is blue with scattered clouds.\"\n    },\n    {\n      \"category\": \"entity\",\n      \"fact\": \"A person is walking on the sidewalk near the center.\"\n    }\n  ]\n}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "endpoint_calls_upper_bound": 136,
+  "episodes": [
+    {
+      "episode_id": "Architecture_Art_Culture_Exhibition_Technology::D8",
+      "full_text_bytes": 5982,
+      "images": 5,
+      "pending_image_queries": 1,
+      "queries": 4,
+      "query_ids": [
+        "Architecture_Art_Culture_Exhibition_Technology::qa_0042",
+        "Architecture_Art_Culture_Exhibition_Technology::qa_0044",
+        "Architecture_Art_Culture_Exhibition_Technology::qa_0045",
+        "Architecture_Art_Culture_Exhibition_Technology::qa_0046"
+      ],
+      "recent_text_bytes": 3327,
+      "scenario": "Architecture_Art_Culture_Exhibition_Technology"
+    },
+    {
+      "episode_id": "Baking_Dessert_Daily_Life_Skill::D13",
+      "full_text_bytes": 4191,
+      "images": 3,
+      "pending_image_queries": 1,
+      "queries": 4,
+      "query_ids": [
+        "Baking_Dessert_Daily_Life_Skill::qa_0099",
+        "Baking_Dessert_Daily_Life_Skill::qa_0100",
+        "Baking_Dessert_Daily_Life_Skill::qa_0101",
+        "Baking_Dessert_Daily_Life_Skill::qa_0102"
+      ],
+      "recent_text_bytes": 1982,
+      "scenario": "Baking_Dessert_Daily_Life_Skill"
+    },
+    {
+      "episode_id": "Education_Career_Research_Lifestyle::D12",
+      "full_text_bytes": 4510,
+      "images": 4,
+      "pending_image_queries": 3,
+      "queries": 12,
+      "query_ids": [
+        "Education_Career_Research_Lifestyle::qa_0091",
+        "Education_Career_Research_Lifestyle::qa_0092",
+        "Education_Career_Research_Lifestyle::qa_0093",
+        "Education_Career_Research_Lifestyle::qa_0094",
+        "Education_Career_Research_Lifestyle::qa_0095",
+        "Education_Career_Research_Lifestyle::qa_0096",
+        "Education_Career_Research_Lifestyle::qa_0097",
+        "Education_Career_Research_Lifestyle::qa_0098",
+        "Education_Career_Research_Lifestyle::qa_0099",
+        "Education_Career_Research_Lifestyle::qa_0100",
+        "Education_Career_Research_Lifestyle::qa_0101",
+        "Education_Career_Research_Lifestyle::qa_0102"
+      ],
+      "recent_text_bytes": 2051,
+      "scenario": "Education_Career_Research_Lifestyle"
+    },
+    {
+      "episode_id": "Nature_Economics_Programming_Student_Life::D6",
+      "full_text_bytes": 4151,
+      "images": 4,
+      "pending_image_queries": 2,
+      "queries": 4,
+      "query_ids": [
+        "Nature_Economics_Programming_Student_Life::qa_0069",
+        "Nature_Economics_Programming_Student_Life::qa_0070",
+        "Nature_Economics_Programming_Student_Life::qa_0071",
+        "Nature_Economics_Programming_Student_Life::qa_0072"
+      ],
+      "recent_text_bytes": 1952,
+      "scenario": "Nature_Economics_Programming_Student_Life"
+    },
+    {
+      "episode_id": "Python_Botany_AI_Student_Life::D3",
+      "full_text_bytes": 3993,
+      "images": 5,
+      "pending_image_queries": 0,
+      "queries": 6,
+      "query_ids": [
+        "Python_Botany_AI_Student_Life::qa_0044",
+        "Python_Botany_AI_Student_Life::qa_0045",
+        "Python_Botany_AI_Student_Life::qa_0046",
+        "Python_Botany_AI_Student_Life::qa_0047",
+        "Python_Botany_AI_Student_Life::qa_0061",
+        "Python_Botany_AI_Student_Life::qa_0063"
+      ],
+      "recent_text_bytes": 1940,
+      "scenario": "Python_Botany_AI_Student_Life"
+    },
+    {
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D11",
+      "full_text_bytes": 3554,
+      "images": 5,
+      "pending_image_queries": 2,
+      "queries": 4,
+      "query_ids": [
+        "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0069",
+        "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0070",
+        "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0071",
+        "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0072"
+      ],
+      "recent_text_bytes": 1451,
+      "scenario": "Real_Estate_Home_Decor_DIY_Lifestyle"
+    }
+  ],
+  "excluded": [
+    {
+      "candidate_queries": 2,
+      "episode_id": "Architecture_Art_Culture_Exhibition_Technology::D2",
+      "reason": "Fewer than four remaining candidate queries after scope review"
+    },
+    {
+      "candidate_queries": 3,
+      "episode_id": "Education_Career_Research_Lifestyle::D9",
+      "reason": "Fewer than four remaining candidate queries after scope review"
+    },
+    {
+      "candidate_queries": 3,
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D1",
+      "reason": "Fewer than four remaining candidate queries after scope review"
+    }
+  ],
+  "images": [
+    {
+      "episode_id": "Architecture_Art_Culture_Exhibition_Technology::D8",
+      "image_id": "D8:IMG_001",
+      "source_path": "data/image/Architecture_Art_Culture_Exhibition_Technology/D8_IMG_001.jpg"
+    },
+    {
+      "episode_id": "Architecture_Art_Culture_Exhibition_Technology::D8",
+      "image_id": "D8:IMG_002",
+      "source_path": "data/image/Architecture_Art_Culture_Exhibition_Technology/D8_IMG_002.jpg"
+    },
+    {
+      "episode_id": "Architecture_Art_Culture_Exhibition_Technology::D8",
+      "image_id": "D8:IMG_003",
+      "source_path": "data/image/Architecture_Art_Culture_Exhibition_Technology/D8_IMG_003.jpg"
+    },
+    {
+      "episode_id": "Architecture_Art_Culture_Exhibition_Technology::D8",
+      "image_id": "D8:IMG_004",
+      "source_path": "data/image/Architecture_Art_Culture_Exhibition_Technology/D8_IMG_004.jpg"
+    },
+    {
+      "episode_id": "Architecture_Art_Culture_Exhibition_Technology::D8",
+      "image_id": "D8:IMG_005",
+      "source_path": "data/image/Architecture_Art_Culture_Exhibition_Technology/D8_IMG_005.jpg"
+    },
+    {
+      "episode_id": "Baking_Dessert_Daily_Life_Skill::D13",
+      "image_id": "D13:IMG_001",
+      "source_path": "data/image/Baking_Dessert_Daily_Life_Skill/D13_IMG_001.jpg"
+    },
+    {
+      "episode_id": "Baking_Dessert_Daily_Life_Skill::D13",
+      "image_id": "D13:IMG_002",
+      "source_path": "data/image/Baking_Dessert_Daily_Life_Skill/D13_IMG_002.jpg"
+    },
+    {
+      "episode_id": "Baking_Dessert_Daily_Life_Skill::D13",
+      "image_id": "D13:IMG_003",
+      "source_path": "data/image/Baking_Dessert_Daily_Life_Skill/D13_IMG_003.jpg"
+    },
+    {
+      "episode_id": "Education_Career_Research_Lifestyle::D12",
+      "image_id": "D12:IMG_001",
+      "source_path": "data/image/Education_Career_Research_Lifestyle/D12_IMG_001.jpg"
+    },
+    {
+      "episode_id": "Education_Career_Research_Lifestyle::D12",
+      "image_id": "D12:IMG_002",
+      "source_path": "data/image/Education_Career_Research_Lifestyle/D12_IMG_002.jpg"
+    },
+    {
+      "episode_id": "Education_Career_Research_Lifestyle::D12",
+      "image_id": "D12:IMG_003",
+      "source_path": "data/image/Education_Career_Research_Lifestyle/D12_IMG_003.jpg"
+    },
+    {
+      "episode_id": "Education_Career_Research_Lifestyle::D12",
+      "image_id": "D12:IMG_004",
+      "source_path": "data/image/Education_Career_Research_Lifestyle/D12_IMG_004.jpg"
+    },
+    {
+      "episode_id": "Nature_Economics_Programming_Student_Life::D6",
+      "image_id": "D6:IMG_001",
+      "source_path": "data/image/Nature_Economics_Programming_Student_Life/D6_IMG_001.png"
+    },
+    {
+      "episode_id": "Nature_Economics_Programming_Student_Life::D6",
+      "image_id": "D6:IMG_002",
+      "source_path": "data/image/Nature_Economics_Programming_Student_Life/D6_IMG_002.jpg"
+    },
+    {
+      "episode_id": "Nature_Economics_Programming_Student_Life::D6",
+      "image_id": "D6:IMG_003",
+      "source_path": "data/image/Nature_Economics_Programming_Student_Life/D6_IMG_003.jpg"
+    },
+    {
+      "episode_id": "Nature_Economics_Programming_Student_Life::D6",
+      "image_id": "D6:IMG_004",
+      "source_path": "data/image/Nature_Economics_Programming_Student_Life/D6_IMG_004.jpg"
+    },
+    {
+      "episode_id": "Python_Botany_AI_Student_Life::D3",
+      "image_id": "D3:IMG_001",
+      "source_path": "data/image/Python_Botany_AI_Student_Life/D3_IMG_001.jpg"
+    },
+    {
+      "episode_id": "Python_Botany_AI_Student_Life::D3",
+      "image_id": "D3:IMG_002",
+      "source_path": "data/image/Python_Botany_AI_Student_Life/D3_IMG_002.jpg"
+    },
+    {
+      "episode_id": "Python_Botany_AI_Student_Life::D3",
+      "image_id": "D3:IMG_003",
+      "source_path": "data/image/Python_Botany_AI_Student_Life/D3_IMG_003.jpg"
+    },
+    {
+      "episode_id": "Python_Botany_AI_Student_Life::D3",
+      "image_id": "D3:IMG_004",
+      "source_path": "data/image/Python_Botany_AI_Student_Life/D3_IMG_004.jpg"
+    },
+    {
+      "episode_id": "Python_Botany_AI_Student_Life::D3",
+      "image_id": "D3:IMG_005",
+      "source_path": "data/image/Python_Botany_AI_Student_Life/D3_IMG_005.jpg"
+    },
+    {
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D11",
+      "image_id": "D11:IMG_001",
+      "source_path": "data/image/Real_Estate_Home_Decor_DIY_Lifestyle/D11_IMG_001.jpg"
+    },
+    {
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D11",
+      "image_id": "D11:IMG_002",
+      "source_path": "data/image/Real_Estate_Home_Decor_DIY_Lifestyle/D11_IMG_002.jpg"
+    },
+    {
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D11",
+      "image_id": "D11:IMG_003",
+      "source_path": "data/image/Real_Estate_Home_Decor_DIY_Lifestyle/D11_IMG_003.jpg"
+    },
+    {
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D11",
+      "image_id": "D11:IMG_004",
+      "source_path": "data/image/Real_Estate_Home_Decor_DIY_Lifestyle/D11_IMG_004.jpg"
+    },
+    {
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D11",
+      "image_id": "D11:IMG_005",
+      "source_path": "data/image/Real_Estate_Home_Decor_DIY_Lifestyle/D11_IMG_005.jpg"
+    }
+  ],
+  "pending_image_query_ids": [
+    "Architecture_Art_Culture_Exhibition_Technology::qa_0045",
+    "Baking_Dessert_Daily_Life_Skill::qa_0101",
+    "Education_Career_Research_Lifestyle::qa_0092",
+    "Education_Career_Research_Lifestyle::qa_0094",
+    "Education_Career_Research_Lifestyle::qa_0096",
+    "Nature_Economics_Programming_Student_Life::qa_0070",
+    "Nature_Economics_Programming_Student_Life::qa_0072",
+    "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0070",
+    "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0071"
+  ],
+  "pilot_plan_sha256": "f17eb0eb2cc5efab65f9db41fbefbc3682a36222c2eb31e2b601c3fda8e46603",
+  "prepared_hashes": {
+    "config.json": "b7637662548f5c0713652ad147812d5a15409bf548d8092ed9eda83a5a6c6a3e",
+    "evaluation_queries.json": "c732a25116a4c19932d0ac602b4b67dcb59dd2de29c6363362584b58a7114b26",
+    "image_manifest.csv": "41eb80692911914cd52c032d490cb7308b63658d1daf6efa09947dac8e46ebfa",
+    "observations.json": "b0161836402901ed560de7afef63ff5a6a5841265bee19a584bf6d0981ac993c",
+    "scope_review.csv": "dc513c752d7289d376a0c1d7c531d8dc4f9d4d9c04a3ca8e377a75bfde618f5f",
+    "summary.json": "0f8a9e7bb73e7d3c3b5775bb5d5bbec566bc66f6cbe751d7980eccf513cd31fd"
+  },
+  "protocol": "memgallery-train-expansion-v1",
+  "query_ids": [
+    "Architecture_Art_Culture_Exhibition_Technology::qa_0042",
+    "Architecture_Art_Culture_Exhibition_Technology::qa_0044",
+    "Architecture_Art_Culture_Exhibition_Technology::qa_0045",
+    "Architecture_Art_Culture_Exhibition_Technology::qa_0046",
+    "Baking_Dessert_Daily_Life_Skill::qa_0099",
+    "Baking_Dessert_Daily_Life_Skill::qa_0100",
+    "Baking_Dessert_Daily_Life_Skill::qa_0101",
+    "Baking_Dessert_Daily_Life_Skill::qa_0102",
+    "Education_Career_Research_Lifestyle::qa_0091",
+    "Education_Career_Research_Lifestyle::qa_0092",
+    "Education_Career_Research_Lifestyle::qa_0093",
+    "Education_Career_Research_Lifestyle::qa_0094",
+    "Education_Career_Research_Lifestyle::qa_0095",
+    "Education_Career_Research_Lifestyle::qa_0096",
+    "Education_Career_Research_Lifestyle::qa_0097",
+    "Education_Career_Research_Lifestyle::qa_0098",
+    "Education_Career_Research_Lifestyle::qa_0099",
+    "Education_Career_Research_Lifestyle::qa_0100",
+    "Education_Career_Research_Lifestyle::qa_0101",
+    "Education_Career_Research_Lifestyle::qa_0102",
+    "Nature_Economics_Programming_Student_Life::qa_0069",
+    "Nature_Economics_Programming_Student_Life::qa_0070",
+    "Nature_Economics_Programming_Student_Life::qa_0071",
+    "Nature_Economics_Programming_Student_Life::qa_0072",
+    "Python_Botany_AI_Student_Life::qa_0044",
+    "Python_Botany_AI_Student_Life::qa_0045",
+    "Python_Botany_AI_Student_Life::qa_0046",
+    "Python_Botany_AI_Student_Life::qa_0047",
+    "Python_Botany_AI_Student_Life::qa_0061",
+    "Python_Botany_AI_Student_Life::qa_0063",
+    "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0069",
+    "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0070",
+    "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0071",
+    "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0072"
+  ],
+  "repo": "Ethan-Bei/Mem-Gallery",
+  "review_sha256": "94a2ab9e6c2fc9688b632b1772dd7059abf72981129871aa0cc5a8650e0d9b32",
+  "revision": "af912daba984e896e253016b7c7e334ef92c2a6f",
+  "selection": "All non-pilot sessions with at least four provisional or pending image questions; no model rewards used.",
+  "split": "train",
+  "status": "Image scope review pending; no inference authorized"
+}

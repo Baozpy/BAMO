@@ -1,0 +1,39 @@
+{
+  "answer": "D8:IMG_002, D8:IMG_003",
+  "meta": {
+    "allocation": "001:DLD",
+    "answer_bytes": 783,
+    "case_id": "b9c53f0d029b5f96dd731421",
+    "episode_id": "Parenting_Commuting_Hobbies_Travel_Gear::D8",
+    "image_bytes": 4093,
+    "image_hashes": [
+      "6801c144343b542902afeef948d9b6b7f02057cad727a1095e13985ae50c4e1c"
+    ],
+    "memory_bytes": 5635,
+    "point": "VS",
+    "prompt_sha256": "fdf7fee689d5c0b56b6f30fc2acfd9021f0ca3b3fd349b13036b9cd3656fb49f",
+    "query_id": "Parenting_Commuting_Hobbies_Travel_Gear::qa_0040",
+    "retained_rounds": 6,
+    "total_rounds": 11,
+    "user_bytes": 759
+  },
+  "raw_response": {
+    "created_at": "2026-11-28T11:09:30.034874Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 18,
+    "eval_duration": 2516128000,
+    "load_duration": 3437334,
+    "message": {
+      "content": "D8:IMG_002, D8:IMG_003",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 610,
+    "prompt_eval_duration": 5110622000,
+    "total_duration": 7726462292
+  },
+  "seconds": 7.728804333994049,
+  "source_case_id": "cb988181e1b9ad1250feddee"
+}

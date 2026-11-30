@@ -1,0 +1,54 @@
+{
+  "signature": {
+    "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+    "image_sha256": [
+      "1a71a54077f6d549df853450d08b59fece735c537b1ff8fc1ca77806f1862c36"
+    ]
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "category": "entity",
+        "fact": "A large building with a red brick facade is visible."
+      },
+      {
+        "fact_id": "f2",
+        "category": "attribute",
+        "fact": "The building has a steeply pitched roof covered in brown tiles."
+      },
+      {
+        "fact_id": "f3",
+        "category": "relation",
+        "fact": "Multiple windows are arranged symmetrically on the building's facade."
+      },
+      {
+        "fact_id": "f4",
+        "category": "scene",
+        "fact": "A tree with green leaves is located to the left of the building."
+      },
+      {
+        "fact_id": "f5",
+        "category": "attribute",
+        "fact": "The sky appears clear and light blue in the background."
+      },
+      {
+        "fact_id": "f6",
+        "category": "relation",
+        "fact": "A paved area or road is visible in front of the building."
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+        "done_reason": "stop",
+        "input_tokens": 150,
+        "output_tokens": 207,
+        "seconds": 34.619314666999344,
+        "raw": "{\n  \"facts\": [\n    {\n      \"category\": \"entity\",\n      \"fact\": \"A large building with a red brick facade is visible.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The building has a steeply pitched roof covered in brown tiles.\"\n    },\n    {\n      \"category\": \"relation\",\n      \"fact\": \"Multiple windows are arranged symmetrically on the building's facade.\"\n    },\n    {\n      \"category\": \"scene\",\n      \"fact\": \"A tree with green leaves is located to the left of the building.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The sky appears clear and light blue in the background.\"\n    },\n    {\n      \"category\": \"relation\",\n      \"fact\": \"A paved area or road is visible in front of the building.\"\n    }\n  ]\n}"
+      }
+    ]
+  }
+}

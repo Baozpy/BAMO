@@ -1,0 +1,62 @@
+{
+  "signature": {
+    "prompt_sha256": "dd8fff7fa9cae269ba26c4153c8d92d675e0808bd4ff18a52fa32ffd6f177a9f",
+    "image_sha256": []
+  },
+  "parsed": [
+    {
+      "fact_id": "f1",
+      "label": "partial",
+      "turn": 1,
+      "role": "assistant",
+      "quote": "there is even a small wooden structure that looks historic and rustic"
+    },
+    {
+      "fact_id": "f2",
+      "label": "unknown",
+      "turn": null,
+      "role": null,
+      "quote": ""
+    },
+    {
+      "fact_id": "f3",
+      "label": "unknown",
+      "turn": null,
+      "role": null,
+      "quote": ""
+    },
+    {
+      "fact_id": "f4",
+      "label": "partial",
+      "turn": 1,
+      "role": "assistant",
+      "quote": "the road meanders through a forested area"
+    },
+    {
+      "fact_id": "f5",
+      "label": "supported",
+      "turn": 1,
+      "role": "assistant",
+      "quote": "the road is flanked by a lush green environment with dense foliage, indicating a rural setting with a significant presence of nature. The trees and greenery envelop the road"
+    },
+    {
+      "fact_id": "f6",
+      "label": "unknown",
+      "turn": null,
+      "role": null,
+      "quote": ""
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 2026,
+      "prompt_sha256": "dd8fff7fa9cae269ba26c4153c8d92d675e0808bd4ff18a52fa32ffd6f177a9f",
+      "raw": "{\"judgments\":[{\"fact_id\":\"f1\",\"label\":\"partial\",\"turn\":1,\"role\":\"assistant\",\"quote\":\"there is even a small wooden structure that looks historic and rustic\"},{\"fact_id\":\"f2\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"},{\"fact_id\":\"f3\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"},{\"fact_id\":\"f4\",\"label\":\"partial\",\"turn\":1,\"role\":\"assistant\",\"quote\":\"the road meanders through a forested area\"},{\"fact_id\":\"f5\",\"label\":\"supported\",\"turn\":1,\"role\":\"assistant\",\"quote\":\"the road is flanked by a lush green environment with dense foliage... The trees and greenery envelop the road\"},{\"fact_id\":\"f6\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"}]}",
+      "done_reason": "stop",
+      "input_tokens": 1441,
+      "output_tokens": 175,
+      "seconds": 50.671567332999985
+    }
+  ]
+}

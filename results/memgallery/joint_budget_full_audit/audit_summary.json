@@ -1,0 +1,450 @@
+{
+  "cached_calls": 36,
+  "episode_macro": {
+    "interaction": -0.23703703703703702,
+    "text_all_images": 0.21111111111111114,
+    "text_no_image": 0.4481481481481482,
+    "visual_full": 0.037037037037037056,
+    "visual_recent": 0.2740740740740741
+  },
+  "episode_macro_utility": {
+    "F:DDD": 0.9212962962962963,
+    "F:LLL": 0.9583333333333334,
+    "R:DDD": 0.4731481481481481,
+    "R:LLL": 0.7472222222222222
+  },
+  "groups": {
+    "Baking_Dessert_Daily_Life_Skill::D3": {
+      "F:DDD": {
+        "correct": 5,
+        "generated_tokens": 165,
+        "n": 5,
+        "partial": 0,
+        "prompt_tokens": 4787,
+        "seconds": 96.11359133299993,
+        "utility": 1.0,
+        "wrong": 0
+      },
+      "F:LLL": {
+        "correct": 5,
+        "generated_tokens": 162,
+        "n": 5,
+        "partial": 0,
+        "prompt_tokens": 5202,
+        "seconds": 110.10141945800206,
+        "utility": 1.0,
+        "wrong": 0
+      },
+      "R:DDD": {
+        "correct": 3,
+        "generated_tokens": 167,
+        "n": 5,
+        "partial": 0,
+        "prompt_tokens": 3177,
+        "seconds": 46.930962168004044,
+        "utility": 0.6,
+        "wrong": 2
+      },
+      "R:LLL": {
+        "correct": 3,
+        "generated_tokens": 262,
+        "n": 5,
+        "partial": 1,
+        "prompt_tokens": 3592,
+        "seconds": 76.66999695800405,
+        "utility": 0.7,
+        "wrong": 1
+      },
+      "interaction": -0.09999999999999998,
+      "text_all_images": 0.30000000000000004,
+      "text_no_image": 0.4,
+      "visual_full": 0.0,
+      "visual_recent": 0.09999999999999998
+    },
+    "Global_Travel_Sustainable_Fashion_Design::D5": {
+      "F:DDD": {
+        "correct": 8,
+        "generated_tokens": 322,
+        "n": 9,
+        "partial": 0,
+        "prompt_tokens": 11077,
+        "seconds": 214.35276208100913,
+        "utility": 0.8888888888888888,
+        "wrong": 1
+      },
+      "F:LLL": {
+        "correct": 9,
+        "generated_tokens": 286,
+        "n": 9,
+        "partial": 0,
+        "prompt_tokens": 11716,
+        "seconds": 168.92222183399645,
+        "utility": 1.0,
+        "wrong": 0
+      },
+      "R:DDD": {
+        "correct": 4,
+        "generated_tokens": 502,
+        "n": 9,
+        "partial": 0,
+        "prompt_tokens": 6748,
+        "seconds": 130.10291737399893,
+        "utility": 0.4444444444444444,
+        "wrong": 5
+      },
+      "R:LLL": {
+        "correct": 6,
+        "generated_tokens": 276,
+        "n": 9,
+        "partial": 0,
+        "prompt_tokens": 7387,
+        "seconds": 112.59200708299977,
+        "utility": 0.6666666666666666,
+        "wrong": 3
+      },
+      "interaction": -0.11111111111111105,
+      "text_all_images": 0.33333333333333337,
+      "text_no_image": 0.4444444444444444,
+      "visual_full": 0.11111111111111116,
+      "visual_recent": 0.2222222222222222
+    },
+    "Real_Estate_Home_Decor_DIY_Lifestyle::D6": {
+      "F:DDD": {
+        "correct": 3,
+        "generated_tokens": 76,
+        "n": 4,
+        "partial": 1,
+        "prompt_tokens": 5028,
+        "seconds": 81.48996270800126,
+        "utility": 0.875,
+        "wrong": 0
+      },
+      "F:LLL": {
+        "correct": 3,
+        "generated_tokens": 169,
+        "n": 4,
+        "partial": 1,
+        "prompt_tokens": 5360,
+        "seconds": 95.01822366599663,
+        "utility": 0.875,
+        "wrong": 0
+      },
+      "R:DDD": {
+        "correct": 1,
+        "generated_tokens": 188,
+        "n": 4,
+        "partial": 1,
+        "prompt_tokens": 3384,
+        "seconds": 54.78389449899623,
+        "utility": 0.375,
+        "wrong": 2
+      },
+      "R:LLL": {
+        "correct": 3,
+        "generated_tokens": 193,
+        "n": 4,
+        "partial": 1,
+        "prompt_tokens": 3716,
+        "seconds": 61.72818333299438,
+        "utility": 0.875,
+        "wrong": 0
+      },
+      "interaction": -0.5,
+      "text_all_images": 0.0,
+      "text_no_image": 0.5,
+      "visual_full": 0.0,
+      "visual_recent": 0.5
+    },
+    "all": {
+      "F:DDD": {
+        "correct": 16,
+        "generated_tokens": 563,
+        "n": 18,
+        "partial": 1,
+        "prompt_tokens": 20892,
+        "seconds": 391.9563161220103,
+        "utility": 0.9166666666666666,
+        "wrong": 1
+      },
+      "F:LLL": {
+        "correct": 17,
+        "generated_tokens": 617,
+        "n": 18,
+        "partial": 1,
+        "prompt_tokens": 22278,
+        "seconds": 374.04186495799513,
+        "utility": 0.9722222222222222,
+        "wrong": 0
+      },
+      "R:DDD": {
+        "correct": 8,
+        "generated_tokens": 857,
+        "n": 18,
+        "partial": 1,
+        "prompt_tokens": 13309,
+        "seconds": 231.8177740409992,
+        "utility": 0.4722222222222222,
+        "wrong": 9
+      },
+      "R:LLL": {
+        "correct": 12,
+        "generated_tokens": 731,
+        "n": 18,
+        "partial": 2,
+        "prompt_tokens": 14695,
+        "seconds": 250.9901873739982,
+        "utility": 0.7222222222222222,
+        "wrong": 4
+      },
+      "interaction": -0.19444444444444442,
+      "text_all_images": 0.25,
+      "text_no_image": 0.4444444444444444,
+      "visual_full": 0.05555555555555558,
+      "visual_recent": 0.25
+    },
+    "text": {
+      "F:DDD": {
+        "correct": 11,
+        "generated_tokens": 465,
+        "n": 12,
+        "partial": 1,
+        "prompt_tokens": 13430,
+        "seconds": 277.5017630820075,
+        "utility": 0.9583333333333334,
+        "wrong": 0
+      },
+      "F:LLL": {
+        "correct": 11,
+        "generated_tokens": 563,
+        "n": 12,
+        "partial": 1,
+        "prompt_tokens": 14354,
+        "seconds": 286.2934630839991,
+        "utility": 0.9583333333333334,
+        "wrong": 0
+      },
+      "R:DDD": {
+        "correct": 6,
+        "generated_tokens": 575,
+        "n": 12,
+        "partial": 1,
+        "prompt_tokens": 8523,
+        "seconds": 153.0832764170009,
+        "utility": 0.5416666666666666,
+        "wrong": 5
+      },
+      "R:LLL": {
+        "correct": 6,
+        "generated_tokens": 677,
+        "n": 12,
+        "partial": 2,
+        "prompt_tokens": 9447,
+        "seconds": 194.8152617070009,
+        "utility": 0.5833333333333334,
+        "wrong": 4
+      },
+      "interaction": -0.04166666666666674,
+      "text_all_images": 0.375,
+      "text_no_image": 0.41666666666666674,
+      "visual_full": 0.0,
+      "visual_recent": 0.04166666666666674
+    },
+    "visual_id": {
+      "F:DDD": {
+        "correct": 5,
+        "generated_tokens": 98,
+        "n": 6,
+        "partial": 0,
+        "prompt_tokens": 7462,
+        "seconds": 114.45455304000279,
+        "utility": 0.8333333333333334,
+        "wrong": 1
+      },
+      "F:LLL": {
+        "correct": 6,
+        "generated_tokens": 54,
+        "n": 6,
+        "partial": 0,
+        "prompt_tokens": 7924,
+        "seconds": 87.74840187399604,
+        "utility": 1.0,
+        "wrong": 0
+      },
+      "R:DDD": {
+        "correct": 2,
+        "generated_tokens": 282,
+        "n": 6,
+        "partial": 0,
+        "prompt_tokens": 4786,
+        "seconds": 78.73449762399832,
+        "utility": 0.3333333333333333,
+        "wrong": 4
+      },
+      "R:LLL": {
+        "correct": 6,
+        "generated_tokens": 54,
+        "n": 6,
+        "partial": 0,
+        "prompt_tokens": 5248,
+        "seconds": 56.1749256669973,
+        "utility": 1.0,
+        "wrong": 0
+      },
+      "interaction": -0.5000000000000001,
+      "text_all_images": 0.0,
+      "text_no_image": 0.5,
+      "visual_full": 0.16666666666666663,
+      "visual_recent": 0.6666666666666667
+    }
+  },
+  "limitations": "Three development sessions, four endpoint allocations only; no independent human review; byte costs exclude fixed metadata and inference overhead.",
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "new_calls": 36,
+  "recorded_seconds": 1248.8061424950029,
+  "score_method": "AI-assisted review; prior screen scores preserved; exact ID comparison for VS",
+  "screen_sha256": "e8f943960d987190045c6f00fb16ebdbae95fcca0de69ee80e034ecaec15eeb2",
+  "sensitivity": {
+    "lenient_full_cafe": {
+      "F:DDD": {
+        "correct": 16,
+        "generated_tokens": 563,
+        "n": 18,
+        "partial": 1,
+        "prompt_tokens": 20892,
+        "seconds": 391.9563161220103,
+        "utility": 0.9166666666666666,
+        "wrong": 1
+      },
+      "F:LLL": {
+        "correct": 18,
+        "generated_tokens": 617,
+        "n": 18,
+        "partial": 0,
+        "prompt_tokens": 22278,
+        "seconds": 374.04186495799513,
+        "utility": 1.0,
+        "wrong": 0
+      },
+      "R:DDD": {
+        "correct": 8,
+        "generated_tokens": 857,
+        "n": 18,
+        "partial": 1,
+        "prompt_tokens": 13309,
+        "seconds": 231.8177740409992,
+        "utility": 0.4722222222222222,
+        "wrong": 9
+      },
+      "R:LLL": {
+        "correct": 12,
+        "generated_tokens": 731,
+        "n": 18,
+        "partial": 2,
+        "prompt_tokens": 14695,
+        "seconds": 250.9901873739982,
+        "utility": 0.7222222222222222,
+        "wrong": 4
+      },
+      "interaction": -0.16666666666666663,
+      "text_all_images": 0.2777777777777778,
+      "text_no_image": 0.4444444444444444,
+      "visual_full": 0.08333333333333337,
+      "visual_recent": 0.25
+    },
+    "strict_attribution": {
+      "F:DDD": {
+        "correct": 16,
+        "generated_tokens": 563,
+        "n": 18,
+        "partial": 1,
+        "prompt_tokens": 20892,
+        "seconds": 391.9563161220103,
+        "utility": 0.9166666666666666,
+        "wrong": 1
+      },
+      "F:LLL": {
+        "correct": 17,
+        "generated_tokens": 617,
+        "n": 18,
+        "partial": 1,
+        "prompt_tokens": 22278,
+        "seconds": 374.04186495799513,
+        "utility": 0.9722222222222222,
+        "wrong": 0
+      },
+      "R:DDD": {
+        "correct": 8,
+        "generated_tokens": 857,
+        "n": 18,
+        "partial": 0,
+        "prompt_tokens": 13309,
+        "seconds": 231.8177740409992,
+        "utility": 0.4444444444444444,
+        "wrong": 10
+      },
+      "R:LLL": {
+        "correct": 12,
+        "generated_tokens": 731,
+        "n": 18,
+        "partial": 2,
+        "prompt_tokens": 14695,
+        "seconds": 250.9901873739982,
+        "utility": 0.7222222222222222,
+        "wrong": 4
+      },
+      "interaction": -0.2222222222222222,
+      "text_all_images": 0.25,
+      "text_no_image": 0.4722222222222222,
+      "visual_full": 0.05555555555555558,
+      "visual_recent": 0.2777777777777778
+    },
+    "strict_hobby": {
+      "F:DDD": {
+        "correct": 16,
+        "generated_tokens": 563,
+        "n": 18,
+        "partial": 1,
+        "prompt_tokens": 20892,
+        "seconds": 391.9563161220103,
+        "utility": 0.9166666666666666,
+        "wrong": 1
+      },
+      "F:LLL": {
+        "correct": 17,
+        "generated_tokens": 617,
+        "n": 18,
+        "partial": 1,
+        "prompt_tokens": 22278,
+        "seconds": 374.04186495799513,
+        "utility": 0.9722222222222222,
+        "wrong": 0
+      },
+      "R:DDD": {
+        "correct": 8,
+        "generated_tokens": 857,
+        "n": 18,
+        "partial": 1,
+        "prompt_tokens": 13309,
+        "seconds": 231.8177740409992,
+        "utility": 0.4722222222222222,
+        "wrong": 9
+      },
+      "R:LLL": {
+        "correct": 12,
+        "generated_tokens": 731,
+        "n": 18,
+        "partial": 1,
+        "prompt_tokens": 14695,
+        "seconds": 250.9901873739982,
+        "utility": 0.6944444444444444,
+        "wrong": 5
+      },
+      "interaction": -0.16666666666666663,
+      "text_all_images": 0.2777777777777778,
+      "text_no_image": 0.4444444444444444,
+      "visual_full": 0.05555555555555558,
+      "visual_recent": 0.2222222222222222
+    }
+  },
+  "source_sha256": "c403972503b95cab223ff5443ae2a04e1a34c4439e18c6bbd7d32ef35c4c2562"
+}

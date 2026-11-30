@@ -1,0 +1,64 @@
+{
+  "signature": {
+    "prompt_sha256": "04faea0dc4695c974110b26967e8c4cbe4f0a1c3286359f2c0644ea162a9e687",
+    "image_sha256": []
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "label": "contradicted",
+        "turn": 1,
+        "role": "assistant",
+        "quote": "Starting with Image1, the architectural style can be identified as contemporary or modern. The building has a distinct futuristic appeal with its sharp, angled roofs and clean lines."
+      },
+      {
+        "fact_id": "f2",
+        "label": "contradicted",
+        "turn": 1,
+        "role": "assistant",
+        "quote": "The materials used, such as metal and glass, reinforce a sleek, industrial aesthetic."
+      },
+      {
+        "fact_id": "f3",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f4",
+        "label": "contradicted",
+        "turn": 1,
+        "role": "assistant",
+        "quote": "Starting with Image1, the architectural style can be identified as contemporary or modern. The building has a distinct futuristic appeal with its sharp, angled roofs and clean lines."
+      },
+      {
+        "fact_id": "f5",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f6",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "04faea0dc4695c974110b26967e8c4cbe4f0a1c3286359f2c0644ea162a9e687",
+        "done_reason": "stop",
+        "input_tokens": 1695,
+        "output_tokens": 221,
+        "seconds": 54.622211542000514,
+        "raw": "{\"judgments\":[{\"fact_id\":\"f1\",\"label\":\"contradicted\",\"turn\":1,\"role\":\"assistant\",\"quote\":\"Starting with Image1, the architectural style can be identified as contemporary or modern. The building has a distinct futuristic appeal with its sharp, angled roofs and clean lines.\"},{\"fact_id\":\"f2\",\"label\":\"contradicted\",\"turn\":1,\"role\":\"assistant\",\"quote\":\"The materials used, such as metal and glass, reinforce a sleek, industrial aesthetic.\"},{\"fact_id\":\"f3\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"},{\"fact_id\":\"f4\",\"label\":\"contradicted\",\"turn\":1,\"role\":\"assistant\",\"quote\":\"Starting with Image1, the architectural style can be identified as contemporary or modern. The building has a distinct futuristic appeal with its sharp, angled roofs and clean lines.\"},{\"fact_id\":\"f5\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"},{\"fact_id\":\"f6\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"}]}"
+      }
+    ]
+  }
+}

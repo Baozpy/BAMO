@@ -1,0 +1,64 @@
+{
+  "signature": {
+    "prompt_sha256": "1e51418ab6a3935259443749537f1e5438b7aed05f4a33ea8041cb3f15cb9e09",
+    "image_sha256": []
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "label": "supported",
+        "turn": 7,
+        "role": "assistant",
+        "quote": "The pattern consists of repeated units or tiles, each with a central floral motif surrounded by symmetrical arrangements of scrolls and leaves."
+      },
+      {
+        "fact_id": "f2",
+        "label": "partial",
+        "turn": 7,
+        "role": "assistant",
+        "quote": "The pattern consists of repeated units or tiles, each with a central floral motif surrounded by symmetrical arrangements of scrolls and leaves."
+      },
+      {
+        "fact_id": "f3",
+        "label": "supported",
+        "turn": 7,
+        "role": "assistant",
+        "quote": "The central motifs often resemble stylized flowers or stars with radiating petals or points."
+      },
+      {
+        "fact_id": "f4",
+        "label": "contradicted",
+        "turn": 7,
+        "role": "assistant",
+        "quote": "The most prominent colors include deep blues, bright yellows, earthy taupes, pristine whites, and vibrant greens."
+      },
+      {
+        "fact_id": "f5",
+        "label": "unknown",
+        "turn": null,
+        "role": null,
+        "quote": ""
+      },
+      {
+        "fact_id": "f6",
+        "label": "contradicted",
+        "turn": 7,
+        "role": "assistant",
+        "quote": "The pattern consists of repeated units or tiles, each with a central floral motif surrounded by symmetrical arrangements of scrolls and leaves."
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "1e51418ab6a3935259443749537f1e5438b7aed05f4a33ea8041cb3f15cb9e09",
+        "done_reason": "stop",
+        "input_tokens": 3713,
+        "output_tokens": 252,
+        "seconds": 109.54281437499958,
+        "raw": "{\"judgments\":[{\"fact_id\":\"f1\",\"label\":\"supported\",\"turn\":7,\"role\":\"assistant\",\"quote\":\"The pattern consists of repeated units or tiles, each with a central floral motif surrounded by symmetrical arrangements of scrolls and leaves.\"},{\"fact_id\":\"f2\",\"label\":\"partial\",\"turn\":7,\"role\":\"assistant\",\"quote\":\"The pattern consists of repeated units or tiles, each with a central floral motif surrounded by symmetrical arrangements of scrolls and leaves.\"},{\"fact_id\":\"f3\",\"label\":\"supported\",\"turn\":7,\"role\":\"assistant\",\"quote\":\"The central motifs often resemble stylized flowers or stars with radiating petals or points.\"},{\"fact_id\":\"f4\",\"label\":\"contradicted\",\"turn\":7,\"role\":\"assistant\",\"quote\":\"The most prominent colors include deep blues, bright yellows, earthy taupes, pristine whites, and vibrant greens.\"},{\"fact_id\":\"f5\",\"label\":\"unknown\",\"turn\":null,\"role\":null,\"quote\":\"\"},{\"fact_id\":\"f6\",\"label\":\"contradicted\",\"turn\":7,\"role\":\"assistant\",\"quote\":\"The pattern consists of repeated units or tiles, each with a central floral motif surrounded by symmetrical arrangements of scrolls and leaves.\"}]}"
+      }
+    ]
+  }
+}

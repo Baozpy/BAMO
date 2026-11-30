@@ -1,0 +1,58 @@
+{
+  "protocol": "bamo-sfep-p003-allocation-bridge-v1",
+  "packet_id": "358e3c55ad85c1b1d983f8ae2cc797d5be29fde3c856b8ecb63f73dd01613dbb",
+  "reviewer": "chatgpt_model_assisted_content_review",
+  "rewards": {
+    "A00": 0.0,
+    "A11": 0.5,
+    "A10": 0.0,
+    "A01": 0.0
+  },
+  "memory_sensitivity": 0.5,
+  "joint_advantage": 0.5,
+  "interaction": 0.5,
+  "text_gain_without_image": 0.0,
+  "image_gain_without_text": 0.0,
+  "text_gain_with_image": 0.5,
+  "image_gain_with_text": 0.5,
+  "memory_bytes": {
+    "A00": 3327,
+    "A10": 5982,
+    "A01": 6770,
+    "A11": 9425
+  },
+  "restricted_four_arm_frontier": [
+    {
+      "budget_bytes": 3327,
+      "best_reward": 0.0,
+      "best_arms": [
+        "A00"
+      ]
+    },
+    {
+      "budget_bytes": 5982,
+      "best_reward": 0.0,
+      "best_arms": [
+        "A00",
+        "A10"
+      ]
+    },
+    {
+      "budget_bytes": 6770,
+      "best_reward": 0.0,
+      "best_arms": [
+        "A00",
+        "A10",
+        "A01"
+      ]
+    },
+    {
+      "budget_bytes": 9425,
+      "best_reward": 0.5,
+      "best_arms": [
+        "A11"
+      ]
+    }
+  ],
+  "scope": "single selected development probe; recent text fixed; additional early and middle text jointly retained; exact audited low JPEG; original-style renderer and same diagnostic chat endpoint; not an independent benchmark evaluation"
+}

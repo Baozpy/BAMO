@@ -1,0 +1,39 @@
+{
+  "answer": "D12:IMG_003",
+  "meta": {
+    "allocation": "010:DDLD",
+    "answer_bytes": 867,
+    "case_id": "2cae59f68955303d98da6d11",
+    "episode_id": "Education_Career_Research_Lifestyle::D12",
+    "image_bytes": 4768,
+    "image_hashes": [
+      "a8e3b0f96500f7b2479c533560d84c9c632c509d4c4e558087c6d28c88f1b0dc"
+    ],
+    "memory_bytes": 6067,
+    "point": "VS",
+    "prompt_sha256": "a8442ce29851a57613617a0ac0c816d05ebdf7930593bb1597db842e04250dba",
+    "query_id": "Education_Career_Research_Lifestyle::qa_0092",
+    "retained_rounds": 5,
+    "total_rounds": 19,
+    "user_bytes": 432
+  },
+  "raw_response": {
+    "created_at": "2026-11-28T13:26:20.736666Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 10,
+    "eval_duration": 1450726000,
+    "load_duration": 3263084,
+    "message": {
+      "content": "D12:IMG_003",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 108,
+    "prompt_eval_count": 611,
+    "prompt_eval_duration": 3672116000,
+    "total_duration": 5275426084
+  },
+  "seconds": 5.2810328750056215,
+  "source_case_id": null
+}

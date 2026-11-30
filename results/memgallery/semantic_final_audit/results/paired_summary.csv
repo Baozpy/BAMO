@@ -1,0 +1,13 @@
+split,scoring,method,baseline,budgets,changed,win,tie,loss
+train,all,semantic_coverage_low,text_first_lexical_coverage,87,3,2,84,1
+train,all,semantic_unary_low,adaptive_unary_low,87,0,0,87,0
+train,exclude_flagged,semantic_coverage_low,text_first_lexical_coverage,87,3,2,84,1
+train,exclude_flagged,semantic_unary_low,adaptive_unary_low,87,0,0,87,0
+train,fixed_primary_exclude_flagged,semantic_coverage_low,text_first_lexical_coverage,87,3,2,84,1
+train,fixed_primary_exclude_flagged,semantic_unary_low,adaptive_unary_low,87,0,0,87,0
+validation,all,semantic_coverage_low,text_first_lexical_coverage,81,4,0,80,1
+validation,all,semantic_unary_low,adaptive_unary_low,81,0,0,81,0
+validation,exclude_flagged,semantic_coverage_low,text_first_lexical_coverage,81,4,0,79,2
+validation,exclude_flagged,semantic_unary_low,adaptive_unary_low,81,2,0,79,2
+validation,fixed_primary_exclude_flagged,semantic_coverage_low,text_first_lexical_coverage,81,4,0,79,2
+validation,fixed_primary_exclude_flagged,semantic_unary_low,adaptive_unary_low,81,0,0,81,0

@@ -1,0 +1,54 @@
+{
+  "signature": {
+    "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+    "image_sha256": [
+      "ccc98fa827c19f7243501fffcb0926d8e49b96a50894ba8bc117956f06b3407d"
+    ]
+  },
+  "result": {
+    "parsed": [
+      {
+        "fact_id": "f1",
+        "category": "scene",
+        "fact": "The image shows three identical houses with gabled roofs."
+      },
+      {
+        "fact_id": "f2",
+        "category": "attribute",
+        "fact": "Each house has a wooden exterior wall."
+      },
+      {
+        "fact_id": "f3",
+        "category": "attribute",
+        "fact": "The sky is clear and blue."
+      },
+      {
+        "fact_id": "f4",
+        "category": "relation",
+        "fact": "The houses are positioned side by side in a row."
+      },
+      {
+        "fact_id": "f5",
+        "category": "entity",
+        "fact": "Each house has a front door with glass panels."
+      },
+      {
+        "fact_id": "f6",
+        "category": "attribute",
+        "fact": "The roofs of the houses are dark-colored."
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 0,
+        "seed": 2026,
+        "prompt_sha256": "95c511ba9d8f03685b8ff5bf52954ef4dbb7ac1f708d3ba9635b4ababdd94ce7",
+        "done_reason": "stop",
+        "input_tokens": 146,
+        "output_tokens": 189,
+        "seconds": 30.50920429100006,
+        "raw": "{\n  \"facts\": [\n    {\n      \"category\": \"scene\",\n      \"fact\": \"The image shows three identical houses with gabled roofs.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"Each house has a wooden exterior wall.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The sky is clear and blue.\"\n    },\n    {\n      \"category\": \"relation\",\n      \"fact\": \"The houses are positioned side by side in a row.\"\n    },\n    {\n      \"category\": \"entity\",\n      \"fact\": \"Each house has a front door with glass panels.\"\n    },\n    {\n      \"category\": \"attribute\",\n      \"fact\": \"The roofs of the houses are dark-colored.\"\n    }\n  ]\n}"
+      }
+    ]
+  }
+}
