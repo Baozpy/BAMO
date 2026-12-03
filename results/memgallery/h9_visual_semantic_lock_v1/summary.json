@@ -1,0 +1,116 @@
+{
+  "archive_sha256": "efe08ed0f733a830a6184c76f811442173a081c0e2bc9778de5d98c79a159954",
+  "by_episode": [
+    {
+      "allocations": 9,
+      "common_calibration_cells": 12,
+      "covered_images": 2,
+      "episode_alias": "h9ep01",
+      "images": 2,
+      "remaining_cells": 24,
+      "requested": 4,
+      "reward_cells": 36,
+      "structural": 4,
+      "validated": 4
+    },
+    {
+      "allocations": 27,
+      "common_calibration_cells": 6,
+      "covered_images": 1,
+      "episode_alias": "h9ep02",
+      "images": 3,
+      "remaining_cells": 48,
+      "requested": 6,
+      "reward_cells": 54,
+      "structural": 2,
+      "validated": 2
+    },
+    {
+      "allocations": 9,
+      "common_calibration_cells": 9,
+      "covered_images": 2,
+      "episode_alias": "h9ep03",
+      "images": 2,
+      "remaining_cells": 18,
+      "requested": 4,
+      "reward_cells": 27,
+      "structural": 4,
+      "validated": 3
+    },
+    {
+      "allocations": 9,
+      "common_calibration_cells": 3,
+      "covered_images": 1,
+      "episode_alias": "h9ep04",
+      "images": 2,
+      "remaining_cells": 6,
+      "requested": 4,
+      "reward_cells": 9,
+      "structural": 1,
+      "validated": 1
+    },
+    {
+      "allocations": 9,
+      "common_calibration_cells": 9,
+      "covered_images": 2,
+      "episode_alias": "h9ep05",
+      "images": 2,
+      "remaining_cells": 18,
+      "requested": 4,
+      "reward_cells": 27,
+      "structural": 4,
+      "validated": 3
+    }
+  ],
+  "context_certified": false,
+  "decisions_sha256": "dfe6fed71569da30c796ea5af2846421986dc1d07c1a8a204250ad867b01c64b",
+  "manifest_files": 5,
+  "manifest_sha256": "b61fe1072cb4ca3fad64ac88f64d0ed312b2964516f3e1de55c129044143c1ed",
+  "model_calls": 0,
+  "packet_id": "7619c6bbaa6306c71da3fe3c71be2a0e8b8f13f3b398e645fd0a96007260bf07",
+  "protocol": "bamo-h9-visual-semantic-lock-v1",
+  "scope": "original-train session-disjoint development; one model-assisted reviewer; no reward acquisition or target transfer",
+  "script_sha256": "4507a15742ed4f477017c534aede1272c2d9c9dd31d46f1098175d2e94ea7291",
+  "sources": {
+    "call_status": {
+      "completed": 11
+    },
+    "context_flagged_calls": 0,
+    "cost": {
+      "generated_tokens": {
+        "known_sum": 2230,
+        "missing": 0
+      },
+      "prompt_tokens": {
+        "known_sum": 25898,
+        "missing": 0
+      },
+      "seconds": {
+        "known_sum": 716.76775,
+        "missing": 0
+      }
+    },
+    "generation_script_sha256": "f81313fa611c8e46cb5acc353c61f82e2d048db27d763b0ade2376c5b3899786",
+    "generation_state_sha256": "615d5713914384165bd7273cc63d7c11f1ea749b18a4f082fa522e87bfc084e1",
+    "generation_summary_sha256": "0c15d404368b9fc29dad828f13e0885058ff27352f6c5d59a13b39e7d3d5c1c3",
+    "pool_summary_sha256": "bb95aa36981eb8150645cda55a20abf69abbc02c5c8bcd471bef2956d4ce6766",
+    "slot_status": {
+      "structural_accept": 15,
+      "structural_reject": 7
+    }
+  },
+  "status": "h9_visual_semantic_review_locked_reward_plan_pending",
+  "target_qa_fields_used": 0,
+  "totals": {
+    "allocations": 63,
+    "common_calibration_cells": 39,
+    "covered_images": 8,
+    "images": 11,
+    "remaining_cells": 114,
+    "requested": 22,
+    "reward_cells": 153,
+    "structural": 15,
+    "validated": 13
+  },
+  "validation_test_dialogue_files_opened": 0
+}\n

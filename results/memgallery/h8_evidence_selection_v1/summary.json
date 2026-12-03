@@ -1,0 +1,169 @@
+{
+  "comparison_protocol_sha256": "99a00b24efbcae034d9f1a9327dbd3e763c669161c4dd74c2e991405585bd409",
+  "episodes": [
+    {
+      "episode": "h8ep01",
+      "exact_optimum": 1.0,
+      "methods": {
+        "allocation_discriminative": {
+          "all_pairs_covered": 120,
+          "positive_pairs_covered": 105,
+          "weighted_coverage": 1.0
+        },
+        "structured_evidence": {
+          "all_pairs_covered": 119,
+          "positive_pairs_covered": 104,
+          "weighted_coverage": 0.9912257018710738
+        },
+        "uniform_evidence": {
+          "all_pairs_covered": 112,
+          "positive_pairs_covered": 97,
+          "weighted_coverage": 0.8569650559616717
+        }
+      },
+      "optimal_uniform_probability": 0.017857142857142856,
+      "quota_feasible_sets": 36960,
+      "uniform_expectation": 0.8768680069790169
+    },
+    {
+      "episode": "h8ep02",
+      "exact_optimum": 1.0,
+      "methods": {
+        "allocation_discriminative": {
+          "all_pairs_covered": 91,
+          "positive_pairs_covered": 78,
+          "weighted_coverage": 1.0
+        },
+        "structured_evidence": {
+          "all_pairs_covered": 91,
+          "positive_pairs_covered": 78,
+          "weighted_coverage": 1.0
+        },
+        "uniform_evidence": {
+          "all_pairs_covered": 87,
+          "positive_pairs_covered": 74,
+          "weighted_coverage": 0.8882865366862389
+        }
+      },
+      "optimal_uniform_probability": 0.210989010989011,
+      "quota_feasible_sets": 2730,
+      "uniform_expectation": 0.883925857125471
+    },
+    {
+      "episode": "h8ep03",
+      "exact_optimum": 1.0,
+      "methods": {
+        "allocation_discriminative": {
+          "all_pairs_covered": 91,
+          "positive_pairs_covered": 78,
+          "weighted_coverage": 1.0
+        },
+        "structured_evidence": {
+          "all_pairs_covered": 91,
+          "positive_pairs_covered": 78,
+          "weighted_coverage": 1.0
+        },
+        "uniform_evidence": {
+          "all_pairs_covered": 87,
+          "positive_pairs_covered": 74,
+          "weighted_coverage": 0.8706054666642977
+        }
+      },
+      "optimal_uniform_probability": 0.210989010989011,
+      "quota_feasible_sets": 2730,
+      "uniform_expectation": 0.8748111700893377
+    },
+    {
+      "episode": "h8ep04",
+      "exact_optimum": 1.0,
+      "methods": {
+        "allocation_discriminative": {
+          "all_pairs_covered": 91,
+          "positive_pairs_covered": 78,
+          "weighted_coverage": 1.0
+        },
+        "structured_evidence": {
+          "all_pairs_covered": 91,
+          "positive_pairs_covered": 78,
+          "weighted_coverage": 1.0
+        },
+        "uniform_evidence": {
+          "all_pairs_covered": 87,
+          "positive_pairs_covered": 74,
+          "weighted_coverage": 0.8829563452697455
+        }
+      },
+      "optimal_uniform_probability": 0.23076923076923078,
+      "quota_feasible_sets": 2184,
+      "uniform_expectation": 0.8853897134334561
+    },
+    {
+      "episode": "h8ep05",
+      "exact_optimum": 1.0,
+      "methods": {
+        "allocation_discriminative": {
+          "all_pairs_covered": 91,
+          "positive_pairs_covered": 78,
+          "weighted_coverage": 1.0
+        },
+        "structured_evidence": {
+          "all_pairs_covered": 91,
+          "positive_pairs_covered": 78,
+          "weighted_coverage": 1.0
+        },
+        "uniform_evidence": {
+          "all_pairs_covered": 87,
+          "positive_pairs_covered": 74,
+          "weighted_coverage": 0.8929144096870258
+        }
+      },
+      "optimal_uniform_probability": 0.25,
+      "quota_feasible_sets": 720,
+      "uniform_expectation": 0.8793195173928671
+    }
+  ],
+  "input_manifest_sha256": "9a4296d9244bb3fc42f732c0dadd0b70c041d553b27c615eda93032e57c0c268",
+  "input_summary_sha256": "d27b894506609d96c377eb53eb81aae606c159d310351677674a39baf2c9b001",
+  "macro_exact_fractions": {
+    "allocation_discriminative": {
+      "denominator": 1,
+      "numerator": 1
+    },
+    "exact_quota_optimum": {
+      "denominator": 1,
+      "numerator": 1
+    },
+    "structured_evidence": {
+      "denominator": 3793464675,
+      "numerator": 3786807677
+    },
+    "uniform_evidence": {
+      "denominator": 150009132997040501334150,
+      "numerator": 131759856355495474079843
+    },
+    "uniform_exact_expectation": {
+      "denominator": 30031828426007508367096830000,
+      "numerator": 26429896605519688040708806307
+    }
+  },
+  "macro_weighted_coverage": {
+    "allocation_discriminative": 1.0,
+    "exact_quota_optimum": 1.0,
+    "structured_evidence": 0.9982451403742147,
+    "uniform_evidence": 0.878345562853796,
+    "uniform_exact_expectation": 0.8800628530040298
+  },
+  "manifest_files": 43,
+  "manifest_sha256": "2a42e67d5016f781401f025ab0e19ae03e64bda40b1a44456cdb22e42ced3944",
+  "model_calls": 0,
+  "planned_generation_calls": 20,
+  "protocol": "bamo-h8-evidence-selection-v1",
+  "requested_slots": 120,
+  "requests_sha256": "175807573b198db6339cb20ff1faf12f926d8f693905ef1bed50da84a933c5d3",
+  "schedules_sha256": "915baa0af66593c115b6d7d6abaea42f306954bbd6758f5b8ccbae0b23a52413",
+  "scope": "structural surrogate only; no generated probes or rewards; original train, session-disjoint development",
+  "script_sha256": "a9d6895ab0b5c774abfd1462a75e502e8c0a83749c165154750f4cfea34cd967",
+  "status": "h8_evidence_schedules_and_generation_requests_locked",
+  "target_qa_fields_used": 0,
+  "validation_test_dialogue_files_opened": 0
+}

@@ -1,0 +1,37 @@
+{
+  "protocol": "bamo-h7d-posthoc-diagnostics-v1",
+  "scope": "Retrospective diagnostic, not part of acquisition or policy tuning. Individually necessary cells lower-bound the query count for the specified interval certificate, not all possible certificates. Sampled joint advantage is by construction on common fantasies, not proof of actual outperformance.",
+  "matrix_sha256": "83232b5514945f1a0794194e05a9f80a3a3d993bc7117fdc82d59f157d19b1da",
+  "replay_summary_sha256": "f635d5d52399f25f1c2d4e4c31760c9f7d9560a34466654e7d09ca1192bee751",
+  "script_sha256": "8eb350784d8516c7904f88736652acc47b1e6972e4dcc27f084bc48b587673b7",
+  "validated_runs": 4014,
+  "validated_batches": 84051,
+  "validated_trajectory_rows": 88065,
+  "model_calls": 0,
+  "joint_sampled": [
+    {
+      "reward_variant": "answer",
+      "evaluated_decisions": 1344,
+      "sampled_advantage_positive": 880,
+      "mean_sampled_advantage": 0.008587399065239299,
+      "sampled_superadditivity": 888,
+      "mean_sampled_superadditivity": 0.017976110291101095
+    },
+    {
+      "reward_variant": "gate_hidden",
+      "evaluated_decisions": 1385,
+      "sampled_advantage_positive": 906,
+      "mean_sampled_advantage": 0.008842592837730956,
+      "sampled_superadditivity": 913,
+      "mean_sampled_superadditivity": 0.01700235472250878
+    },
+    {
+      "reward_variant": "gate_known",
+      "evaluated_decisions": 563,
+      "sampled_advantage_positive": 298,
+      "mean_sampled_advantage": 0.0050205755688236256,
+      "sampled_superadditivity": 321,
+      "mean_sampled_superadditivity": 0.0026518515726251077
+    }
+  ]
+}

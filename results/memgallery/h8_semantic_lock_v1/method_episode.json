@@ -1,0 +1,1138 @@
+[
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_coverage": {
+      "all_pairs": 118,
+      "exact": {
+        "denominator": 1517385870,
+        "numerator": 1490957077
+      },
+      "positive_pairs": 103,
+      "weighted": 0.9825826814902395
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 2,
+        "requested": 2,
+        "semantic_pass": 2
+      },
+      "text_image_AND": {
+        "accepted": 1,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 3,
+        "requested": 3,
+        "semantic_pass": 3
+      }
+    },
+    "episode": "h8ep01",
+    "method": "direct_generation",
+    "reject_reasons": {},
+    "requested": 6,
+    "seconds": 242.496801,
+    "semantic_pass": 5,
+    "tokens": 11461,
+    "unique_representative_coverage": {
+      "all_pairs": 118,
+      "exact": {
+        "denominator": 1517385870,
+        "numerator": 1490957077
+      },
+      "positive_pairs": 103,
+      "weighted": 0.9825826814902395
+    },
+    "unique_semantic": 5,
+    "validated_coverage": {
+      "all_pairs": 118,
+      "exact": {
+        "denominator": 1517385870,
+        "numerator": 1490957077
+      },
+      "positive_pairs": 103,
+      "weighted": 0.9825826814902395
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 3,
+    "accepted_coverage": {
+      "all_pairs": 88,
+      "exact": {
+        "denominator": 505795290,
+        "numerator": 383014999
+      },
+      "positive_pairs": 78,
+      "weighted": 0.7572529965630957
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 0,
+        "requested": 2,
+        "semantic_pass": 0
+      },
+      "text_image_AND": {
+        "accepted": 0,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 3,
+        "requested": 3,
+        "semantic_pass": 3
+      }
+    },
+    "episode": "h8ep01",
+    "method": "uniform_evidence",
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 3
+    },
+    "requested": 6,
+    "seconds": 240.305004,
+    "semantic_pass": 3,
+    "tokens": 11547,
+    "unique_representative_coverage": {
+      "all_pairs": 88,
+      "exact": {
+        "denominator": 505795290,
+        "numerator": 383014999
+      },
+      "positive_pairs": 78,
+      "weighted": 0.7572529965630957
+    },
+    "unique_semantic": 3,
+    "validated_coverage": {
+      "all_pairs": 88,
+      "exact": {
+        "denominator": 505795290,
+        "numerator": 383014999
+      },
+      "positive_pairs": 78,
+      "weighted": 0.7572529965630957
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 4,
+    "accepted_coverage": {
+      "all_pairs": 112,
+      "exact": {
+        "denominator": 758692935,
+        "numerator": 729725201
+      },
+      "positive_pairs": 98,
+      "weighted": 0.9618188958092776
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 1,
+        "requested": 2,
+        "semantic_pass": 1
+      },
+      "text_image_AND": {
+        "accepted": 0,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 3,
+        "requested": 3,
+        "semantic_pass": 3
+      }
+    },
+    "episode": "h8ep01",
+    "method": "structured_evidence",
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 2
+    },
+    "requested": 6,
+    "seconds": 240.324198,
+    "semantic_pass": 4,
+    "tokens": 11507,
+    "unique_representative_coverage": {
+      "all_pairs": 112,
+      "exact": {
+        "denominator": 758692935,
+        "numerator": 729725201
+      },
+      "positive_pairs": 98,
+      "weighted": 0.9618188958092776
+    },
+    "unique_semantic": 4,
+    "validated_coverage": {
+      "all_pairs": 112,
+      "exact": {
+        "denominator": 758692935,
+        "numerator": 729725201
+      },
+      "positive_pairs": 98,
+      "weighted": 0.9618188958092776
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_coverage": {
+      "all_pairs": 120,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 105,
+      "weighted": 1.0
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 2,
+        "requested": 2,
+        "semantic_pass": 2
+      },
+      "text_image_AND": {
+        "accepted": 1,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 3,
+        "requested": 3,
+        "semantic_pass": 3
+      }
+    },
+    "episode": "h8ep01",
+    "method": "allocation_discriminative",
+    "reject_reasons": {},
+    "requested": 6,
+    "seconds": 270.3808,
+    "semantic_pass": 5,
+    "tokens": 11498,
+    "unique_representative_coverage": {
+      "all_pairs": 118,
+      "exact": {
+        "denominator": 252897645,
+        "numerator": 250117951
+      },
+      "positive_pairs": 103,
+      "weighted": 0.9890086204638244
+    },
+    "unique_semantic": 5,
+    "validated_coverage": {
+      "all_pairs": 118,
+      "exact": {
+        "denominator": 252897645,
+        "numerator": 250117951
+      },
+      "positive_pairs": 103,
+      "weighted": 0.9890086204638244
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_coverage": {
+      "all_pairs": 91,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 78,
+      "weighted": 1.0
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 2,
+        "requested": 2,
+        "semantic_pass": 1
+      },
+      "text_image_AND": {
+        "accepted": 1,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 3,
+        "requested": 3,
+        "semantic_pass": 3
+      }
+    },
+    "episode": "h8ep02",
+    "method": "direct_generation",
+    "reject_reasons": {},
+    "requested": 6,
+    "seconds": 133.323256,
+    "semantic_pass": 4,
+    "tokens": 2768,
+    "unique_representative_coverage": {
+      "all_pairs": 87,
+      "exact": {
+        "denominator": 207490140,
+        "numerator": 204418739
+      },
+      "positive_pairs": 75,
+      "weighted": 0.9851973640771556
+    },
+    "unique_semantic": 4,
+    "validated_coverage": {
+      "all_pairs": 87,
+      "exact": {
+        "denominator": 207490140,
+        "numerator": 204418739
+      },
+      "positive_pairs": 75,
+      "weighted": 0.9851973640771556
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 5,
+    "accepted_coverage": {
+      "all_pairs": 87,
+      "exact": {
+        "denominator": 10758748,
+        "numerator": 9556851
+      },
+      "positive_pairs": 74,
+      "weighted": 0.8882865366862389
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 2,
+        "requested": 2,
+        "semantic_pass": 2
+      },
+      "text_image_AND": {
+        "accepted": 0,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 3,
+        "requested": 3,
+        "semantic_pass": 3
+      }
+    },
+    "episode": "h8ep02",
+    "method": "uniform_evidence",
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 1
+    },
+    "requested": 6,
+    "seconds": 142.323127,
+    "semantic_pass": 5,
+    "tokens": 2845,
+    "unique_representative_coverage": {
+      "all_pairs": 87,
+      "exact": {
+        "denominator": 10758748,
+        "numerator": 9556851
+      },
+      "positive_pairs": 74,
+      "weighted": 0.8882865366862389
+    },
+    "unique_semantic": 5,
+    "validated_coverage": {
+      "all_pairs": 87,
+      "exact": {
+        "denominator": 10758748,
+        "numerator": 9556851
+      },
+      "positive_pairs": 74,
+      "weighted": 0.8882865366862389
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_coverage": {
+      "all_pairs": 91,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 78,
+      "weighted": 1.0
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 2,
+        "requested": 2,
+        "semantic_pass": 2
+      },
+      "text_image_AND": {
+        "accepted": 1,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 3,
+        "requested": 3,
+        "semantic_pass": 3
+      }
+    },
+    "episode": "h8ep02",
+    "method": "structured_evidence",
+    "reject_reasons": {},
+    "requested": 6,
+    "seconds": 140.677972,
+    "semantic_pass": 5,
+    "tokens": 2829,
+    "unique_representative_coverage": {
+      "all_pairs": 91,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 78,
+      "weighted": 1.0
+    },
+    "unique_semantic": 5,
+    "validated_coverage": {
+      "all_pairs": 91,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 78,
+      "weighted": 1.0
+    }
+  },
+  {
+    "abstain": 6,
+    "accepted": 0,
+    "accepted_coverage": {
+      "all_pairs": 0,
+      "exact": {
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_pairs": 0,
+      "weighted": 0.0
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 0,
+        "requested": 2,
+        "semantic_pass": 0
+      },
+      "text_image_AND": {
+        "accepted": 0,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 0,
+        "requested": 3,
+        "semantic_pass": 0
+      }
+    },
+    "episode": "h8ep02",
+    "method": "allocation_discriminative",
+    "reject_reasons": {},
+    "requested": 6,
+    "seconds": 73.505993,
+    "semantic_pass": 0,
+    "tokens": 2420,
+    "unique_representative_coverage": {
+      "all_pairs": 0,
+      "exact": {
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_pairs": 0,
+      "weighted": 0.0
+    },
+    "unique_semantic": 0,
+    "validated_coverage": {
+      "all_pairs": 0,
+      "exact": {
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_pairs": 0,
+      "weighted": 0.0
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_coverage": {
+      "all_pairs": 91,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 78,
+      "weighted": 1.0
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 2,
+        "requested": 2,
+        "semantic_pass": 1
+      },
+      "text_image_AND": {
+        "accepted": 1,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 3,
+        "requested": 3,
+        "semantic_pass": 3
+      }
+    },
+    "episode": "h8ep03",
+    "method": "direct_generation",
+    "reject_reasons": {},
+    "requested": 6,
+    "seconds": 154.623597,
+    "semantic_pass": 4,
+    "tokens": 2719,
+    "unique_representative_coverage": {
+      "all_pairs": 87,
+      "exact": {
+        "denominator": 404272440,
+        "numerator": 396963547
+      },
+      "positive_pairs": 75,
+      "weighted": 0.9819208724690706
+    },
+    "unique_semantic": 4,
+    "validated_coverage": {
+      "all_pairs": 87,
+      "exact": {
+        "denominator": 404272440,
+        "numerator": 396963547
+      },
+      "positive_pairs": 75,
+      "weighted": 0.9819208724690706
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_coverage": {
+      "all_pairs": 87,
+      "exact": {
+        "denominator": 1414953540,
+        "numerator": 1231866287
+      },
+      "positive_pairs": 74,
+      "weighted": 0.8706054666642977
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 2,
+        "requested": 2,
+        "semantic_pass": 1
+      },
+      "text_image_AND": {
+        "accepted": 1,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 3,
+        "requested": 3,
+        "semantic_pass": 3
+      }
+    },
+    "episode": "h8ep03",
+    "method": "uniform_evidence",
+    "reject_reasons": {},
+    "requested": 6,
+    "seconds": 145.780314,
+    "semantic_pass": 4,
+    "tokens": 2654,
+    "unique_representative_coverage": {
+      "all_pairs": 81,
+      "exact": {
+        "denominator": 78608530,
+        "numerator": 65748797
+      },
+      "positive_pairs": 69,
+      "weighted": 0.8364079190896968
+    },
+    "unique_semantic": 4,
+    "validated_coverage": {
+      "all_pairs": 81,
+      "exact": {
+        "denominator": 78608530,
+        "numerator": 65748797
+      },
+      "positive_pairs": 69,
+      "weighted": 0.8364079190896968
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_coverage": {
+      "all_pairs": 91,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 78,
+      "weighted": 1.0
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 2,
+        "requested": 2,
+        "semantic_pass": 1
+      },
+      "text_image_AND": {
+        "accepted": 1,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 3,
+        "requested": 3,
+        "semantic_pass": 3
+      }
+    },
+    "episode": "h8ep03",
+    "method": "structured_evidence",
+    "reject_reasons": {},
+    "requested": 6,
+    "seconds": 142.3985,
+    "semantic_pass": 4,
+    "tokens": 2624,
+    "unique_representative_coverage": {
+      "all_pairs": 87,
+      "exact": {
+        "denominator": 404272440,
+        "numerator": 396963547
+      },
+      "positive_pairs": 75,
+      "weighted": 0.9819208724690706
+    },
+    "unique_semantic": 4,
+    "validated_coverage": {
+      "all_pairs": 87,
+      "exact": {
+        "denominator": 404272440,
+        "numerator": 396963547
+      },
+      "positive_pairs": 75,
+      "weighted": 0.9819208724690706
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 4,
+    "accepted_coverage": {
+      "all_pairs": 81,
+      "exact": {
+        "denominator": 235825590,
+        "numerator": 200737879
+      },
+      "positive_pairs": 69,
+      "weighted": 0.8512133013215402
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 1,
+        "requested": 2,
+        "semantic_pass": 1
+      },
+      "text_image_AND": {
+        "accepted": 1,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 2,
+        "requested": 3,
+        "semantic_pass": 1
+      }
+    },
+    "episode": "h8ep03",
+    "method": "allocation_discriminative",
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 2
+    },
+    "requested": 6,
+    "seconds": 131.647047,
+    "semantic_pass": 2,
+    "tokens": 2605,
+    "unique_representative_coverage": {
+      "all_pairs": 69,
+      "exact": {
+        "denominator": 1414953540,
+        "numerator": 911287667
+      },
+      "positive_pairs": 57,
+      "weighted": 0.6440406990324219
+    },
+    "unique_semantic": 2,
+    "validated_coverage": {
+      "all_pairs": 69,
+      "exact": {
+        "denominator": 1414953540,
+        "numerator": 911287667
+      },
+      "positive_pairs": 57,
+      "weighted": 0.6440406990324219
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 5,
+    "accepted_coverage": {
+      "all_pairs": 87,
+      "exact": {
+        "denominator": 13230525,
+        "numerator": 11638856
+      },
+      "positive_pairs": 74,
+      "weighted": 0.879697215341039
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 2,
+        "requested": 2,
+        "semantic_pass": 0
+      },
+      "text_image_AND": {
+        "accepted": 1,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 2,
+        "requested": 3,
+        "semantic_pass": 2
+      }
+    },
+    "episode": "h8ep04",
+    "method": "direct_generation",
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 1
+    },
+    "requested": 6,
+    "seconds": 182.669392,
+    "semantic_pass": 2,
+    "tokens": 5133,
+    "unique_representative_coverage": {
+      "all_pairs": 69,
+      "exact": {
+        "denominator": 882035,
+        "numerator": 703848
+      },
+      "positive_pairs": 60,
+      "weighted": 0.797981939492197
+    },
+    "unique_semantic": 2,
+    "validated_coverage": {
+      "all_pairs": 69,
+      "exact": {
+        "denominator": 882035,
+        "numerator": 703848
+      },
+      "positive_pairs": 60,
+      "weighted": 0.797981939492197
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 3,
+    "accepted_coverage": {
+      "all_pairs": 76,
+      "exact": {
+        "denominator": 2646105,
+        "numerator": 1680199
+      },
+      "positive_pairs": 64,
+      "weighted": 0.6349706455337184
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 2,
+        "requested": 2,
+        "semantic_pass": 1
+      },
+      "text_image_AND": {
+        "accepted": 0,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 1,
+        "requested": 3,
+        "semantic_pass": 1
+      }
+    },
+    "episode": "h8ep04",
+    "method": "uniform_evidence",
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 3
+    },
+    "requested": 6,
+    "seconds": 174.202273,
+    "semantic_pass": 2,
+    "tokens": 5166,
+    "unique_representative_coverage": {
+      "all_pairs": 64,
+      "exact": {
+        "denominator": 13230525,
+        "numerator": 7485626
+      },
+      "positive_pairs": 54,
+      "weighted": 0.5657845021267107
+    },
+    "unique_semantic": 2,
+    "validated_coverage": {
+      "all_pairs": 64,
+      "exact": {
+        "denominator": 13230525,
+        "numerator": 7485626
+      },
+      "positive_pairs": 54,
+      "weighted": 0.5657845021267107
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 4,
+    "accepted_coverage": {
+      "all_pairs": 78,
+      "exact": {
+        "denominator": 5292210,
+        "numerator": 3385661
+      },
+      "positive_pairs": 65,
+      "weighted": 0.6397442656281591
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 2,
+        "requested": 2,
+        "semantic_pass": 0
+      },
+      "text_image_AND": {
+        "accepted": 1,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 1,
+        "requested": 3,
+        "semantic_pass": 1
+      }
+    },
+    "episode": "h8ep04",
+    "method": "structured_evidence",
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 2
+    },
+    "requested": 6,
+    "seconds": 173.574391,
+    "semantic_pass": 1,
+    "tokens": 5153,
+    "unique_representative_coverage": {
+      "all_pairs": 40,
+      "exact": {
+        "denominator": 39691575,
+        "numerator": 18824354
+      },
+      "positive_pairs": 36,
+      "weighted": 0.4742657352347444
+    },
+    "unique_semantic": 1,
+    "validated_coverage": {
+      "all_pairs": 40,
+      "exact": {
+        "denominator": 39691575,
+        "numerator": 18824354
+      },
+      "positive_pairs": 36,
+      "weighted": 0.4742657352347444
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 0,
+    "accepted_coverage": {
+      "all_pairs": 0,
+      "exact": {
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_pairs": 0,
+      "weighted": 0.0
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 0,
+        "requested": 2,
+        "semantic_pass": 0
+      },
+      "text_image_AND": {
+        "accepted": 0,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 0,
+        "requested": 3,
+        "semantic_pass": 0
+      }
+    },
+    "episode": "h8ep04",
+    "method": "allocation_discriminative",
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 6
+    },
+    "requested": 6,
+    "seconds": 174.9957,
+    "semantic_pass": 0,
+    "tokens": 5157,
+    "unique_representative_coverage": {
+      "all_pairs": 0,
+      "exact": {
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_pairs": 0,
+      "weighted": 0.0
+    },
+    "unique_semantic": 0,
+    "validated_coverage": {
+      "all_pairs": 0,
+      "exact": {
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_pairs": 0,
+      "weighted": 0.0
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_coverage": {
+      "all_pairs": 91,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 78,
+      "weighted": 1.0
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 2,
+        "requested": 2,
+        "semantic_pass": 2
+      },
+      "text_image_AND": {
+        "accepted": 1,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 3,
+        "requested": 3,
+        "semantic_pass": 3
+      }
+    },
+    "episode": "h8ep05",
+    "method": "direct_generation",
+    "reject_reasons": {},
+    "requested": 6,
+    "seconds": 257.501481,
+    "semantic_pass": 5,
+    "tokens": 10238,
+    "unique_representative_coverage": {
+      "all_pairs": 91,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 78,
+      "weighted": 1.0
+    },
+    "unique_semantic": 5,
+    "validated_coverage": {
+      "all_pairs": 91,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 78,
+      "weighted": 1.0
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_coverage": {
+      "all_pairs": 87,
+      "exact": {
+        "denominator": 92117025,
+        "numerator": 82252619
+      },
+      "positive_pairs": 74,
+      "weighted": 0.8929144096870258
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 2,
+        "requested": 2,
+        "semantic_pass": 2
+      },
+      "text_image_AND": {
+        "accepted": 1,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 3,
+        "requested": 3,
+        "semantic_pass": 3
+      }
+    },
+    "episode": "h8ep05",
+    "method": "uniform_evidence",
+    "reject_reasons": {},
+    "requested": 6,
+    "seconds": 240.091698,
+    "semantic_pass": 5,
+    "tokens": 10232,
+    "unique_representative_coverage": {
+      "all_pairs": 87,
+      "exact": {
+        "denominator": 92117025,
+        "numerator": 82252619
+      },
+      "positive_pairs": 74,
+      "weighted": 0.8929144096870258
+    },
+    "unique_semantic": 5,
+    "validated_coverage": {
+      "all_pairs": 87,
+      "exact": {
+        "denominator": 92117025,
+        "numerator": 82252619
+      },
+      "positive_pairs": 74,
+      "weighted": 0.8929144096870258
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_coverage": {
+      "all_pairs": 91,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 78,
+      "weighted": 1.0
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 2,
+        "requested": 2,
+        "semantic_pass": 2
+      },
+      "text_image_AND": {
+        "accepted": 1,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 3,
+        "requested": 3,
+        "semantic_pass": 3
+      }
+    },
+    "episode": "h8ep05",
+    "method": "structured_evidence",
+    "reject_reasons": {},
+    "requested": 6,
+    "seconds": 223.36279,
+    "semantic_pass": 5,
+    "tokens": 10226,
+    "unique_representative_coverage": {
+      "all_pairs": 91,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 78,
+      "weighted": 1.0
+    },
+    "unique_semantic": 5,
+    "validated_coverage": {
+      "all_pairs": 91,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 78,
+      "weighted": 1.0
+    }
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_coverage": {
+      "all_pairs": 91,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 78,
+      "weighted": 1.0
+    },
+    "by_kind": {
+      "image_singleton": {
+        "accepted": 2,
+        "requested": 2,
+        "semantic_pass": 2
+      },
+      "text_image_AND": {
+        "accepted": 1,
+        "requested": 1,
+        "semantic_pass": 0
+      },
+      "text_singleton": {
+        "accepted": 3,
+        "requested": 3,
+        "semantic_pass": 3
+      }
+    },
+    "episode": "h8ep05",
+    "method": "allocation_discriminative",
+    "reject_reasons": {},
+    "requested": 6,
+    "seconds": 243.578255,
+    "semantic_pass": 5,
+    "tokens": 10258,
+    "unique_representative_coverage": {
+      "all_pairs": 91,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 78,
+      "weighted": 1.0
+    },
+    "unique_semantic": 5,
+    "validated_coverage": {
+      "all_pairs": 91,
+      "exact": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "positive_pairs": 78,
+      "weighted": 1.0
+    }
+  }
+]

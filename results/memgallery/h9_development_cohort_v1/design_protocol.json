@@ -1,0 +1,102 @@
+{
+  "allocation": {
+    "budgets": "all unique memory byte costs, with byte-width-weighted integral over [full-text bytes, all-M bytes]; terminal endpoint separately; report original all-L budget region separately",
+    "cost": "retained user/assistant UTF-8 bytes plus actual retained JPEG bytes; fixed scaffold excluded as in H8",
+    "encoding": "EXIF transpose, RGB, LANCZOS thumbnail without upscale, JPEG quality 90; record actual bytes, dimensions and hashes",
+    "grid": "all 3^m states, image order locked before inference",
+    "image_states": {
+      "D": "drop",
+      "L": "JPEG max side 128",
+      "M": "JPEG max side 512"
+    },
+    "text": "full historical text held constant"
+  },
+  "deviations": "1024 omitted prospectively for this development design based on H8; expanded budgets not equal to original low-budget setting; full text fixed; no claim of text-image joint competition or population generalization",
+  "evaluation": {
+    "acquisition": "sequential observation, reveal only selected cells; use common initial exact observations; match total calls including calibration; exact method formulas, tie rules and seeds locked before H9 reward collection",
+    "aggregation": "mean random seeds within episode then equal scenario macro; report each episode; no treating cells as independent trials",
+    "certificate": "max(0,max_{b != a, feasible}(U_upper(b)-U_lower(a))); singleton feasible set has zero; select minimum certificate; ties lower cost then lexicographic allocation",
+    "checkpoints": "common initial; 25/50/75/100 percent of remaining cells (ceil); report total calls, tokens and seconds; no free calibration",
+    "common_initial": "for each accepted query, observe target-only D, L, M with all other images D; count these 3Q cells in every method cost",
+    "methods": [
+      "uniform random remaining-cell order (20 fixed SHA256 seeds)",
+      "singleton-only fixed policy (no extra acquisitions)",
+      "certificate-witness weighted acquisition",
+      "one-step expected byte-weighted certificate reduction using fixed prior"
+    ],
+    "metrics": [
+      "byte-weighted actual simple regret",
+      "byte-weighted certificate",
+      "maximum regret",
+      "actual reward",
+      "fraction of calls to reach certificate tolerance (report censoring)",
+      "full matrix MAE as secondary only",
+      "equal-budget binary and quality oracle comparison"
+    ],
+    "primary": "nominal expected proxy reward and finite-pool simple regret; no target performance claim",
+    "prior": "target singleton reward at matching quality; fixed mixture 0.5 point mass at prior + 0.5 uniform over {0,0.5,1}; exact calibration needed for this replay; no fitting to H8 outcomes",
+    "transfer": "separate target inventory and protocol after proxy policy lock; no Step26D access",
+    "unknown_intervals": "[0,1] until exact scoring; uncertain scores retain intervals; no prior-based narrowing"
+  },
+  "limits": {
+    "episodes": [
+      {
+        "allocations": 9,
+        "episode_alias": "h9ep01",
+        "images": 2,
+        "max_common_calibration_cells": 12,
+        "max_reward_cells": 36,
+        "requested_visual_probes": 4
+      },
+      {
+        "allocations": 27,
+        "episode_alias": "h9ep02",
+        "images": 3,
+        "max_common_calibration_cells": 18,
+        "max_reward_cells": 162,
+        "requested_visual_probes": 6
+      },
+      {
+        "allocations": 9,
+        "episode_alias": "h9ep03",
+        "images": 2,
+        "max_common_calibration_cells": 12,
+        "max_reward_cells": 36,
+        "requested_visual_probes": 4
+      },
+      {
+        "allocations": 9,
+        "episode_alias": "h9ep04",
+        "images": 2,
+        "max_common_calibration_cells": 12,
+        "max_reward_cells": 36,
+        "requested_visual_probes": 4
+      },
+      {
+        "allocations": 9,
+        "episode_alias": "h9ep05",
+        "images": 2,
+        "max_common_calibration_cells": 12,
+        "max_reward_cells": 36,
+        "requested_visual_probes": 4
+      }
+    ],
+    "max_common_calibration_cells": 66,
+    "max_requested_probes": 22,
+    "max_reward_calls": 306,
+    "note": "upper bounds assuming every requested probe passes; full oracle acquisition is not authorized by this metadata lock",
+    "total_allocations": 63
+  },
+  "proxies": {
+    "generation": "one fixed generation request per image, no retries or replacement; exact prompt and generation schema lock in H9b before generation",
+    "request": "two distinct visual propositions per image, grounded in original image alone; no target QA fields",
+    "review": "blind semantic validation before reward inference; original image sufficiency and distinct propositions; reject duplicates, preserve zero-yield episodes",
+    "weights": "equal weight among unique accepted propositions within episode; equal scenario weight; report zero-yield episodes explicitly (no reward optimization metric when no valid query)"
+  },
+  "scope": "new original-train sessions in the same five scenarios; exploratory session-disjoint development; no validation/test or unknown target QA access",
+  "selection": {
+    "eligibility": "at least 6 rounds; 2 or 3 images; exclude all H7 and H8 selected sessions and earlier five development scenarios",
+    "rule": "one per each of five scenarios by SHA256 rank; no replacement; halt if any scenario has no eligible episode",
+    "seed": "BAMO-H9-2026-12-02-v1"
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "packet_id": "7619c6bbaa6306c71da3fe3c71be2a0e8b8f13f3b398e645fd0a96007260bf07",
+  "protocol": "bamo-h9-visual-semantic-review-v1",
+  "reviewer": "chatgpt_model_assisted_single_reviewer",
+  "rows": [
+    {
+      "judgments": {
+        "answer_correct": "yes",
+        "distinct_proposition": "yes",
+        "image_sufficient": "yes",
+        "other_images_plus_text_sufficient": "no",
+        "question_valid": "yes",
+        "scoring_key_valid": "yes",
+        "text_alone_sufficient": "no"
+      },
+      "notes": "The original shows a transparent glazed roof with a beam grid over the atrium. Neither text nor the food image gives this feature.",
+      "review_id": "B001",
+      "rubric": {
+        "criterion_1": "Identifies a skylight or glazed overhead roof over the atrium.",
+        "criterion_2": "Specifies a glass or transparent glazed skylight/roof rather than an opaque roof or ordinary side windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "judgments": {
+        "answer_correct": "yes",
+        "distinct_proposition": "yes",
+        "image_sufficient": "yes",
+        "other_images_plus_text_sufficient": "no",
+        "question_valid": "yes",
+        "scoring_key_valid": "yes",
+        "text_alone_sufficient": "no"
+      },
+      "notes": "The tower lattice appears gold/orange-gold in the illuminated scene. Sunset is a clue, not a statement of its observed color. Score apparent color, not the actual paint.",
+      "review_id": "B002",
+      "rubric": {
+        "criterion_1": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold).",
+        "criterion_2": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "judgments": {
+        "answer_correct": "yes",
+        "distinct_proposition": "yes",
+        "image_sufficient": "yes",
+        "other_images_plus_text_sufficient": "uncertain",
+        "question_valid": "yes",
+        "scoring_key_valid": "yes",
+        "text_alone_sufficient": "uncertain"
+      },
+      "notes": "The white bitten-apple shape is visually correct, but the text explicitly gives the Apple launch context (r003). Text-only sufficiency is uncertain, including with the other image; exclude conservatively.",
+      "review_id": "B003",
+      "rubric": null,
+      "rubric_type": null
+    },
+    {
+      "judgments": {
+        "answer_correct": "yes",
+        "distinct_proposition": "yes",
+        "image_sufficient": "yes",
+        "other_images_plus_text_sufficient": "no",
+        "question_valid": "yes",
+        "scoring_key_valid": "yes",
+        "text_alone_sufficient": "no"
+      },
+      "notes": "The held spoon at the upper left is pale pink. No matching information in the other image or historical text.",
+      "review_id": "B004",
+      "rubric": {
+        "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+        "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "judgments": {
+        "answer_correct": "yes",
+        "distinct_proposition": "yes",
+        "image_sufficient": "yes",
+        "other_images_plus_text_sufficient": "no",
+        "question_valid": "yes",
+        "scoring_key_valid": "yes",
+        "text_alone_sufficient": "no"
+      },
+      "notes": "Original-resolution crop confirms CONCOURSE above the central entrance; ramp/stair terminology is imprecise but the sign location is unambiguous. No text leakage.",
+      "review_id": "B005",
+      "rubric": {
+        "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+        "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "judgments": {
+        "answer_correct": "yes",
+        "distinct_proposition": "yes",
+        "image_sufficient": "yes",
+        "other_images_plus_text_sufficient": "no",
+        "question_valid": "yes",
+        "scoring_key_valid": "yes",
+        "text_alone_sufficient": "no"
+      },
+      "notes": "A raised rear hatch/trunk lid is visible on the white vehicle in the foreground; the open side door is not the upward-raised part.",
+      "review_id": "B006",
+      "rubric": {
+        "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+        "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "judgments": {
+        "answer_correct": "yes",
+        "distinct_proposition": "yes",
+        "image_sufficient": "yes",
+        "other_images_plus_text_sufficient": "no",
+        "question_valid": "yes",
+        "scoring_key_valid": "yes",
+        "text_alone_sufficient": "no"
+      },
+      "notes": "Dark blue edging is visible on the crocheted throw, distinct from the other sofa image and rug. History discusses throws generally but not this trim.",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "judgments": {
+        "answer_correct": "yes",
+        "distinct_proposition": "yes",
+        "image_sufficient": "yes",
+        "other_images_plus_text_sufficient": "no",
+        "question_valid": "yes",
+        "scoring_key_valid": "yes",
+        "text_alone_sufficient": "no"
+      },
+      "notes": "The foreground assembly-line car is white. Factory context does not specify its color.",
+      "review_id": "B008",
+      "rubric": {
+        "criterion_1": "Identifies the assembly-line car as white.",
+        "criterion_2": "Identifies the assembly-line car as white."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "judgments": {
+        "answer_correct": "yes",
+        "distinct_proposition": "yes",
+        "image_sufficient": "yes",
+        "other_images_plus_text_sufficient": "uncertain",
+        "question_valid": "yes",
+        "scoring_key_valid": "yes",
+        "text_alone_sufficient": "no"
+      },
+      "notes": "The target park contains green foliage, but the tower image also contains green foreground trees in a landscaped area. The generic question does not uniquely distinguish the park; other-image sufficiency is uncertain.",
+      "review_id": "B009",
+      "rubric": null,
+      "rubric_type": null
+    },
+    {
+      "judgments": {
+        "answer_correct": "yes",
+        "distinct_proposition": "yes",
+        "image_sufficient": "yes",
+        "other_images_plus_text_sufficient": "no",
+        "question_valid": "yes",
+        "scoring_key_valid": "yes",
+        "text_alone_sufficient": "no"
+      },
+      "notes": "The person at the left wears a black or very dark black shirt. Historical text mentions personal style but gives no shirt color.",
+      "review_id": "B010",
+      "rubric": {
+        "criterion_1": "Identifies the shirt color as black.",
+        "criterion_2": "Identifies the shirt color as black."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "judgments": {
+        "answer_correct": "yes",
+        "distinct_proposition": "yes",
+        "image_sufficient": "yes",
+        "other_images_plus_text_sufficient": "no",
+        "question_valid": "yes",
+        "scoring_key_valid": "yes",
+        "text_alone_sufficient": "no"
+      },
+      "notes": "Clouds above and behind the tower have a visible pink hue. The sunset clue does not specify the actual hue.",
+      "review_id": "B011",
+      "rubric": {
+        "criterion_1": "Identifies the clouds above the tower as pink, including rose pink.",
+        "criterion_2": "Identifies the clouds above the tower as pink, including rose pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "judgments": {
+        "answer_correct": "yes",
+        "distinct_proposition": "yes",
+        "image_sufficient": "yes",
+        "other_images_plus_text_sufficient": "no",
+        "question_valid": "yes",
+        "scoring_key_valid": "yes",
+        "text_alone_sufficient": "no"
+      },
+      "notes": "Three separate seat cushions are visible on the brown sofa. The other sofa image does not establish this count.",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "judgments": {
+        "answer_correct": "yes",
+        "distinct_proposition": "yes",
+        "image_sufficient": "yes",
+        "other_images_plus_text_sufficient": "no",
+        "question_valid": "yes",
+        "scoring_key_valid": "yes",
+        "text_alone_sufficient": "no"
+      },
+      "notes": "A bridge with towers and suspended cables crosses the water in the background. Historical text does not identify the structure.",
+      "review_id": "B013",
+      "rubric": {
+        "criterion_1": "Identifies a bridge spanning the water.",
+        "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "judgments": {
+        "answer_correct": "yes",
+        "distinct_proposition": "yes",
+        "image_sufficient": "yes",
+        "other_images_plus_text_sufficient": "no",
+        "question_valid": "yes",
+        "scoring_key_valid": "yes",
+        "text_alone_sufficient": "no"
+      },
+      "notes": "A pair of chopsticks is visibly being used on the noodles; the spoon is a separate utensil. Text does not specify either utensil.",
+      "review_id": "B014",
+      "rubric": {
+        "criterion_1": "Identifies chopsticks as the utensil used on the noodles.",
+        "criterion_2": "Identifies chopsticks as the utensil used on the noodles."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "judgments": {
+        "answer_correct": "yes",
+        "distinct_proposition": "yes",
+        "image_sufficient": "yes",
+        "other_images_plus_text_sufficient": "no",
+        "question_valid": "yes",
+        "scoring_key_valid": "yes",
+        "text_alone_sufficient": "no"
+      },
+      "notes": "Both individuals wear camouflage-patterned helmets. The two scoring keys form a nested core/precision pair rather than independent facts; no identity or equipment model is needed.",
+      "review_id": "B015",
+      "rubric": {
+        "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+        "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+      },
+      "rubric_type": "atomic"
+    }
+  ]
+}\n

@@ -1,0 +1,2813 @@
+[
+  {
+    "question": "What specific economic concepts does the assistant suggest cryptocurrencies and DeFi embody?",
+    "reference_answer": "Decentralized coordination, contesting central-bank monopolies, and weighing volatility versus permissionless access.",
+    "scoring_key": [
+      "decentralized coordination",
+      "contest central-bank monopolies",
+      "volatility versus permissionless access"
+    ],
+    "evidence": [
+      {
+        "source_id": "r001:assistant",
+        "support": "A natural bridge is cryptocurrencies and DeFi: they embody decentralized coordination, contest central-bank monopolies, and force us to weigh volatility versus permissionless access.",
+        "unit_id": "r001:assistant:01",
+        "start": 0,
+        "end": 182
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r001:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:uniform_evidence:01",
+    "episode_alias": "ep01",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "According to the user, what specific risks are reduced because cryptocurrencies lack a central authority?",
+    "reference_answer": "Inflation risks and government manipulation.",
+    "scoring_key": [
+      "inflation risks",
+      "government manipulation"
+    ],
+    "evidence": [
+      {
+        "source_id": "r003:user",
+        "support": "Unlike traditional currencies, cryptocurrencies are not controlled by any central authority, which can reduce inflation risks and government manipulation.",
+        "unit_id": "r003:user:01",
+        "start": 0,
+        "end": 154
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:uniform_evidence:02",
+    "episode_alias": "ep01",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What specific challenge regarding the value of cryptocurrencies is highlighted in the conversation?",
+    "reference_answer": "Volatility and rapid fluctuation.",
+    "scoring_key": [
+      "volatility",
+      "fluctuate rapidly",
+      "risky investments"
+    ],
+    "evidence": [
+      {
+        "source_id": "r005:user",
+        "support": "One challenge, though, is the volatility of cryptocurrencies.",
+        "unit_id": "r005:user:01",
+        "start": 0,
+        "end": 61
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r005:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:uniform_evidence:03",
+    "episode_alias": "ep01",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "How does the assistant describe the impact of blockchain technology on trust compared to traditional banking?",
+    "reference_answer": "It provides a level of trust that wasn't possible with traditional banking systems.",
+    "scoring_key": [
+      "level of trust",
+      "wasn't possible with traditional banking"
+    ],
+    "evidence": [
+      {
+        "source_id": "r007:assistant",
+        "support": "That’s an important point.",
+        "unit_id": "r007:assistant:01",
+        "start": 0,
+        "end": 26
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r007:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:uniform_evidence:04",
+    "episode_alias": "ep01",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What specific illegal activity do governments fear cryptocurrencies might be used for?",
+    "reference_answer": "Money laundering.",
+    "scoring_key": [
+      "money laundering",
+      "illegal activities"
+    ],
+    "evidence": [
+      {
+        "source_id": "r009:user",
+        "support": " Many governments are concerned about their potential use in illegal activities like money laundering.",
+        "unit_id": "r009:user:02",
+        "start": 53,
+        "end": 155
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r009:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:uniform_evidence:05",
+    "episode_alias": "ep01",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What condition does the user state is necessary for determining the future role of cryptocurrencies in global finance?",
+    "reference_answer": "How well they can integrate with existing financial systems while maintaining their core advantages.",
+    "scoring_key": [
+      "integrate with existing financial systems",
+      "maintaining their core advantages"
+    ],
+    "evidence": [
+      {
+        "source_id": "r011:user",
+        "support": "Ultimately, the role of cryptocurrencies in global finance will depend on how well they can integrate with existing financial systems while maintaining their core advantages.",
+        "unit_id": "r011:user:01",
+        "start": 0,
+        "end": 174
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r011:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:uniform_evidence:06",
+    "episode_alias": "ep01",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What is the title of the chart showing cryptocurrency market capitalization?",
+    "reference_answer": "Market Capitalization of Cryptocurrencies, 2015-22 (USD Billions)",
+    "scoring_key": [
+      "Market Capitalization of Cryptocurrencies",
+      "2015-22"
+    ],
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The chart title reads 'Market Capitalization of Cryptocurrencies, 2015-22 (USD Billions)'",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:direct_generation:01",
+    "episode_alias": "ep01",
+    "method": "direct_generation"
+  },
+  {
+    "question": "Which two categories are compared in the stacked area chart?",
+    "reference_answer": "Bitcoin and Other",
+    "scoring_key": [
+      "Bitcoin",
+      "Other"
+    ],
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The legend on the right side of the chart lists 'Other' and 'Bitcoin'",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:direct_generation:02",
+    "episode_alias": "ep01",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What physical object is depicted in the second image?",
+    "reference_answer": "A black leather wallet with a gold coin",
+    "scoring_key": [
+      "wallet",
+      "leather",
+      "gold coin"
+    ],
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "The image shows a black textured wallet with a gold Bitcoin coin resting on top",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:direct_generation:03",
+    "episode_alias": "ep01",
+    "method": "direct_generation"
+  },
+  {
+    "question": "According to the conversation, what is one advantage of cryptocurrencies regarding government control?",
+    "reference_answer": "They are not controlled by any central authority",
+    "scoring_key": [
+      "not controlled",
+      "central authority"
+    ],
+    "evidence": [
+      {
+        "source_id": "r003:user",
+        "support": "Unlike traditional currencies, cryptocurrencies are not controlled by any central authority, which can reduce inflation risks and government manipulation.",
+        "unit_id": "r003:user:01",
+        "start": 0,
+        "end": 154
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:direct_generation:04",
+    "episode_alias": "ep01",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What specific challenge regarding value stability is mentioned in the discussion?",
+    "reference_answer": "Volatility",
+    "scoring_key": [
+      "volatility",
+      "fluctuate"
+    ],
+    "evidence": [
+      {
+        "source_id": "r005:user",
+        "support": "One challenge, though, is the volatility of cryptocurrencies.",
+        "unit_id": "r005:user:01",
+        "start": 0,
+        "end": 61
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r005:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:direct_generation:05",
+    "episode_alias": "ep01",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What potential benefit for international transactions is attributed to cryptocurrencies?",
+    "reference_answer": "Faster and cheaper transactions across borders",
+    "scoring_key": [
+      "faster",
+      "cheaper",
+      "across borders"
+    ],
+    "evidence": [
+      {
+        "source_id": "r006:user",
+        "support": "Despite the volatility, many believe that the future of global finance lies in cryptocurrencies, as they offer the potential for faster, cheaper transactions across borders.",
+        "unit_id": "r006:user:01",
+        "start": 0,
+        "end": 173
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:direct_generation:06",
+    "episode_alias": "ep01",
+    "method": "direct_generation"
+  },
+  {
+    "question": "According to the chart's legend, which color represents Bitcoin?",
+    "reference_answer": "Red",
+    "scoring_key": [
+      "red",
+      "maroon"
+    ],
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The legend on the right side of the chart shows a red triangle next to the label 'Bitcoin'.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:structured_evidence:01",
+    "episode_alias": "ep01",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What is the approximate market capitalization value shown at the top of the Y-axis in the chart?",
+    "reference_answer": "$2,600",
+    "scoring_key": [
+      "2600",
+      "$2,600"
+    ],
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The top-most label on the vertical Y-axis reads '$2,600'.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:structured_evidence:02",
+    "episode_alias": "ep01",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "Which specific cryptocurrency is mentioned by name in the user's statement during round 2?",
+    "reference_answer": "Bitcoin",
+    "scoring_key": [
+      "bitcoin"
+    ],
+    "evidence": [
+      {
+        "source_id": "r002:user",
+        "support": "Cryptocurrencies like Bitcoin and Ethereum are revolutionizing global finance by offering decentralized alternatives to traditional banking systems.",
+        "unit_id": "r002:user:01",
+        "start": 0,
+        "end": 148
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:structured_evidence:03",
+    "episode_alias": "ep01",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What specific risk associated with cryptocurrencies is highlighted by the user in round 5?",
+    "reference_answer": "Volatility",
+    "scoring_key": [
+      "volatility",
+      "fluctuate"
+    ],
+    "evidence": [
+      {
+        "source_id": "r005:user",
+        "support": "One challenge, though, is the volatility of cryptocurrencies.",
+        "unit_id": "r005:user:01",
+        "start": 0,
+        "end": 61
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r005:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:structured_evidence:04",
+    "episode_alias": "ep01",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What physical object is depicted in the second image?",
+    "reference_answer": "A wallet",
+    "scoring_key": [
+      "wallet",
+      "leather wallet"
+    ],
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "The image displays a black leather bi-fold wallet with gold stitching.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:structured_evidence:05",
+    "episode_alias": "ep01",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "According to the user in round 4, what two benefits does blockchain technology offer?",
+    "reference_answer": "Transparency and security",
+    "scoring_key": [
+      "transparency",
+      "security"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:user",
+        "support": "Blockchain technology, the foundation of most cryptocurrencies, offers transparency and security, making transactions safer and more reliable.",
+        "unit_id": "r004:user:01",
+        "start": 0,
+        "end": 142
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep01:structured_evidence:06",
+    "episode_alias": "ep01",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What is the current state of the living room shown in the first image?",
+    "reference_answer": "It is an empty, unfurnished space with plain walls and flooring.",
+    "scoring_key": [
+      "empty",
+      "unfurnished",
+      "plain"
+    ],
+    "evidence": [
+      {
+        "source_id": "r002:user",
+        "support": "Hi, I want to renovate my living room.",
+        "unit_id": "r002:user:01",
+        "start": 0,
+        "end": 38
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:uniform_evidence:01",
+    "episode_alias": "ep02",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What specific design elements are visible in the vintage glam living room reference photo?",
+    "reference_answer": "The room features a large chandelier, patterned wallpaper, and heavy drapes.",
+    "scoring_key": [
+      "chandelier",
+      "wallpaper",
+      "drapes"
+    ],
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "A dining/living area with ornate lighting fixtures and textured walls.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:uniform_evidence:02",
+    "episode_alias": "ep02",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "How does the bedroom in the third image reflect a minimalist style?",
+    "reference_answer": "It features simple lines, neutral colors, and uncluttered surfaces.",
+    "scoring_key": [
+      "simple",
+      "neutral",
+      "uncluttered"
+    ],
+    "evidence": [
+      {
+        "source_id": "i003",
+        "support": "A bedroom with a plain bed frame, simple wall art, and minimal decor.",
+        "unit_id": "i003"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i003"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:uniform_evidence:03",
+    "episode_alias": "ep02",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What are the key characteristics of the minimalist living room shown in the fourth image?",
+    "reference_answer": "The room has light-colored furniture, clean lines, and a neutral color palette.",
+    "scoring_key": [
+      "light-colored",
+      "clean lines",
+      "neutral"
+    ],
+    "evidence": [
+      {
+        "source_id": "i005",
+        "support": "A living room with a large sectional sofa and simple decor.",
+        "unit_id": "i005"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i005"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:uniform_evidence:04",
+    "episode_alias": "ep02",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What design features does the coffee table in the sixth image have?",
+    "reference_answer": "It has a round shape, a dark top, and gold legs.",
+    "scoring_key": [
+      "round",
+      "dark top",
+      "gold legs"
+    ],
+    "evidence": [
+      {
+        "source_id": "i006",
+        "support": "A set of nesting coffee tables with marble-like tops and metallic frames.",
+        "unit_id": "i006"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i006"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:uniform_evidence:05",
+    "episode_alias": "ep02",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What type of lighting fixture is shown in the seventh image?",
+    "reference_answer": "It is a modern pendant light with multiple hanging bulbs.",
+    "scoring_key": [
+      "pendant",
+      "hanging bulbs",
+      "modern"
+    ],
+    "evidence": [
+      {
+        "source_id": "r018:assistant",
+        "support": " You could choose pendant lights, floor lamps, or table lamps, but make sure the lighting is soft.",
+        "unit_id": "r018:assistant:02",
+        "start": 80,
+        "end": 178
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r018:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:uniform_evidence:06",
+    "episode_alias": "ep02",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What is the current condition of the living room space shown in the first image?",
+    "reference_answer": "It is an empty, unfinished room with bare walls and floors.",
+    "scoring_key": [
+      "empty",
+      "unfinished",
+      "bare"
+    ],
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The image shows a long, empty corridor or room with plain beige walls and no furniture.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:direct_generation:01",
+    "episode_alias": "ep02",
+    "method": "direct_generation"
+  },
+  {
+    "question": "Which specific design style did the user initially express interest in before considering their bedroom?",
+    "reference_answer": "Vintage glam",
+    "scoring_key": [
+      "vintage glam",
+      "vintage"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:user",
+        "support": "I really like the vintage glam style, but my budget is limited, and I’m not sure if it suits my current living room.",
+        "unit_id": "r004:user:01",
+        "start": 0,
+        "end": 116
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:direct_generation:02",
+    "episode_alias": "ep02",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What style does the bedroom in the third image exhibit?",
+    "reference_answer": "Minimalist",
+    "scoring_key": [
+      "minimalist",
+      "clean",
+      "tidy"
+    ],
+    "evidence": [
+      {
+        "source_id": "i003",
+        "support": "The bedroom features a simple bed, neutral colors, and uncluttered surfaces.",
+        "unit_id": "i003"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i003"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:direct_generation:03",
+    "episode_alias": "ep02",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What specific furniture piece is the user asking about in relation to the fourth image?",
+    "reference_answer": "A minimalist living room style",
+    "scoring_key": [
+      "minimalist living room",
+      "living room"
+    ],
+    "evidence": [
+      {
+        "source_id": "r010:user",
+        "support": "Here’s a minimalist living room style I like.",
+        "unit_id": "r010:user:01",
+        "start": 0,
+        "end": 45
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r010:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:direct_generation:04",
+    "episode_alias": "ep02",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What type of sofa is shown in the fifth image?",
+    "reference_answer": "A large, white sectional sofa",
+    "scoring_key": [
+      "sectional",
+      "white",
+      "sofa"
+    ],
+    "evidence": [
+      {
+        "source_id": "i005",
+        "support": "The image displays a large L-shaped white sofa against a wall with a grey art piece.",
+        "unit_id": "i005"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i005"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:direct_generation:05",
+    "episode_alias": "ep02",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What are the main materials visible on the coffee table set in the sixth image?",
+    "reference_answer": "Black marble tops and gold metal legs",
+    "scoring_key": [
+      "marble",
+      "gold",
+      "metal"
+    ],
+    "evidence": [
+      {
+        "source_id": "i006",
+        "support": "The image shows two round tables with black stone surfaces and thin gold-colored metal frames.",
+        "unit_id": "i006"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i006"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:direct_generation:06",
+    "episode_alias": "ep02",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What is the current condition of the living room space shown in the first image?",
+    "reference_answer": "It is an empty, unfinished room with bare walls and floors.",
+    "scoring_key": [
+      "empty",
+      "unfinished",
+      "bare"
+    ],
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The image shows a long, empty corridor or room with plain beige walls and no furniture.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:structured_evidence:01",
+    "episode_alias": "ep02",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "Which specific design style did the user initially express interest in before considering their bedroom's aesthetic?",
+    "reference_answer": "Vintage glam",
+    "scoring_key": [
+      "vintage glam",
+      "vintage"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:user",
+        "support": "I really like the vintage glam style, but my budget is limited, and I’m not sure if it suits my current living room.",
+        "unit_id": "r004:user:01",
+        "start": 0,
+        "end": 116
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:structured_evidence:02",
+    "episode_alias": "ep02",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What style does the bedroom in the third image exhibit?",
+    "reference_answer": "Minimalist",
+    "scoring_key": [
+      "minimalist",
+      "clean",
+      "tidy"
+    ],
+    "evidence": [
+      {
+        "source_id": "i003",
+        "support": "The bedroom features a simple bed, neutral colors, and uncluttered surfaces.",
+        "unit_id": "i003"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i003"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:structured_evidence:03",
+    "episode_alias": "ep02",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What specific furniture piece is the user asking about in relation to the fourth image?",
+    "reference_answer": "A minimalist living room style",
+    "scoring_key": [
+      "minimalist living room",
+      "living room"
+    ],
+    "evidence": [
+      {
+        "source_id": "r010:user",
+        "support": "Here’s a minimalist living room style I like.",
+        "unit_id": "r010:user:01",
+        "start": 0,
+        "end": 45
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r010:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:structured_evidence:04",
+    "episode_alias": "ep02",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What type of sofa is shown in the fifth image?",
+    "reference_answer": "A large, white sectional sofa",
+    "scoring_key": [
+      "sectional",
+      "white",
+      "sofa"
+    ],
+    "evidence": [
+      {
+        "source_id": "i005",
+        "support": "The image displays a large L-shaped white sofa against a wall with a grey art piece.",
+        "unit_id": "i005"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i005"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:structured_evidence:05",
+    "episode_alias": "ep02",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What are the main materials visible on the coffee table set in the sixth image?",
+    "reference_answer": "Black marble tops and gold metal legs",
+    "scoring_key": [
+      "marble",
+      "gold",
+      "metal"
+    ],
+    "evidence": [
+      {
+        "source_id": "i006",
+        "support": "The image shows two round tables with black stone surfaces and thin gold-colored metal frames.",
+        "unit_id": "i006"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i006"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep02:structured_evidence:06",
+    "episode_alias": "ep02",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What color is the top of the skyscraper in the first image?",
+    "reference_answer": "Pink",
+    "scoring_key": [
+      "pink",
+      "magenta",
+      "purple"
+    ],
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The top of the tall, pointed skyscraper is illuminated in bright pink.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:uniform_evidence:01",
+    "episode_alias": "ep03",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What distinctive feature connects the three towers of the hotel complex in the second image?",
+    "reference_answer": "A skybridge",
+    "scoring_key": [
+      "skybridge",
+      "bridge",
+      "platform"
+    ],
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "A large, boat-shaped structure connects the tops of the three main towers.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:uniform_evidence:02",
+    "episode_alias": "ep03",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What does the user say their latest collection blends?",
+    "reference_answer": "Natural fabrics with digitally printed patterns",
+    "scoring_key": [
+      "natural fabrics",
+      "digitally printed patterns"
+    ],
+    "evidence": [
+      {
+        "source_id": "r006:user",
+        "support": " For example, my latest collection blends natural fabrics with digitally printed patterns inspired by Singapore’s architecture.",
+        "unit_id": "r006:user:02",
+        "start": 8,
+        "end": 135
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:uniform_evidence:03",
+    "episode_alias": "ep03",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "How does the user describe the relationship between finance and innovation?",
+    "reference_answer": "A circular system",
+    "scoring_key": [
+      "circular system",
+      "cycle"
+    ],
+    "evidence": [
+      {
+        "source_id": "r009:user",
+        "support": " I think of it as a circular system — finance fuels innovation, and innovation gives back through sustainability.",
+        "unit_id": "r009:user:02",
+        "start": 8,
+        "end": 121
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r009:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:uniform_evidence:04",
+    "episode_alias": "ep03",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What is the user's dream for their fashion label?",
+    "reference_answer": "To establish a global sustainable fashion label that celebrates beauty and drives positive change",
+    "scoring_key": [
+      "global sustainable fashion label",
+      "celebrates beauty",
+      "drives positive change"
+    ],
+    "evidence": [
+      {
+        "source_id": "r011:user",
+        "support": " My dream is to establish a global sustainable fashion label that not only celebrates beauty but also drives positive change — a brand that stands as firmly as London’s skyline and shines as brightly as Singapore’s lights.",
+        "unit_id": "r011:user:02",
+        "start": 49,
+        "end": 271
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r011:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:uniform_evidence:05",
+    "episode_alias": "ep03",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What does the user hope to create for young designers?",
+    "reference_answer": "A community that values creativity and consciousness equally",
+    "scoring_key": [
+      "community",
+      "creativity",
+      "consciousness"
+    ],
+    "evidence": [
+      {
+        "source_id": "r013:user",
+        "support": " I want to create a community that values creativity and consciousness equally.",
+        "unit_id": "r013:user:02",
+        "start": 15,
+        "end": 94
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r013:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:uniform_evidence:06",
+    "episode_alias": "ep03",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "Which specific skyscraper in London did the user describe as seeming to pierce the clouds?",
+    "reference_answer": "The Shard",
+    "scoring_key": [
+      "the shard",
+      "shard"
+    ],
+    "evidence": [
+      {
+        "source_id": "r002:user",
+        "support": " I still remember looking up at the Shard; it seemed to pierce the clouds.",
+        "unit_id": "r002:user:02",
+        "start": 110,
+        "end": 184
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:direct_generation:01",
+    "episode_alias": "ep03",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What specific landmark in Singapore did the user recall standing near while looking out over the skyline?",
+    "reference_answer": "Marina Bay Sands",
+    "scoring_key": [
+      "marina bay sands",
+      "mbs"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:user",
+        "support": " I remember standing near Marina Bay Sands, looking out over the skyline — it felt like witnessing the future of urban design and progress.",
+        "unit_id": "r004:user:02",
+        "start": 101,
+        "end": 240
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:direct_generation:03",
+    "episode_alias": "ep03",
+    "method": "direct_generation"
+  },
+  {
+    "question": "How does the user describe the feeling of Singapore's energy compared to London?",
+    "reference_answer": "Futuristic and efficient",
+    "scoring_key": [
+      "futuristic",
+      "efficient",
+      "interconnected"
+    ],
+    "evidence": [
+      {
+        "source_id": "r003:assistant",
+        "support": " It’s futuristic, efficient, and deeply interconnected.",
+        "unit_id": "r003:assistant:02",
+        "start": 41,
+        "end": 96
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:direct_generation:05",
+    "episode_alias": "ep03",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What specific design element in the user's latest collection is inspired by Singapore's architecture?",
+    "reference_answer": "Digitally printed patterns",
+    "scoring_key": [
+      "digitally printed patterns",
+      "digital prints"
+    ],
+    "evidence": [
+      {
+        "source_id": "r006:user",
+        "support": " For example, my latest collection blends natural fabrics with digitally printed patterns inspired by Singapore’s architecture.",
+        "unit_id": "r006:user:02",
+        "start": 8,
+        "end": 135
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:direct_generation:06",
+    "episode_alias": "ep03",
+    "method": "direct_generation"
+  },
+  {
+    "question": "Which specific skyscraper in London is described by the user as seeming to 'pierce the clouds'?",
+    "reference_answer": "The Shard",
+    "scoring_key": [
+      "the shard",
+      "shard"
+    ],
+    "evidence": [
+      {
+        "source_id": "r002:user",
+        "support": " I still remember looking up at the Shard; it seemed to pierce the clouds.",
+        "unit_id": "r002:user:02",
+        "start": 110,
+        "end": 184
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:structured_evidence:01",
+    "episode_alias": "ep03",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What specific architectural feature of the building in the first image is illuminated with bright pink lights?",
+    "reference_answer": "The spire / top section",
+    "scoring_key": [
+      "spire",
+      "top",
+      "peak",
+      "tip"
+    ],
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The uppermost pointed section of the skyscraper is lit in pink.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:structured_evidence:02",
+    "episode_alias": "ep03",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What specific landmark in Singapore does the user recall standing near while looking out over the skyline?",
+    "reference_answer": "Marina Bay Sands",
+    "scoring_key": [
+      "marina bay sands",
+      "mbs"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:user",
+        "support": " I remember standing near Marina Bay Sands, looking out over the skyline — it felt like witnessing the future of urban design and progress.",
+        "unit_id": "r004:user:02",
+        "start": 101,
+        "end": 240
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:structured_evidence:03",
+    "episode_alias": "ep03",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What distinctive structural element connects the three towers of the hotel complex shown in the second image?",
+    "reference_answer": "A skybridge / rooftop structure",
+    "scoring_key": [
+      "skybridge",
+      "bridge",
+      "rooftop",
+      "top"
+    ],
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "A large horizontal platform connects the tops of the three towers.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:structured_evidence:04",
+    "episode_alias": "ep03",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "How does the user describe the feeling of Singapore's energy compared to London?",
+    "reference_answer": "Futuristic, efficient, and deeply interconnected",
+    "scoring_key": [
+      "futuristic",
+      "efficient",
+      "interconnected"
+    ],
+    "evidence": [
+      {
+        "source_id": "r003:assistant",
+        "support": " It’s futuristic, efficient, and deeply interconnected.",
+        "unit_id": "r003:assistant:02",
+        "start": 41,
+        "end": 96
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:structured_evidence:05",
+    "episode_alias": "ep03",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What specific design philosophy does the user attribute to London's influence on their work?",
+    "reference_answer": "Honoring craftsmanship / respecting heritage",
+    "scoring_key": [
+      "craftsmanship",
+      "heritage",
+      "history"
+    ],
+    "evidence": [
+      {
+        "source_id": "r005:user",
+        "support": " London’s historical richness reminds me to honor craftsmanship, while Singapore’s forward-thinking energy encourages innovation.",
+        "unit_id": "r005:user:02",
+        "start": 57,
+        "end": 186
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r005:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep03:structured_evidence:06",
+    "episode_alias": "ep03",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What specific text is displayed prominently on the digital interface shown in the first image?",
+    "reference_answer": "DATA PROTECTION",
+    "scoring_key": [
+      "data protection"
+    ],
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The text 'DATA PROTECTION' is clearly visible in white capital letters on the right side of the holographic display.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:uniform_evidence:01",
+    "episode_alias": "ep04",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "According to the assistant, what has protecting personal information become in the context of digital trust?",
+    "reference_answer": "A cornerstone",
+    "scoring_key": [
+      "cornerstone"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:assistant",
+        "support": " They remind institutions that privacy isn’t optional — it’s a right, central to public trust and accountability.",
+        "unit_id": "r004:assistant:02",
+        "start": 29,
+        "end": 142
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:uniform_evidence:02",
+    "episode_alias": "ep04",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What metaphor does the assistant use to describe how encryption transforms privacy?",
+    "reference_answer": "A mathematical guarantee",
+    "scoring_key": [
+      "mathematical guarantee"
+    ],
+    "evidence": [
+      {
+        "source_id": "r006:assistant",
+        "support": "Transparency transforms protection into partnership — it empowers users to make informed choices about the digital systems they rely on.",
+        "unit_id": "r006:assistant:01",
+        "start": 0,
+        "end": 136
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:uniform_evidence:03",
+    "episode_alias": "ep04",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What specific text is displayed at the top of the blue interface in the second image?",
+    "reference_answer": "CYBER SECURITY",
+    "scoring_key": [
+      "cyber security"
+    ],
+    "evidence": [
+      {
+        "source_id": "r008:user",
+        "support": "The rise of privacy-focused technologies, such as VPNs and encrypted messaging apps, is empowering people to take control over their digital privacy.",
+        "unit_id": "r008:user:01",
+        "start": 0,
+        "end": 149
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r008:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:uniform_evidence:04",
+    "episode_alias": "ep04",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What does the assistant state is eroded by data breaches in addition to security?",
+    "reference_answer": "Trust",
+    "scoring_key": [
+      "trust"
+    ],
+    "evidence": [
+      {
+        "source_id": "r010:assistant",
+        "support": " Regulation must evolve as fast as innovation does — otherwise the gap between what’s possible and what’s protected keeps widening.",
+        "unit_id": "r010:assistant:02",
+        "start": 5,
+        "end": 136
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r010:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:uniform_evidence:05",
+    "episode_alias": "ep04",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "According to the assistant, what concept evolves into something larger when algorithms begin to interpret personal data?",
+    "reference_answer": "The ethics of privacy",
+    "scoring_key": [
+      "ethics of privacy"
+    ],
+    "evidence": [
+      {
+        "source_id": "r012:assistant",
+        "support": " The moment algorithms begin to interpret or act on personal data, the ethics of privacy evolve into something much larger — the ethics of responsibility.",
+        "unit_id": "r012:assistant:02",
+        "start": 27,
+        "end": 181
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r012:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:uniform_evidence:06",
+    "episode_alias": "ep04",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What specific phrase is displayed in large letters on the digital interface shown in the first image?",
+    "reference_answer": "DATA PROTECTION",
+    "scoring_key": [
+      "data protection"
+    ],
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The text 'DATA PROTECTION' is clearly visible in white capital letters on the right side of the holographic display.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:direct_generation:01",
+    "episode_alias": "ep04",
+    "method": "direct_generation"
+  },
+  {
+    "question": "According to the assistant, what does encryption transform privacy into?",
+    "reference_answer": "A mathematical guarantee",
+    "scoring_key": [
+      "mathematical guarantee"
+    ],
+    "evidence": [
+      {
+        "source_id": "r003:assistant",
+        "support": " Encryption transforms privacy from a promise into a mathematical guarantee — one of the few true shields in cyberspace.",
+        "unit_id": "r003:assistant:02",
+        "start": 8,
+        "end": 128
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:direct_generation:02",
+    "episode_alias": "ep04",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What specific word is written inside the padlock icon in the second image?",
+    "reference_answer": "LOCKED",
+    "scoring_key": [
+      "locked"
+    ],
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "The word 'LOCKED' appears inside the top section of the central padlock graphic.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:direct_generation:03",
+    "episode_alias": "ep04",
+    "method": "direct_generation"
+  },
+  {
+    "question": "Which specific regulation is mentioned by the user as playing a vital role in ensuring companies handle personal data responsibly?",
+    "reference_answer": "GDPR",
+    "scoring_key": [
+      "gdpr"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:user",
+        "support": "Data protection laws, such as GDPR, play a vital role in ensuring companies handle personal data responsibly and securely.",
+        "unit_id": "r004:user:01",
+        "start": 0,
+        "end": 122
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:direct_generation:04",
+    "episode_alias": "ep04",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What does the assistant state is eroded more than security when a data breach occurs?",
+    "reference_answer": "Trust",
+    "scoring_key": [
+      "trust"
+    ],
+    "evidence": [
+      {
+        "source_id": "r009:assistant",
+        "support": "Each breach erodes more than security — it erodes trust.",
+        "unit_id": "r009:assistant:01",
+        "start": 0,
+        "end": 56
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r009:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:direct_generation:05",
+    "episode_alias": "ep04",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What three specific methods does the user suggest individuals can use to protect their privacy?",
+    "reference_answer": "Strong passwords, two-factor authentication, and secure networks",
+    "scoring_key": [
+      "strong passwords",
+      "two-factor authentication",
+      "secure networks"
+    ],
+    "evidence": [
+      {
+        "source_id": "r007:user",
+        "support": "On an individual level, people can also protect their privacy by using strong passwords, two-factor authentication, and secure networks.",
+        "unit_id": "r007:user:01",
+        "start": 0,
+        "end": 136
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r007:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:direct_generation:06",
+    "episode_alias": "ep04",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What specific phrase is displayed in large text on the digital interface shown in the first image?",
+    "reference_answer": "DATA PROTECTION",
+    "scoring_key": [
+      "data protection"
+    ],
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The text 'DATA PROTECTION' is clearly visible in the center of the holographic display.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:structured_evidence:01",
+    "episode_alias": "ep04",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "According to the assistant, what does encryption transform privacy into?",
+    "reference_answer": "A mathematical guarantee",
+    "scoring_key": [
+      "mathematical guarantee"
+    ],
+    "evidence": [
+      {
+        "source_id": "r003:assistant",
+        "support": " Encryption transforms privacy from a promise into a mathematical guarantee — one of the few true shields in cyberspace.",
+        "unit_id": "r003:assistant:02",
+        "start": 8,
+        "end": 128
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:structured_evidence:02",
+    "episode_alias": "ep04",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What specific word is written inside the padlock icon in the second image?",
+    "reference_answer": "LOCKED",
+    "scoring_key": [
+      "locked"
+    ],
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "The word 'LOCKED' is visible inside the top part of the padlock graphic.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:structured_evidence:03",
+    "episode_alias": "ep04",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "Which specific regulation is mentioned by the user as playing a vital role in ensuring companies handle personal data responsibly?",
+    "reference_answer": "GDPR",
+    "scoring_key": [
+      "gdpr"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:user",
+        "support": "Data protection laws, such as GDPR, play a vital role in ensuring companies handle personal data responsibly and securely.",
+        "unit_id": "r004:user:01",
+        "start": 0,
+        "end": 122
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:structured_evidence:04",
+    "episode_alias": "ep04",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What does the assistant state is eroded by data breaches, in addition to security?",
+    "reference_answer": "Trust",
+    "scoring_key": [
+      "trust"
+    ],
+    "evidence": [
+      {
+        "source_id": "r009:assistant",
+        "support": "Each breach erodes more than security — it erodes trust.",
+        "unit_id": "r009:assistant:01",
+        "start": 0,
+        "end": 56
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r009:assistant"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:structured_evidence:05",
+    "episode_alias": "ep04",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What three specific methods does the user suggest individuals can use to protect their privacy?",
+    "reference_answer": "Strong passwords, two-factor authentication, and secure networks",
+    "scoring_key": [
+      "strong passwords",
+      "two-factor authentication",
+      "secure networks"
+    ],
+    "evidence": [
+      {
+        "source_id": "r007:user",
+        "support": "On an individual level, people can also protect their privacy by using strong passwords, two-factor authentication, and secure networks.",
+        "unit_id": "r007:user:01",
+        "start": 0,
+        "end": 136
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r007:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep04:structured_evidence:06",
+    "episode_alias": "ep04",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What type of paper is shown in the notebook image?",
+    "reference_answer": "Graph paper",
+    "scoring_key": [
+      "graph paper",
+      "grid paper"
+    ],
+    "evidence": [
+      {
+        "source_id": "r002:user",
+        "support": "I brought along a novel about cross-cultural communication.",
+        "unit_id": "r002:user:01",
+        "start": 0,
+        "end": 59
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:uniform_evidence:01",
+    "episode_alias": "ep05",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What is the name of the bookstore shown in the image?",
+    "reference_answer": "Galignani",
+    "scoring_key": [
+      "galignani"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:user",
+        "support": "Exactly.",
+        "unit_id": "r004:user:01",
+        "start": 0,
+        "end": 8
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:uniform_evidence:02",
+    "episode_alias": "ep05",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What activity did the user mention doing with their old notebook?",
+    "reference_answer": "Sketching the city skyline",
+    "scoring_key": [
+      "sketching",
+      "drawing"
+    ],
+    "evidence": [
+      {
+        "source_id": "r006:user",
+        "support": "While reading earlier, I paused to sketch a little bit of the city skyline from my window with my old notebook.",
+        "unit_id": "r006:user:01",
+        "start": 0,
+        "end": 111
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:uniform_evidence:03",
+    "episode_alias": "ep05",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What does the user believe progress sometimes requires instead of movement?",
+    "reference_answer": "Awareness",
+    "scoring_key": [
+      "awareness"
+    ],
+    "evidence": [
+      {
+        "source_id": "r008:user",
+        "support": " Sometimes it just requires awareness.",
+        "unit_id": "r008:user:02",
+        "start": 79,
+        "end": 117
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r008:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:uniform_evidence:04",
+    "episode_alias": "ep05",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What language does the user consider buying a book in?",
+    "reference_answer": "French",
+    "scoring_key": [
+      "french"
+    ],
+    "evidence": [
+      {
+        "source_id": "r010:user",
+        "support": "Maybe I’ll buy something in French.",
+        "unit_id": "r010:user:01",
+        "start": 0,
+        "end": 35
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r010:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:uniform_evidence:05",
+    "episode_alias": "ep05",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What does the user feel travel is about, beyond just places?",
+    "reference_answer": "Perspective",
+    "scoring_key": [
+      "perspective"
+    ],
+    "evidence": [
+      {
+        "source_id": "r012:user",
+        "support": " It’s a good reminder that travel isn’t just about places—it’s about perspective.",
+        "unit_id": "r012:user:02",
+        "start": 24,
+        "end": 105
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r012:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:uniform_evidence:06",
+    "episode_alias": "ep05",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What type of paper is shown in the notebook image?",
+    "reference_answer": "Graph paper",
+    "scoring_key": [
+      "graph paper",
+      "grid paper"
+    ],
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The image displays a page with a grid pattern of blue lines.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:direct_generation:01",
+    "episode_alias": "ep05",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What is the name of the bookstore shown in the second image?",
+    "reference_answer": "Galignani",
+    "scoring_key": [
+      "galignani"
+    ],
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "The sign above the shop window reads 'GALIGNANI'.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:direct_generation:02",
+    "episode_alias": "ep05",
+    "method": "direct_generation"
+  },
+  {
+    "question": "According to the plaque on the wall, what distinction does this bookstore hold?",
+    "reference_answer": "It is the first English bookshop established on the continent.",
+    "scoring_key": [
+      "first english bookshop",
+      "established on the continent"
+    ],
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "A stone plaque on the right reads 'THE FIRST ENGLISH BOOKSHOP ESTABLISHED ON THE CONTINENT'.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:direct_generation:03",
+    "episode_alias": "ep05",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What activity did the user mention doing with their old notebook earlier in the evening?",
+    "reference_answer": "Sketching the city skyline",
+    "scoring_key": [
+      "sketch",
+      "skyline"
+    ],
+    "evidence": [
+      {
+        "source_id": "r006:user",
+        "support": "While reading earlier, I paused to sketch a little bit of the city skyline from my window with my old notebook.",
+        "unit_id": "r006:user:01",
+        "start": 0,
+        "end": 111
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:direct_generation:04",
+    "episode_alias": "ep05",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What specific subject matter is the novel the user brought along about?",
+    "reference_answer": "Cross-cultural communication",
+    "scoring_key": [
+      "cross-cultural communication"
+    ],
+    "evidence": [
+      {
+        "source_id": "r002:user",
+        "support": "I brought along a novel about cross-cultural communication.",
+        "unit_id": "r002:user:01",
+        "start": 0,
+        "end": 59
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:direct_generation:05",
+    "episode_alias": "ep05",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What observation did the user make about how Parisians manage their daily routines?",
+    "reference_answer": "Their sense of pace feels intentional, not rushed.",
+    "scoring_key": [
+      "intentional",
+      "not rushed"
+    ],
+    "evidence": [
+      {
+        "source_id": "r003:user",
+        "support": " Their sense of pace feels intentional, not rushed.",
+        "unit_id": "r003:user:02",
+        "start": 74,
+        "end": 125
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:direct_generation:06",
+    "episode_alias": "ep05",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What type of paper is shown in the notebook image?",
+    "reference_answer": "Graph paper",
+    "scoring_key": [
+      "graph paper",
+      "grid paper"
+    ],
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The image displays a page with a grid pattern of blue lines.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:structured_evidence:01",
+    "episode_alias": "ep05",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What is the name displayed on the sign above the bookstore window?",
+    "reference_answer": "GALIGNANI",
+    "scoring_key": [
+      "galignani"
+    ],
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "The sign above the window reads 'GALIGNANI' in white capital letters.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:structured_evidence:02",
+    "episode_alias": "ep05",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "According to the plaque on the wall, what distinction does this bookstore hold?",
+    "reference_answer": "The first English bookshop established on the continent",
+    "scoring_key": [
+      "first english bookshop",
+      "established on the continent"
+    ],
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "A stone plaque on the right reads 'THE FIRST ENGLISH BOOKSHOP ESTABLISHED ON THE CONTINENT'.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:structured_evidence:03",
+    "episode_alias": "ep05",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What activity did the user mention doing with their old notebook while reading?",
+    "reference_answer": "Sketching the city skyline",
+    "scoring_key": [
+      "sketch",
+      "skyline"
+    ],
+    "evidence": [
+      {
+        "source_id": "r006:user",
+        "support": "While reading earlier, I paused to sketch a little bit of the city skyline from my window with my old notebook.",
+        "unit_id": "r006:user:01",
+        "start": 0,
+        "end": 111
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:structured_evidence:04",
+    "episode_alias": "ep05",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What specific aspect of Parisian life did the user observe regarding their daily routines?",
+    "reference_answer": "Their sense of pace feels intentional, not rushed",
+    "scoring_key": [
+      "pace",
+      "intentional",
+      "not rushed"
+    ],
+    "evidence": [
+      {
+        "source_id": "r003:user",
+        "support": " Their sense of pace feels intentional, not rushed.",
+        "unit_id": "r003:user:02",
+        "start": 74,
+        "end": 125
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:structured_evidence:05",
+    "episode_alias": "ep05",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What does the user hope to achieve by reading different cultural narratives?",
+    "reference_answer": "Think more inclusively at work",
+    "scoring_key": [
+      "think more inclusively",
+      "inclusive strategies"
+    ],
+    "evidence": [
+      {
+        "source_id": "r011:user",
+        "support": " Plus, reading different cultural narratives might help me think more inclusively at work.",
+        "unit_id": "r011:user:02",
+        "start": 13,
+        "end": 103
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r011:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep05:structured_evidence:06",
+    "episode_alias": "ep05",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What specific characteristic of blockchain storage is mentioned as preventing unauthorized access to patient data?",
+    "reference_answer": "Immutable way",
+    "scoring_key": [
+      "immutable",
+      "secure, immutable way"
+    ],
+    "evidence": [
+      {
+        "source_id": "r001:user",
+        "support": "As we mentioned before, blockchain technology is transforming healthcare data security by ensuring that patient data is stored in a secure, immutable way, preventing unauthorized access.",
+        "unit_id": "r001:user:01",
+        "start": 0,
+        "end": 186
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r001:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:uniform_evidence:01",
+    "episode_alias": "ep06",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "According to the conversation, what specific feature of blockchain provides an audit trail that increases trust?",
+    "reference_answer": "Transparent records",
+    "scoring_key": [
+      "transparent records",
+      "transparent log"
+    ],
+    "evidence": [
+      {
+        "source_id": "r003:user",
+        "support": "Blockchain’s ability to provide transparent records means that every access to patient data is logged, offering an audit trail that increases trust.",
+        "unit_id": "r003:user:01",
+        "start": 0,
+        "end": 148
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:uniform_evidence:02",
+    "episode_alias": "ep06",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What mechanism is described as automating data sharing agreements to ensure regulatory compliance?",
+    "reference_answer": "Smart contracts",
+    "scoring_key": [
+      "smart contracts",
+      "Smart contracts on the blockchain"
+    ],
+    "evidence": [
+      {
+        "source_id": "r005:user",
+        "support": "Smart contracts on the blockchain can automate data sharing agreements, ensuring that healthcare providers comply with regulations while maintaining patient privacy.",
+        "unit_id": "r005:user:01",
+        "start": 0,
+        "end": 165
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r005:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:uniform_evidence:03",
+    "episode_alias": "ep06",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What specific action can patients take regarding their health data access according to the discussion?",
+    "reference_answer": "Grant and revoke access",
+    "scoring_key": [
+      "grant and revoke access",
+      "maintain control"
+    ],
+    "evidence": [
+      {
+        "source_id": "r007:user",
+        "support": "This level of patient autonomy could lead to more informed decision-making, as patients can ensure their data is only shared with trusted medical professionals.",
+        "unit_id": "r007:user:01",
+        "start": 0,
+        "end": 160
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r007:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:uniform_evidence:04",
+    "episode_alias": "ep06",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What is the ultimate outcome of adopting blockchain in healthcare mentioned in the conversation?",
+    "reference_answer": "Improves the quality of care",
+    "scoring_key": [
+      "improves the quality of care",
+      "patient-centric system"
+    ],
+    "evidence": [
+      {
+        "source_id": "r009:user",
+        "support": "The adoption of blockchain in healthcare could lead to a more secure, efficient, and patient-centric system that ultimately improves the quality of care.",
+        "unit_id": "r009:user:01",
+        "start": 0,
+        "end": 153
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r009:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:uniform_evidence:05",
+    "episode_alias": "ep06",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "What broader concept do the technical choices in healthcare blockchain reflect?",
+    "reference_answer": "How innovation should spread across an economy",
+    "scoring_key": [
+      "how innovation should spread across an economy",
+      "broader economic ideologies"
+    ],
+    "evidence": [
+      {
+        "source_id": "r011:user",
+        "support": "Stepping back, these technical choices seem to reflect bigger questions about how innovation should spread across an economy.",
+        "unit_id": "r011:user:01",
+        "start": 0,
+        "end": 125
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r011:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:uniform_evidence:06",
+    "episode_alias": "ep06",
+    "method": "uniform_evidence"
+  },
+  {
+    "question": "According to the conversation, how does blockchain technology specifically transform healthcare data security?",
+    "reference_answer": "By ensuring patient data is stored in a secure, immutable way and preventing unauthorized access.",
+    "scoring_key": [
+      "secure",
+      "immutable",
+      "preventing unauthorized access"
+    ],
+    "evidence": [
+      {
+        "source_id": "r001:user",
+        "support": "As we mentioned before, blockchain technology is transforming healthcare data security by ensuring that patient data is stored in a secure, immutable way, preventing unauthorized access.",
+        "unit_id": "r001:user:01",
+        "start": 0,
+        "end": 186
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r001:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:direct_generation:01",
+    "episode_alias": "ep06",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What specific risk associated with centralized databases is eliminated by decentralizing healthcare data via blockchain?",
+    "reference_answer": "The likelihood of data breaches.",
+    "scoring_key": [
+      "data breaches",
+      "centralized databases"
+    ],
+    "evidence": [
+      {
+        "source_id": "r002:user",
+        "support": "By decentralizing healthcare data, blockchain eliminates the risks associated with centralized databases, reducing the likelihood of data breaches.",
+        "unit_id": "r002:user:01",
+        "start": 0,
+        "end": 147
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:direct_generation:02",
+    "episode_alias": "ep06",
+    "method": "direct_generation"
+  },
+  {
+    "question": "How does the ability of blockchain to provide transparent records increase trust in healthcare systems?",
+    "reference_answer": "By logging every access to patient data, offering an audit trail.",
+    "scoring_key": [
+      "audit trail",
+      "logged",
+      "transparent records"
+    ],
+    "evidence": [
+      {
+        "source_id": "r003:user",
+        "support": "Blockchain’s ability to provide transparent records means that every access to patient data is logged, offering an audit trail that increases trust.",
+        "unit_id": "r003:user:01",
+        "start": 0,
+        "end": 148
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:direct_generation:03",
+    "episode_alias": "ep06",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What mechanism does blockchain use to ensure that only authorized individuals can access specific health data?",
+    "reference_answer": "Encrypted keys.",
+    "scoring_key": [
+      "encrypted keys",
+      "authorized individuals"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:user",
+        "support": "Furthermore, blockchain ensures that only authorized individuals can access specific health data through encrypted keys, making it much harder for hackers to compromise.",
+        "unit_id": "r004:user:01",
+        "start": 0,
+        "end": 169
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:direct_generation:04",
+    "episode_alias": "ep06",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What function do smart contracts serve regarding data sharing agreements in the context of blockchain healthcare?",
+    "reference_answer": "They automate data sharing agreements to ensure compliance with regulations while maintaining patient privacy.",
+    "scoring_key": [
+      "automate",
+      "compliance",
+      "patient privacy"
+    ],
+    "evidence": [
+      {
+        "source_id": "r005:user",
+        "support": "Smart contracts on the blockchain can automate data sharing agreements, ensuring that healthcare providers comply with regulations while maintaining patient privacy.",
+        "unit_id": "r005:user:01",
+        "start": 0,
+        "end": 165
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r005:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:direct_generation:05",
+    "episode_alias": "ep06",
+    "method": "direct_generation"
+  },
+  {
+    "question": "What specific control does blockchain allow patients to maintain over their health data?",
+    "reference_answer": "The ability to grant and revoke access to different healthcare providers at any time.",
+    "scoring_key": [
+      "grant",
+      "revoke",
+      "access"
+    ],
+    "evidence": [
+      {
+        "source_id": "r006:user",
+        "support": "Blockchain also allows patients to maintain control of their health data, giving them the ability to grant and revoke access to different healthcare providers at any time.",
+        "unit_id": "r006:user:01",
+        "start": 0,
+        "end": 171
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:direct_generation:06",
+    "episode_alias": "ep06",
+    "method": "direct_generation"
+  },
+  {
+    "question": "According to the conversation, how does blockchain technology specifically transform healthcare data security?",
+    "reference_answer": "By ensuring patient data is stored in a secure, immutable way and preventing unauthorized access.",
+    "scoring_key": [
+      "secure",
+      "immutable",
+      "preventing unauthorized access"
+    ],
+    "evidence": [
+      {
+        "source_id": "r001:user",
+        "support": "As we mentioned before, blockchain technology is transforming healthcare data security by ensuring that patient data is stored in a secure, immutable way, preventing unauthorized access.",
+        "unit_id": "r001:user:01",
+        "start": 0,
+        "end": 186
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r001:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:structured_evidence:01",
+    "episode_alias": "ep06",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What specific risk associated with centralized databases does blockchain eliminate by decentralizing healthcare data?",
+    "reference_answer": "The likelihood of data breaches.",
+    "scoring_key": [
+      "data breaches",
+      "centralized databases"
+    ],
+    "evidence": [
+      {
+        "source_id": "r002:user",
+        "support": "By decentralizing healthcare data, blockchain eliminates the risks associated with centralized databases, reducing the likelihood of data breaches.",
+        "unit_id": "r002:user:01",
+        "start": 0,
+        "end": 147
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:structured_evidence:02",
+    "episode_alias": "ep06",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "How does the ability of blockchain to provide transparent records increase trust in healthcare systems?",
+    "reference_answer": "By logging every access to patient data and offering an audit trail.",
+    "scoring_key": [
+      "audit trail",
+      "logged",
+      "transparent records"
+    ],
+    "evidence": [
+      {
+        "source_id": "r003:user",
+        "support": "Blockchain’s ability to provide transparent records means that every access to patient data is logged, offering an audit trail that increases trust.",
+        "unit_id": "r003:user:01",
+        "start": 0,
+        "end": 148
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:structured_evidence:03",
+    "episode_alias": "ep06",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What mechanism does blockchain use to ensure that only authorized individuals can access specific health data?",
+    "reference_answer": "Encrypted keys.",
+    "scoring_key": [
+      "encrypted keys",
+      "authorized individuals"
+    ],
+    "evidence": [
+      {
+        "source_id": "r004:user",
+        "support": "Furthermore, blockchain ensures that only authorized individuals can access specific health data through encrypted keys, making it much harder for hackers to compromise.",
+        "unit_id": "r004:user:01",
+        "start": 0,
+        "end": 169
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:structured_evidence:04",
+    "episode_alias": "ep06",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What function do smart contracts on the blockchain serve regarding data sharing agreements?",
+    "reference_answer": "They automate data sharing agreements to ensure compliance with regulations while maintaining patient privacy.",
+    "scoring_key": [
+      "automate",
+      "compliance",
+      "patient privacy"
+    ],
+    "evidence": [
+      {
+        "source_id": "r005:user",
+        "support": "Smart contracts on the blockchain can automate data sharing agreements, ensuring that healthcare providers comply with regulations while maintaining patient privacy.",
+        "unit_id": "r005:user:01",
+        "start": 0,
+        "end": 165
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r005:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:structured_evidence:05",
+    "episode_alias": "ep06",
+    "method": "structured_evidence"
+  },
+  {
+    "question": "What specific control does blockchain allow patients to maintain over their health data?",
+    "reference_answer": "The ability to grant and revoke access to different healthcare providers at any time.",
+    "scoring_key": [
+      "grant and revoke access",
+      "control"
+    ],
+    "evidence": [
+      {
+        "source_id": "r006:user",
+        "support": "Blockchain also allows patients to maintain control of their health data, giving them the ability to grant and revoke access to different healthcare providers at any time.",
+        "unit_id": "r006:user:01",
+        "start": 0,
+        "end": 171
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:user"
+      ]
+    ],
+    "dependency": "SINGLETON",
+    "audit_status": "pending_semantic_review",
+    "probe_id": "ep06:structured_evidence:06",
+    "episode_alias": "ep06",
+    "method": "structured_evidence"
+  }
+]

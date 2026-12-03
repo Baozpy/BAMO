@@ -1,0 +1,165 @@
+[
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 171,
+        "source_id": "r006:user",
+        "start": 0,
+        "support": "Blockchain also allows patients to maintain control of their health data, giving them the ability to grant and revoke access to different healthcare providers at any time.",
+        "unit_id": "r006:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:user"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q01",
+    "question": "What specific control does blockchain allow patients to maintain over their health data?",
+    "reference_answer": "The ability to grant and revoke access to different healthcare providers at any time.",
+    "rubric": {
+      "criterion_1": "States that patients can grant access to healthcare providers.",
+      "criterion_2": "States that patients can revoke that access at any time (or as they choose)."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "grant",
+      "revoke",
+      "access"
+    ],
+    "source_probe_id": "ep06:direct_generation:06",
+    "source_review_id": "P009"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 186,
+        "source_id": "r001:user",
+        "start": 0,
+        "support": "As we mentioned before, blockchain technology is transforming healthcare data security by ensuring that patient data is stored in a secure, immutable way, preventing unauthorized access.",
+        "unit_id": "r001:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r001:user"
+      ]
+    ],
+    "method": "structured_evidence",
+    "probe_id": "Q02",
+    "question": "According to the conversation, how does blockchain technology specifically transform healthcare data security?",
+    "reference_answer": "By ensuring patient data is stored in a secure, immutable way and preventing unauthorized access.",
+    "rubric": {
+      "criterion_1": "States that patient data are stored securely and immutably (both).",
+      "criterion_2": "States prevention of unauthorized access as part of the described security transformation."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "secure",
+      "immutable",
+      "preventing unauthorized access"
+    ],
+    "source_probe_id": "ep06:structured_evidence:01",
+    "source_review_id": "P030"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 165,
+        "source_id": "r005:user",
+        "start": 0,
+        "support": "Smart contracts on the blockchain can automate data sharing agreements, ensuring that healthcare providers comply with regulations while maintaining patient privacy.",
+        "unit_id": "r005:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r005:user"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q03",
+    "question": "What function do smart contracts serve regarding data sharing agreements in the context of blockchain healthcare?",
+    "reference_answer": "They automate data sharing agreements to ensure compliance with regulations while maintaining patient privacy.",
+    "rubric": {
+      "criterion_1": "States that smart contracts automate data-sharing agreements.",
+      "criterion_2": "States both regulatory compliance and maintenance of patient privacy."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "automate",
+      "compliance",
+      "patient privacy"
+    ],
+    "source_probe_id": "ep06:direct_generation:05",
+    "source_review_id": "P059"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 165,
+        "source_id": "r005:user",
+        "start": 0,
+        "support": "Smart contracts on the blockchain can automate data sharing agreements, ensuring that healthcare providers comply with regulations while maintaining patient privacy.",
+        "unit_id": "r005:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r005:user"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q04",
+    "question": "What mechanism is described as automating data sharing agreements to ensure regulatory compliance?",
+    "reference_answer": "Smart contracts",
+    "rubric": {
+      "criterion_1": "Identifies smart contracts as the mechanism.",
+      "criterion_2": "Specifies smart contracts rather than generic blockchain or encryption alone."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "smart contracts",
+      "Smart contracts on the blockchain"
+    ],
+    "source_probe_id": "ep06:uniform_evidence:03",
+    "source_review_id": "P098"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 148,
+        "source_id": "r003:user",
+        "start": 0,
+        "support": "Blockchain’s ability to provide transparent records means that every access to patient data is logged, offering an audit trail that increases trust.",
+        "unit_id": "r003:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:user"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q05",
+    "question": "According to the conversation, what specific feature of blockchain provides an audit trail that increases trust?",
+    "reference_answer": "Transparent records",
+    "rubric": {
+      "criterion_1": "Identifies transparent records or a transparent log as the feature.",
+      "criterion_2": "Specifically identifies record transparency rather than generic blockchain security or immutability."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "transparent records",
+      "transparent log"
+    ],
+    "source_probe_id": "ep06:uniform_evidence:02",
+    "source_review_id": "P115"
+  }
+]

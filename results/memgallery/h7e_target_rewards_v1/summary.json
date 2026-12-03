@@ -1,0 +1,120 @@
+{
+  "attempted": 164,
+  "by_episode": {
+    "ep01": {
+      "cells": 28,
+      "exact": 28,
+      "failed": 0,
+      "mean_reward_bounds": [
+        0.23214285714285715,
+        0.23214285714285715
+      ]
+    },
+    "ep02": {
+      "cells": 24,
+      "exact": 24,
+      "failed": 0,
+      "mean_reward_bounds": [
+        0.8333333333333334,
+        0.8333333333333334
+      ]
+    },
+    "ep03": {
+      "cells": 0,
+      "exact": 0,
+      "failed": 0,
+      "mean_reward_bounds": null
+    },
+    "ep04": {
+      "cells": 42,
+      "exact": 42,
+      "failed": 0,
+      "mean_reward_bounds": [
+        0.2857142857142857,
+        0.2857142857142857
+      ]
+    },
+    "ep05": {
+      "cells": 56,
+      "exact": 56,
+      "failed": 0,
+      "mean_reward_bounds": [
+        0.39285714285714285,
+        0.39285714285714285
+      ]
+    },
+    "ep06": {
+      "cells": 14,
+      "exact": 14,
+      "failed": 0,
+      "mean_reward_bounds": [
+        0.42857142857142855,
+        0.42857142857142855
+      ]
+    }
+  },
+  "by_subset": {
+    "novel": {
+      "cells": 94,
+      "exact": 94,
+      "failed": 0,
+      "mean_reward_bounds": [
+        0.43617021276595747,
+        0.43617021276595747
+      ]
+    },
+    "overlap": {
+      "cells": 70,
+      "exact": 70,
+      "failed": 0,
+      "mean_reward_bounds": [
+        0.36428571428571427,
+        0.36428571428571427
+      ]
+    }
+  },
+  "cells_sha256": "c6d775cd1960ad6cac7dfb7ff827544c31540d2c1f4f616dd8dfbac546f9dc5b",
+  "complete_exact_oracle": true,
+  "config_hashes": {
+    "ep01": "0b4d75fc07f9b98c4ee5444c3b473b7eb824147da6f2bbc25b8061e49625fd21",
+    "ep02": "598c30b872231bb8c6798f20eba53b3fe4ad6391fb1727be10050e80a9723423",
+    "ep03": "3cb8fe757b72f391d2e148cfbe79198a0a21db93dd297e25847ee01574fc33c2",
+    "ep04": "38a9d16226538862b4af52a69efb559416a4a1e9a9e0ad6b1d03829bf5706d82",
+    "ep05": "c0b410dacfe78644b1430f6c9a6f125479c8f46f5b4694644e20dc0d4a935c1b",
+    "ep06": "14a738bc3504c166d42d9202ef2a88262bb2f51de7945b555af0e5de02b7b2e4"
+  },
+  "context_flag_counts": {},
+  "context_flagged": 0,
+  "cost": {
+    "generated_tokens": {
+      "known_sum": 7351,
+      "missing": 0
+    },
+    "prompt_tokens": {
+      "known_sum": 116819,
+      "missing": 0
+    },
+    "seconds": {
+      "known_sum": 2219.574,
+      "missing": 0
+    }
+  },
+  "counts": {
+    "answered": 0,
+    "failed": 0,
+    "queued": 0,
+    "scored": 164,
+    "started": 0,
+    "unattempted": 0
+  },
+  "exact": 164,
+  "locked_targets_sha256": "6982d9fd01631f18a5f5cc79f0dd3785f330208c4f6c19e50333103a3a4afdda",
+  "manifest_sha256": "e67c5aaf5319b5cdfd047548e222b47d62d4080c6e2e95794514d7681601d733",
+  "order_sha256": "ba4b59ce22f788495808282bd4522d3b37ecfba55314cdbbed548e0d0cc03eb1",
+  "pending_batch": null,
+  "prequery_decision_sha256": "1c4abc5956bd7412a5a3d3b1bd137797f201d31904851bf8c9adb31407cb52ff",
+  "protocol": "bamo-h7e-target-reward-collection-v1",
+  "scope": "Exploratory original-train target evaluation; no test data; fixed pre-query decisions; reported context counters not certified",
+  "script_sha256": "4700c6ae8cf3943d78a0f81ad92fc419c431615cac92c618fc6293536cc5eee3",
+  "total_cells": 164
+}

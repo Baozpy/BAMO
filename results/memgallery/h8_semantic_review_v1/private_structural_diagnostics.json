@@ -1,0 +1,544 @@
+[
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_structural_coverage_exact": {
+      "denominator": 1517385870,
+      "numerator": 1490957077
+    },
+    "accepted_structural_weighted_coverage": 0.9825826814902395,
+    "all_pairs_covered": 118,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 2
+      },
+      "text_image_AND": {
+        "structural_accept": 1
+      },
+      "text_singleton": {
+        "structural_accept": 3
+      }
+    },
+    "episode": "h8ep01",
+    "method": "direct_generation",
+    "positive_pairs_covered": 103,
+    "reject_reasons": {},
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 3,
+    "accepted_structural_coverage_exact": {
+      "denominator": 505795290,
+      "numerator": 383014999
+    },
+    "accepted_structural_weighted_coverage": 0.7572529965630957,
+    "all_pairs_covered": 88,
+    "by_kind": {
+      "image_singleton": {
+        "structural_reject": 2
+      },
+      "text_image_AND": {
+        "structural_reject": 1
+      },
+      "text_singleton": {
+        "structural_accept": 3
+      }
+    },
+    "episode": "h8ep01",
+    "method": "uniform_evidence",
+    "positive_pairs_covered": 78,
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 3
+    },
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 4,
+    "accepted_structural_coverage_exact": {
+      "denominator": 758692935,
+      "numerator": 729725201
+    },
+    "accepted_structural_weighted_coverage": 0.9618188958092776,
+    "all_pairs_covered": 112,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 1,
+        "structural_reject": 1
+      },
+      "text_image_AND": {
+        "structural_reject": 1
+      },
+      "text_singleton": {
+        "structural_accept": 3
+      }
+    },
+    "episode": "h8ep01",
+    "method": "structured_evidence",
+    "positive_pairs_covered": 98,
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 2
+    },
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_structural_coverage_exact": {
+      "denominator": 1,
+      "numerator": 1
+    },
+    "accepted_structural_weighted_coverage": 1.0,
+    "all_pairs_covered": 120,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 2
+      },
+      "text_image_AND": {
+        "structural_accept": 1
+      },
+      "text_singleton": {
+        "structural_accept": 3
+      }
+    },
+    "episode": "h8ep01",
+    "method": "allocation_discriminative",
+    "positive_pairs_covered": 105,
+    "reject_reasons": {},
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_structural_coverage_exact": {
+      "denominator": 1,
+      "numerator": 1
+    },
+    "accepted_structural_weighted_coverage": 1.0,
+    "all_pairs_covered": 91,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 2
+      },
+      "text_image_AND": {
+        "structural_accept": 1
+      },
+      "text_singleton": {
+        "structural_accept": 3
+      }
+    },
+    "episode": "h8ep02",
+    "method": "direct_generation",
+    "positive_pairs_covered": 78,
+    "reject_reasons": {},
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 5,
+    "accepted_structural_coverage_exact": {
+      "denominator": 10758748,
+      "numerator": 9556851
+    },
+    "accepted_structural_weighted_coverage": 0.8882865366862389,
+    "all_pairs_covered": 87,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 2
+      },
+      "text_image_AND": {
+        "structural_reject": 1
+      },
+      "text_singleton": {
+        "structural_accept": 3
+      }
+    },
+    "episode": "h8ep02",
+    "method": "uniform_evidence",
+    "positive_pairs_covered": 74,
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 1
+    },
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_structural_coverage_exact": {
+      "denominator": 1,
+      "numerator": 1
+    },
+    "accepted_structural_weighted_coverage": 1.0,
+    "all_pairs_covered": 91,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 2
+      },
+      "text_image_AND": {
+        "structural_accept": 1
+      },
+      "text_singleton": {
+        "structural_accept": 3
+      }
+    },
+    "episode": "h8ep02",
+    "method": "structured_evidence",
+    "positive_pairs_covered": 78,
+    "reject_reasons": {},
+    "requested": 6
+  },
+  {
+    "abstain": 6,
+    "accepted": 0,
+    "accepted_structural_coverage_exact": {
+      "denominator": 1,
+      "numerator": 0
+    },
+    "accepted_structural_weighted_coverage": 0.0,
+    "all_pairs_covered": 0,
+    "by_kind": {
+      "image_singleton": {
+        "abstain": 2
+      },
+      "text_image_AND": {
+        "abstain": 1
+      },
+      "text_singleton": {
+        "abstain": 3
+      }
+    },
+    "episode": "h8ep02",
+    "method": "allocation_discriminative",
+    "positive_pairs_covered": 0,
+    "reject_reasons": {},
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_structural_coverage_exact": {
+      "denominator": 1,
+      "numerator": 1
+    },
+    "accepted_structural_weighted_coverage": 1.0,
+    "all_pairs_covered": 91,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 2
+      },
+      "text_image_AND": {
+        "structural_accept": 1
+      },
+      "text_singleton": {
+        "structural_accept": 3
+      }
+    },
+    "episode": "h8ep03",
+    "method": "direct_generation",
+    "positive_pairs_covered": 78,
+    "reject_reasons": {},
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_structural_coverage_exact": {
+      "denominator": 1414953540,
+      "numerator": 1231866287
+    },
+    "accepted_structural_weighted_coverage": 0.8706054666642977,
+    "all_pairs_covered": 87,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 2
+      },
+      "text_image_AND": {
+        "structural_accept": 1
+      },
+      "text_singleton": {
+        "structural_accept": 3
+      }
+    },
+    "episode": "h8ep03",
+    "method": "uniform_evidence",
+    "positive_pairs_covered": 74,
+    "reject_reasons": {},
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_structural_coverage_exact": {
+      "denominator": 1,
+      "numerator": 1
+    },
+    "accepted_structural_weighted_coverage": 1.0,
+    "all_pairs_covered": 91,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 2
+      },
+      "text_image_AND": {
+        "structural_accept": 1
+      },
+      "text_singleton": {
+        "structural_accept": 3
+      }
+    },
+    "episode": "h8ep03",
+    "method": "structured_evidence",
+    "positive_pairs_covered": 78,
+    "reject_reasons": {},
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 4,
+    "accepted_structural_coverage_exact": {
+      "denominator": 235825590,
+      "numerator": 200737879
+    },
+    "accepted_structural_weighted_coverage": 0.8512133013215402,
+    "all_pairs_covered": 81,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 1,
+        "structural_reject": 1
+      },
+      "text_image_AND": {
+        "structural_accept": 1
+      },
+      "text_singleton": {
+        "structural_accept": 2,
+        "structural_reject": 1
+      }
+    },
+    "episode": "h8ep03",
+    "method": "allocation_discriminative",
+    "positive_pairs_covered": 69,
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 2
+    },
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 5,
+    "accepted_structural_coverage_exact": {
+      "denominator": 13230525,
+      "numerator": 11638856
+    },
+    "accepted_structural_weighted_coverage": 0.879697215341039,
+    "all_pairs_covered": 87,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 2
+      },
+      "text_image_AND": {
+        "structural_accept": 1
+      },
+      "text_singleton": {
+        "structural_accept": 2,
+        "structural_reject": 1
+      }
+    },
+    "episode": "h8ep04",
+    "method": "direct_generation",
+    "positive_pairs_covered": 74,
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 1
+    },
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 3,
+    "accepted_structural_coverage_exact": {
+      "denominator": 2646105,
+      "numerator": 1680199
+    },
+    "accepted_structural_weighted_coverage": 0.6349706455337184,
+    "all_pairs_covered": 76,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 2
+      },
+      "text_image_AND": {
+        "structural_reject": 1
+      },
+      "text_singleton": {
+        "structural_accept": 1,
+        "structural_reject": 2
+      }
+    },
+    "episode": "h8ep04",
+    "method": "uniform_evidence",
+    "positive_pairs_covered": 64,
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 3
+    },
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 4,
+    "accepted_structural_coverage_exact": {
+      "denominator": 5292210,
+      "numerator": 3385661
+    },
+    "accepted_structural_weighted_coverage": 0.6397442656281591,
+    "all_pairs_covered": 78,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 2
+      },
+      "text_image_AND": {
+        "structural_accept": 1
+      },
+      "text_singleton": {
+        "structural_accept": 1,
+        "structural_reject": 2
+      }
+    },
+    "episode": "h8ep04",
+    "method": "structured_evidence",
+    "positive_pairs_covered": 65,
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 2
+    },
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 0,
+    "accepted_structural_coverage_exact": {
+      "denominator": 1,
+      "numerator": 0
+    },
+    "accepted_structural_weighted_coverage": 0.0,
+    "all_pairs_covered": 0,
+    "by_kind": {
+      "image_singleton": {
+        "structural_reject": 2
+      },
+      "text_image_AND": {
+        "structural_reject": 1
+      },
+      "text_singleton": {
+        "structural_reject": 3
+      }
+    },
+    "episode": "h8ep04",
+    "method": "allocation_discriminative",
+    "positive_pairs_covered": 0,
+    "reject_reasons": {
+      "Key not in reference or leaked in question": 6
+    },
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_structural_coverage_exact": {
+      "denominator": 1,
+      "numerator": 1
+    },
+    "accepted_structural_weighted_coverage": 1.0,
+    "all_pairs_covered": 91,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 2
+      },
+      "text_image_AND": {
+        "structural_accept": 1
+      },
+      "text_singleton": {
+        "structural_accept": 3
+      }
+    },
+    "episode": "h8ep05",
+    "method": "direct_generation",
+    "positive_pairs_covered": 78,
+    "reject_reasons": {},
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_structural_coverage_exact": {
+      "denominator": 92117025,
+      "numerator": 82252619
+    },
+    "accepted_structural_weighted_coverage": 0.8929144096870258,
+    "all_pairs_covered": 87,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 2
+      },
+      "text_image_AND": {
+        "structural_accept": 1
+      },
+      "text_singleton": {
+        "structural_accept": 3
+      }
+    },
+    "episode": "h8ep05",
+    "method": "uniform_evidence",
+    "positive_pairs_covered": 74,
+    "reject_reasons": {},
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_structural_coverage_exact": {
+      "denominator": 1,
+      "numerator": 1
+    },
+    "accepted_structural_weighted_coverage": 1.0,
+    "all_pairs_covered": 91,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 2
+      },
+      "text_image_AND": {
+        "structural_accept": 1
+      },
+      "text_singleton": {
+        "structural_accept": 3
+      }
+    },
+    "episode": "h8ep05",
+    "method": "structured_evidence",
+    "positive_pairs_covered": 78,
+    "reject_reasons": {},
+    "requested": 6
+  },
+  {
+    "abstain": 0,
+    "accepted": 6,
+    "accepted_structural_coverage_exact": {
+      "denominator": 1,
+      "numerator": 1
+    },
+    "accepted_structural_weighted_coverage": 1.0,
+    "all_pairs_covered": 91,
+    "by_kind": {
+      "image_singleton": {
+        "structural_accept": 2
+      },
+      "text_image_AND": {
+        "structural_accept": 1
+      },
+      "text_singleton": {
+        "structural_accept": 3
+      }
+    },
+    "episode": "h8ep05",
+    "method": "allocation_discriminative",
+    "positive_pairs_covered": 78,
+    "reject_reasons": {},
+    "requested": 6
+  }
+]

@@ -1,0 +1,139 @@
+{
+  "answer_endpoint": "/api/chat",
+  "arm_count": 14,
+  "block_rounds": [
+    [
+      "r001",
+      "r002"
+    ],
+    [
+      "r003",
+      "r004",
+      "r005"
+    ],
+    [
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010",
+      "r011"
+    ]
+  ],
+  "budget": "UTF-8 retained user and assistant payload bytes plus compressed JPEG bytes; excludes fixed scaffold and question",
+  "cell_count": 70,
+  "episode_alias": "ep06",
+  "files": {
+    "allocations.json": "fc761e984902e24bcfb02bc4e5098d62a3f827f4d1ececaa307e2635fa063cba",
+    "cells.json": "a0c23bfe6672e043369ccc1f1a9642cbb2704bb0f9dfc7d54b867cb887cd0add",
+    "image_manifest.json": "6208ecd94b6bf6df2a05902a15c1b8da1d43b4caf71eff0ff20ff40eb381c5aa",
+    "images/19f9aae32378c6d8aaa723acd37af99ca2d5a54a58aba9996a5d5853a714af47.jpg": "19f9aae32378c6d8aaa723acd37af99ca2d5a54a58aba9996a5d5853a714af47",
+    "images/5e8a3aa00fc4d7285ded9b65a8c04efffc460f785cef866159f2e2d589317cb5.jpg": "5e8a3aa00fc4d7285ded9b65a8c04efffc460f785cef866159f2e2d589317cb5",
+    "probes.json": "bc240c4da57b6699a6fb850e5be4304dac18dbeea643dd5e11c3bb464d1fd421",
+    "prompts/A00_Q01.txt": "724c806e6e89e33acaaf94b32ccf02bff925d2ea064dec6a69bde8597b4b4362",
+    "prompts/A00_Q02.txt": "e1aeb1c3144230f218cc3e4e492a0209c7eb0de3888e2fbb5c82cad22e035bce",
+    "prompts/A00_Q03.txt": "3724921ca9d6f8e2ace2c4ce705ce2f926485c336ee65125392a67d41a520f43",
+    "prompts/A00_Q04.txt": "5c8aae5a3c6d9bce648f438bbb6b260afd9ea5bc12efccd7b4494a51fe0c4a1f",
+    "prompts/A00_Q05.txt": "1c383676503dfc3982ed1d2d66a615ddc82ec56a27b3e86e036bed0a429cccc0",
+    "prompts/A01_Q01.txt": "dc967019c79e05d64a51d1fbb29fe6f2a2e5320fb44c2ad3850694cd2b6239a5",
+    "prompts/A01_Q02.txt": "b4bb0ffb51c09cb055fc4db8f55fda2f274fe6647c5aef5f77818b2780c36e44",
+    "prompts/A01_Q03.txt": "e6f2d69b400472288bf65ee8921a71cbcdf2c2c3e8ed7818df8c4784504fb210",
+    "prompts/A01_Q04.txt": "1aed19fd3d65670d916e013d7d0808a9b86608c160c63722f8a92015b641a613",
+    "prompts/A01_Q05.txt": "c2507bda934a56b6e323ccd60740c9e84a45a85b4771f9812b7b8f98a3dea84d",
+    "prompts/A02_Q01.txt": "f02a7e84f602c7e6405fd2ba5394d3b80469e7fddf46c6f572c35e25baa49b8a",
+    "prompts/A02_Q02.txt": "30a54333222fc3557b19da6ded300ea29825317c6041f711aa92c865a89a02fc",
+    "prompts/A02_Q03.txt": "fcab17dfb9f3ae4a72cf5ee77287b5efb05d068316179a76acd38bf148618507",
+    "prompts/A02_Q04.txt": "0a2288ed2c53009047ca15f500e199de6280db65ff73a3a1e8f9630a1fc5feb3",
+    "prompts/A02_Q05.txt": "c23b48ea83a5171d2408a9673c72f389489a2e493dcb7f397ad1a9f4e5ef1420",
+    "prompts/A03_Q01.txt": "941182ca51fe4103b73f42169539ef206a5cbe6d4a540896a1cb1da89ad2caa9",
+    "prompts/A03_Q02.txt": "89e1ab98313d3b0bd6431ef8957b520ceef6e0aa653db9b057717bd1d426a0cd",
+    "prompts/A03_Q03.txt": "b53bcfa716bcb9cdd0de6674d8bc96a4685364acbfe4d50598bade6c50b3e6c1",
+    "prompts/A03_Q04.txt": "9eb5ad512b543a1fdf7b5913e212c517e49a4650bc37c1aec84f8293d5af910e",
+    "prompts/A03_Q05.txt": "c0cf9ed3867c0cc3c0d36fe5fbe259099285338e2ff8f8506dc447394945e654",
+    "prompts/A04_Q01.txt": "7c81b4fa1780c49bb8b1507b4847b75776da8257a190ae61c3e9d47d20d33857",
+    "prompts/A04_Q02.txt": "ad1ee2efc27fe513ea4e470d2232b76f9ee932824445aae6de598d0f4249ff25",
+    "prompts/A04_Q03.txt": "91c20d33980fc8b4a996242564e8c0d5cb468c42da3d8ae0b59eb2e9b5e9ba33",
+    "prompts/A04_Q04.txt": "9335603bb97f191c917755c371187dba83dd4a20640fa849fd1c517a88d095ff",
+    "prompts/A04_Q05.txt": "c1d4d2f67e86902a501dd44bccc49b1ed07069ee69be5743abf067c936bd139a",
+    "prompts/A05_Q01.txt": "5e87cae8bcb76227d18d0eb2e97e7ecc5bce75f646c4bbe2e4dac7146cb5a584",
+    "prompts/A05_Q02.txt": "be1b269a5097c86974761a692d61dfd9bd1ee5781f6f07e97dfd65e4fc29350f",
+    "prompts/A05_Q03.txt": "e667e2764dad32b8f69e6acc4dd6b0e40f313f59f8a9b25767e67b2fac6dcacf",
+    "prompts/A05_Q04.txt": "b5e185adcecc570135d16beb6d95931b4020b5383f6959a487ce0892b2e6e0ac",
+    "prompts/A05_Q05.txt": "f827e92ebeaf047fc42e8b622c4da1e627e5b999b981f7e2280231fe96fbdea5",
+    "prompts/A06_Q01.txt": "335b1f8ccfe32ae44a9928410ab8dece68e0b39233ef37dd5529cc860a60eec2",
+    "prompts/A06_Q02.txt": "2908ab36008c6899e50d1d8bdf7a43ab0cad2a056f3fc956f21133fd16ccbe31",
+    "prompts/A06_Q03.txt": "4530009fd028fb6f61b383df11badb0da58f3f2b11787b6b9a6d97ae57cc9fd8",
+    "prompts/A06_Q04.txt": "d686bd8d4c59f0893b614bbefa9697b4e1b3e3d9f960a3e3cc66487bb763139b",
+    "prompts/A06_Q05.txt": "50f1cdcfcb2ada2c93dc0f7ad699e44d17fbc0dab964f4a65018c400574a4502",
+    "prompts/A07_Q01.txt": "e566612718a660b10b1ed6a7f03eeff228a9819e51ef4f4a3226170b9acf8287",
+    "prompts/A07_Q02.txt": "38b725ca914f7d3fd1360842d643c80cf0e1ac4b43055b114c62bacfa3f4985a",
+    "prompts/A07_Q03.txt": "a389c15473bf17c364c9a603e753bc2ce4b5f3ac3eef962536a607af29a3dc61",
+    "prompts/A07_Q04.txt": "5cc41196618222e3b7e17928a5a0e51b69eebd269357dd17c5a37accc42bee50",
+    "prompts/A07_Q05.txt": "281758e93f9b0f19ddffc28c16b30794dd15fd6c807d7adfea6b7d47d035ccc8",
+    "prompts/A08_Q01.txt": "3a84dc0e6f7034d88f701ff6f146da9637b0b35849407c6bea8993ecb9b57f3d",
+    "prompts/A08_Q02.txt": "1db3e472162ead5093b8570ab30cd83e47567cf78c54d23f58dda6e5445116cd",
+    "prompts/A08_Q03.txt": "a08a23f864c0fd2591339f26284d9bcc1ead1cd92b04866739971b71efb520c1",
+    "prompts/A08_Q04.txt": "0e0de69e1cf0f30352a9f17a2942fdb2f4c50576d72e6ab7396e8ea274b4a6a6",
+    "prompts/A08_Q05.txt": "62e2352b87839415c5b0c4d1b3d776d1caa6cc49775fa15248a99e091795caf3",
+    "prompts/A09_Q01.txt": "6ea49fbef8f7310d441554aebf5fb70188655baf4a8d8a35b01a585c638d151f",
+    "prompts/A09_Q02.txt": "7b8d225d06b035ea84cda878647e7bcafa9a767af2dc3e196aa1de03ebdf1233",
+    "prompts/A09_Q03.txt": "0ba0f8f81038b26d523a2b501536c36cffac38c440a41175a69e8238cc0eaffa",
+    "prompts/A09_Q04.txt": "9656f7331528831cae97424e992f67dea61cefae199f978fef8dd2878372000a",
+    "prompts/A09_Q05.txt": "89986716292eb8e3119ee4cab11084beef3e654a55311f36a7dd37f01bca59b7",
+    "prompts/A10_Q01.txt": "3226b2cef09920075581581ef5aefa53effd55c444597031a7e3f95c3bde2ed2",
+    "prompts/A10_Q02.txt": "aefc7a81b554c639a79e69d616dabfb7b7577a6e4285b224e99db5336728363d",
+    "prompts/A10_Q03.txt": "c6fb4564b39d5f4a5f6a08e2653a9187a31f0fa6e9030948c67138d599a4837f",
+    "prompts/A10_Q04.txt": "d4c1f7198e66b6133c32600a4ca8ac90d38562e595283f297d92501e6100c231",
+    "prompts/A10_Q05.txt": "ba36a6271119823732a1dbce60806cf6630c85f59370e211ef8fb6b88753f51c",
+    "prompts/A11_Q01.txt": "e353f24b563c67b3fe7907c0971cfc75835c86108af9d12cb4f9d25d68bc98db",
+    "prompts/A11_Q02.txt": "013f97fbbdadce5273ae68d27b0b153778982a072799ca5a72cbc4806bc9e512",
+    "prompts/A11_Q03.txt": "538616a47bed61c16c794defbd329f957327a739e4913787f36c9bed98a9c143",
+    "prompts/A11_Q04.txt": "60c30fb6f4391762442c1292f64f0b137b40a70b88daffb98f1e1cd6985bd787",
+    "prompts/A11_Q05.txt": "54d16026e506a931025c097e86d1f3c15de0c8acba552fd47d7a895b5bb79e43",
+    "prompts/A12_Q01.txt": "0446d6b436d0e2fc58375711ce02c71822b283a83a0aadd15e6e2b22480afa3c",
+    "prompts/A12_Q02.txt": "2f79ded76fc03ff9da3bbf4943f8ecef14a9108d9f2cc4afc54050fad1e43727",
+    "prompts/A12_Q03.txt": "b4418d9553766d92ab2b55430a15768063e1dddbbb941326d0b0edc3887769ce",
+    "prompts/A12_Q04.txt": "1f27d9f1db5674c1dc76f7653ccb629f76c38bb59331d300d67d778714931d42",
+    "prompts/A12_Q05.txt": "918a889a405924ec32aa02bb31ef1348348656b54b3d2dd6132aa9539808f91a",
+    "prompts/A13_Q01.txt": "e6ed23699341369fdd8e233ca715d61745353bc9348b40c3ec4cf10fa8292362",
+    "prompts/A13_Q02.txt": "11c27dd89c49b466cf31ca1eb3ed062b10790bf12f10dc72ce0126d5036e0739",
+    "prompts/A13_Q03.txt": "09e3b437db118da67c238a8e19eb11b365eedc4dffaefa97689233a226aaa23f",
+    "prompts/A13_Q04.txt": "517be7325fe2c446806f1a7588935c39d0b47c27889456027bc3d66bcabb9bfb",
+    "prompts/A13_Q05.txt": "f5b100b756d81b722121690071befdb49d5ebcc83016bd7550a9fbdb1f63486e"
+  },
+  "images": {
+    "19f9aae32378c6d8aaa723acd37af99ca2d5a54a58aba9996a5d5853a714af47": {
+      "bytes": 5222,
+      "dimensions": [
+        128,
+        85
+      ]
+    },
+    "5e8a3aa00fc4d7285ded9b65a8c04efffc460f785cef866159f2e2d589317cb5": {
+      "bytes": 3423,
+      "dimensions": [
+        128,
+        72
+      ]
+    }
+  },
+  "locked_probes_sha256": "e68622f786e7d7b4c0c5067707a1d0f9dc9b5c00113baff6d0a530fbd81b31f9",
+  "manifest_hashes": {
+    "allocations.json": "fc761e984902e24bcfb02bc4e5098d62a3f827f4d1ececaa307e2635fa063cba",
+    "cells.json": "a0c23bfe6672e043369ccc1f1a9642cbb2704bb0f9dfc7d54b867cb887cd0add",
+    "probes.json": "bc240c4da57b6699a6fb850e5be4304dac18dbeea643dd5e11c3bb464d1fd421"
+  },
+  "model": "qwen3.5:27b",
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "options": {
+    "num_ctx": 8192,
+    "num_predict": 512,
+    "seed": 2026,
+    "temperature": 0
+  },
+  "primary_reward": "answer correctness only; all intervals initially unknown; evidence availability is diagnostic metadata only",
+  "probe_count": 5,
+  "protocol": "bamo-h7-allocation-pools-v1",
+  "source_archive_sha256": "ede6a707d55093844641fc4dd172f0c70ba18709434280c0bdfbf5043e6d7596",
+  "think": false
+}

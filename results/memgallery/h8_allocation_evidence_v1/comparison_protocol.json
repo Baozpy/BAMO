@@ -1,0 +1,66 @@
+{
+  "analysis": "report requested/generated/accepted/unique per method; structural coverage planned and accepted; weighted identical reward vector pair fraction and mean absolute contrast (on exact cells only, missing intervals reported); compare equal-effective-probe-count sensitivity with deterministic hash subsample; macro equal scenario weight, all five sessions including zero yields; target protocol lock before accessing target QA fields; no test",
+  "candidates": "all round text singletons; all original image singletons; text-image pairs with text round within one index of an image occurrence; same universe for three evidence-guided methods; direct generation receives the same slot type quotas without anchors",
+  "caveat": "structural coverage is a surrogate, not measured reward or target transfer. H8c must lock actual evidence schedules and prompt text before generation; no post-output changes.",
+  "evaluation": {
+    "image_encoding": "H7 thumbnail 128x128 RGB EXIF transpose LANCZOS JPEG quality 90; no upscale",
+    "instruction": "Answer the evaluation question using the provided historical conversation and available images. Treat historical image IDs as fixed identifiers, not as proof that an image is available. Use historical text when sufficient. If evidence is insufficient, say so. Do not invent facts. Answer directly in at most 80 words. For a question asking which image, return the exact historical image ID or IDs only.",
+    "model": "qwen3.5:27b",
+    "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "options": {
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "seed": 2026,
+      "temperature": 0
+    },
+    "primary_reward": "answer correctness only; two fixed binary criteria; uncertain remains interval",
+    "think": false
+  },
+  "evidence": "round = both user and assistant text, rubric must identify exact supported proposition; AND requires both modalities necessary, no text-only substitute or independent redundant evidence",
+  "generation": {
+    "model": "qwen3.5:27b",
+    "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "num_ctx": 16384,
+    "num_predict": 4096,
+    "original_images": true,
+    "retries": 0,
+    "seed": 2026,
+    "temperature": 0,
+    "think": false
+  },
+  "generation_calls_per_episode_method": 1,
+  "methods": [
+    "direct_generation",
+    "uniform_evidence",
+    "structured_evidence",
+    "allocation_discriminative"
+  ],
+  "pair_weight": "for each sorted distinct budget B, interval width / Bmax; distribute equally over unordered feasible pairs; singleton intervals contribute zero; terminal weight zero; normalize positive total to one per episode; report terminal separately",
+  "planned_generation_calls": 20,
+  "protocol": "bamo-h8-probe-comparison-v1",
+  "requested_probes": 120,
+  "requested_slots_per_episode_method": 6,
+  "review": "allocation/method-blind semantic review of every proposed question; same criteria as H7 plus quota/anchor compliance and AND member necessity; no reward access; exclude invalid/uncertain; deduplicate propositions within each method; across methods retain shared proposition attribution and score identical prompt+images once with cost attributed transparently; no replacement",
+  "scope": "post-H7 session-disjoint original-train exploratory development; no target QA fields used before probe/reward locks",
+  "selection": {
+    "allocation_discriminative": "greedy maximize uncovered weighted allocation-pair separation across all earlier slots, then minimize exact unit reuse, then SHA256 order; no reward or target access",
+    "no_replacement": "no repeat evidence candidate within a method; stop if quota infeasible; no replacement for semantic rejection",
+    "order": [
+      "text_singleton",
+      "text_singleton",
+      "text_singleton",
+      "image_singleton",
+      "image_singleton",
+      "text_image_AND"
+    ],
+    "seed": "BAMO-H8-evidence-v1",
+    "structured": "greedy maximize new temporal-block coverage of evidence round(s), then minimize reuse of exact evidence units, then SHA256 order; no allocation reward or pair-weight access",
+    "tie": "lexicographic SHA256 of seed|episode|candidate ID, identical across three guided methods",
+    "uniform": "seeded SHA256 order without replacement within stratum"
+  },
+  "slots": {
+    "image_singleton": 2,
+    "text_image_AND": 1,
+    "text_singleton": 3
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "attempted": 15,
+  "context_certified": false,
+  "levels": {
+    "1024": {
+      "exact": 5,
+      "mean_lower": 0.8,
+      "mean_upper": 0.8
+    },
+    "128": {
+      "exact": 5,
+      "mean_lower": 0.2,
+      "mean_upper": 0.2
+    },
+    "512": {
+      "exact": 5,
+      "mean_lower": 0.8,
+      "mean_upper": 0.8
+    }
+  },
+  "old_low_mean": 0.2,
+  "plan_sha256": "a04efb54c511aa1d75e3992077f25a8a511b3525fbd9a10011789a2180b99b52",
+  "protocol": "bamo-h8-visual-quality-v1",
+  "queries": [
+    {
+      "image_id": "i003",
+      "levels": [
+        {
+          "dimensions": [
+            128,
+            85
+          ],
+          "generated_tokens": 68,
+          "max_side": 128,
+          "memory_bytes": 10164,
+          "prompt_tokens": 1232,
+          "reward_interval": [
+            1.0,
+            1.0
+          ],
+          "seconds": 22.691470791003667,
+          "status": "answered"
+        },
+        {
+          "dimensions": [
+            512,
+            341
+          ],
+          "generated_tokens": 62,
+          "max_side": 512,
+          "memory_bytes": 76324,
+          "prompt_tokens": 1396,
+          "reward_interval": [
+            1.0,
+            1.0
+          ],
+          "seconds": 22.89544695900986,
+          "status": "answered"
+        },
+        {
+          "dimensions": [
+            1024,
+            683
+          ],
+          "generated_tokens": 66,
+          "max_side": 1024,
+          "memory_bytes": 246855,
+          "prompt_tokens": 1892,
+          "reward_interval": [
+            1.0,
+            1.0
+          ],
+          "seconds": 30.4768162080436,
+          "status": "answered"
+        }
+      ],
+      "old_low_reward": 1.0,
+      "old_no_image_reward": 0.0,
+      "query_key": "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a",
+      "reference_answer": "yellow"
+    },
+    {
+      "image_id": "i001",
+      "levels": [
+        {
+          "dimensions": [
+            128,
+            49
+          ],
+          "generated_tokens": 61,
+          "max_side": 128,
+          "memory_bytes": 7250,
+          "prompt_tokens": 1236,
+          "reward_interval": [
+            0.0,
+            0.0
+          ],
+          "seconds": 15.777642707980704,
+          "status": "answered"
+        },
+        {
+          "dimensions": [
+            512,
+            195
+          ],
+          "generated_tokens": 63,
+          "max_side": 512,
+          "memory_bytes": 39601,
+          "prompt_tokens": 1324,
+          "reward_interval": [
+            0.0,
+            0.0
+          ],
+          "seconds": 15.465569957974367,
+          "status": "answered"
+        },
+        {
+          "dimensions": [
+            1024,
+            390
+          ],
+          "generated_tokens": 59,
+          "max_side": 1024,
+          "memory_bytes": 128471,
+          "prompt_tokens": 1612,
+          "reward_interval": [
+            0.0,
+            0.0
+          ],
+          "seconds": 22.726715750002768,
+          "status": "answered"
+        }
+      ],
+      "old_low_reward": 0.0,
+      "old_no_image_reward": 0.0,
+      "query_key": "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b",
+      "reference_answer": "Greenery or plants"
+    },
+    {
+      "image_id": "i002",
+      "levels": [
+        {
+          "dimensions": [
+            128,
+            72
+          ],
+          "generated_tokens": 40,
+          "max_side": 128,
+          "memory_bytes": 8132,
+          "prompt_tokens": 1229,
+          "reward_interval": [
+            0.0,
+            0.0
+          ],
+          "seconds": 11.549161500006448,
+          "status": "answered"
+        },
+        {
+          "dimensions": [
+            512,
+            288
+          ],
+          "generated_tokens": 39,
+          "max_side": 512,
+          "memory_bytes": 48635,
+          "prompt_tokens": 1365,
+          "reward_interval": [
+            1.0,
+            1.0
+          ],
+          "seconds": 11.21275483298814,
+          "status": "answered"
+        },
+        {
+          "dimensions": [
+            1024,
+            576
+          ],
+          "generated_tokens": 47,
+          "max_side": 1024,
+          "memory_bytes": 167494,
+          "prompt_tokens": 1797,
+          "reward_interval": [
+            1.0,
+            1.0
+          ],
+          "seconds": 13.51289141702,
+          "status": "answered"
+        }
+      ],
+      "old_low_reward": 0.0,
+      "old_no_image_reward": 0.0,
+      "query_key": "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187",
+      "reference_answer": "spires"
+    },
+    {
+      "image_id": "i001",
+      "levels": [
+        {
+          "dimensions": [
+            128,
+            49
+          ],
+          "generated_tokens": 43,
+          "max_side": 128,
+          "memory_bytes": 7250,
+          "prompt_tokens": 1228,
+          "reward_interval": [
+            0.0,
+            0.0
+          ],
+          "seconds": 30.235595541947987,
+          "status": "answered"
+        },
+        {
+          "dimensions": [
+            512,
+            195
+          ],
+          "generated_tokens": 50,
+          "max_side": 512,
+          "memory_bytes": 39601,
+          "prompt_tokens": 1316,
+          "reward_interval": [
+            1.0,
+            1.0
+          ],
+          "seconds": 20.47838204202708,
+          "status": "answered"
+        },
+        {
+          "dimensions": [
+            1024,
+            390
+          ],
+          "generated_tokens": 17,
+          "max_side": 1024,
+          "memory_bytes": 128471,
+          "prompt_tokens": 1604,
+          "reward_interval": [
+            1.0,
+            1.0
+          ],
+          "seconds": 7.574411374982446,
+          "status": "answered"
+        }
+      ],
+      "old_low_reward": 0.0,
+      "old_no_image_reward": 0.0,
+      "query_key": "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e",
+      "reference_answer": "Solar panels."
+    },
+    {
+      "image_id": "i002",
+      "levels": [
+        {
+          "dimensions": [
+            128,
+            72
+          ],
+          "generated_tokens": 47,
+          "max_side": 128,
+          "memory_bytes": 8132,
+          "prompt_tokens": 1229,
+          "reward_interval": [
+            0.0,
+            0.0
+          ],
+          "seconds": 18.526272041955963,
+          "status": "answered"
+        },
+        {
+          "dimensions": [
+            512,
+            288
+          ],
+          "generated_tokens": 44,
+          "max_side": 512,
+          "memory_bytes": 48635,
+          "prompt_tokens": 1365,
+          "reward_interval": [
+            1.0,
+            1.0
+          ],
+          "seconds": 19.970623874978628,
+          "status": "answered"
+        },
+        {
+          "dimensions": [
+            1024,
+            576
+          ],
+          "generated_tokens": 43,
+          "max_side": 1024,
+          "memory_bytes": 167494,
+          "prompt_tokens": 1797,
+          "reward_interval": [
+            1.0,
+            1.0
+          ],
+          "seconds": 25.806247667002026,
+          "status": "answered"
+        }
+      ],
+      "old_low_reward": 0.0,
+      "old_no_image_reward": 0.0,
+      "query_key": "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208",
+      "reference_answer": "Obelisks."
+    }
+  ],
+  "scope": "posthoc full-text single-target-image matched diagnostic; not equal byte budget; no target transfer",
+  "scored": 15,
+  "statuses": {
+    "answered": 15
+  }
+}

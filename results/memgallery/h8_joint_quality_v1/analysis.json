@@ -1,0 +1,1332 @@
+{
+  "budgets": [
+    {
+      "binary_oracle": 0.0,
+      "binary_oracle_arm": "DDD",
+      "budget": 3951,
+      "oracle_gain": 0.0,
+      "quality_oracle": 0.0,
+      "quality_oracle_arm": "DDD",
+      "surrogate_arm": "DDD",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.0
+    },
+    {
+      "binary_oracle": 0.0,
+      "binary_oracle_arm": "DDD",
+      "budget": 7250,
+      "oracle_gain": 0.0,
+      "quality_oracle": 0.0,
+      "quality_oracle_arm": "DDD",
+      "surrogate_arm": "DDD",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.0
+    },
+    {
+      "binary_oracle": 0.0,
+      "binary_oracle_arm": "DDD",
+      "budget": 8132,
+      "oracle_gain": 0.0,
+      "quality_oracle": 0.0,
+      "quality_oracle_arm": "DDD",
+      "surrogate_arm": "DDD",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.0
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 10164,
+      "oracle_gain": 0.0,
+      "quality_oracle": 0.2,
+      "quality_oracle_arm": "DDL",
+      "surrogate_arm": "DDL",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.2
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 11431,
+      "oracle_gain": 0.0,
+      "quality_oracle": 0.2,
+      "quality_oracle_arm": "DDL",
+      "surrogate_arm": "DDL",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.2
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 13463,
+      "oracle_gain": 0.0,
+      "quality_oracle": 0.2,
+      "quality_oracle_arm": "DDL",
+      "surrogate_arm": "DDL",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.2
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 14345,
+      "oracle_gain": 0.0,
+      "quality_oracle": 0.2,
+      "quality_oracle_arm": "DDL",
+      "surrogate_arm": "DDL",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.2
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 17644,
+      "oracle_gain": 0.0,
+      "quality_oracle": 0.2,
+      "quality_oracle_arm": "DDL",
+      "surrogate_arm": "DDL",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.2
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 39601,
+      "oracle_gain": 0.0,
+      "quality_oracle": 0.2,
+      "quality_oracle_arm": "DDL",
+      "surrogate_arm": "DDL",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.2
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 43782,
+      "oracle_gain": 0.0,
+      "quality_oracle": 0.2,
+      "quality_oracle_arm": "DDL",
+      "surrogate_arm": "DDL",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.2
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 45814,
+      "oracle_gain": 0.2,
+      "quality_oracle": 0.4,
+      "quality_oracle_arm": "MDL",
+      "surrogate_arm": "MDL",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.4
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 48635,
+      "oracle_gain": 0.2,
+      "quality_oracle": 0.4,
+      "quality_oracle_arm": "MDL",
+      "surrogate_arm": "MDL",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.4
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 49995,
+      "oracle_gain": 0.39999999999999997,
+      "quality_oracle": 0.6,
+      "quality_oracle_arm": "MLL",
+      "surrogate_arm": "MDL",
+      "surrogate_regret": 0.19999999999999996,
+      "surrogate_reward": 0.4
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 51934,
+      "oracle_gain": 0.39999999999999997,
+      "quality_oracle": 0.6,
+      "quality_oracle_arm": "MLL",
+      "surrogate_arm": "MDL",
+      "surrogate_regret": 0.19999999999999996,
+      "surrogate_reward": 0.4
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 54848,
+      "oracle_gain": 0.39999999999999997,
+      "quality_oracle": 0.6,
+      "quality_oracle_arm": "MLL",
+      "surrogate_arm": "DML",
+      "surrogate_regret": 0.19999999999999996,
+      "surrogate_reward": 0.4
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 58147,
+      "oracle_gain": 0.39999999999999997,
+      "quality_oracle": 0.6,
+      "quality_oracle_arm": "MLL",
+      "surrogate_arm": "DML",
+      "surrogate_regret": 0.19999999999999996,
+      "surrogate_reward": 0.4
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 76324,
+      "oracle_gain": 0.39999999999999997,
+      "quality_oracle": 0.6,
+      "quality_oracle_arm": "MLL",
+      "surrogate_arm": "DML",
+      "surrogate_regret": 0.19999999999999996,
+      "surrogate_reward": 0.4
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 79623,
+      "oracle_gain": 0.39999999999999997,
+      "quality_oracle": 0.6,
+      "quality_oracle_arm": "MLL",
+      "surrogate_arm": "DML",
+      "surrogate_regret": 0.19999999999999996,
+      "surrogate_reward": 0.4
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 80505,
+      "oracle_gain": 0.39999999999999997,
+      "quality_oracle": 0.6,
+      "quality_oracle_arm": "MLL",
+      "surrogate_arm": "DML",
+      "surrogate_regret": 0.19999999999999996,
+      "surrogate_reward": 0.4
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 83804,
+      "oracle_gain": 0.39999999999999997,
+      "quality_oracle": 0.6,
+      "quality_oracle_arm": "MLL",
+      "surrogate_arm": "DML",
+      "surrogate_regret": 0.19999999999999996,
+      "surrogate_reward": 0.4
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 84285,
+      "oracle_gain": 0.39999999999999997,
+      "quality_oracle": 0.6,
+      "quality_oracle_arm": "MLL",
+      "surrogate_arm": "DML",
+      "surrogate_regret": 0.19999999999999996,
+      "surrogate_reward": 0.4
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 90498,
+      "oracle_gain": 0.39999999999999997,
+      "quality_oracle": 0.6,
+      "quality_oracle_arm": "MLL",
+      "surrogate_arm": "MML",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.6
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 111974,
+      "oracle_gain": 0.39999999999999997,
+      "quality_oracle": 0.6,
+      "quality_oracle_arm": "MLL",
+      "surrogate_arm": "MML",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.6
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 116155,
+      "oracle_gain": 0.39999999999999997,
+      "quality_oracle": 0.6,
+      "quality_oracle_arm": "MLL",
+      "surrogate_arm": "MML",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.6
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 121008,
+      "oracle_gain": 0.39999999999999997,
+      "quality_oracle": 0.6,
+      "quality_oracle_arm": "MLL",
+      "surrogate_arm": "MML",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.6
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 124307,
+      "oracle_gain": 0.39999999999999997,
+      "quality_oracle": 0.6,
+      "quality_oracle_arm": "MLL",
+      "surrogate_arm": "MML",
+      "surrogate_regret": 0.0,
+      "surrogate_reward": 0.6
+    },
+    {
+      "binary_oracle": 0.2,
+      "binary_oracle_arm": "DDL",
+      "budget": 156658,
+      "oracle_gain": 0.6000000000000001,
+      "quality_oracle": 0.8,
+      "quality_oracle_arm": "MMM",
+      "surrogate_arm": "MML",
+      "surrogate_regret": 0.20000000000000007,
+      "surrogate_reward": 0.6
+    }
+  ],
+  "exact_cells": 135,
+  "nonzero_residual_cells": 5,
+  "rows": [
+    {
+      "allocation": "DDD",
+      "exact_cells": 5,
+      "image_bytes": 0,
+      "memory_bytes": 3951,
+      "observed_interval": [
+        0.0,
+        0.0
+      ],
+      "proposition_balanced_interval": [
+        0.0,
+        0.0
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          0.0,
+          0.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.0
+    },
+    {
+      "allocation": "DDL",
+      "exact_cells": 5,
+      "image_bytes": 6213,
+      "memory_bytes": 10164,
+      "observed_interval": [
+        0.2,
+        0.2
+      ],
+      "proposition_balanced_interval": [
+        0.25,
+        0.25
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.2
+    },
+    {
+      "allocation": "DDM",
+      "exact_cells": 5,
+      "image_bytes": 72373,
+      "memory_bytes": 76324,
+      "observed_interval": [
+        0.2,
+        0.2
+      ],
+      "proposition_balanced_interval": [
+        0.25,
+        0.25
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.2
+    },
+    {
+      "allocation": "DLD",
+      "exact_cells": 5,
+      "image_bytes": 4181,
+      "memory_bytes": 8132,
+      "observed_interval": [
+        0.0,
+        0.0
+      ],
+      "proposition_balanced_interval": [
+        0.0,
+        0.0
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          0.0,
+          0.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.0
+    },
+    {
+      "allocation": "DLL",
+      "exact_cells": 5,
+      "image_bytes": 10394,
+      "memory_bytes": 14345,
+      "observed_interval": [
+        0.2,
+        0.2
+      ],
+      "proposition_balanced_interval": [
+        0.25,
+        0.25
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.2
+    },
+    {
+      "allocation": "DLM",
+      "exact_cells": 5,
+      "image_bytes": 76554,
+      "memory_bytes": 80505,
+      "observed_interval": [
+        0.2,
+        0.2
+      ],
+      "proposition_balanced_interval": [
+        0.25,
+        0.25
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.2
+    },
+    {
+      "allocation": "DMD",
+      "exact_cells": 5,
+      "image_bytes": 44684,
+      "memory_bytes": 48635,
+      "observed_interval": [
+        0.4,
+        0.4
+      ],
+      "proposition_balanced_interval": [
+        0.25,
+        0.25
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          0.0,
+          0.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          1.0,
+          1.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          1.0,
+          1.0
+        ]
+      },
+      "surrogate_mean": 0.4
+    },
+    {
+      "allocation": "DML",
+      "exact_cells": 5,
+      "image_bytes": 50897,
+      "memory_bytes": 54848,
+      "observed_interval": [
+        0.4,
+        0.4
+      ],
+      "proposition_balanced_interval": [
+        0.375,
+        0.375
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          1.0,
+          1.0
+        ]
+      },
+      "surrogate_mean": 0.6
+    },
+    {
+      "allocation": "DMM",
+      "exact_cells": 5,
+      "image_bytes": 117057,
+      "memory_bytes": 121008,
+      "observed_interval": [
+        0.6,
+        0.6
+      ],
+      "proposition_balanced_interval": [
+        0.5,
+        0.5
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          1.0,
+          1.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          1.0,
+          1.0
+        ]
+      },
+      "surrogate_mean": 0.6
+    },
+    {
+      "allocation": "LDD",
+      "exact_cells": 5,
+      "image_bytes": 3299,
+      "memory_bytes": 7250,
+      "observed_interval": [
+        0.0,
+        0.0
+      ],
+      "proposition_balanced_interval": [
+        0.0,
+        0.0
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          0.0,
+          0.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.0
+    },
+    {
+      "allocation": "LDL",
+      "exact_cells": 5,
+      "image_bytes": 9512,
+      "memory_bytes": 13463,
+      "observed_interval": [
+        0.2,
+        0.2
+      ],
+      "proposition_balanced_interval": [
+        0.25,
+        0.25
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.2
+    },
+    {
+      "allocation": "LDM",
+      "exact_cells": 5,
+      "image_bytes": 75672,
+      "memory_bytes": 79623,
+      "observed_interval": [
+        0.2,
+        0.2
+      ],
+      "proposition_balanced_interval": [
+        0.25,
+        0.25
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.2
+    },
+    {
+      "allocation": "LLD",
+      "exact_cells": 5,
+      "image_bytes": 7480,
+      "memory_bytes": 11431,
+      "observed_interval": [
+        0.0,
+        0.0
+      ],
+      "proposition_balanced_interval": [
+        0.0,
+        0.0
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          0.0,
+          0.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.0
+    },
+    {
+      "allocation": "LLL",
+      "exact_cells": 5,
+      "image_bytes": 13693,
+      "memory_bytes": 17644,
+      "observed_interval": [
+        0.2,
+        0.2
+      ],
+      "proposition_balanced_interval": [
+        0.25,
+        0.25
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.2
+    },
+    {
+      "allocation": "LLM",
+      "exact_cells": 5,
+      "image_bytes": 79853,
+      "memory_bytes": 83804,
+      "observed_interval": [
+        0.4,
+        0.4
+      ],
+      "proposition_balanced_interval": [
+        0.375,
+        0.375
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          1.0,
+          1.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.2
+    },
+    {
+      "allocation": "LMD",
+      "exact_cells": 5,
+      "image_bytes": 47983,
+      "memory_bytes": 51934,
+      "observed_interval": [
+        0.4,
+        0.4
+      ],
+      "proposition_balanced_interval": [
+        0.25,
+        0.25
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          0.0,
+          0.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          1.0,
+          1.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          1.0,
+          1.0
+        ]
+      },
+      "surrogate_mean": 0.4
+    },
+    {
+      "allocation": "LML",
+      "exact_cells": 5,
+      "image_bytes": 54196,
+      "memory_bytes": 58147,
+      "observed_interval": [
+        0.6,
+        0.6
+      ],
+      "proposition_balanced_interval": [
+        0.5,
+        0.5
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          1.0,
+          1.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          1.0,
+          1.0
+        ]
+      },
+      "surrogate_mean": 0.6
+    },
+    {
+      "allocation": "LMM",
+      "exact_cells": 5,
+      "image_bytes": 120356,
+      "memory_bytes": 124307,
+      "observed_interval": [
+        0.6,
+        0.6
+      ],
+      "proposition_balanced_interval": [
+        0.5,
+        0.5
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          1.0,
+          1.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          0.0,
+          0.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          1.0,
+          1.0
+        ]
+      },
+      "surrogate_mean": 0.6
+    },
+    {
+      "allocation": "MDD",
+      "exact_cells": 5,
+      "image_bytes": 35650,
+      "memory_bytes": 39601,
+      "observed_interval": [
+        0.2,
+        0.2
+      ],
+      "proposition_balanced_interval": [
+        0.25,
+        0.25
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          0.0,
+          0.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          1.0,
+          1.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.2
+    },
+    {
+      "allocation": "MDL",
+      "exact_cells": 5,
+      "image_bytes": 41863,
+      "memory_bytes": 45814,
+      "observed_interval": [
+        0.4,
+        0.4
+      ],
+      "proposition_balanced_interval": [
+        0.5,
+        0.5
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          1.0,
+          1.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.4
+    },
+    {
+      "allocation": "MDM",
+      "exact_cells": 5,
+      "image_bytes": 108023,
+      "memory_bytes": 111974,
+      "observed_interval": [
+        0.4,
+        0.4
+      ],
+      "proposition_balanced_interval": [
+        0.5,
+        0.5
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          1.0,
+          1.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.4
+    },
+    {
+      "allocation": "MLD",
+      "exact_cells": 5,
+      "image_bytes": 39831,
+      "memory_bytes": 43782,
+      "observed_interval": [
+        0.2,
+        0.2
+      ],
+      "proposition_balanced_interval": [
+        0.25,
+        0.25
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          0.0,
+          0.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          1.0,
+          1.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.2
+    },
+    {
+      "allocation": "MLL",
+      "exact_cells": 5,
+      "image_bytes": 46044,
+      "memory_bytes": 49995,
+      "observed_interval": [
+        0.6,
+        0.6
+      ],
+      "proposition_balanced_interval": [
+        0.625,
+        0.625
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          1.0,
+          1.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          1.0,
+          1.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.4
+    },
+    {
+      "allocation": "MLM",
+      "exact_cells": 5,
+      "image_bytes": 112204,
+      "memory_bytes": 116155,
+      "observed_interval": [
+        0.6,
+        0.6
+      ],
+      "proposition_balanced_interval": [
+        0.625,
+        0.625
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          1.0,
+          1.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          1.0,
+          1.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          0.0,
+          0.0
+        ]
+      },
+      "surrogate_mean": 0.4
+    },
+    {
+      "allocation": "MMD",
+      "exact_cells": 5,
+      "image_bytes": 80334,
+      "memory_bytes": 84285,
+      "observed_interval": [
+        0.6,
+        0.6
+      ],
+      "proposition_balanced_interval": [
+        0.5,
+        0.5
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          0.0,
+          0.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          1.0,
+          1.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          1.0,
+          1.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          1.0,
+          1.0
+        ]
+      },
+      "surrogate_mean": 0.6
+    },
+    {
+      "allocation": "MML",
+      "exact_cells": 5,
+      "image_bytes": 86547,
+      "memory_bytes": 90498,
+      "observed_interval": [
+        0.6,
+        0.6
+      ],
+      "proposition_balanced_interval": [
+        0.625,
+        0.625
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          0.0,
+          0.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          1.0,
+          1.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          1.0,
+          1.0
+        ]
+      },
+      "surrogate_mean": 0.8
+    },
+    {
+      "allocation": "MMM",
+      "exact_cells": 5,
+      "image_bytes": 152707,
+      "memory_bytes": 156658,
+      "observed_interval": [
+        0.8,
+        0.8
+      ],
+      "proposition_balanced_interval": [
+        0.75,
+        0.75
+      ],
+      "rewards": {
+        "1e7f00edd72f99aacde1d334016e8fb0a085b1b74c33190052a656e70d778b5a": [
+          1.0,
+          1.0
+        ],
+        "2407a4a672160d600acc5f1076189a2fe86d34f6819b7d2207aefa3b419c995b": [
+          0.0,
+          0.0
+        ],
+        "798240d6ac08645e3147acc27c18ef12209c550dc20e47e791bc345f2431d187": [
+          1.0,
+          1.0
+        ],
+        "dc9fa48d3105507ac7ae847e724c2cd20439184da3d6d7cdabb226c04e16e54e": [
+          1.0,
+          1.0
+        ],
+        "dcfd8e45a6f392ad3ce1817e72c20daaf5ab843e8527a3a4fe8e3362774f8208": [
+          1.0,
+          1.0
+        ]
+      },
+      "surrogate_mean": 0.8
+    }
+  ],
+  "surrogate_frontier": [
+    {
+      "allocation": "DDD",
+      "memory_bytes": 3951,
+      "surrogate_mean": 0.0
+    },
+    {
+      "allocation": "DDL",
+      "memory_bytes": 10164,
+      "surrogate_mean": 0.2
+    },
+    {
+      "allocation": "MDL",
+      "memory_bytes": 45814,
+      "surrogate_mean": 0.4
+    },
+    {
+      "allocation": "DML",
+      "memory_bytes": 54848,
+      "surrogate_mean": 0.6
+    },
+    {
+      "allocation": "MML",
+      "memory_bytes": 90498,
+      "surrogate_mean": 0.8
+    }
+  ],
+  "surrogate_mae": 0.037037037037037035
+}

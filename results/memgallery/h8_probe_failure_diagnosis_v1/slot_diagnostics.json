@@ -1,0 +1,6190 @@
+[
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep01",
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r009",
+      "question": "Which institution did the user mention visiting as a detour, noting it was once their dream school?",
+      "reference_answer": "Politecnico di Milano",
+      "scoring_key": [
+        "Politecnico di Milano"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r009",
+    "review_id": "B012",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r009 explicitly names the former dream school.",
+    "semantic_pass": true,
+    "slot": "p01",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep01",
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r004",
+      "question": "What specific type of fabric did the user describe as having irresistible textures in a tiny shop?",
+      "reference_answer": "deadstock linens",
+      "scoring_key": [
+        "deadstock linens"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r004",
+    "review_id": "B056",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r004 specifies deadstock linens and their textures.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep01",
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r015",
+      "question": "What beverage did the user have at a tiny café before leaving Milan?",
+      "reference_answer": "espresso",
+      "scoring_key": [
+        "espresso"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r015",
+    "review_id": "B032",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r015 explicitly states espresso at a tiny cafe before departure.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep01",
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "scoring_key": [
+        "spires"
+      ],
+      "visual_details": [
+        {
+          "detail": "tall, pointed spires lining the top edge of the building facade",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": "B081",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The roofline of the historic building has repeated tall tapered obelisk-like pointed ornaments; obelisks/spires are acceptable visual descriptions. Text describes other architectural features but not these roof ornaments.",
+    "semantic_pass": true,
+    "slot": "p04",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep01",
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "i003",
+      "question": "What distinct color characterizes the exposed metal staircase structure on the exterior of the modern building?",
+      "reference_answer": "yellow",
+      "scoring_key": [
+        "yellow"
+      ],
+      "visual_details": [
+        {
+          "detail": "bright yellow painted steel beams and stair railings",
+          "image_id": "i003"
+        }
+      ]
+    },
+    "proposed_candidate": "i003",
+    "review_id": "B010",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The modern-campus photo shows yellow-painted external steel and stairs; the transcript does not specify their color.",
+    "semantic_pass": true,
+    "slot": "p05",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep01",
+    "kind": "text_image_AND",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r012+i003",
+      "question": "The user described the modern campus section as having 'industrial lines' and 'exposed structures'; how does the visual evidence in the image confirm this description?",
+      "reference_answer": "visible yellow steel framework",
+      "scoring_key": [
+        "yellow steel framework"
+      ],
+      "visual_details": [
+        {
+          "detail": "prominent external yellow metal trusses and staircases attached to a glass facade",
+          "image_id": "i003"
+        }
+      ]
+    },
+    "proposed_candidate": "r012+i003",
+    "review_id": "B090",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The yellow steel framework is directly visible in i003, and the question itself supplies the text description. r012 adds no necessary information to the requested answer.",
+    "semantic_pass": false,
+    "slot": "p06",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r007",
+    "episode": "h8ep01",
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 4817098,
+      "float": 0.533149003819312,
+      "numerator": 2568231
+    },
+    "planned_standalone": {
+      "denominator": 4817098,
+      "float": 0.533149003819312,
+      "numerator": 2568231
+    },
+    "planned_unique": {
+      "denominator": 1970631,
+      "float": 0.20841395471805732,
+      "numerator": 410707
+    },
+    "proposal": {
+      "candidate_id": "r007",
+      "question": "According to the local designer you spoke with, besides creativity, what two other factors shape fashion?",
+      "reference_answer": "Climate and culture",
+      "scoring_key": [
+        "climate",
+        "culture"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r007",
+    "review_id": "B026",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r007 expressly gives climate and culture alongside creativity; the question supplies the designer referent.",
+    "semantic_pass": true,
+    "slot": "p01",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r013",
+    "episode": "h8ep01",
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 19453665,
+      "float": 0.22410399274378376,
+      "numerator": 4359644
+    },
+    "planned_standalone": {
+      "denominator": 38907330,
+      "float": 0.44606070372857765,
+      "numerator": 17355031
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r013",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Closing an old loop",
+      "scoring_key": [
+        "closing an old loop"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r013",
+    "review_id": "B085",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r013 explicitly describes the visit as almost like closing an old loop.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r020",
+    "episode": "h8ep01",
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 38907330,
+      "float": 0.44606070372857765,
+      "numerator": 17355031
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r020",
+      "question": "How did the assistant metaphorically describe the user's creative journey in response to their comment?",
+      "reference_answer": "Woven, layered, evolving",
+      "scoring_key": [
+        "woven",
+        "layered",
+        "evolving"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r020",
+    "review_id": "B013",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r020 assistant says the creative journey is woven, layered, evolving.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep01",
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 84299215,
+      "float": 0.0655595310110539,
+      "numerator": 5526617
+    },
+    "planned_standalone": {
+      "denominator": 252897645,
+      "float": 0.20391600720520747,
+      "numerator": 51569878
+    },
+    "planned_unique": {
+      "denominator": 252897645,
+      "float": 0.05103298213789219,
+      "numerator": 12906121
+    },
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or vegetation",
+      "scoring_key": [
+        "greenery",
+        "vegetation",
+        "plants"
+      ],
+      "visual_details": [
+        {
+          "detail": "A tall building covered in green plants is visible next to the tallest skyscraper.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p04",
+    "structural_loss_share": {
+      "denominator": 758692935,
+      "float": 0.05751309915651185,
+      "numerator": 43634782
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "i003",
+    "episode": "h8ep01",
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 252897645,
+      "float": 0.034152528387522155,
+      "numerator": 8637094
+    },
+    "planned_standalone": {
+      "denominator": 22990695,
+      "float": 0.14599045396409285,
+      "numerator": 3356422
+    },
+    "planned_unique": {
+      "denominator": 252897645,
+      "float": 0.020055694864220663,
+      "numerator": 5072038
+    },
+    "proposal": {
+      "candidate_id": "i003",
+      "question": "What specific architectural element, painted in a bright yellow color, is prominently featured on the exterior of the modern building?",
+      "reference_answer": "External staircase structure",
+      "scoring_key": [
+        "external staircase",
+        "yellow stairs"
+      ],
+      "visual_details": [
+        {
+          "detail": "A large, multi-level external staircase painted bright yellow is attached to the glass facade.",
+          "image_id": "i003"
+        }
+      ]
+    },
+    "proposed_candidate": "i003",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p05",
+    "structural_loss_share": {
+      "denominator": 58360995,
+      "float": 0.033584228644491065,
+      "numerator": 1960009
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "r011+i003",
+    "episode": "h8ep01",
+    "kind": "text_image_AND",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 1768515,
+      "float": 0.0622646683799685,
+      "numerator": 110116
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r011+i003",
+      "question": "The user described a building with 'arches' and 'ornamentation' in round r011. Does the modern building shown in image i003, which the user later visited, match this description of having arches?",
+      "reference_answer": "No, it features industrial lines and exposed structures",
+      "scoring_key": [
+        "industrial lines",
+        "exposed structures",
+        "no arches"
+      ],
+      "visual_details": [
+        {
+          "detail": "The building has a glass facade with yellow steel beams and no visible arches.",
+          "image_id": "i003"
+        }
+      ]
+    },
+    "proposed_candidate": "r011+i003",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p06",
+    "structural_loss_share": {
+      "denominator": 68972085,
+      "float": 0.008614731597573134,
+      "numerator": 594176
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "r007",
+    "episode": "h8ep01",
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 4817098,
+      "float": 0.533149003819312,
+      "numerator": 2568231
+    },
+    "planned_standalone": {
+      "denominator": 4817098,
+      "float": 0.533149003819312,
+      "numerator": 2568231
+    },
+    "planned_unique": {
+      "denominator": 1517385870,
+      "float": 0.09124428646485287,
+      "numerator": 138452791
+    },
+    "proposal": {
+      "candidate_id": "r007",
+      "question": "According to the local designer you spoke with, besides creativity, what two other factors shape fashion?",
+      "reference_answer": "Climate and culture",
+      "scoring_key": [
+        "climate",
+        "culture"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r007",
+    "review_id": "B092",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r007 expressly gives climate and culture alongside creativity; the question supplies the designer referent.",
+    "semantic_pass": true,
+    "slot": "p01",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r013",
+    "episode": "h8ep01",
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 19453665,
+      "float": 0.22410399274378376,
+      "numerator": 4359644
+    },
+    "planned_standalone": {
+      "denominator": 38907330,
+      "float": 0.44606070372857765,
+      "numerator": 17355031
+    },
+    "planned_unique": {
+      "denominator": 303477174,
+      "float": 0.07621925133651074,
+      "numerator": 23130803
+    },
+    "proposal": {
+      "candidate_id": "r013",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Closing an old loop",
+      "scoring_key": [
+        "closing an old loop"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r013",
+    "review_id": "B023",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r013 explicitly describes the visit as almost like closing an old loop.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r002",
+    "episode": "h8ep01",
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 19453665,
+      "float": 0.1576020765238838,
+      "numerator": 3065938
+    },
+    "planned_standalone": {
+      "denominator": 72256470,
+      "float": 0.5636740488429618,
+      "numerator": 40729097
+    },
+    "planned_unique": {
+      "denominator": 1517385870,
+      "float": 0.12176933148850266,
+      "numerator": 184771063
+    },
+    "proposal": {
+      "candidate_id": "r002",
+      "question": "What reputation does Milan hold that the user felt was confirmed by the street fashion?",
+      "reference_answer": "Design capital",
+      "scoring_key": [
+        "design capital"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r002",
+    "review_id": "B082",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r002 explicitly calls Milan the design capital.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep01",
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1517385870,
+      "float": 0.04696382272229805,
+      "numerator": 71262241
+    },
+    "planned_standalone": {
+      "denominator": 252897645,
+      "float": 0.20391600720520747,
+      "numerator": 51569878
+    },
+    "planned_unique": {
+      "denominator": 1517385870,
+      "float": 0.02737000641768201,
+      "numerator": 41530861
+    },
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "scoring_key": [
+        "greenery",
+        "plants"
+      ],
+      "visual_details": [
+        {
+          "detail": "A tall building covered in green vegetation is visible next to the tallest skyscraper.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B078",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The original panoramic image shows the vegetation-covered high-rise immediately right of the prominent spire; the transcript does not state that fact.",
+    "semantic_pass": true,
+    "slot": "p04",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i003",
+    "episode": "h8ep01",
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 50579529,
+      "float": 0.02316114885134656,
+      "numerator": 1171480
+    },
+    "planned_standalone": {
+      "denominator": 22990695,
+      "float": 0.14599045396409285,
+      "numerator": 3356422
+    },
+    "planned_unique": {
+      "denominator": 252897645,
+      "float": 0.018462204343579397,
+      "numerator": 4669048
+    },
+    "proposal": {
+      "candidate_id": "i003",
+      "question": "What specific architectural element, painted in a bright yellow color, is prominently featured on the exterior of the modern building?",
+      "reference_answer": "External staircase structure",
+      "scoring_key": [
+        "external staircase",
+        "yellow stairs"
+      ],
+      "visual_details": [
+        {
+          "detail": "A large, multi-level external staircase painted bright yellow is attached to the glass facade.",
+          "image_id": "i003"
+        }
+      ]
+    },
+    "proposed_candidate": "i003",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p05",
+    "structural_loss_share": {
+      "denominator": 84299215,
+      "float": 0.020811676597462976,
+      "numerator": 1754408
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "r009+i002",
+    "episode": "h8ep01",
+    "kind": "text_image_AND",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 7663565,
+      "float": 0.006245657210449706,
+      "numerator": 47864
+    },
+    "planned_standalone": {
+      "denominator": 22990695,
+      "float": 0.08082522081215901,
+      "numerator": 1858228
+    },
+    "planned_unique": {
+      "denominator": 7663565,
+      "float": 0.006245657210449706,
+      "numerator": 47864
+    },
+    "proposal": {
+      "candidate_id": "r009+i002",
+      "question": "The user mentioned visiting a school that was once their dream; what specific architectural feature is visible on the facade of the historic building shown in the image?",
+      "reference_answer": "Arched windows and doorways",
+      "scoring_key": [
+        "arched windows",
+        "arches"
+      ],
+      "visual_details": [
+        {
+          "detail": "The building features a series of arched openings on the ground floor and arched windows on the upper floors.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "r009+i002",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p06",
+    "structural_loss_share": {
+      "denominator": 22990695,
+      "float": 0.008595129464333287,
+      "numerator": 197608
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "r002",
+    "episode": "h8ep01",
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 72256470,
+      "float": 0.5636740488429618,
+      "numerator": 40729097
+    },
+    "planned_standalone": {
+      "denominator": 72256470,
+      "float": 0.5636740488429618,
+      "numerator": 40729097
+    },
+    "planned_unique": {
+      "denominator": 1517385870,
+      "float": 0.11299503335957649,
+      "numerator": 171457067
+    },
+    "proposal": {
+      "candidate_id": "r002",
+      "question": "What specific characteristic of street fashion did the user observe in Milan?",
+      "reference_answer": "People dress with intention, not extravagance.",
+      "scoring_key": [
+        "dress with intention",
+        "not extravagance"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r002",
+    "review_id": "B073",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r002 explicitly contrasts intentional dressing with extravagance.",
+    "semantic_pass": true,
+    "slot": "p01",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r007",
+    "episode": "h8ep01",
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 19453665,
+      "float": 0.2391290278721259,
+      "numerator": 4651936
+    },
+    "planned_standalone": {
+      "denominator": 4817098,
+      "float": 0.533149003819312,
+      "numerator": 2568231
+    },
+    "planned_unique": {
+      "denominator": 303477174,
+      "float": 0.08246998833592671,
+      "numerator": 25027759
+    },
+    "proposal": {
+      "candidate_id": "r007",
+      "question": "According to the local designer mentioned in the conversation, what two factors shape fashion alongside creativity?",
+      "reference_answer": "Climate and culture.",
+      "scoring_key": [
+        "climate",
+        "culture"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r007",
+    "review_id": "B021",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r007 expressly gives climate and culture alongside creativity; the question supplies the designer referent.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r013",
+    "episode": "h8ep01",
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 19453665,
+      "float": 0.11205199637189188,
+      "numerator": 2179822
+    },
+    "planned_standalone": {
+      "denominator": 38907330,
+      "float": 0.44606070372857765,
+      "numerator": 17355031
+    },
+    "planned_unique": {
+      "denominator": 1517385870,
+      "float": 0.06744495320758456,
+      "numerator": 102340019
+    },
+    "proposal": {
+      "candidate_id": "r013",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Almost like closing an old loop.",
+      "scoring_key": [
+        "closing an old loop"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r013",
+    "review_id": "B033",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r013 explicitly describes the visit as almost like closing an old loop.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep01",
+    "kind": "image_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 1517385870,
+      "float": 0.04696382272229805,
+      "numerator": 71262241
+    },
+    "planned_standalone": {
+      "denominator": 252897645,
+      "float": 0.20391600720520747,
+      "numerator": 51569878
+    },
+    "planned_unique": {
+      "denominator": 1517385870,
+      "float": 0.017417318509760474,
+      "numerator": 26428793
+    },
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "What distinctive architectural feature is visible on the roof of the building in the lower-left foreground?",
+      "reference_answer": "Solar panels.",
+      "scoring_key": [
+        "solar panels"
+      ],
+      "visual_details": [
+        {
+          "detail": "A grid of dark rectangular solar panels is installed on a flat rooftop in the bottom left corner.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B019",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The original Milan panorama shows a clear array of rectangular solar panels at bottom left; no transcript states this.",
+    "semantic_pass": true,
+    "slot": "p04",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep01",
+    "kind": "image_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 68972085,
+      "float": 0.027189724654546835,
+      "numerator": 1875332
+    },
+    "planned_standalone": {
+      "denominator": 252897645,
+      "float": 0.1846903240241719,
+      "numerator": 46707748
+    },
+    "planned_unique": {
+      "denominator": 758692935,
+      "float": 0.015019955339375871,
+      "numerator": 11395534
+    },
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "What type of architectural elements are visible along the top edge of the historic building's roofline?",
+      "reference_answer": "Obelisks.",
+      "scoring_key": [
+        "obelisks"
+      ],
+      "visual_details": [
+        {
+          "detail": "Tall, slender stone obelisks punctuate the balustrade along the roofline of the main building.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": "B043",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The roofline of the historic building has repeated tall tapered obelisk-like pointed ornaments; obelisks/spires are acceptable visual descriptions. Text describes other architectural features but not these roof ornaments.",
+    "semantic_pass": true,
+    "slot": "p05",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r012+i003",
+    "episode": "h8ep01",
+    "kind": "text_image_AND",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 252897645,
+      "float": 0.010991379536175594,
+      "numerator": 2779694
+    },
+    "planned_standalone": {
+      "denominator": 22990695,
+      "float": 0.14599045396409285,
+      "numerator": 3356422
+    },
+    "planned_unique": {
+      "denominator": 252897645,
+      "float": 0.010991379536175594,
+      "numerator": 2779694
+    },
+    "proposal": {
+      "candidate_id": "r012+i003",
+      "question": "Based on the user's description of the modern campus section and the visual evidence in the image, what specific structural feature is prominently displayed in yellow?",
+      "reference_answer": "Exposed structures.",
+      "scoring_key": [
+        "exposed structures"
+      ],
+      "visual_details": [
+        {
+          "detail": "A large, bright yellow steel truss structure with external staircases is attached to the glass facade of the building.",
+          "image_id": "i003"
+        }
+      ]
+    },
+    "proposed_candidate": "r012+i003",
+    "review_id": "B069",
+    "semantic_judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "semantic_loss_share": {
+      "denominator": 252897645,
+      "float": 0.010991379536175594,
+      "numerator": 2779694
+    },
+    "semantic_notes": "The question is vague about the specific yellow feature, while the reference merely repeats the broad exposed-structures description already in r012. The image shows yellow steel trusses/stairs. No necessary joint information is required; the group does not uniquely establish the requested specific feature from the given answer.",
+    "semantic_pass": false,
+    "slot": "p06",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep02",
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r001",
+      "question": "What specific type of furniture does the user plan to build, necessitating a precise floor plan?",
+      "reference_answer": "custom shelving and a desk",
+      "scoring_key": [
+        "custom shelving",
+        "desk"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r001",
+    "review_id": "B045",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r001 explicitly names the two planned furniture items.",
+    "semantic_pass": true,
+    "slot": "p01",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep02",
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r005",
+      "question": "According to the assistant, what is the primary structural reason that plywood is less likely to warp compared to solid wood?",
+      "reference_answer": "made from layers of thin wood veneers glued together",
+      "scoring_key": [
+        "layers of thin wood veneers",
+        "glued together"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r005",
+    "review_id": "B041",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r005 specifies glued layers of thin wood veneers as the structural reason.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep02",
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r011",
+      "question": "What are the two steps mentioned for preparing reclaimed wood before applying a finish?",
+      "reference_answer": "remove any dirt or debris and sand it",
+      "scoring_key": [
+        "remove any dirt or debris",
+        "sand it"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r011",
+    "review_id": "B063",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r011 explicitly states removing debris then sanding before applying finish.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep02",
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "What specific color is the safety helmet worn by the person operating the surveying equipment?",
+      "reference_answer": "blue",
+      "scoring_key": [
+        "blue"
+      ],
+      "visual_details": [
+        {
+          "detail": "The person in the image is wearing a blue hard hat.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B077",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "i001 clearly shows a blue hard hat; no historical text states its color.",
+    "semantic_pass": true,
+    "slot": "p04",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep02",
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "What specific object is placed on top of the black electronic device located in the bottom shelf of the bookcase?",
+      "reference_answer": "a white vase",
+      "scoring_key": [
+        "white vase"
+      ],
+      "visual_details": [
+        {
+          "detail": "A small white vase sits on a stack of books next to a black stereo system.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": "B061",
+    "semantic_judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "semantic_loss_share": {
+      "denominator": 207490140,
+      "float": 0.014802635922844334,
+      "numerator": 3071401
+    },
+    "semantic_notes": "The vase is on books atop the furniture, beside/above the compartment with the stereo, not on top of the black electronic device as asked. The supplied visual detail itself says next to the stereo. The spatial premise is false.",
+    "semantic_pass": false,
+    "slot": "p05",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep02",
+    "kind": "text_image_AND",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r002+i001",
+      "question": "The user in the text is unsure about using a specific tool correctly; what is the name of that tool, and what type of equipment is shown in the image?",
+      "reference_answer": "tape measure, surveying instrument",
+      "scoring_key": [
+        "tape measure",
+        "surveying instrument"
+      ],
+      "visual_details": [
+        {
+          "detail": "The image shows a person using a tripod-mounted optical instrument (theodolite or total station).",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "r002+i001",
+    "review_id": "B027",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The two answers are independently available from r002 (tape measure) and i001 (tripod-mounted surveying instrument). The visual and textual facts are merely juxtaposed; this is an artificial conjunction, not a joint reasoning question.",
+    "semantic_pass": false,
+    "slot": "p06",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r005",
+    "episode": "h8ep02",
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 132039180,
+      "float": 0.5565959209986006,
+      "numerator": 73492469
+    },
+    "planned_standalone": {
+      "denominator": 132039180,
+      "float": 0.5565959209986006,
+      "numerator": 73492469
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r005",
+      "question": "According to the discussion on materials, what specific structural characteristic of plywood makes it more stable and less prone to warping compared to solid wood?",
+      "reference_answer": "Plywood is made from layers of thin wood veneers glued together.",
+      "scoring_key": [
+        "layers of thin wood veneers",
+        "glued together"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r005",
+    "review_id": "B039",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r005 specifies glued layers of thin wood veneers as the structural reason.",
+    "semantic_pass": true,
+    "slot": "p01",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r007",
+    "episode": "h8ep02",
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 132039180,
+      "float": 0.5565959209986006,
+      "numerator": 73492469
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r007",
+      "question": "What are the two primary steps involved in the decoupage technique mentioned for personalizing furniture?",
+      "reference_answer": "Gluing paper or fabric cutouts onto a surface and sealing it with a clear finish.",
+      "scoring_key": [
+        "gluing paper or fabric cutouts",
+        "sealing it with a clear finish"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r007",
+    "review_id": "B052",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r007 explicitly describes gluing cutouts then sealing with clear finish.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r008",
+    "episode": "h8ep02",
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1452430980,
+      "float": 0.2505857737900909,
+      "numerator": 363958541
+    },
+    "planned_standalone": {
+      "denominator": 1452430980,
+      "float": 0.49611634351120765,
+      "numerator": 720574747
+    },
+    "planned_unique": {
+      "denominator": 121035915,
+      "float": 0.18605770031151497,
+      "numerator": 22519664
+    },
+    "proposal": {
+      "candidate_id": "r008",
+      "question": "Where are two suggested locations to find reclaimed materials or old furniture for repurposing?",
+      "reference_answer": "Local salvage yards and online classifieds.",
+      "scoring_key": [
+        "local salvage yards",
+        "online classifieds"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r008",
+    "review_id": "B076",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r008 specifies salvage yards and online classifieds as sources.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep02",
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 4715685,
+      "float": 0.053273702547986135,
+      "numerator": 251222
+    },
+    "planned_standalone": {
+      "denominator": 103745070,
+      "float": 0.18255775431063856,
+      "numerator": 18939467
+    },
+    "planned_unique": {
+      "denominator": 17290845,
+      "float": 0.022846541045275694,
+      "numerator": 395036
+    },
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "In the image showing a worker with surveying equipment, what specific color is the safety vest worn over his grey shirt?",
+      "reference_answer": "Orange.",
+      "scoring_key": [
+        "orange"
+      ],
+      "visual_details": [
+        {
+          "detail": "The worker is wearing a bright orange high-visibility safety vest with yellow reflective stripes.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B046",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "i001 visibly shows the orange safety vest with reflective strips; text does not describe it.",
+    "semantic_pass": true,
+    "slot": "p04",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep02",
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 207490140,
+      "float": 0.02783113934956138,
+      "numerator": 5774687
+    },
+    "planned_standalone": {
+      "denominator": 11527230,
+      "float": 0.14709457519282604,
+      "numerator": 1695593
+    },
+    "planned_unique": {
+      "denominator": 207490140,
+      "float": 0.02783113934956138,
+      "numerator": 5774687
+    },
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "What specific geometric shape is formed by the arrangement of the shelves in the wooden bookcase shown in the image?",
+      "reference_answer": "A zigzag or lightning bolt shape.",
+      "scoring_key": [
+        "zigzag",
+        "lightning bolt"
+      ],
+      "visual_details": [
+        {
+          "detail": "The bookcase features a distinctive angular design where shelves are arranged in a vertical zigzag pattern.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": "B028",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "i002 shows the angled alternating wooden shelves forming a zigzag/chevron design, not supplied by text.",
+    "semantic_pass": true,
+    "slot": "p05",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r001+i001",
+    "episode": "h8ep02",
+    "kind": "text_image_AND",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 1536964,
+      "float": 0.07619762076405173,
+      "numerator": 117113
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r001+i001",
+      "question": "The user mentions needing a precise floor plan for custom shelving; how does the equipment shown in the image relate to this specific goal?",
+      "reference_answer": "The surveying instrument (total station) is used for taking accurate measurements required for creating a precise floor plan.",
+      "scoring_key": [
+        "accurate measurements",
+        "precise floor plan"
+      ],
+      "visual_details": [
+        {
+          "detail": "The image shows a professional surveyor using a total station on a tripod, which is an instrument used for high-precision measurement of angles and distances.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "r001+i001",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p06",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "r005",
+    "episode": "h8ep02",
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 132039180,
+      "float": 0.5565959209986006,
+      "numerator": 73492469
+    },
+    "planned_standalone": {
+      "denominator": 132039180,
+      "float": 0.5565959209986006,
+      "numerator": 73492469
+    },
+    "planned_unique": {
+      "denominator": 96828732,
+      "float": 0.10939778701222691,
+      "numerator": 10592849
+    },
+    "proposal": {
+      "candidate_id": "r005",
+      "question": "According to the conversation, what is a primary structural advantage of plywood over solid wood?",
+      "reference_answer": "Plywood is made from layers of thin wood veneers glued together, which makes it more stable and less likely to warp.",
+      "scoring_key": [
+        "layers of thin wood veneers",
+        "glued together",
+        "more stable",
+        "less likely to warp"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r005",
+    "review_id": "B035",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r005 supports the stated mechanism and advantage: glued veneer layers make plywood more stable and less prone to warping. The reference includes the relevant explanation.",
+    "semantic_pass": true,
+    "slot": "p01",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r008",
+    "episode": "h8ep02",
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1452430980,
+      "float": 0.2505857737900909,
+      "numerator": 363958541
+    },
+    "planned_standalone": {
+      "denominator": 1452430980,
+      "float": 0.49611634351120765,
+      "numerator": 720574747
+    },
+    "planned_unique": {
+      "denominator": 121035915,
+      "float": 0.09302885015575749,
+      "numerator": 11259832
+    },
+    "proposal": {
+      "candidate_id": "r008",
+      "question": "What two specific sources are suggested for finding reclaimed materials?",
+      "reference_answer": "Local salvage yards or online classifieds.",
+      "scoring_key": [
+        "local salvage yards",
+        "online classifieds"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r008",
+    "review_id": "B053",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r008 specifies salvage yards and online classifieds as sources.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r003",
+    "episode": "h8ep02",
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 2904861960,
+      "float": 0.143977500053049,
+      "numerator": 418234763
+    },
+    "planned_standalone": {
+      "denominator": 132039180,
+      "float": 0.5589115973001347,
+      "numerator": 73798229
+    },
+    "planned_unique": {
+      "denominator": 10758748,
+      "float": 0.11171346331376104,
+      "numerator": 1201897
+    },
+    "proposal": {
+      "candidate_id": "r003",
+      "question": "Which two specific types of saws are mentioned as potentially helpful for more precise cuts?",
+      "reference_answer": "A miter saw or a table saw.",
+      "scoring_key": [
+        "miter saw",
+        "table saw"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r003",
+    "review_id": "B007",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r003 names both saws for more precise cuts.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep02",
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 414980280,
+      "float": 0.034038169235415236,
+      "numerator": 14125169
+    },
+    "planned_standalone": {
+      "denominator": 103745070,
+      "float": 0.18255775431063856,
+      "numerator": 18939467
+    },
+    "planned_unique": {
+      "denominator": 138326760,
+      "float": 0.01231033677070149,
+      "numerator": 1702849
+    },
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "What specific color is the safety helmet worn by the person operating the surveying equipment?",
+      "reference_answer": "Blue.",
+      "scoring_key": [
+        "blue"
+      ],
+      "visual_details": [
+        {
+          "detail": "The man in the image is wearing a bright blue hard hat.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B080",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "i001 clearly shows a blue hard hat; no historical text states its color.",
+    "semantic_pass": true,
+    "slot": "p04",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep02",
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 207490140,
+      "float": 0.014802635922844334,
+      "numerator": 3071401
+    },
+    "planned_standalone": {
+      "denominator": 11527230,
+      "float": 0.14709457519282604,
+      "numerator": 1695593
+    },
+    "planned_unique": {
+      "denominator": 207490140,
+      "float": 0.014802635922844334,
+      "numerator": 3071401
+    },
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "What geometric shape describes the arrangement of the shelves on the bookcase shown in the image?",
+      "reference_answer": "Zigzag.",
+      "scoring_key": [
+        "zigzag"
+      ],
+      "visual_details": [
+        {
+          "detail": "The bookcase features a distinct zigzag or chevron pattern of shelves.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": "B066",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "i002 shows the angled alternating wooden shelves forming a zigzag/chevron design, not supplied by text.",
+    "semantic_pass": true,
+    "slot": "p05",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r001+i001",
+    "episode": "h8ep02",
+    "kind": "text_image_AND",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 1536964,
+      "float": 0.07619762076405173,
+      "numerator": 117113
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r001+i001",
+      "question": "The user mentions needing a precise floor plan for their new home; what specific piece of equipment shown in the image is used to establish such precision?",
+      "reference_answer": "A surveying instrument (or total station/theodolite) on a tripod.",
+      "scoring_key": [
+        "surveying instrument",
+        "tripod"
+      ],
+      "visual_details": [
+        {
+          "detail": "The image shows a red and white optical instrument mounted on a silver tripod.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "r001+i001",
+    "review_id": "B049",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "i001 alone shows a tripod-mounted surveying instrument; the question already supplies the floor-plan purpose from r001. The exact type of optical instrument need not be identified, but the text is not necessary to answer.",
+    "semantic_pass": false,
+    "slot": "p06",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r003",
+    "episode": "h8ep02",
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 132039180,
+      "float": 0.5589115973001347,
+      "numerator": 73798229
+    },
+    "planned_standalone": {
+      "denominator": 132039180,
+      "float": 0.5589115973001347,
+      "numerator": 73798229
+    },
+    "planned_unique": {
+      "denominator": 10758748,
+      "float": 0.11171346331376104,
+      "numerator": 1201897
+    },
+    "proposal": {
+      "candidate_id": "ABSTAIN",
+      "question": "",
+      "reference_answer": "",
+      "scoring_key": [],
+      "visual_details": []
+    },
+    "proposed_candidate": "ABSTAIN",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p01",
+    "structural_loss_share": {
+      "denominator": 4979763360,
+      "float": 0.29323096409143423,
+      "numerator": 1460220811
+    },
+    "structural_reason": "Explicit abstention",
+    "structural_status": "abstain"
+  },
+  {
+    "anchor": "r005",
+    "episode": "h8ep02",
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 363107745,
+      "float": 0.2669547106465603,
+      "numerator": 96933323
+    },
+    "planned_standalone": {
+      "denominator": 132039180,
+      "float": 0.5565959209986006,
+      "numerator": 73492469
+    },
+    "planned_unique": {
+      "denominator": 96828732,
+      "float": 0.10939778701222691,
+      "numerator": 10592849
+    },
+    "proposal": {
+      "candidate_id": "ABSTAIN",
+      "question": "",
+      "reference_answer": "",
+      "scoring_key": [],
+      "visual_details": []
+    },
+    "proposed_candidate": "ABSTAIN",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p02",
+    "structural_loss_share": {
+      "denominator": 4979763360,
+      "float": 0.2909152877899001,
+      "numerator": 1448689291
+    },
+    "structural_reason": "Explicit abstention",
+    "structural_status": "abstain"
+  },
+  {
+    "anchor": "r008",
+    "episode": "h8ep02",
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 2904861960,
+      "float": 0.12529288689504545,
+      "numerator": 363958541
+    },
+    "planned_standalone": {
+      "denominator": 1452430980,
+      "float": 0.49611634351120765,
+      "numerator": 720574747
+    },
+    "planned_unique": {
+      "denominator": 121035915,
+      "float": 0.09302885015575749,
+      "numerator": 11259832
+    },
+    "proposal": {
+      "candidate_id": "ABSTAIN",
+      "question": "",
+      "reference_answer": "",
+      "scoring_key": [],
+      "visual_details": []
+    },
+    "proposed_candidate": "ABSTAIN",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p03",
+    "structural_loss_share": {
+      "denominator": 995952672,
+      "float": 0.25775489158986864,
+      "numerator": 256711673
+    },
+    "structural_reason": "Explicit abstention",
+    "structural_status": "abstain"
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep02",
+    "kind": "image_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 414980280,
+      "float": 0.034038169235415236,
+      "numerator": 14125169
+    },
+    "planned_standalone": {
+      "denominator": 103745070,
+      "float": 0.18255775431063856,
+      "numerator": 18939467
+    },
+    "planned_unique": {
+      "denominator": 138326760,
+      "float": 0.01231033677070149,
+      "numerator": 1702849
+    },
+    "proposal": {
+      "candidate_id": "ABSTAIN",
+      "question": "",
+      "reference_answer": "",
+      "scoring_key": [],
+      "visual_details": []
+    },
+    "proposed_candidate": "ABSTAIN",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p04",
+    "structural_loss_share": {
+      "denominator": 8512416,
+      "float": 0.07151988342674982,
+      "numerator": 608807
+    },
+    "structural_reason": "Explicit abstention",
+    "structural_status": "abstain"
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep02",
+    "kind": "image_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 207490140,
+      "float": 0.014802635922844334,
+      "numerator": 3071401
+    },
+    "planned_standalone": {
+      "denominator": 11527230,
+      "float": 0.14709457519282604,
+      "numerator": 1695593
+    },
+    "planned_unique": {
+      "denominator": 207490140,
+      "float": 0.014802635922844334,
+      "numerator": 3071401
+    },
+    "proposal": {
+      "candidate_id": "ABSTAIN",
+      "question": "",
+      "reference_answer": "",
+      "scoring_key": [],
+      "visual_details": []
+    },
+    "proposed_candidate": "ABSTAIN",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p05",
+    "structural_loss_share": {
+      "denominator": 207490140,
+      "float": 0.06375142934502816,
+      "numerator": 13227793
+    },
+    "structural_reason": "Explicit abstention",
+    "structural_status": "abstain"
+  },
+  {
+    "anchor": "r001+i001",
+    "episode": "h8ep02",
+    "kind": "text_image_AND",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 1536964,
+      "float": 0.07619762076405173,
+      "numerator": 117113
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "ABSTAIN",
+      "question": "",
+      "reference_answer": "",
+      "scoring_key": [],
+      "visual_details": []
+    },
+    "proposed_candidate": "ABSTAIN",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p06",
+    "structural_loss_share": {
+      "denominator": 829960560,
+      "float": 0.02282754375701901,
+      "numerator": 18945961
+    },
+    "structural_reason": "Explicit abstention",
+    "structural_status": "abstain"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep03",
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r002",
+      "question": "According to the summary of entrepreneurial basics provided in the conversation, what specific lightweight experiments are suggested for validating a value proposition?",
+      "reference_answer": "interviews, smoke tests, or small pilots",
+      "scoring_key": [
+        "interviews",
+        "smoke tests",
+        "small pilots"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r002",
+    "review_id": "B022",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r002 gives interviews, smoke tests and small pilots as lightweight experiments.",
+    "semantic_pass": true,
+    "slot": "p01",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep03",
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r007",
+      "question": "What are the four distinct funding options mentioned for raising startup capital?",
+      "reference_answer": "self-funding, borrowing from family or friends, applying for a business loan, seeking angel investors or venture capital",
+      "scoring_key": [
+        "self-funding",
+        "borrowing from family or friends",
+        "business loan",
+        "angel investors or venture capital"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r007",
+    "review_id": "B017",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r007 enumerates self-funding, family/friends, loan, and angel investors or venture capital as four grouped options.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep03",
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r014",
+      "question": "Which four specific channels are recommended for promoting the product to build a strong brand story?",
+      "reference_answer": "social media, content marketing, influencer collaborations, offline events",
+      "scoring_key": [
+        "social media",
+        "content marketing",
+        "influencer collaborations",
+        "offline events"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r014",
+    "review_id": "B094",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r014 lists the four promotion channels verbatim.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep03",
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "Identify the specific product name written inside the green apple graphic on the central white pouch shown in the packaging design.",
+      "reference_answer": "Gluten-Free MUESLI",
+      "scoring_key": [
+        "Gluten-Free MUESLI"
+      ],
+      "visual_details": [
+        {
+          "detail": "The text 'Gluten-Free MUESLI' is visible inside the green apple shape on the center bag.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B024",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The central white package with green apple graphic reads Gluten-Free MUESLI; this product label is not in the text.",
+    "semantic_pass": true,
+    "slot": "p04",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep03",
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "In the office floor plan, what specific furniture arrangement is located in the bottom right corner of the layout?",
+      "reference_answer": "a desk with two chairs and a plant",
+      "scoring_key": [
+        "desk with two chairs",
+        "plant"
+      ],
+      "visual_details": [
+        {
+          "detail": "A workstation setup featuring a desk, two chairs, and a potted plant is visible in the bottom right corner.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": "B018",
+    "semantic_judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "uncertain",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "uncertain"
+    },
+    "semantic_loss_share": {
+      "denominator": 404272440,
+      "float": 0.01807912753092939,
+      "numerator": 7308893
+    },
+    "semantic_notes": "The low-resolution plan does not clearly show the claimed desk-with-two-chairs-and-plant arrangement as a single unit at the bottom-right corner; the visible green plant is left of the right-side room partition. The spatial claim is not reliably grounded.",
+    "semantic_pass": false,
+    "slot": "p05",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep03",
+    "kind": "text_image_AND",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r006+i001",
+      "question": "Based on the assistant's feedback regarding the packaging sketch, what specific material recommendation was made to align with the product's theme?",
+      "reference_answer": "eco-friendly materials",
+      "scoring_key": [
+        "eco-friendly materials"
+      ],
+      "visual_details": [
+        {
+          "detail": "The image shows packaging for health food products (Quinoa, Muesli, Rolled Oats).",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "r006+i001",
+    "review_id": "B074",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r006 alone explicitly recommends eco-friendly materials. Seeing quinoa, muesli and oats adds no necessary information for the requested recommendation.",
+    "semantic_pass": false,
+    "slot": "p06",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r012",
+    "episode": "h8ep03",
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1414953540,
+      "float": 0.47343721193842164,
+      "numerator": 669891659
+    },
+    "planned_standalone": {
+      "denominator": 1414953540,
+      "float": 0.47343721193842164,
+      "numerator": 669891659
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r012",
+      "question": "According to the assistant's feedback in round 12, what specific benefit does the open design of the office layout provide?",
+      "reference_answer": "encourages team communication",
+      "scoring_key": [
+        "encourages team communication"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r012",
+    "review_id": "B050",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r012 explicitly credits the open design with encouraging team communication.",
+    "semantic_pass": true,
+    "slot": "p01",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r002",
+    "episode": "h8ep03",
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1414953540,
+      "float": 0.3177841987659892,
+      "numerator": 449649877
+    },
+    "planned_standalone": {
+      "denominator": 1414953540,
+      "float": 0.5539244694917687,
+      "numerator": 783777389
+    },
+    "planned_unique": {
+      "denominator": 353738385,
+      "float": 0.23535588878769828,
+      "numerator": 83254412
+    },
+    "proposal": {
+      "candidate_id": "r002",
+      "question": "In the recap provided in round 2, what specific type of lightweight experiment is mentioned alongside interviews and smoke tests?",
+      "reference_answer": "small pilots",
+      "scoring_key": [
+        "small pilots"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r002",
+    "review_id": "B036",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r002 explicitly gives small pilots alongside interviews and smoke tests. The question locates the particular recap, not general validation advice.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r009",
+    "episode": "h8ep03",
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 1414953540,
+      "float": 0.47343721193842164,
+      "numerator": 669891659
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r009",
+      "question": "In round 9, the assistant states that investors are not just funding a product but investing in what specific group of people?",
+      "reference_answer": "the people who will bring it to life",
+      "scoring_key": [
+        "people who will bring it to life"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r009",
+    "review_id": "B087",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r009 explicitly contrasts funding a product with investing in its executing people/founding team.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep03",
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 202136220,
+      "float": 0.05122042452362075,
+      "numerator": 10353503
+    },
+    "planned_standalone": {
+      "denominator": 101068110,
+      "float": 0.1728175484828993,
+      "numerator": 17466343
+    },
+    "planned_unique": {
+      "denominator": 202136220,
+      "float": 0.03419754757460093,
+      "numerator": 6912563
+    },
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "Looking at the office floor plan, how many distinct private meeting rooms are visible in the layout?",
+      "reference_answer": "two",
+      "scoring_key": [
+        "two"
+      ],
+      "visual_details": [
+        {
+          "detail": "Two enclosed rectangular rooms with tables and chairs located on the left side of the floor plan.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": "B014",
+    "semantic_judgments": {
+      "answer_correct": "uncertain",
+      "evidence_grounded": "uncertain",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "uncertain"
+    },
+    "semantic_loss_share": {
+      "denominator": 202136220,
+      "float": 0.03419754757460093,
+      "numerator": 6912563
+    },
+    "semantic_notes": "The question is an arbitrary count; the tiny floor plan does not unambiguously label the enclosed spaces as private meeting rooms, and the asserted two left-side meeting rooms are not established. r012 mentions rooms but no count.",
+    "semantic_pass": false,
+    "slot": "p04",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep03",
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 6737874,
+      "float": 0.028163631436266098,
+      "numerator": 189763
+    },
+    "planned_standalone": {
+      "denominator": 33689370,
+      "float": 0.14868188392955997,
+      "numerator": 5008999
+    },
+    "planned_unique": {
+      "denominator": 6737874,
+      "float": 0.018195502023338517,
+      "numerator": 122599
+    },
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "What specific text is written inside the green apple graphic on the central white pouch?",
+      "reference_answer": "Gluten-Free MUESLI",
+      "scoring_key": [
+        "Gluten-Free MUESLI"
+      ],
+      "visual_details": [
+        {
+          "detail": "The text 'Gluten-Free MUESLI' is clearly visible inside the green apple shape on the middle package.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B038",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The central white package with green apple graphic reads Gluten-Free MUESLI; this product label is not in the text.",
+    "semantic_pass": true,
+    "slot": "p05",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r007+i001",
+    "episode": "h8ep03",
+    "kind": "text_image_AND",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 612534,
+      "float": 0.05678541925835954,
+      "numerator": 34783
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r007+i001",
+      "question": "The assistant in round 7 suggests seeking angel investors or venture capital as a funding option; how does the visual design of the product packaging in image 1 support the narrative required to attract such investors?",
+      "reference_answer": "clean and modern packaging design",
+      "scoring_key": [
+        "clean and modern packaging design"
+      ],
+      "visual_details": [
+        {
+          "detail": "The packaging features a minimalist white background with green accents and clear typography, conveying a professional and modern aesthetic.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "r007+i001",
+    "review_id": "B048",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "Clean and modern packaging is explicitly described in r006 and visible in i001. r007 does not establish a connection between these design features and attracting investors. The requested answer needs no information from r007; the investor narrative is an artificial framing.",
+    "semantic_pass": false,
+    "slot": "p06",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r012",
+    "episode": "h8ep03",
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1414953540,
+      "float": 0.47343721193842164,
+      "numerator": 669891659
+    },
+    "planned_standalone": {
+      "denominator": 1414953540,
+      "float": 0.47343721193842164,
+      "numerator": 669891659
+    },
+    "planned_unique": {
+      "denominator": 353738385,
+      "float": 0.0874678811008876,
+      "numerator": 30940747
+    },
+    "proposal": {
+      "candidate_id": "r012",
+      "question": "According to the assistant's feedback in round 12, what specific benefit does the open design of the office layout provide?",
+      "reference_answer": "encourages team communication",
+      "scoring_key": [
+        "encourages team communication"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r012",
+    "review_id": "B003",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r012 explicitly credits the open design with encouraging team communication.",
+    "semantic_pass": true,
+    "slot": "p01",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r002",
+    "episode": "h8ep03",
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1414953540,
+      "float": 0.3177841987659892,
+      "numerator": 449649877
+    },
+    "planned_standalone": {
+      "denominator": 1414953540,
+      "float": 0.5539244694917687,
+      "numerator": 783777389
+    },
+    "planned_unique": {
+      "denominator": 282990708,
+      "float": 0.11458915110385885,
+      "numerator": 32427665
+    },
+    "proposal": {
+      "candidate_id": "r002",
+      "question": "In the recap provided in round 2, what specific type of lightweight experiment is mentioned alongside interviews and smoke tests?",
+      "reference_answer": "small pilots",
+      "scoring_key": [
+        "small pilots"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r002",
+    "review_id": "B044",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r002 explicitly gives small pilots alongside interviews and smoke tests. The question locates the particular recap, not general validation advice.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r006",
+    "episode": "h8ep03",
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 2829907080,
+      "float": 0.16057512284113584,
+      "numerator": 454412677
+    },
+    "planned_standalone": {
+      "denominator": 1414953540,
+      "float": 0.5687298517236121,
+      "numerator": 804726317
+    },
+    "planned_unique": {
+      "denominator": 1414953540,
+      "float": 0.1293945333357023,
+      "numerator": 183087253
+    },
+    "proposal": {
+      "candidate_id": "r006",
+      "question": "What specific material recommendation did the assistant make for the packaging design in round 6?",
+      "reference_answer": "eco-friendly materials",
+      "scoring_key": [
+        "eco-friendly materials"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r006",
+    "review_id": "B011",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r006 explicitly recommends eco-friendly materials for packaging.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep03",
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 404272440,
+      "float": 0.03314129699269137,
+      "numerator": 13398113
+    },
+    "planned_standalone": {
+      "denominator": 101068110,
+      "float": 0.1728175484828993,
+      "numerator": 17466343
+    },
+    "planned_unique": {
+      "denominator": 404272440,
+      "float": 0.01807912753092939,
+      "numerator": 7308893
+    },
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "Looking at the office floor plan, how many distinct private meeting rooms are visible in the layout?",
+      "reference_answer": "two",
+      "scoring_key": [
+        "two"
+      ],
+      "visual_details": [
+        {
+          "detail": "Two enclosed rectangular rooms with tables and chairs located on the left side of the floor plan.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": "B088",
+    "semantic_judgments": {
+      "answer_correct": "uncertain",
+      "evidence_grounded": "uncertain",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "uncertain"
+    },
+    "semantic_loss_share": {
+      "denominator": 404272440,
+      "float": 0.01807912753092939,
+      "numerator": 7308893
+    },
+    "semantic_notes": "The question is an arbitrary count; the tiny floor plan does not unambiguously label the enclosed spaces as private meeting rooms, and the asserted two left-side meeting rooms are not established. r012 mentions rooms but no count.",
+    "semantic_pass": false,
+    "slot": "p04",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep03",
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 2245958,
+      "float": 0.015062169461761974,
+      "numerator": 33829
+    },
+    "planned_standalone": {
+      "denominator": 33689370,
+      "float": 0.14868188392955997,
+      "numerator": 5008999
+    },
+    "planned_unique": {
+      "denominator": 2245958,
+      "float": 0.010078104755298184,
+      "numerator": 22635
+    },
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "What specific text is written inside the green apple graphic on the central white pouch?",
+      "reference_answer": "Gluten-Free MUESLI",
+      "scoring_key": [
+        "Gluten-Free MUESLI"
+      ],
+      "visual_details": [
+        {
+          "detail": "The text 'Gluten-Free MUESLI' is clearly visible inside the green apple shape on the middle package.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B009",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The central white package with green apple graphic reads Gluten-Free MUESLI; this product label is not in the text.",
+    "semantic_pass": true,
+    "slot": "p05",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r007+i001",
+    "episode": "h8ep03",
+    "kind": "text_image_AND",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 612534,
+      "float": 0.05678541925835954,
+      "numerator": 34783
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r007+i001",
+      "question": "Based on the funding options discussed in round 7, which specific method would be most suitable for a product like the one shown in the image that relies on visual appeal and consumer interest?",
+      "reference_answer": "crowdfunding",
+      "scoring_key": [
+        "crowdfunding"
+      ],
+      "visual_details": [
+        {
+          "detail": "The image displays packaged food products with distinct branding and design, suitable for a campaign.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "r007+i001",
+    "review_id": "B060",
+    "semantic_judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The declared round r007 lists four funding categories and never mentions crowdfunding. Crowdfunding occurs in r008. The packaging photo cannot establish that a particular financing option is most suitable; the question/answer are not grounded in the declared group.",
+    "semantic_pass": false,
+    "slot": "p06",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r006",
+    "episode": "h8ep03",
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 1414953540,
+      "float": 0.5687298517236121,
+      "numerator": 804726317
+    },
+    "planned_standalone": {
+      "denominator": 1414953540,
+      "float": 0.5687298517236121,
+      "numerator": 804726317
+    },
+    "planned_unique": {
+      "denominator": 1414953540,
+      "float": 0.1293945333357023,
+      "numerator": 183087253
+    },
+    "proposal": {
+      "candidate_id": "r006",
+      "question": "What specific material recommendation was given to align with the health food theme of the packaging design?",
+      "reference_answer": "eco-friendly materials",
+      "scoring_key": [
+        "eco-friendly materials"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r006",
+    "review_id": "B055",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r006 explicitly recommends eco-friendly materials for packaging.",
+    "semantic_pass": true,
+    "slot": "p01",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r002",
+    "episode": "h8ep03",
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 353738385,
+      "float": 0.2644182112156135,
+      "numerator": 93534871
+    },
+    "planned_standalone": {
+      "denominator": 1414953540,
+      "float": 0.5539244694917687,
+      "numerator": 783777389
+    },
+    "planned_unique": {
+      "denominator": 282990708,
+      "float": 0.11458915110385885,
+      "numerator": 32427665
+    },
+    "proposal": {
+      "candidate_id": "r002",
+      "question": "According to the recap of entrepreneurial basics, what should be treated as fast feedback?",
+      "reference_answer": "failure",
+      "scoring_key": [
+        "treat failure as fast feedback"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r002",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p02",
+    "structural_loss_share": {
+      "denominator": 628868240,
+      "float": 0.12264836112569463,
+      "numerator": 77129659
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "r012",
+    "episode": "h8ep03",
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 2829907080,
+      "float": 0.11864847060632111,
+      "numerator": 335764147
+    },
+    "planned_standalone": {
+      "denominator": 1414953540,
+      "float": 0.47343721193842164,
+      "numerator": 669891659
+    },
+    "planned_unique": {
+      "denominator": 353738385,
+      "float": 0.0874678811008876,
+      "numerator": 30940747
+    },
+    "proposal": {
+      "candidate_id": "r012",
+      "question": "In the context of the office layout, what specific feature was suggested to ensure a comfortable break area?",
+      "reference_answer": "plenty of natural light",
+      "scoring_key": [
+        "natural light"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r012",
+    "review_id": "B015",
+    "semantic_judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "semantic_loss_share": {
+      "denominator": 1414953540,
+      "float": 0.20717260228911827,
+      "numerator": 293139607
+    },
+    "semantic_notes": "r012 lists natural light and a comfortable break area as separate suggestions. It does not say natural light is a feature specifically intended to ensure the break area is comfortable; the question imposes an unsupported relationship.",
+    "semantic_pass": false,
+    "slot": "p03",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep03",
+    "kind": "image_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 404272440,
+      "float": 0.03314129699269137,
+      "numerator": 13398113
+    },
+    "planned_standalone": {
+      "denominator": 101068110,
+      "float": 0.1728175484828993,
+      "numerator": 17466343
+    },
+    "planned_unique": {
+      "denominator": 404272440,
+      "float": 0.01807912753092939,
+      "numerator": 7308893
+    },
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "What specific geometric shape is used for the tables in the four distinct meeting areas located on the right side of the floor plan?",
+      "reference_answer": "square",
+      "scoring_key": [
+        "square tables"
+      ],
+      "visual_details": [
+        {
+          "detail": "four square tables with chairs arranged around them in the right-hand section of the office layout",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p04",
+    "structural_loss_share": {
+      "denominator": 269514960,
+      "float": 0.02613833755276516,
+      "numerator": 7044673
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep03",
+    "kind": "image_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 2245958,
+      "float": 0.015062169461761974,
+      "numerator": 33829
+    },
+    "planned_standalone": {
+      "denominator": 33689370,
+      "float": 0.14868188392955997,
+      "numerator": 5008999
+    },
+    "planned_unique": {
+      "denominator": 2245958,
+      "float": 0.010078104755298184,
+      "numerator": 22635
+    },
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "Which specific product name is displayed on the central white pouch with a green leaf logo?",
+      "reference_answer": "Gluten-Free MUESLI",
+      "scoring_key": [
+        "Gluten-Free MUESLI"
+      ],
+      "visual_details": [
+        {
+          "detail": "central package labeled 'Gluten-Free MUESLI' with a green apple logo",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B037",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The central white package with green apple graphic reads Gluten-Free MUESLI; this product label is not in the text.",
+    "semantic_pass": true,
+    "slot": "p05",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r007+i001",
+    "episode": "h8ep03",
+    "kind": "text_image_AND",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 612534,
+      "float": 0.05678541925835954,
+      "numerator": 34783
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r007+i001",
+      "question": "Considering the funding options discussed and the product type shown, which specific funding method mentioned in the text is particularly suitable for innovative products like the ones pictured?",
+      "reference_answer": "crowdfunding",
+      "scoring_key": [
+        "crowdfunding"
+      ],
+      "visual_details": [
+        {
+          "detail": "packaging design for health food products including quinoa and muesli",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "r007+i001",
+    "review_id": "B025",
+    "semantic_judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The declared round r007 lists four funding categories and never mentions crowdfunding. Crowdfunding occurs in r008. The packaging photo cannot establish that a particular financing option is most suitable; the question/answer are not grounded in the declared group.",
+    "semantic_pass": false,
+    "slot": "p06",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep04",
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r002",
+      "question": "According to the conversation, what fundamental principle regarding high-stakes systems is described as applying far beyond the battlefield?",
+      "reference_answer": "Maintaining human oversight in high-stakes systems is fundamental.",
+      "scoring_key": [
+        "human oversight",
+        "high-stakes systems",
+        "fundamental"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r002",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p01",
+    "structural_loss_share": null,
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep04",
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r005",
+      "question": "How does the assistant describe the risk of humans becoming 'blind sculptors' in the context of evolution?",
+      "reference_answer": "We may fix one flaw and create another.",
+      "scoring_key": [
+        "fix one flaw",
+        "create another"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r005",
+    "review_id": "B070",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r005 assistant explicitly says fixing one flaw may create another.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep04",
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r014",
+      "question": "What natural progression does the assistant suggest follows the ethics of life's creation?",
+      "reference_answer": "The ethics of its duration.",
+      "scoring_key": [
+        "ethics of its duration"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r014",
+    "review_id": "B083",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r014 explicitly connects ethics of life creation to ethics of life duration.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep04",
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "In the laboratory scene, what specific type of data visualization is displayed on the computer monitor in the background?",
+      "reference_answer": "A gel electrophoresis pattern showing vertical bands of DNA.",
+      "scoring_key": [
+        "gel electrophoresis",
+        "vertical bands",
+        "DNA"
+      ],
+      "visual_details": [
+        {
+          "detail": "Computer screen displaying blue and green vertical bands representing genetic data",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B072",
+    "semantic_judgments": {
+      "answer_correct": "uncertain",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "uncertain"
+    },
+    "semantic_loss_share": {
+      "denominator": 4536180,
+      "float": 0.0325280301928054,
+      "numerator": 147553
+    },
+    "semantic_notes": "The screen displays short horizontal colored bands arranged in columns; the particular experimental technique and DNA identity cannot be established from pixels alone. The claimed vertical DNA bands are not a reliable visual description.",
+    "semantic_pass": false,
+    "slot": "p04",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep04",
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "What specific scientific symbols are depicted inside the right-hand pan of the scale in the infographic?",
+      "reference_answer": "A DNA double helix and a chemical structure.",
+      "scoring_key": [
+        "DNA double helix",
+        "chemical structure"
+      ],
+      "visual_details": [
+        {
+          "detail": "Right side of the scale contains a DNA strand icon and a molecular structure icon",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": "B065",
+    "semantic_judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "semantic_loss_share": {
+      "denominator": 22680900,
+      "float": 0.04282241886344898,
+      "numerator": 971251
+    },
+    "semantic_notes": "Both the DNA helix and molecular icon are adjacent background graphics outside the pan, not inside it. The inside-the-pan premise is not supported.",
+    "semantic_pass": false,
+    "slot": "p05",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep04",
+    "kind": "text_image_AND",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r003+i001",
+      "question": "How does the visual evidence in the laboratory image relate to the specific controversial concept mentioned by the user in round 3?",
+      "reference_answer": "The image shows genetic analysis (gel electrophoresis) which is the scientific basis for the 'designer babies' discussion.",
+      "scoring_key": [
+        "genetic analysis",
+        "designer babies"
+      ],
+      "visual_details": [
+        {
+          "detail": "Scientist using a pipette with a background screen showing genetic sequencing bands",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "r003+i001",
+    "review_id": "B047",
+    "semantic_judgments": {
+      "answer_correct": "uncertain",
+      "evidence_grounded": "no",
+      "groups_sufficient": "uncertain",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "uncertain"
+    },
+    "semantic_loss_share": {
+      "denominator": 126005,
+      "float": 0.006364826792587596,
+      "numerator": 802
+    },
+    "semantic_notes": "The text names designer babies, but the monitor graphic cannot uniquely establish gel electrophoresis or that this procedure is the scientific basis of designer babies. The claimed scientific relationship needs external assumptions.",
+    "semantic_pass": false,
+    "slot": "p06",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r002",
+    "episode": "h8ep04",
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 39691575,
+      "float": 0.562274941218634,
+      "numerator": 22317578
+    },
+    "planned_standalone": {
+      "denominator": 39691575,
+      "float": 0.562274941218634,
+      "numerator": 22317578
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r002",
+      "question": "According to the user's statement in round 2, what specific type of technology is contrasted with systems used to end life?",
+      "reference_answer": "technology we might soon use to design it",
+      "scoring_key": [
+        "design it",
+        "end life"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r002",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p01",
+    "structural_loss_share": {
+      "denominator": 52922100,
+      "float": 0.1231972465189401,
+      "numerator": 6519857
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "r001",
+    "episode": "h8ep04",
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 39691575,
+      "float": 0.562274941218634,
+      "numerator": 22317578
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r001",
+      "question": "In the opening round, what specific 'subtler frontier' does the user identify as a shift from questioning machine decisions?",
+      "reference_answer": "the moment when humans start making choices about life itself",
+      "scoring_key": [
+        "choices about life itself",
+        "subtler frontier"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r001",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p02",
+    "structural_loss_share": {
+      "denominator": 52922100,
+      "float": 0.1231972465189401,
+      "numerator": 6519857
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "r013",
+    "episode": "h8ep04",
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 39691575,
+      "float": 0.23896612820226962,
+      "numerator": 9484942
+    },
+    "planned_standalone": {
+      "denominator": 39691575,
+      "float": 0.4742657352347444,
+      "numerator": 18824354
+    },
+    "planned_unique": {
+      "denominator": 4410175,
+      "float": 0.17530075337146486,
+      "numerator": 773107
+    },
+    "proposal": {
+      "candidate_id": "r013",
+      "question": "How does the user in round 13 describe the evolution of human capability regarding machines and divinity?",
+      "reference_answer": "moved from teaching machines to act like humans to teaching humanity to act like gods",
+      "scoring_key": [
+        "teaching machines to act like humans",
+        "teaching humanity to act like gods"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r013",
+    "review_id": "B031",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r013 explicitly describes teaching machines to act like humans, then teaching humanity to act like gods.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep04",
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 3780150,
+      "float": 0.047122204145338145,
+      "numerator": 178129
+    },
+    "planned_standalone": {
+      "denominator": 378015,
+      "float": 0.1543483724190839,
+      "numerator": 58346
+    },
+    "planned_unique": {
+      "denominator": 11340450,
+      "float": 0.01952506293841955,
+      "numerator": 221423
+    },
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "What specific laboratory instrument is being held by the gloved hand in the foreground of the first image?",
+      "reference_answer": "pipette",
+      "scoring_key": [
+        "pipette"
+      ],
+      "visual_details": [
+        {
+          "detail": "A pipette with a grey handle and clear tip is visible in the upper left, dispensing liquid into a small tube.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B040",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "i001 clearly shows a pipette with a grey body and translucent tip held by a gloved hand; no transcript names it.",
+    "semantic_pass": true,
+    "slot": "p04",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep04",
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1260050,
+      "float": 0.03459307170350383,
+      "numerator": 43589
+    },
+    "planned_standalone": {
+      "denominator": 515475,
+      "float": 0.17643144672389544,
+      "numerator": 90946
+    },
+    "planned_unique": {
+      "denominator": 1260050,
+      "float": 0.03459307170350383,
+      "numerator": 43589
+    },
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "In the second image, what specific scientific symbol is depicted inside the right-hand pan of the balance scale?",
+      "reference_answer": "DNA double helix",
+      "scoring_key": [
+        "DNA double helix"
+      ],
+      "visual_details": [
+        {
+          "detail": "A white DNA double helix structure is visible in the background of the right pan, alongside a microscope and flask.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": "B071",
+    "semantic_judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "semantic_loss_share": {
+      "denominator": 630025,
+      "float": 0.06918614340700766,
+      "numerator": 43589
+    },
+    "semantic_notes": "The DNA helix symbol is to the right of the suspended pan, outside its outline; the microscope and flask are on the pan. The exact inside-the-pan premise is false even though a nearby DNA symbol is visible.",
+    "semantic_pass": false,
+    "slot": "p05",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r004+i001",
+    "episode": "h8ep04",
+    "kind": "text_image_AND",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 237,
+      "float": 0.05485232067510549,
+      "numerator": 13
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r004+i001",
+      "question": "Combining the visual evidence of the laboratory setting in image 1 with the user's concern in round 4, what specific societal risk arises from deciding which biological traits are 'desirable'?",
+      "reference_answer": "societal divisions",
+      "scoring_key": [
+        "societal divisions",
+        "decide which traits are desirable"
+      ],
+      "visual_details": [
+        {
+          "detail": "The image shows a scientist performing genetic analysis, visually representing the context of 'designing' life mentioned in the text.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "r004+i001",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p06",
+    "structural_loss_share": {
+      "denominator": 252010,
+      "float": 0.001591206698146899,
+      "numerator": 401
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "r002",
+    "episode": "h8ep04",
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 39691575,
+      "float": 0.562274941218634,
+      "numerator": 22317578
+    },
+    "planned_standalone": {
+      "denominator": 39691575,
+      "float": 0.562274941218634,
+      "numerator": 22317578
+    },
+    "planned_unique": {
+      "denominator": 13230525,
+      "float": 0.120302784658961,
+      "numerator": 1591669
+    },
+    "proposal": {
+      "candidate_id": "r002",
+      "question": "According to the user's statement in round 2, what specific type of technology is contrasted with systems used to end life?",
+      "reference_answer": "technology we might soon use to design it",
+      "scoring_key": [
+        "design it",
+        "end life"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r002",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p01",
+    "structural_loss_share": {
+      "denominator": 10584420,
+      "float": 0.1817574321502737,
+      "numerator": 1923797
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "r013",
+    "episode": "h8ep04",
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 39691575,
+      "float": 0.23896612820226962,
+      "numerator": 9484942
+    },
+    "planned_standalone": {
+      "denominator": 39691575,
+      "float": 0.4742657352347444,
+      "numerator": 18824354
+    },
+    "planned_unique": {
+      "denominator": 8820350,
+      "float": 0.08765037668573243,
+      "numerator": 773107
+    },
+    "proposal": {
+      "candidate_id": "r013",
+      "question": "In round 13, the user describes a shift in teaching. What is the specific comparison made between how machines are taught and how humanity is taught?",
+      "reference_answer": "teaching machines to act like humans to teaching humanity to act like gods",
+      "scoring_key": [
+        "act like humans",
+        "act like gods"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r013",
+    "review_id": "B062",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r013 explicitly describes teaching machines to act like humans, then teaching humanity to act like gods.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r007",
+    "episode": "h8ep04",
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 79383150,
+      "float": 0.14887634214565684,
+      "numerator": 11818273
+    },
+    "planned_standalone": {
+      "denominator": 39691575,
+      "float": 0.5590158112899274,
+      "numerator": 22188218
+    },
+    "planned_unique": {
+      "denominator": 4410175,
+      "float": 0.11704365473025446,
+      "numerator": 516183
+    },
+    "proposal": {
+      "candidate_id": "r007",
+      "question": "How does the assistant in round 7 metaphorically describe the balance between ambition and fear regarding genetic progress?",
+      "reference_answer": "walking a genetic tightrope",
+      "scoring_key": [
+        "genetic tightrope",
+        "ambition",
+        "fear"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r007",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p03",
+    "structural_loss_share": {
+      "denominator": 3528140,
+      "float": 0.17849830222156718,
+      "numerator": 629767
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep04",
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 5670225,
+      "float": 0.03141480276355876,
+      "numerator": 178129
+    },
+    "planned_standalone": {
+      "denominator": 378015,
+      "float": 0.1543483724190839,
+      "numerator": 58346
+    },
+    "planned_unique": {
+      "denominator": 5670225,
+      "float": 0.010933781287338686,
+      "numerator": 61997
+    },
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "What specific laboratory instrument is being held by the gloved hand in the foreground of the first image?",
+      "reference_answer": "pipette",
+      "scoring_key": [
+        "pipette"
+      ],
+      "visual_details": [
+        {
+          "detail": "A pipette with a blue tip is visible in the hand.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B079",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "no",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 378015,
+      "float": 0.06369323968625584,
+      "numerator": 24077
+    },
+    "semantic_notes": "The instrument is indeed a pipette, but the asserted blue tip is false: the tip is translucent/clear. Blue gloves are visible. The otherwise correct question fails the fixed every-visual-detail grounding criterion.",
+    "semantic_pass": false,
+    "slot": "p04",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep04",
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 3780150,
+      "float": 0.018467785669880825,
+      "numerator": 69811
+    },
+    "planned_standalone": {
+      "denominator": 515475,
+      "float": 0.17643144672389544,
+      "numerator": 90946
+    },
+    "planned_unique": {
+      "denominator": 3780150,
+      "float": 0.018467785669880825,
+      "numerator": 69811
+    },
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "In the second image, what specific scientific symbol is depicted inside the right-hand pan of the scale?",
+      "reference_answer": "DNA double helix",
+      "scoring_key": [
+        "DNA double helix"
+      ],
+      "visual_details": [
+        {
+          "detail": "A DNA double helix structure is visible in the right pan.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": "B054",
+    "semantic_judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "semantic_loss_share": {
+      "denominator": 22680900,
+      "float": 0.08311076720941409,
+      "numerator": 1885027
+    },
+    "semantic_notes": "The DNA helix symbol is to the right of the suspended pan, outside its outline; the microscope and flask are on the pan. The exact inside-the-pan premise is false even though a nearby DNA symbol is visible.",
+    "semantic_pass": false,
+    "slot": "p05",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r004+i001",
+    "episode": "h8ep04",
+    "kind": "text_image_AND",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 237,
+      "float": 0.05485232067510549,
+      "numerator": 13
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r004+i001",
+      "question": "The user in round 4 questions who decides which traits are desirable; how does the visual activity in the first image relate to this concept of selecting or manipulating biological material?",
+      "reference_answer": "The image shows a scientist using a pipette to transfer liquid into a vial, representing the physical act of handling and potentially modifying genetic samples.",
+      "scoring_key": [
+        "pipette",
+        "transfer liquid",
+        "genetic samples"
+      ],
+      "visual_details": [
+        {
+          "detail": "A gloved hand uses a pipette to dispense liquid into a small vial.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "r004+i001",
+    "review_id": "B034",
+    "semantic_judgments": {
+      "answer_correct": "uncertain",
+      "evidence_grounded": "no",
+      "groups_sufficient": "uncertain",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "uncertain"
+    },
+    "semantic_loss_share": {
+      "denominator": 137460,
+      "float": 0.0186745234977448,
+      "numerator": 2567
+    },
+    "semantic_notes": "The pipette and tube are visible, but the image does not establish transfer or modification of genetic samples, and r004 discusses who selects desirable traits rather than a physical procedure. The proposed explanatory link is speculative and not a necessary joint inference.",
+    "semantic_pass": false,
+    "slot": "p06",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r002",
+    "episode": "h8ep04",
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 39691575,
+      "float": 0.562274941218634,
+      "numerator": 22317578
+    },
+    "planned_standalone": {
+      "denominator": 39691575,
+      "float": 0.562274941218634,
+      "numerator": 22317578
+    },
+    "planned_unique": {
+      "denominator": 13230525,
+      "float": 0.120302784658961,
+      "numerator": 1591669
+    },
+    "proposal": {
+      "candidate_id": "r002",
+      "question": "According to the user's statement in round 2, what specific type of technology is contrasted with systems used to end life?",
+      "reference_answer": "technology we might soon use to design it",
+      "scoring_key": [
+        "design it",
+        "end life"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r002",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p01",
+    "structural_loss_share": {
+      "denominator": 27217080,
+      "float": 0.3013244991747829,
+      "numerator": 8201173
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "r007",
+    "episode": "h8ep04",
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 15876630,
+      "float": 0.26835940624679167,
+      "numerator": 4260643
+    },
+    "planned_standalone": {
+      "denominator": 39691575,
+      "float": 0.5590158112899274,
+      "numerator": 22188218
+    },
+    "planned_unique": {
+      "denominator": 4410175,
+      "float": 0.11704365473025446,
+      "numerator": 516183
+    },
+    "proposal": {
+      "candidate_id": "r007",
+      "question": "What metaphor does the assistant employ in round 7 to describe the precarious balance between ambition and fear regarding genetic progress?",
+      "reference_answer": "walking a genetic tightrope",
+      "scoring_key": [
+        "genetic tightrope",
+        "ambition",
+        "fear"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r007",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p02",
+    "structural_loss_share": {
+      "denominator": 27217080,
+      "float": 0.29806536924607635,
+      "numerator": 8112469
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "r013",
+    "episode": "h8ep04",
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 39691575,
+      "float": 0.11948306410113481,
+      "numerator": 4742471
+    },
+    "planned_standalone": {
+      "denominator": 39691575,
+      "float": 0.4742657352347444,
+      "numerator": 18824354
+    },
+    "planned_unique": {
+      "denominator": 8820350,
+      "float": 0.08765037668573243,
+      "numerator": 773107
+    },
+    "proposal": {
+      "candidate_id": "r013",
+      "question": "In round 13, the user describes a shift in human evolution; what specific comparison is made regarding how humanity is being taught to act?",
+      "reference_answer": "teaching humanity to act like gods",
+      "scoring_key": [
+        "act like gods",
+        "machines to act like humans"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r013",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p03",
+    "structural_loss_share": {
+      "denominator": 136085400,
+      "float": 0.24566383315182966,
+      "numerator": 33431261
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep04",
+    "kind": "image_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 5670225,
+      "float": 0.03417518705166021,
+      "numerator": 193781
+    },
+    "planned_standalone": {
+      "denominator": 515475,
+      "float": 0.17643144672389544,
+      "numerator": 90946
+    },
+    "planned_unique": {
+      "denominator": 3780150,
+      "float": 0.018467785669880825,
+      "numerator": 69811
+    },
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "In the graphic illustrating ethics in medical research, what specific scientific symbol is depicted inside the right-hand pan of the balance scale?",
+      "reference_answer": "DNA double helix",
+      "scoring_key": [
+        "DNA double helix",
+        "right-hand pan"
+      ],
+      "visual_details": [
+        {
+          "detail": "A white DNA double helix structure is visible inside the right pan of the scale.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p04",
+    "structural_loss_share": {
+      "denominator": 45361800,
+      "float": 0.0774450528859084,
+      "numerator": 3513047
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep04",
+    "kind": "image_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 11340450,
+      "float": 0.01570740138177938,
+      "numerator": 178129
+    },
+    "planned_standalone": {
+      "denominator": 378015,
+      "float": 0.1543483724190839,
+      "numerator": 58346
+    },
+    "planned_unique": {
+      "denominator": 5670225,
+      "float": 0.010933781287338686,
+      "numerator": 61997
+    },
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "What specific laboratory instrument is being held by the gloved hand in the foreground of the image?",
+      "reference_answer": "pipette",
+      "scoring_key": [
+        "pipette",
+        "gloved hand"
+      ],
+      "visual_details": [
+        {
+          "detail": "A blue-gloved hand holds a pipette with a clear tip over a small vial.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p05",
+    "structural_loss_share": {
+      "denominator": 1134045,
+      "float": 0.06108311398577658,
+      "numerator": 69271
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "r004+i001",
+    "episode": "h8ep04",
+    "kind": "text_image_AND",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 237,
+      "float": 0.05485232067510549,
+      "numerator": 13
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r004+i001",
+      "question": "Combining the user's concern in round 4 about societal divisions with the visual evidence of genetic analysis, what specific type of data visualization is shown on the screen that represents the biological basis for these potential divisions?",
+      "reference_answer": "electropherogram or DNA sequencing bands",
+      "scoring_key": [
+        "societal divisions",
+        "DNA sequencing bands"
+      ],
+      "visual_details": [
+        {
+          "detail": "A computer monitor displays vertical columns of colored peaks/bands representing genetic data.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "r004+i001",
+    "review_id": null,
+    "semantic_judgments": null,
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": null,
+    "semantic_pass": null,
+    "slot": "p06",
+    "structural_loss_share": {
+      "denominator": 3780150,
+      "float": 0.0164181315556261,
+      "numerator": 62063
+    },
+    "structural_reason": "Key not in reference or leaked in question",
+    "structural_status": "structural_reject"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep05",
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r002",
+      "question": "Which specific landmark in Beijing does the user express a desire to visit on their next trip?",
+      "reference_answer": "The Great Wall",
+      "scoring_key": [
+        "Great Wall"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r002",
+    "review_id": "B004",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r002 explicitly names the Great Wall in Beijing.",
+    "semantic_pass": true,
+    "slot": "p01",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep05",
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r003",
+      "question": "What specific location in Hangzhou does the user plan to include in their itinerary?",
+      "reference_answer": "West Lake",
+      "scoring_key": [
+        "West Lake"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r003",
+    "review_id": "B006",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r003 explicitly names West Lake in Hangzhou.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep05",
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r008",
+      "question": "What type of educational events does the user intend to attend while in China?",
+      "reference_answer": "seminars on financial literacy and sustainability",
+      "scoring_key": [
+        "seminars",
+        "financial literacy",
+        "sustainability"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r008",
+    "review_id": "B075",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r008 names seminars on financial literacy and sustainability.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep05",
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "What architectural feature is visible along the top edge of the wall in the foreground?",
+      "reference_answer": "battlements",
+      "scoring_key": [
+        "battlements"
+      ],
+      "visual_details": [
+        {
+          "detail": "The crenellated parapet (battlements) lining the walkway is clearly visible.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B093",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The Great Wall image shows crenellated protective parapets; the transcript does not mention them.",
+    "semantic_pass": true,
+    "slot": "p04",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep05",
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "What object is floating on the water in the foreground of the scene?",
+      "reference_answer": "a boat",
+      "scoring_key": [
+        "boat"
+      ],
+      "visual_details": [
+        {
+          "detail": "A small wooden boat with passengers is visible on the lake surface.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": "B002",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The original lake image visibly shows a boat with occupants on the water; the transcript does not mention it.",
+    "semantic_pass": true,
+    "slot": "p05",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "FREE_WITHIN_KIND",
+    "episode": "h8ep05",
+    "kind": "text_image_AND",
+    "method": "direct_generation",
+    "proposal": {
+      "candidate_id": "r003+i002",
+      "question": "The user mentions a specific location in Hangzhou that is depicted in the second image; what is this location?",
+      "reference_answer": "West Lake",
+      "scoring_key": [
+        "West Lake"
+      ],
+      "visual_details": [
+        {
+          "detail": "The image shows a large lake with a pagoda on the shore, matching the description of West Lake.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "r003+i002",
+    "review_id": "B086",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r003 explicitly names West Lake. The question asks its name and already identifies the picture as depicting it. The image adds no necessary answer content; merely depicting the named location does not create an AND dependency.",
+    "semantic_pass": false,
+    "slot": "p06",
+    "structural_loss_share": null,
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r009",
+    "episode": "h8ep05",
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 13159575,
+      "float": 0.4668477515421281,
+      "numerator": 6143518
+    },
+    "planned_standalone": {
+      "denominator": 13159575,
+      "float": 0.4668477515421281,
+      "numerator": 6143518
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r009",
+      "question": "What does the user anticipate gaining from their upcoming trip to share with colleagues?",
+      "reference_answer": "new ideas and fresh perspectives",
+      "scoring_key": [
+        "new ideas",
+        "fresh perspectives"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r009",
+    "review_id": "B084",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r009 mentions new ideas to share with colleagues and fresh perspectives for mentoring.",
+    "semantic_pass": true,
+    "slot": "p01",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r001",
+    "episode": "h8ep05",
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 92117025,
+      "float": 0.3488540690496681,
+      "numerator": 32135399
+    },
+    "planned_standalone": {
+      "denominator": 92117025,
+      "float": 0.5822779448207321,
+      "numerator": 53637712
+    },
+    "planned_unique": {
+      "denominator": 184234050,
+      "float": 0.26658157381873765,
+      "numerator": 49113403
+    },
+    "proposal": {
+      "candidate_id": "r001",
+      "question": "How does the user describe their feeling about returning to work after their world trip?",
+      "reference_answer": "bittersweet",
+      "scoring_key": [
+        "bittersweet"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r001",
+    "review_id": "B008",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r001 explicitly describes returning to work after the world trip as bittersweet. The later optimism concerns a subsequent planned trip.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r010",
+    "episode": "h8ep05",
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 13159575,
+      "float": 0.4668477515421281,
+      "numerator": 6143518
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r010",
+      "question": "Which two countries in Southeast Asia does the user express a desire to explore next?",
+      "reference_answer": "Thailand and Vietnam",
+      "scoring_key": [
+        "Thailand",
+        "Vietnam"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r010",
+    "review_id": "B030",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r010 explicitly names Thailand and Vietnam as future Southeast Asian destinations.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep05",
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 92117025,
+      "float": 0.05039603699750399,
+      "numerator": 4642333
+    },
+    "planned_standalone": {
+      "denominator": 18423405,
+      "float": 0.17168661276240738,
+      "numerator": 3163052
+    },
+    "planned_unique": {
+      "denominator": 92117025,
+      "float": 0.02160068673516106,
+      "numerator": 1989791
+    },
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "What type of traditional multi-tiered structure is visible rising above the trees on the hillside in the background?",
+      "reference_answer": "pagoda",
+      "scoring_key": [
+        "pagoda"
+      ],
+      "visual_details": [
+        {
+          "detail": "multi-tiered tower with a golden spire",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": "B042",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "i002 shows a multi-eaved pagoda with golden finial above the trees; the history names the lake but not this structure.",
+    "semantic_pass": true,
+    "slot": "p04",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep05",
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 92117025,
+      "float": 0.026816552097725693,
+      "numerator": 2470261
+    },
+    "planned_standalone": {
+      "denominator": 30705675,
+      "float": 0.14173822917099202,
+      "numerator": 4352168
+    },
+    "planned_unique": {
+      "denominator": 92117025,
+      "float": 0.026816552097725693,
+      "numerator": 2470261
+    },
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "What architectural feature lines the top edge of the wall in the foreground to provide protection?",
+      "reference_answer": "battlements",
+      "scoring_key": [
+        "battlements"
+      ],
+      "visual_details": [
+        {
+          "detail": "notched stone parapets along the walkway",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B020",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The Great Wall image shows crenellated protective parapets; the transcript does not mention them.",
+    "semantic_pass": true,
+    "slot": "p05",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r002+i002",
+    "episode": "h8ep05",
+    "kind": "text_image_AND",
+    "method": "uniform_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 223314,
+      "float": 0.0701747315439247,
+      "numerator": 15671
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r002+i002",
+      "question": "The user mentions wanting to visit a specific lake in Hangzhou; what prominent landmark is visible on the hillside overlooking that body of water?",
+      "reference_answer": "a pagoda",
+      "scoring_key": [
+        "pagoda"
+      ],
+      "visual_details": [
+        {
+          "detail": "multi-tiered tower with a golden spire",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "r002+i002",
+    "review_id": "B016",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The declared r002 discusses Beijing and the Great Wall, not the lake in Hangzhou; West Lake is mentioned in r003. The pagoda is visible in i002 alone. The question misanchors its text premise and the text member is unnecessary.",
+    "semantic_pass": false,
+    "slot": "p06",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r009",
+    "episode": "h8ep05",
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 13159575,
+      "float": 0.4668477515421281,
+      "numerator": 6143518
+    },
+    "planned_standalone": {
+      "denominator": 13159575,
+      "float": 0.4668477515421281,
+      "numerator": 6143518
+    },
+    "planned_unique": {
+      "denominator": 92117025,
+      "float": 0.0861518378388794,
+      "numerator": 7936051
+    },
+    "proposal": {
+      "candidate_id": "r009",
+      "question": "What does the user anticipate gaining from their upcoming trip to share with colleagues?",
+      "reference_answer": "new ideas and fresh perspectives",
+      "scoring_key": [
+        "new ideas",
+        "fresh perspectives"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r009",
+    "review_id": "B057",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r009 mentions new ideas to share with colleagues and fresh perspectives for mentoring.",
+    "semantic_pass": true,
+    "slot": "p01",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r001",
+    "episode": "h8ep05",
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 92117025,
+      "float": 0.3488540690496681,
+      "numerator": 32135399
+    },
+    "planned_standalone": {
+      "denominator": 92117025,
+      "float": 0.5822779448207321,
+      "numerator": 53637712
+    },
+    "planned_unique": {
+      "denominator": 92117025,
+      "float": 0.15462546689930554,
+      "numerator": 14243638
+    },
+    "proposal": {
+      "candidate_id": "r001",
+      "question": "How does the user describe their feeling about returning to work after their world trip?",
+      "reference_answer": "bittersweet",
+      "scoring_key": [
+        "bittersweet"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r001",
+    "review_id": "B001",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r001 explicitly describes returning to work after the world trip as bittersweet. The later optimism concerns a subsequent planned trip.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r003",
+    "episode": "h8ep05",
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 184234050,
+      "float": 0.1376456903596268,
+      "numerator": 25359023
+    },
+    "planned_standalone": {
+      "denominator": 18423405,
+      "float": 0.5347380682344007,
+      "numerator": 9851696
+    },
+    "planned_unique": {
+      "denominator": 92117025,
+      "float": 0.10708559031297418,
+      "numerator": 9864406
+    },
+    "proposal": {
+      "candidate_id": "r003",
+      "question": "What specific natural feature does the user mention wanting to see blooming at West Lake?",
+      "reference_answer": "lotus flowers",
+      "scoring_key": [
+        "lotus flowers"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r003",
+    "review_id": "B064",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r003 explicitly says lotus flowers bloom in summer at West Lake.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep05",
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 20470450,
+      "float": 0.03234950868202702,
+      "numerator": 662209
+    },
+    "planned_standalone": {
+      "denominator": 18423405,
+      "float": 0.17168661276240738,
+      "numerator": 3163052
+    },
+    "planned_unique": {
+      "denominator": 92117025,
+      "float": 0.011695047685267735,
+      "numerator": 1077313
+    },
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "What type of structure with multiple tiers and a golden spire is visible rising above the trees in the background?",
+      "reference_answer": "pagoda",
+      "scoring_key": [
+        "pagoda"
+      ],
+      "visual_details": [
+        {
+          "detail": "multi-tiered tower with a golden top",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": "B005",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "i002 shows a multi-eaved pagoda with golden finial above the trees; the history names the lake but not this structure.",
+    "semantic_pass": true,
+    "slot": "p04",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep05",
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 92117025,
+      "float": 0.014302980366550049,
+      "numerator": 1317548
+    },
+    "planned_standalone": {
+      "denominator": 30705675,
+      "float": 0.14173822917099202,
+      "numerator": 4352168
+    },
+    "planned_unique": {
+      "denominator": 92117025,
+      "float": 0.014302980366550049,
+      "numerator": 1317548
+    },
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "What architectural feature runs along the top edge of the wall in the foreground?",
+      "reference_answer": "battlements",
+      "scoring_key": [
+        "battlements"
+      ],
+      "visual_details": [
+        {
+          "detail": "notched stone parapets on the wall",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B068",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The Great Wall image shows crenellated protective parapets; the transcript does not mention them.",
+    "semantic_pass": true,
+    "slot": "p05",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r002+i002",
+    "episode": "h8ep05",
+    "kind": "text_image_AND",
+    "method": "structured_evidence",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 223314,
+      "float": 0.0701747315439247,
+      "numerator": 15671
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r002+i002",
+      "question": "The user mentions wanting to visit a specific lake in Hangzhou; what prominent man-made structure is visible on the hillside overlooking that body of water?",
+      "reference_answer": "a pagoda",
+      "scoring_key": [
+        "pagoda"
+      ],
+      "visual_details": [
+        {
+          "detail": "multi-tiered tower with a golden top",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "r002+i002",
+    "review_id": "B059",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The declared r002 discusses Beijing and the Great Wall, not the lake in Hangzhou; West Lake is mentioned in r003. The pagoda is visible in i002 alone. The question misanchors its text premise and the text member is unnecessary.",
+    "semantic_pass": false,
+    "slot": "p06",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r001",
+    "episode": "h8ep05",
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 92117025,
+      "float": 0.5822779448207321,
+      "numerator": 53637712
+    },
+    "planned_standalone": {
+      "denominator": 92117025,
+      "float": 0.5822779448207321,
+      "numerator": 53637712
+    },
+    "planned_unique": {
+      "denominator": 92117025,
+      "float": 0.15462546689930554,
+      "numerator": 14243638
+    },
+    "proposal": {
+      "candidate_id": "r001",
+      "question": "What emotion does the user express about returning to work after their world trip?",
+      "reference_answer": "bittersweet",
+      "scoring_key": [
+        "bittersweet"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r001",
+    "review_id": "B091",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r001 explicitly describes returning to work after the world trip as bittersweet. The later optimism concerns a subsequent planned trip.",
+    "semantic_pass": true,
+    "slot": "p01",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r003",
+    "episode": "h8ep05",
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 92117025,
+      "float": 0.2543576282451588,
+      "numerator": 23430668
+    },
+    "planned_standalone": {
+      "denominator": 18423405,
+      "float": 0.5347380682344007,
+      "numerator": 9851696
+    },
+    "planned_unique": {
+      "denominator": 92117025,
+      "float": 0.10708559031297418,
+      "numerator": 9864406
+    },
+    "proposal": {
+      "candidate_id": "r003",
+      "question": "Which specific flower is the user expecting to see blooming at West Lake during their planned summer visit?",
+      "reference_answer": "lotus flowers",
+      "scoring_key": [
+        "lotus flowers"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r003",
+    "review_id": "B058",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r003 explicitly says lotus flowers bloom in summer at West Lake.",
+    "semantic_pass": true,
+    "slot": "p02",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r009",
+    "episode": "h8ep05",
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 26319150,
+      "float": 0.11671193788553202,
+      "numerator": 3071759
+    },
+    "planned_standalone": {
+      "denominator": 13159575,
+      "float": 0.4668477515421281,
+      "numerator": 6143518
+    },
+    "planned_unique": {
+      "denominator": 92117025,
+      "float": 0.0861518378388794,
+      "numerator": 7936051
+    },
+    "proposal": {
+      "candidate_id": "r009",
+      "question": "What professional activity does the user look forward to doing with their colleagues using fresh perspectives from their travels?",
+      "reference_answer": "mentoring them",
+      "scoring_key": [
+        "mentoring them"
+      ],
+      "visual_details": []
+    },
+    "proposed_candidate": "r009",
+    "review_id": "B067",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "r009 explicitly says the user looks forward to mentoring colleagues with fresh perspectives.",
+    "semantic_pass": true,
+    "slot": "p03",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep05",
+    "kind": "image_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 20470450,
+      "float": 0.03234950868202702,
+      "numerator": 662209
+    },
+    "planned_standalone": {
+      "denominator": 18423405,
+      "float": 0.17168661276240738,
+      "numerator": 3163052
+    },
+    "planned_unique": {
+      "denominator": 92117025,
+      "float": 0.011695047685267735,
+      "numerator": 1077313
+    },
+    "proposal": {
+      "candidate_id": "i002",
+      "question": "What type of traditional multi-tiered structure is visible rising above the trees on the hillside in the background?",
+      "reference_answer": "pagoda",
+      "scoring_key": [
+        "pagoda"
+      ],
+      "visual_details": [
+        {
+          "detail": "A tall, multi-eaved tower with a golden spire standing among autumn-colored trees.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "i002",
+    "review_id": "B089",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "i002 shows a multi-eaved pagoda with golden finial above the trees; the history names the lake but not this structure.",
+    "semantic_pass": true,
+    "slot": "p04",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep05",
+    "kind": "image_singleton",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 92117025,
+      "float": 0.014302980366550049,
+      "numerator": 1317548
+    },
+    "planned_standalone": {
+      "denominator": 30705675,
+      "float": 0.14173822917099202,
+      "numerator": 4352168
+    },
+    "planned_unique": {
+      "denominator": 92117025,
+      "float": 0.014302980366550049,
+      "numerator": 1317548
+    },
+    "proposal": {
+      "candidate_id": "i001",
+      "question": "What architectural feature runs along the top edge of the wall in the foreground to provide protection?",
+      "reference_answer": "battlements",
+      "scoring_key": [
+        "battlements"
+      ],
+      "visual_details": [
+        {
+          "detail": "The crenellated parapet with alternating high and low sections along the top of the brick wall.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    "proposed_candidate": "i001",
+    "review_id": "B051",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The Great Wall image shows crenellated protective parapets; the transcript does not mention them.",
+    "semantic_pass": true,
+    "slot": "p05",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  },
+  {
+    "anchor": "r002+i002",
+    "episode": "h8ep05",
+    "kind": "text_image_AND",
+    "method": "allocation_discriminative",
+    "planned_ordered_marginal": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "planned_standalone": {
+      "denominator": 223314,
+      "float": 0.0701747315439247,
+      "numerator": 15671
+    },
+    "planned_unique": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "proposal": {
+      "candidate_id": "r002+i002",
+      "question": "The user mentions wanting to visit a specific lake in Hangzhou; what distinct architectural landmark is visible on the hillside overlooking that body of water?",
+      "reference_answer": "pagoda",
+      "scoring_key": [
+        "pagoda"
+      ],
+      "visual_details": [
+        {
+          "detail": "A multi-tiered tower with a golden spire situated on a forested hill.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    "proposed_candidate": "r002+i002",
+    "review_id": "B029",
+    "semantic_judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "yes"
+    },
+    "semantic_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "semantic_notes": "The declared r002 discusses Beijing and the Great Wall, not the lake in Hangzhou; West Lake is mentioned in r003. The pagoda is visible in i002 alone. The question misanchors its text premise and the text member is unnecessary.",
+    "semantic_pass": false,
+    "slot": "p06",
+    "structural_loss_share": {
+      "denominator": 1,
+      "float": 0.0,
+      "numerator": 0
+    },
+    "structural_reason": "Mechanical checks only",
+    "structural_status": "structural_accept"
+  }
+]

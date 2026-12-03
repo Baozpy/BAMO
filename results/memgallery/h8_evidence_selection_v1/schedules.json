@@ -1,0 +1,622 @@
+[
+  {
+    "episode": "h8ep01",
+    "method": "direct_generation",
+    "request_id": "h8ep01__direct_generation",
+    "slots": {
+      "p01": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep01",
+    "method": "uniform_evidence",
+    "request_id": "h8ep01__uniform_evidence",
+    "slots": {
+      "p01": {
+        "anchor": "r007",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "r013",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "r020",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "i001",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "i003",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "r011+i003",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep01",
+    "method": "structured_evidence",
+    "request_id": "h8ep01__structured_evidence",
+    "slots": {
+      "p01": {
+        "anchor": "r007",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "r013",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "r002",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "i001",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "i003",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "r009+i002",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep01",
+    "method": "allocation_discriminative",
+    "request_id": "h8ep01__allocation_discriminative",
+    "slots": {
+      "p01": {
+        "anchor": "r002",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "r007",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "r013",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "i001",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "i002",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "r012+i003",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep02",
+    "method": "direct_generation",
+    "request_id": "h8ep02__direct_generation",
+    "slots": {
+      "p01": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep02",
+    "method": "uniform_evidence",
+    "request_id": "h8ep02__uniform_evidence",
+    "slots": {
+      "p01": {
+        "anchor": "r005",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "r007",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "r008",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "i001",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "i002",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "r001+i001",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep02",
+    "method": "structured_evidence",
+    "request_id": "h8ep02__structured_evidence",
+    "slots": {
+      "p01": {
+        "anchor": "r005",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "r008",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "r003",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "i001",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "i002",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "r001+i001",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep02",
+    "method": "allocation_discriminative",
+    "request_id": "h8ep02__allocation_discriminative",
+    "slots": {
+      "p01": {
+        "anchor": "r003",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "r005",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "r008",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "i001",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "i002",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "r001+i001",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep03",
+    "method": "direct_generation",
+    "request_id": "h8ep03__direct_generation",
+    "slots": {
+      "p01": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep03",
+    "method": "uniform_evidence",
+    "request_id": "h8ep03__uniform_evidence",
+    "slots": {
+      "p01": {
+        "anchor": "r012",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "r002",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "r009",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "i002",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "i001",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "r007+i001",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep03",
+    "method": "structured_evidence",
+    "request_id": "h8ep03__structured_evidence",
+    "slots": {
+      "p01": {
+        "anchor": "r012",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "r002",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "r006",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "i002",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "i001",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "r007+i001",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep03",
+    "method": "allocation_discriminative",
+    "request_id": "h8ep03__allocation_discriminative",
+    "slots": {
+      "p01": {
+        "anchor": "r006",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "r002",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "r012",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "i002",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "i001",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "r007+i001",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep04",
+    "method": "direct_generation",
+    "request_id": "h8ep04__direct_generation",
+    "slots": {
+      "p01": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep04",
+    "method": "uniform_evidence",
+    "request_id": "h8ep04__uniform_evidence",
+    "slots": {
+      "p01": {
+        "anchor": "r002",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "r001",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "r013",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "i001",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "i002",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "r004+i001",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep04",
+    "method": "structured_evidence",
+    "request_id": "h8ep04__structured_evidence",
+    "slots": {
+      "p01": {
+        "anchor": "r002",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "r013",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "r007",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "i001",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "i002",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "r004+i001",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep04",
+    "method": "allocation_discriminative",
+    "request_id": "h8ep04__allocation_discriminative",
+    "slots": {
+      "p01": {
+        "anchor": "r002",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "r007",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "r013",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "i002",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "i001",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "r004+i001",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep05",
+    "method": "direct_generation",
+    "request_id": "h8ep05__direct_generation",
+    "slots": {
+      "p01": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "FREE_WITHIN_KIND",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep05",
+    "method": "uniform_evidence",
+    "request_id": "h8ep05__uniform_evidence",
+    "slots": {
+      "p01": {
+        "anchor": "r009",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "r001",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "r010",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "i002",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "i001",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "r002+i002",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep05",
+    "method": "structured_evidence",
+    "request_id": "h8ep05__structured_evidence",
+    "slots": {
+      "p01": {
+        "anchor": "r009",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "r001",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "r003",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "i002",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "i001",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "r002+i002",
+        "kind": "text_image_AND"
+      }
+    }
+  },
+  {
+    "episode": "h8ep05",
+    "method": "allocation_discriminative",
+    "request_id": "h8ep05__allocation_discriminative",
+    "slots": {
+      "p01": {
+        "anchor": "r001",
+        "kind": "text_singleton"
+      },
+      "p02": {
+        "anchor": "r003",
+        "kind": "text_singleton"
+      },
+      "p03": {
+        "anchor": "r009",
+        "kind": "text_singleton"
+      },
+      "p04": {
+        "anchor": "i002",
+        "kind": "image_singleton"
+      },
+      "p05": {
+        "anchor": "i001",
+        "kind": "image_singleton"
+      },
+      "p06": {
+        "anchor": "r002+i002",
+        "kind": "text_image_AND"
+      }
+    }
+  }
+]

@@ -1,0 +1,393 @@
+{
+  "answers": [
+    {
+      "answer": "Based on the historical conversation and the provided images, the historic building (identified as part of Politecnico di Milano in image `i002`) prominently displays **balustrades** (railing with balusters) along its roofline. Additionally, there are decorative **finials** or spires rising from the corners and center of the roof structure.",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "response_id": "R001",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the panoramic city view in image i001, the skyscraper located immediately to the right of the tallest spire (the Unicredit Tower) is characterized by a distinctive **blue glass facade**. This building is the Pirelli Tower.",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "response_id": "R002",
+      "rubric": {
+        "criterion_1": "Identifies vegetation or greenery on the building facade.",
+        "criterion_2": "Explicitly identifies plants/trees/greenery covering the facade, not merely green paint or glass."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided conversation and image (i003) do not contain a panoramic city view, skyscrapers, or spires. The image shows a modern building with yellow structural elements and autumn trees, likely part of the Politecnico di Milano campus. Therefore, there is insufficient evidence to answer the question about a skyscraper's facade in a city panorama.",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "response_id": "R003",
+      "rubric": {
+        "criterion_1": "Identifies vegetation or greenery on the building facade.",
+        "criterion_2": "Explicitly identifies plants/trees/greenery covering the facade, not merely green paint or glass."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The exposed metal staircase structure on the exterior of the modern building is characterized by a distinct yellow color. This vibrant hue contrasts sharply with the surrounding glass and steel elements, making it a focal point of the architectural design. The use of such a bold color likely serves both aesthetic and functional purposes, drawing attention to the stairway while also enhancing visibility for safety.",
+      "question": "What distinct color characterizes the exposed metal staircase structure on the exterior of the modern building?",
+      "reference_answer": "yellow",
+      "response_id": "R004",
+      "rubric": {
+        "criterion_1": "Identifies the exterior stair/framework color as yellow.",
+        "criterion_2": "Unambiguously identifies yellow (including golden or bright yellow), not another color."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The historic building in image i002 features a prominent balustrade running along its roofline, adding to its classical and ornate appearance. This architectural detail enhances the symmetry and grandeur of the structure.",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "response_id": "R005",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the historical conversation and the provided images, specifically **i002** which depicts the historic building at Politecnico di Milano, the prominent architectural features along the roofline are a series of **dormer windows** set within a steeply pitched roof, topped by decorative **finials** or small spires. The user also noted the \"ornamentation\" and \"symmetry\" in Round r011.",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "response_id": "R006",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the panoramic city view in image i001, the skyscraper located to the right of the tallest spire (which appears to be the Unicredit Tower) is characterized by a facade covered in reflective glass panels. This gives it a sleek and modern appearance, contrasting with the more traditional architecture surrounding it. The use of glass not only enhances its aesthetic appeal but also symbolizes contemporary design principles prevalent in Milan's urban landscape.",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "response_id": "R007",
+      "rubric": {
+        "criterion_1": "Identifies vegetation or greenery on the building facade.",
+        "criterion_2": "Explicitly identifies plants/trees/greenery covering the facade, not merely green paint or glass."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The exposed metal staircase structure is characterized by a distinct yellow color. This vibrant hue contrasts sharply with the building's dark glass facade and grey concrete base, making it a prominent architectural feature.",
+      "question": "What distinct color characterizes the exposed metal staircase structure on the exterior of the modern building?",
+      "reference_answer": "yellow",
+      "response_id": "R008",
+      "rubric": {
+        "criterion_1": "Identifies the exterior stair/framework color as yellow.",
+        "criterion_2": "Unambiguously identifies yellow (including golden or bright yellow), not another color."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The exposed metal staircase structure on the exterior of the modern building is characterized by a distinct yellow color. This vibrant hue contrasts sharply with the surrounding glass and concrete, making it a prominent feature of the building's design. The yellow color adds a dynamic element to the otherwise industrial aesthetic of the structure.",
+      "question": "What distinct color characterizes the exposed metal staircase structure on the exterior of the modern building?",
+      "reference_answer": "yellow",
+      "response_id": "R009",
+      "rubric": {
+        "criterion_1": "Identifies the exterior stair/framework color as yellow.",
+        "criterion_2": "Unambiguously identifies yellow (including golden or bright yellow), not another color."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The exposed metal staircase structure on the exterior of the modern building is characterized by a distinct yellow color. This vibrant hue contrasts sharply with the surrounding glass and steel elements, making it a focal point of the architectural design. The use of yellow adds a dynamic visual interest to the building's facade, highlighting its contemporary aesthetic.",
+      "question": "What distinct color characterizes the exposed metal staircase structure on the exterior of the modern building?",
+      "reference_answer": "yellow",
+      "response_id": "R010",
+      "rubric": {
+        "criterion_1": "Identifies the exterior stair/framework color as yellow.",
+        "criterion_2": "Unambiguously identifies yellow (including golden or bright yellow), not another color."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i002, the historic building features a series of dormer windows and decorative chimneys along its roofline. These elements add character and complexity to the structure's silhouette.",
+      "question": "What type of architectural elements are visible along the top edge of the historic building's roofline?",
+      "reference_answer": "Obelisks.",
+      "response_id": "R011",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the historical conversation, the user visited Politecnico di Milano and took a picture of a historic building (identified as `i002`). In Round r011, the user explicitly describes this building's features, stating: \"The arches, the ornamentation, the symmetry… everything feels like a dialogue between tradition and innovation.\" Therefore, the prominent architectural features displayed along the roofline are **arches** and **ornamentation**.",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "response_id": "R012",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The exposed metal staircase structure on the exterior of the modern building is characterized by a distinct yellow color. This vibrant hue contrasts sharply with the surrounding glass and concrete, making it a prominent feature of the building's design. The yellow color adds a dynamic element to the otherwise industrial aesthetic of the structure.",
+      "question": "What distinct color characterizes the exposed metal staircase structure on the exterior of the modern building?",
+      "reference_answer": "yellow",
+      "response_id": "R013",
+      "rubric": {
+        "criterion_1": "Identifies the exterior stair/framework color as yellow.",
+        "criterion_2": "Unambiguously identifies yellow (including golden or bright yellow), not another color."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the historical conversation, the user visited Politecnico di Milano and took a picture of a historic building (identified as `i002`). In Round r011, the user describes this building's features, specifically mentioning \"the arches, the ornamentation, the symmetry.\" Looking at image `i002`, the roofline is characterized by a balustrade punctuated by tall, slender pinnacles or obelisks.\n\nTherefore, the prominent architectural feature along the roofline is **pinnacles** (or obelisks) set within a balustrade.",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "response_id": "R014",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the provided images and conversation, there is no building located in the \"lower-left foreground\" that features a visible roof. The first image (i002) shows a large historic building with a mansard roof in the background, while the second image (i003) displays a modern structure with glass walls. Neither image contains a building in the lower-left foreground with a distinct roof feature.",
+      "question": "What distinctive architectural feature is visible on the roof of the building in the lower-left foreground?",
+      "reference_answer": "Solar panels.",
+      "response_id": "R015",
+      "rubric": {
+        "criterion_1": "Identifies solar panels on the foreground roof.",
+        "criterion_2": "Specifies photovoltaic/solar panels rather than generic roof fixtures or windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i002, the historic building features a balustrade along its roofline, punctuated by decorative finials or obelisks at regular intervals. These elements contribute to the building's classical and ornate appearance.",
+      "question": "What type of architectural elements are visible along the top edge of the historic building's roofline?",
+      "reference_answer": "Obelisks.",
+      "response_id": "R016",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the provided images and conversation, the image showing a building in the lower-left foreground with a distinctive architectural feature on its roof is **i002**. The feature visible is an ornate balustrade along the roofline.",
+      "question": "What distinctive architectural feature is visible on the roof of the building in the lower-left foreground?",
+      "reference_answer": "Solar panels.",
+      "response_id": "R017",
+      "rubric": {
+        "criterion_1": "Identifies solar panels on the foreground roof.",
+        "criterion_2": "Specifies photovoltaic/solar panels rather than generic roof fixtures or windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the panoramic city view in image **i001**, the skyscraper located immediately to the right of the tallest spire (the Unicredit Tower) is the Pirelli Tower. Its distinctive feature is a facade covered in **vertical, dark-colored fins or louvers** that create a ribbed texture.",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "response_id": "R018",
+      "rubric": {
+        "criterion_1": "Identifies vegetation or greenery on the building facade.",
+        "criterion_2": "Explicitly identifies plants/trees/greenery covering the facade, not merely green paint or glass."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i002, the historic building features a balustrade along its roofline, punctuated by decorative finials or obelisks at regular intervals. These elements contribute to the building's classical and ornate appearance.",
+      "question": "What type of architectural elements are visible along the top edge of the historic building's roofline?",
+      "reference_answer": "Obelisks.",
+      "response_id": "R019",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the first image (i001), which shows a panoramic view of Milan, the building in the lower-left foreground features **solar panels** installed on its flat roof. These panels are clearly visible as dark, rectangular modules arranged in rows.",
+      "question": "What distinctive architectural feature is visible on the roof of the building in the lower-left foreground?",
+      "reference_answer": "Solar panels.",
+      "response_id": "R020",
+      "rubric": {
+        "criterion_1": "Identifies solar panels on the foreground roof.",
+        "criterion_2": "Specifies photovoltaic/solar panels rather than generic roof fixtures or windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the historical conversation and the provided images, specifically **i002** which depicts the historic building at Politecnico di Milano, the prominent architectural features along the roofline are a series of **dormer windows** set within a steeply pitched roof, topped by decorative **finials** or small spires. These elements contribute to the building's classical and ornate appearance.",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "response_id": "R021",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the panoramic city view in image i001, the skyscraper located to the right of the tallest spire (the Unicredit Tower) is the Pirelli Tower. Its distinctive feature is a facade covered in **vertical glass fins** or louvers, which create a textured, striped appearance.",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "response_id": "R022",
+      "rubric": {
+        "criterion_1": "Identifies vegetation or greenery on the building facade.",
+        "criterion_2": "Explicitly identifies plants/trees/greenery covering the facade, not merely green paint or glass."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the historical conversation, the user visited Politecnico di Milano and shared an image (i002) of a historic building. The assistant noted its \"arches, ornamentation, and symmetry.\" Looking at image i002, the roofline is prominently decorated with a balustrade featuring ornate urns or finials along the top edge.\n\nTherefore, the prominent architectural feature along the roofline is a decorative balustrade with urns/finials.",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "response_id": "R023",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the provided images, the distinctive architectural feature visible on the roof of the building in the lower-left foreground of image **i001** is a set of solar panels.",
+      "question": "What distinctive architectural feature is visible on the roof of the building in the lower-left foreground?",
+      "reference_answer": "Solar panels.",
+      "response_id": "R024",
+      "rubric": {
+        "criterion_1": "Identifies solar panels on the foreground roof.",
+        "criterion_2": "Specifies photovoltaic/solar panels rather than generic roof fixtures or windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the provided historical conversation and images, there is no specific mention or visual evidence of a prominent architectural feature along the roofline of the historic building in the available images. The conversation discusses various aspects of Milan's architecture but does not detail features of the roofline specifically. Therefore, I cannot provide an accurate answer based on the given information.",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "response_id": "R025",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i001, the distinctive architectural feature visible on the roof of the building in the lower-left foreground is a set of solar panels.",
+      "question": "What distinctive architectural feature is visible on the roof of the building in the lower-left foreground?",
+      "reference_answer": "Solar panels.",
+      "response_id": "R026",
+      "rubric": {
+        "criterion_1": "Identifies solar panels on the foreground roof.",
+        "criterion_2": "Specifies photovoltaic/solar panels rather than generic roof fixtures or windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the provided conversation and image (i003), there is no building visible in the lower-left foreground; that area shows a paved walkway with trees. The prominent building in the image features distinctive yellow steel trusses and an external staircase, but these are part of the main structure's facade rather than a separate building in the lower-left foreground. Therefore, the premise of the question regarding a building in that specific location is incorrect based on the visual evidence.",
+      "question": "What distinctive architectural feature is visible on the roof of the building in the lower-left foreground?",
+      "reference_answer": "Solar panels.",
+      "response_id": "R027",
+      "rubric": {
+        "criterion_1": "Identifies solar panels on the foreground roof.",
+        "criterion_2": "Specifies photovoltaic/solar panels rather than generic roof fixtures or windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided images and conversation do not contain a panoramic city view or any skyscrapers. The available images show historic and modern buildings on the Politecnico di Milano campus, but none match the description in your question. Therefore, I cannot answer based on the given information.",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "response_id": "R028",
+      "rubric": {
+        "criterion_1": "Identifies vegetation or greenery on the building facade.",
+        "criterion_2": "Explicitly identifies plants/trees/greenery covering the facade, not merely green paint or glass."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the provided images and conversation, the distinctive architectural feature visible on the roof of the building in the lower-left foreground of image **i001** is a set of solar panels.",
+      "question": "What distinctive architectural feature is visible on the roof of the building in the lower-left foreground?",
+      "reference_answer": "Solar panels.",
+      "response_id": "R029",
+      "rubric": {
+        "criterion_1": "Identifies solar panels on the foreground roof.",
+        "criterion_2": "Specifies photovoltaic/solar panels rather than generic roof fixtures or windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the panoramic city view in image **i001**, the skyscraper located immediately to the right of the tallest spire (the Unicredit Tower) is the Pirelli Tower. Its distinctive feature is a facade covered in **vertical, dark-colored bands or fins** that create a ribbed texture.",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "response_id": "R030",
+      "rubric": {
+        "criterion_1": "Identifies vegetation or greenery on the building facade.",
+        "criterion_2": "Explicitly identifies plants/trees/greenery covering the facade, not merely green paint or glass."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the image provided (i003), the exposed metal staircase structure on the exterior of the modern building is characterized by a distinct **yellow** color.",
+      "question": "What distinct color characterizes the exposed metal staircase structure on the exterior of the modern building?",
+      "reference_answer": "yellow",
+      "response_id": "R031",
+      "rubric": {
+        "criterion_1": "Identifies the exterior stair/framework color as yellow.",
+        "criterion_2": "Unambiguously identifies yellow (including golden or bright yellow), not another color."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the historical conversation and image i003, the exposed metal staircase structure on the exterior of the modern building is characterized by a distinct **yellow** color.",
+      "question": "What distinct color characterizes the exposed metal staircase structure on the exterior of the modern building?",
+      "reference_answer": "yellow",
+      "response_id": "R032",
+      "rubric": {
+        "criterion_1": "Identifies the exterior stair/framework color as yellow.",
+        "criterion_2": "Unambiguously identifies yellow (including golden or bright yellow), not another color."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the panoramic city view in image i001, the skyscraper located to the right of the tallest spire (which appears to be the Unicredit Tower) is characterized by a distinctive facade covered in reflective glass panels. This gives it a sleek and modern appearance, contrasting with the more traditional architecture surrounding it.",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "response_id": "R033",
+      "rubric": {
+        "criterion_1": "Identifies vegetation or greenery on the building facade.",
+        "criterion_2": "Explicitly identifies plants/trees/greenery covering the facade, not merely green paint or glass."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the panoramic city view in image i001, the skyscraper located to the right of the tallest spire (the Unicredit Tower) is the Pirelli Tower. Its distinctive feature is a facade covered in **glass and steel panels**, giving it a sleek, modern appearance that contrasts with the more traditional architecture surrounding it.",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "response_id": "R034",
+      "rubric": {
+        "criterion_1": "Identifies vegetation or greenery on the building facade.",
+        "criterion_2": "Explicitly identifies plants/trees/greenery covering the facade, not merely green paint or glass."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the panoramic city view in image **i001**, the skyscraper located immediately to the right of the tallest spire (the Unicredit Tower) is the Pirelli Tower. Its distinctive feature is a facade covered in **vertical, ribbed cladding** (often described as resembling a harp or fluted columns), which gives it a textured, striped appearance compared to the glass curtain walls of surrounding buildings.",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "response_id": "R035",
+      "rubric": {
+        "criterion_1": "Identifies vegetation or greenery on the building facade.",
+        "criterion_2": "Explicitly identifies plants/trees/greenery covering the facade, not merely green paint or glass."
+      },
+      "rubric_type": "atomic"
+    }
+  ],
+  "batch": 2,
+  "packet_id": "c1001735a18f0dfac6072e96820cd591fd961c520016229d6e67b7ce73dd727c",
+  "protocol": "bamo-h8-joint-quality-v1",
+  "scoring_rule": "Judge answer content only using the fixed rubric and reference. Each criterion: yes, no, or uncertain. Credit semantic paraphrases; missing content is no; genuinely ambiguous judgments are uncertain. Do not infer the allocation or reward evidence availability. Nested atomic precision implies core identification. Each criterion contributes 0.5."
+}

@@ -1,0 +1,28 @@
+{
+  "protocol": "bamo-h7d-result-archive-v1",
+  "source_archive_sha256": "7bde7623335a44088c3ae362eada0a3f54972cd848f6ff741caf04a9a8966bc4",
+  "matrix_sha256": "83232b5514945f1a0794194e05a9f80a3a3d993bc7117fdc82d59f157d19b1da",
+  "files": {
+    "README.md": "50df4d317e72756eb2466a3ba8dafc6b45b3779ae6e37d00ad293a1255cd25d8",
+    "diagnostics/certificate_necessary_cells_posthoc.csv": "657b4c2d201ceaf72e0d56e2b0e4497efa4677fa1954f545cad88ac6e507004a",
+    "diagnostics/joint_sampled_diagnostics.csv": "fa83ee0a7b78f790cfb0aa986d4d1787f3997a94b911acf37fa375cfc91f4d6c",
+    "diagnostics/reference_trajectory_parity.json": "12e05d4146a8fc0a0c76e128ba5c7960ba4873e5cfae2ba7d7bbadfad6516555",
+    "diagnostics/summary.json": "272b7385fa10896a52e1426fe486c41eb2cc5c46dab88693bdec9aeb138aef70",
+    "replay/episode_means.csv": "8d3da0c288d2d1a67aeea68e7db64fec8c2cf038dd2fcbadbb8c8881741e3d86",
+    "replay/gate_diagnostics.csv": "c8fa157288dacdca24b5b0cd0f63444bbcda0e4ec588368cd5dba793e92f893e",
+    "replay/macro_means.csv": "22ab13cfce50a95ddc19e3b09792b961333fe4cc73e30cab7bcc1e72cfa63696",
+    "replay/oracle_by_budget.csv": "bd27ad5b92c6e843fd3b71951b36f5cdde2ae5c18a3ee2744639de4a70a144a0",
+    "replay/runs.csv": "27509e260f331741e37472669979d24338996dc235060ca8ed426fd207a0765f",
+    "replay/scenario_means.csv": "33d0d9ccc874a92d70e63ffdff039bfe03d4d5def35ef30cc5c098a68dcbf303",
+    "replay/selections.csv": "ee2ad2414ce4915300267616208979a40d75f8aaa8d693de9799a4c79a611f92",
+    "replay/summary.json": "f635d5d52399f25f1c2d4e4c31760c9f7d9560a34466654e7d09ca1192bee751",
+    "replay/trajectories.csv": "621aee8e339d702f1db92a2eb29b5193184ccfbb378f55b82b7c40ee9e731a2f",
+    "run.log": "3d6e0ffe5280559a78ddfbe582ca751f71ae327ed0ff09cbc409fbe9450ac391",
+    "scripts/diagnose_h7_replay.py": "8eb350784d8516c7904f88736652acc47b1e6972e4dcc27f084bc48b587673b7",
+    "scripts/evaluate_h7_cross_episode.py": "bb93cbc0e4da9bdbba06b268acc962c9a2e1c282d394d171be4b90cbb6e6ab32",
+    "scripts/evaluate_history_dual_objective.py": "28f26b4ac7b48c83a8bc6a1a7e4b5f60ccb9a9ccbb10a036e7b71d876247ee3b",
+    "scripts/evaluate_history_joint_batch.py": "ef6ff3a5d35c6cfdaa12b517f85410d1b4fb98d5b0088459120b869836335fc1",
+    "scripts/evaluate_history_oracle_replay.py": "b838e46322ce5d7eaafd53fde666632ac257381de060c238c6f95900166d3768",
+    "scripts/verify_h7_reference_parity.py": "3f474375c0c9bd35b3f6613c18d79eca0fdb1a44a9d2dfc53d66cfe7c930c037"
+  }
+}

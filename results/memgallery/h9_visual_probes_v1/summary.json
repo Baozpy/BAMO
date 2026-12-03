@@ -1,0 +1,78 @@
+{
+  "attempted_calls": 11,
+  "by_episode": {
+    "h9ep01": {
+      "requested": 4,
+      "status": {
+        "structural_accept": 4
+      }
+    },
+    "h9ep02": {
+      "requested": 6,
+      "status": {
+        "structural_accept": 2,
+        "structural_reject": 4
+      }
+    },
+    "h9ep03": {
+      "requested": 4,
+      "status": {
+        "structural_accept": 4
+      }
+    },
+    "h9ep04": {
+      "requested": 4,
+      "status": {
+        "structural_accept": 1,
+        "structural_reject": 3
+      }
+    },
+    "h9ep05": {
+      "requested": 4,
+      "status": {
+        "structural_accept": 4
+      }
+    }
+  },
+  "call_status": {
+    "completed": 11
+  },
+  "context_certified": false,
+  "context_flagged_calls": 0,
+  "cost": {
+    "generated_tokens": {
+      "known_sum": 2230,
+      "missing": 0
+    },
+    "prompt_tokens": {
+      "known_sum": 25898,
+      "missing": 0
+    },
+    "seconds": {
+      "known_sum": 716.76775,
+      "missing": 0
+    }
+  },
+  "output_hashes": {
+    "probes.json": "84d92f012bd3e0a7ba10a4cd8403a5ade798c9fa85339d341c1d6f7439382dc3",
+    "slot_records.json": "168acf5466ff0b7bb61088391d6cf4bceba838b66a6c77b76d68cd4e009d876c",
+    "state.json": "615d5713914384165bd7273cc63d7c11f1ea749b18a4f082fa522e87bfc084e1"
+  },
+  "planned_calls": 11,
+  "pool_summary_sha256": "bb95aa36981eb8150645cda55a20abf69abbc02c5c8bcd471bef2956d4ce6766",
+  "protocol": "bamo-h9-visual-probes-v1",
+  "recorded_slots": 22,
+  "requested_slots": 22,
+  "requests_sha256": "d51701316c7847f107640a72dc5777399de40a13d6bb83b766806a683f22d2af",
+  "reward_calls": 0,
+  "script_sha256": "f81313fa611c8e46cb5acc353c61f82e2d048db27d763b0ade2376c5b3899786",
+  "semantic_review_complete": false,
+  "slot_status": {
+    "structural_accept": 15,
+    "structural_reject": 7
+  },
+  "status": "generation_finished_semantic_review_pending",
+  "structural_accepted": 15,
+  "target_qa_fields_used": 0,
+  "validation_test_dialogue_files_opened": 0
+}

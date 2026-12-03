@@ -1,0 +1,141 @@
+{
+  "cohort_sha256": "7f36e4f3ff0f618a96709b87139a397c679e015533d787ce22c817b1e8e1e5bd",
+  "encoder": {
+    "jpeg_codec": "6.2",
+    "libjpeg_turbo": "3.2.0",
+    "pillow": "13.0.0",
+    "resize": "EXIF transpose, RGB, thumbnail 128x128 LANCZOS, JPEG quality 90"
+  },
+  "episodes": [
+    {
+      "arms": 14,
+      "block_sizes": [
+        2,
+        3,
+        6
+      ],
+      "budget_max": 10049,
+      "cells": 168,
+      "config_sha256": "0b4d75fc07f9b98c4ee5444c3b473b7eb824147da6f2bbc25b8061e49625fd21",
+      "declared_evidence_available_cells": 75,
+      "episode_alias": "ep01",
+      "episode_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D5",
+      "images": 2,
+      "low_image_bytes": 7063,
+      "max_prompt_bytes": 4050,
+      "probes": 12,
+      "rounds": 11,
+      "unique_budget_points": 14
+    },
+    {
+      "arms": 24,
+      "block_sizes": [
+        4,
+        5,
+        10
+      ],
+      "budget_max": 39120,
+      "cells": 144,
+      "config_sha256": "598c30b872231bb8c6798f20eba53b3fe4ad6391fb1727be10050e80a9723423",
+      "declared_evidence_available_cells": 32,
+      "episode_alias": "ep02",
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D4",
+      "images": 7,
+      "low_image_bytes": 32659,
+      "max_prompt_bytes": 8012,
+      "probes": 6,
+      "rounds": 19,
+      "unique_budget_points": 24
+    },
+    {
+      "arms": 14,
+      "block_sizes": [
+        3,
+        4,
+        7
+      ],
+      "budget_max": 16542,
+      "cells": 140,
+      "config_sha256": "3cb8fe757b72f391d2e148cfbe79198a0a21db93dd297e25847ee01574fc33c2",
+      "declared_evidence_available_cells": 70,
+      "episode_alias": "ep03",
+      "episode_id": "Global_Travel_Sustainable_Fashion_Design::D9",
+      "images": 2,
+      "low_image_bytes": 10350,
+      "max_prompt_bytes": 7344,
+      "probes": 10,
+      "rounds": 14,
+      "unique_budget_points": 14
+    },
+    {
+      "arms": 14,
+      "block_sizes": [
+        3,
+        3,
+        6
+      ],
+      "budget_max": 13153,
+      "cells": 98,
+      "config_sha256": "38a9d16226538862b4af52a69efb559416a4a1e9a9e0ad6b1d03829bf5706d82",
+      "declared_evidence_available_cells": 52,
+      "episode_alias": "ep04",
+      "episode_id": "Technology_Ethics_Future_Society::D1",
+      "images": 2,
+      "low_image_bytes": 9655,
+      "max_prompt_bytes": 4606,
+      "probes": 7,
+      "rounds": 12,
+      "unique_budget_points": 14
+    },
+    {
+      "arms": 14,
+      "block_sizes": [
+        3,
+        3,
+        7
+      ],
+      "budget_max": 10231,
+      "cells": 140,
+      "config_sha256": "c0b410dacfe78644b1430f6c9a6f125479c8f46f5b4694644e20dc0d4a935c1b",
+      "declared_evidence_available_cells": 73,
+      "episode_alias": "ep05",
+      "episode_id": "Global_Travel_Cultural_Sightseeing::D3",
+      "images": 2,
+      "low_image_bytes": 7422,
+      "max_prompt_bytes": 3913,
+      "probes": 10,
+      "rounds": 13,
+      "unique_budget_points": 14
+    },
+    {
+      "arms": 14,
+      "block_sizes": [
+        2,
+        3,
+        6
+      ],
+      "budget_max": 11561,
+      "cells": 70,
+      "config_sha256": "14a738bc3504c166d42d9202ef2a88262bb2f51de7945b555af0e5de02b7b2e4",
+      "declared_evidence_available_cells": 38,
+      "episode_alias": "ep06",
+      "episode_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D3",
+      "images": 2,
+      "low_image_bytes": 8645,
+      "max_prompt_bytes": 3975,
+      "probes": 5,
+      "rounds": 11,
+      "unique_budget_points": 14
+    }
+  ],
+  "locked_probes_sha256": "e68622f786e7d7b4c0c5067707a1d0f9dc9b5c00113baff6d0a530fbd81b31f9",
+  "model_calls": 0,
+  "protocol": "bamo-h7-allocation-pools-v1",
+  "scope": "fixed finite candidate pools; no target data or reward access; aliases differ from H5 original IDs; no acquisition performed",
+  "script_sha256": "202771d5ad6abd43eaaf72c1e61d64418ae42ed0e686f3cb34484f3fbe21c56b",
+  "source_archive_sha256": "ede6a707d55093844641fc4dd172f0c70ba18709434280c0bdfbf5043e6d7596",
+  "status": "allocation_pools_locked",
+  "total_arms": 94,
+  "total_cells": 760,
+  "total_probes": 50
+}

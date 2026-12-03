@@ -1,0 +1,1287 @@
+{
+  "cells": 135,
+  "five_query": {
+    "decisions": [
+      {
+        "actual": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        },
+        "arms": {
+          "binary": "DDD",
+          "pairwise": "DDD",
+          "quality": "DDD",
+          "singleton": "DDD"
+        },
+        "budget": 3951,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        },
+        "arms": {
+          "binary": "DDD",
+          "pairwise": "DDD",
+          "quality": "DDD",
+          "singleton": "DDD"
+        },
+        "budget": 7250,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        },
+        "arms": {
+          "binary": "DDD",
+          "pairwise": "DDD",
+          "quality": "DDD",
+          "singleton": "DDD"
+        },
+        "budget": 8132,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.2,
+          "quality": 0.2,
+          "singleton": 0.2
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "DDL",
+          "quality": "DDL",
+          "singleton": "DDL"
+        },
+        "budget": 10164,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.2,
+          "quality": 0.2,
+          "singleton": 0.2
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "DDL",
+          "quality": "DDL",
+          "singleton": "DDL"
+        },
+        "budget": 11431,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.2,
+          "quality": 0.2,
+          "singleton": 0.2
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "DDL",
+          "quality": "DDL",
+          "singleton": "DDL"
+        },
+        "budget": 13463,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.2,
+          "quality": 0.2,
+          "singleton": 0.2
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "DDL",
+          "quality": "DDL",
+          "singleton": "DDL"
+        },
+        "budget": 14345,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.2,
+          "quality": 0.2,
+          "singleton": 0.2
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "DDL",
+          "quality": "DDL",
+          "singleton": "DDL"
+        },
+        "budget": 17644,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.2,
+          "quality": 0.2,
+          "singleton": 0.2
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "DDL",
+          "quality": "DDL",
+          "singleton": "DDL"
+        },
+        "budget": 39601,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.2,
+          "quality": 0.2,
+          "singleton": 0.2
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "DDL",
+          "quality": "DDL",
+          "singleton": "DDL"
+        },
+        "budget": 43782,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.4,
+          "quality": 0.4,
+          "singleton": 0.4
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MDL",
+          "singleton": "MDL"
+        },
+        "budget": 45814,
+        "regret": {
+          "binary": 0.2,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.4,
+          "quality": 0.4,
+          "singleton": 0.4
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MDL",
+          "singleton": "MDL"
+        },
+        "budget": 48635,
+        "regret": {
+          "binary": 0.2,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.4,
+          "quality": 0.6,
+          "singleton": 0.4
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "MDL"
+        },
+        "budget": 49995,
+        "regret": {
+          "binary": 0.4,
+          "pairwise": 0.2,
+          "quality": 0.0,
+          "singleton": 0.2
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.4,
+          "quality": 0.6,
+          "singleton": 0.4
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "MDL"
+        },
+        "budget": 51934,
+        "regret": {
+          "binary": 0.4,
+          "pairwise": 0.2,
+          "quality": 0.0,
+          "singleton": 0.2
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.4,
+          "quality": 0.6,
+          "singleton": 0.4
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "DML"
+        },
+        "budget": 54848,
+        "regret": {
+          "binary": 0.4,
+          "pairwise": 0.2,
+          "quality": 0.0,
+          "singleton": 0.2
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.4,
+          "quality": 0.6,
+          "singleton": 0.4
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "DML"
+        },
+        "budget": 58147,
+        "regret": {
+          "binary": 0.4,
+          "pairwise": 0.2,
+          "quality": 0.0,
+          "singleton": 0.2
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.4,
+          "quality": 0.6,
+          "singleton": 0.4
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "DML"
+        },
+        "budget": 76324,
+        "regret": {
+          "binary": 0.4,
+          "pairwise": 0.2,
+          "quality": 0.0,
+          "singleton": 0.2
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.4,
+          "quality": 0.6,
+          "singleton": 0.4
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "DML"
+        },
+        "budget": 79623,
+        "regret": {
+          "binary": 0.4,
+          "pairwise": 0.2,
+          "quality": 0.0,
+          "singleton": 0.2
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.4,
+          "quality": 0.6,
+          "singleton": 0.4
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "DML"
+        },
+        "budget": 80505,
+        "regret": {
+          "binary": 0.4,
+          "pairwise": 0.2,
+          "quality": 0.0,
+          "singleton": 0.2
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.4,
+          "quality": 0.6,
+          "singleton": 0.4
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "DML"
+        },
+        "budget": 83804,
+        "regret": {
+          "binary": 0.4,
+          "pairwise": 0.2,
+          "quality": 0.0,
+          "singleton": 0.2
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.6,
+          "quality": 0.6,
+          "singleton": 0.4
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MMD",
+          "quality": "MLL",
+          "singleton": "DML"
+        },
+        "budget": 84285,
+        "regret": {
+          "binary": 0.4,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.2
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.6,
+          "quality": 0.6,
+          "singleton": 0.6
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MMD",
+          "quality": "MLL",
+          "singleton": "MML"
+        },
+        "budget": 90498,
+        "regret": {
+          "binary": 0.4,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.6,
+          "quality": 0.6,
+          "singleton": 0.6
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MMD",
+          "quality": "MLL",
+          "singleton": "MML"
+        },
+        "budget": 111974,
+        "regret": {
+          "binary": 0.4,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.6,
+          "quality": 0.6,
+          "singleton": 0.6
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MMD",
+          "quality": "MLL",
+          "singleton": "MML"
+        },
+        "budget": 116155,
+        "regret": {
+          "binary": 0.4,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.6,
+          "quality": 0.6,
+          "singleton": 0.6
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MMD",
+          "quality": "MLL",
+          "singleton": "MML"
+        },
+        "budget": 121008,
+        "regret": {
+          "binary": 0.4,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.6,
+          "quality": 0.6,
+          "singleton": 0.6
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MMD",
+          "quality": "MLL",
+          "singleton": "MML"
+        },
+        "budget": 124307,
+        "regret": {
+          "binary": 0.4,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.2,
+          "pairwise": 0.8,
+          "quality": 0.8,
+          "singleton": 0.6
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MMM",
+          "quality": "MMM",
+          "singleton": "MML"
+        },
+        "budget": 156658,
+        "regret": {
+          "binary": 0.6,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.2
+        }
+      }
+    ],
+    "metrics": {
+      "binary": {
+        "byte_weighted_regret": 0.28486840812798364,
+        "byte_weighted_reward": 0.19186284846143267,
+        "max_regret": 0.6,
+        "mean_regret": 0.24444444444444444,
+        "mean_reward": 0.17777777777777778,
+        "positive_regret_budgets": 17
+      },
+      "pairwise": {
+        "byte_weighted_regret": 0.044909532634391354,
+        "byte_weighted_reward": 0.431821723955025,
+        "max_regret": 0.2,
+        "mean_regret": 0.05925925925925926,
+        "mean_reward": 0.362962962962963,
+        "positive_regret_budgets": 8
+      },
+      "quality": {
+        "byte_weighted_regret": 0.0,
+        "byte_weighted_reward": 0.47673125658941634,
+        "max_regret": 0.0,
+        "mean_regret": 0.0,
+        "mean_reward": 0.4222222222222222,
+        "positive_regret_budgets": 0
+      },
+      "singleton": {
+        "byte_weighted_regret": 0.05304668417295867,
+        "byte_weighted_reward": 0.4236845724164577,
+        "max_regret": 0.2,
+        "mean_regret": 0.07407407407407407,
+        "mean_reward": 0.34814814814814815,
+        "positive_regret_budgets": 10
+      }
+    }
+  },
+  "four_proposition": {
+    "decisions": [
+      {
+        "actual": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        },
+        "arms": {
+          "binary": "DDD",
+          "pairwise": "DDD",
+          "quality": "DDD",
+          "singleton": "DDD"
+        },
+        "budget": 3951,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        },
+        "arms": {
+          "binary": "DDD",
+          "pairwise": "DDD",
+          "quality": "DDD",
+          "singleton": "DDD"
+        },
+        "budget": 7250,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        },
+        "arms": {
+          "binary": "DDD",
+          "pairwise": "DDD",
+          "quality": "DDD",
+          "singleton": "DDD"
+        },
+        "budget": 8132,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.25,
+          "quality": 0.25,
+          "singleton": 0.25
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "DDL",
+          "quality": "DDL",
+          "singleton": "DDL"
+        },
+        "budget": 10164,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.25,
+          "quality": 0.25,
+          "singleton": 0.25
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "DDL",
+          "quality": "DDL",
+          "singleton": "DDL"
+        },
+        "budget": 11431,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.25,
+          "quality": 0.25,
+          "singleton": 0.25
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "DDL",
+          "quality": "DDL",
+          "singleton": "DDL"
+        },
+        "budget": 13463,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.25,
+          "quality": 0.25,
+          "singleton": 0.25
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "DDL",
+          "quality": "DDL",
+          "singleton": "DDL"
+        },
+        "budget": 14345,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.25,
+          "quality": 0.25,
+          "singleton": 0.25
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "DDL",
+          "quality": "DDL",
+          "singleton": "DDL"
+        },
+        "budget": 17644,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.25,
+          "quality": 0.25,
+          "singleton": 0.25
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "DDL",
+          "quality": "DDL",
+          "singleton": "DDL"
+        },
+        "budget": 39601,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.25,
+          "quality": 0.25,
+          "singleton": 0.25
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "DDL",
+          "quality": "DDL",
+          "singleton": "DDL"
+        },
+        "budget": 43782,
+        "regret": {
+          "binary": 0.0,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.5,
+          "quality": 0.5,
+          "singleton": 0.5
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MDL",
+          "singleton": "MDL"
+        },
+        "budget": 45814,
+        "regret": {
+          "binary": 0.25,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.5,
+          "quality": 0.5,
+          "singleton": 0.5
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MDL",
+          "singleton": "MDL"
+        },
+        "budget": 48635,
+        "regret": {
+          "binary": 0.25,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.5,
+          "quality": 0.625,
+          "singleton": 0.5
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "MDL"
+        },
+        "budget": 49995,
+        "regret": {
+          "binary": 0.375,
+          "pairwise": 0.125,
+          "quality": 0.0,
+          "singleton": 0.125
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.5,
+          "quality": 0.625,
+          "singleton": 0.5
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "MDL"
+        },
+        "budget": 51934,
+        "regret": {
+          "binary": 0.375,
+          "pairwise": 0.125,
+          "quality": 0.0,
+          "singleton": 0.125
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.5,
+          "quality": 0.625,
+          "singleton": 0.5
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "MDL"
+        },
+        "budget": 54848,
+        "regret": {
+          "binary": 0.375,
+          "pairwise": 0.125,
+          "quality": 0.0,
+          "singleton": 0.125
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.5,
+          "quality": 0.625,
+          "singleton": 0.5
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "MDL"
+        },
+        "budget": 58147,
+        "regret": {
+          "binary": 0.375,
+          "pairwise": 0.125,
+          "quality": 0.0,
+          "singleton": 0.125
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.5,
+          "quality": 0.625,
+          "singleton": 0.5
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "MDL"
+        },
+        "budget": 76324,
+        "regret": {
+          "binary": 0.375,
+          "pairwise": 0.125,
+          "quality": 0.0,
+          "singleton": 0.125
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.5,
+          "quality": 0.625,
+          "singleton": 0.5
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "MDL"
+        },
+        "budget": 79623,
+        "regret": {
+          "binary": 0.375,
+          "pairwise": 0.125,
+          "quality": 0.0,
+          "singleton": 0.125
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.5,
+          "quality": 0.625,
+          "singleton": 0.5
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "MDL"
+        },
+        "budget": 80505,
+        "regret": {
+          "binary": 0.375,
+          "pairwise": 0.125,
+          "quality": 0.0,
+          "singleton": 0.125
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.5,
+          "quality": 0.625,
+          "singleton": 0.5
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "MDL"
+        },
+        "budget": 83804,
+        "regret": {
+          "binary": 0.375,
+          "pairwise": 0.125,
+          "quality": 0.0,
+          "singleton": 0.125
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.5,
+          "quality": 0.625,
+          "singleton": 0.5
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MDL",
+          "quality": "MLL",
+          "singleton": "MDL"
+        },
+        "budget": 84285,
+        "regret": {
+          "binary": 0.375,
+          "pairwise": 0.125,
+          "quality": 0.0,
+          "singleton": 0.125
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.625,
+          "quality": 0.625,
+          "singleton": 0.625
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MML",
+          "quality": "MLL",
+          "singleton": "MML"
+        },
+        "budget": 90498,
+        "regret": {
+          "binary": 0.375,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.625,
+          "quality": 0.625,
+          "singleton": 0.625
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MML",
+          "quality": "MLL",
+          "singleton": "MML"
+        },
+        "budget": 111974,
+        "regret": {
+          "binary": 0.375,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.625,
+          "quality": 0.625,
+          "singleton": 0.625
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MML",
+          "quality": "MLL",
+          "singleton": "MML"
+        },
+        "budget": 116155,
+        "regret": {
+          "binary": 0.375,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.625,
+          "quality": 0.625,
+          "singleton": 0.625
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MML",
+          "quality": "MLL",
+          "singleton": "MML"
+        },
+        "budget": 121008,
+        "regret": {
+          "binary": 0.375,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.625,
+          "quality": 0.625,
+          "singleton": 0.625
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MML",
+          "quality": "MLL",
+          "singleton": "MML"
+        },
+        "budget": 124307,
+        "regret": {
+          "binary": 0.375,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.0
+        }
+      },
+      {
+        "actual": {
+          "binary": 0.25,
+          "pairwise": 0.75,
+          "quality": 0.75,
+          "singleton": 0.625
+        },
+        "arms": {
+          "binary": "DDL",
+          "pairwise": "MMM",
+          "quality": "MMM",
+          "singleton": "MML"
+        },
+        "budget": 156658,
+        "regret": {
+          "binary": 0.5,
+          "pairwise": 0.0,
+          "quality": 0.0,
+          "singleton": 0.125
+        }
+      }
+    ],
+    "metrics": {
+      "binary": {
+        "byte_weighted_regret": 0.26877533446403895,
+        "byte_weighted_reward": 0.23982856057679086,
+        "max_regret": 0.5,
+        "mean_regret": 0.23148148148148148,
+        "mean_reward": 0.2222222222222222,
+        "positive_regret_budgets": 17
+      },
+      "pairwise": {
+        "byte_weighted_regret": 0.03315417760809917,
+        "byte_weighted_reward": 0.4754497174327307,
+        "max_regret": 0.125,
+        "mean_regret": 0.041666666666666664,
+        "mean_reward": 0.41203703703703703,
+        "positive_regret_budgets": 9
+      },
+      "quality": {
+        "byte_weighted_regret": 0.0,
+        "byte_weighted_reward": 0.5086038950408298,
+        "max_regret": 0.0,
+        "mean_regret": 0.0,
+        "mean_reward": 0.4537037037037037,
+        "positive_regret_budgets": 0
+      },
+      "singleton": {
+        "byte_weighted_regret": 0.03315417760809917,
+        "byte_weighted_reward": 0.4754497174327307,
+        "max_regret": 0.125,
+        "mean_regret": 0.046296296296296294,
+        "mean_reward": 0.4074074074074074,
+        "positive_regret_budgets": 10
+      }
+    }
+  },
+  "input_sha256": {
+    "analysis": "fa8c9bf98a8582e451838d2cd8fc8d2f0e3982e529aeb18414a1356a264f75ce",
+    "summary": "2615e6ae343462c2df6cab3663d0a8e2fbbcdab67145b69259973cdc8dfcd7dd"
+  },
+  "model_calls": 0,
+  "pairwise_clipped_mae": 0.02962962962962963,
+  "residuals": [
+    {
+      "actual": 0.0,
+      "allocation": "DML",
+      "prediction": 1.0,
+      "probe": "spires",
+      "residual": -1.0
+    },
+    {
+      "actual": 1.0,
+      "allocation": "LLM",
+      "prediction": 0.0,
+      "probe": "spires",
+      "residual": 1.0
+    },
+    {
+      "actual": 1.0,
+      "allocation": "MLL",
+      "prediction": 0.0,
+      "probe": "spires",
+      "residual": 1.0
+    },
+    {
+      "actual": 1.0,
+      "allocation": "MLM",
+      "prediction": 0.0,
+      "probe": "spires",
+      "residual": 1.0
+    },
+    {
+      "actual": 0.0,
+      "allocation": "MML",
+      "prediction": 1.0,
+      "probe": "spires",
+      "residual": -1.0
+    }
+  ],
+  "scope": "retrospective replay of one locked pilot matrix; no independent transfer or raw-response audit",
+  "singleton_mae": 0.037037037037037035,
+  "three_image_holdout": {
+    "cells": 40,
+    "pairwise_clipped_mae": 0.1,
+    "pairwise_input_cells": 95,
+    "singleton_mae": 0.1,
+    "singleton_target_only_input_cells": 15,
+    "third_order_residuals": [
+      {
+        "allocation": "LLM",
+        "probe": "spires",
+        "residual": 1.0
+      },
+      {
+        "allocation": "LML",
+        "probe": "spires",
+        "residual": 1.0
+      },
+      {
+        "allocation": "MLL",
+        "probe": "spires",
+        "residual": 1.0
+      },
+      {
+        "allocation": "MLM",
+        "probe": "spires",
+        "residual": 1.0
+      }
+    ]
+  }
+}

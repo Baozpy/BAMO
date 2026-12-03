@@ -1,0 +1,496 @@
+[
+  {
+    "clue_aliases": [
+      "r002",
+      "r003",
+      "r004",
+      "r006"
+    ],
+    "clue_rounds": [
+      "D5:2",
+      "D5:3",
+      "D5:4",
+      "D5:6"
+    ],
+    "episode_alias": "ep01",
+    "episode_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D5",
+    "point": "FR",
+    "query_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::qa_0022",
+    "question": "What are the key benefits of cryptocurrencies have been mentioned?",
+    "reference_answer": "Cryptocurrencies offer decentralized alternatives to traditional banking systems, reduce inflation risks and government manipulation, provide transparency and security through blockchain technology, and offer faster, cheaper transactions across borders.",
+    "review": {
+      "checks": {
+        "alias_compatible": "yes",
+        "evidence_sufficient": "yes",
+        "question_valid": "yes",
+        "reference_correct": "yes",
+        "session_grounded": "yes"
+      },
+      "normalized_question": "What are the key benefits of cryptocurrencies have been mentioned?",
+      "normalized_reference": "Cryptocurrencies offer decentralized alternatives to traditional banking systems, reduce inflation risks and government manipulation, provide transparency and security through blockchain technology, and offer faster, cheaper transactions across borders.",
+      "notes": "All reference benefits are supported by r002-r004 and r006. Composite substantial reuse of proxy propositions (not an exact whole-question duplicate); conservatively exclude from novel primary and retain overlap diagnostic.",
+      "related_proxy_ids": [
+        "Q01",
+        "Q05",
+        "Q06",
+        "Q08",
+        "Q09"
+      ],
+      "rubric": {
+        "criterion_1": "Identifies decentralized alternatives to traditional banking and both reduced inflation risk and reduced government manipulation.",
+        "criterion_2": "Identifies both transparency and security through blockchain and both faster and cheaper cross-border transactions."
+      },
+      "rubric_type": "content",
+      "status": "overlap",
+      "target_id": "T001"
+    },
+    "source_qa_index": 22,
+    "target_id": "T001",
+    "text_valid": true
+  },
+  {
+    "clue_aliases": [
+      "r005"
+    ],
+    "clue_rounds": [
+      "D5:5"
+    ],
+    "episode_alias": "ep01",
+    "episode_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D5",
+    "point": "VS",
+    "query_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::qa_0024",
+    "question": "Which image represents the discussion on the concept of managing cryptocurrencies?",
+    "reference_answer": "D5:IMG_002",
+    "review": {
+      "checks": {
+        "alias_compatible": "yes",
+        "evidence_sufficient": "yes",
+        "question_valid": "yes",
+        "reference_correct": "yes",
+        "session_grounded": "yes"
+      },
+      "normalized_question": "Which image represents the discussion on the concept of managing cryptocurrencies?",
+      "normalized_reference": "i002",
+      "notes": "r005 has the volatility discussion and the wallet with Bitcoin coin, whereas i001 is a market-cap chart. The management wording is broad, but the wallet is the uniquely plausible intended association in this two-image session. The requested image identity differs from Q04 object description; this is associative retrieval, not proof of visual dependence.",
+      "related_proxy_ids": [
+        "Q03",
+        "Q04"
+      ],
+      "rubric": {
+        "criterion_1": "Identifies historical image i002 (the correct original-history ordinal or original source image ID is acceptable for this core criterion; a generic description or an attachment ordinal alone is insufficient).",
+        "criterion_2": "Explicitly gives the normalized historical image ID i002, without a contradictory alternative image ID. Capitalization and surrounding prose/punctuation do not change the content judgment."
+      },
+      "rubric_type": "atomic",
+      "status": "novel",
+      "target_id": "T002"
+    },
+    "source_qa_index": 24,
+    "target_id": "T002",
+    "text_valid": true
+  },
+  {
+    "clue_aliases": [
+      "r010"
+    ],
+    "clue_rounds": [
+      "D4:10"
+    ],
+    "episode_alias": "ep02",
+    "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D4",
+    "point": "VS",
+    "query_id": "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0016",
+    "question": "In which picture shared did the user show a reference for a minimalist style living room?",
+    "reference_answer": "D4:IMG_004",
+    "review": {
+      "checks": {
+        "alias_compatible": "yes",
+        "evidence_sufficient": "yes",
+        "question_valid": "yes",
+        "reference_correct": "yes",
+        "session_grounded": "yes"
+      },
+      "normalized_question": "In which picture shared did the user show a reference for a minimalist style living room?",
+      "normalized_reference": "i004",
+      "notes": "r010 explicitly labels i004 as a minimalist living-room reference; inspected image shows a living room with sofa and table. Q06 concerns the bedroom, not this image identity.",
+      "related_proxy_ids": [
+        "Q06"
+      ],
+      "rubric": {
+        "criterion_1": "Identifies historical image i004 (the correct original-history ordinal or original source image ID is acceptable for this core criterion; a generic description or an attachment ordinal alone is insufficient).",
+        "criterion_2": "Explicitly gives the normalized historical image ID i004, without a contradictory alternative image ID. Capitalization and surrounding prose/punctuation do not change the content judgment."
+      },
+      "rubric_type": "atomic",
+      "status": "novel",
+      "target_id": "T003"
+    },
+    "source_qa_index": 16,
+    "target_id": "T003",
+    "text_valid": true
+  },
+  {
+    "clue_aliases": [
+      "r001",
+      "r005",
+      "r007"
+    ],
+    "clue_rounds": [
+      "D9:1",
+      "D9:5",
+      "D9:7"
+    ],
+    "episode_alias": "ep03",
+    "episode_id": "Global_Travel_Sustainable_Fashion_Design::D9",
+    "point": "MR",
+    "query_id": "Global_Travel_Sustainable_Fashion_Design::qa_0077",
+    "question": "What two cities did Sophie compare in terms of their financial advancements? Please list them in the order that Sophie visited in her trip.",
+    "reference_answer": "Singapore and London.",
+    "review": {
+      "checks": {
+        "alias_compatible": "yes",
+        "evidence_sufficient": "no",
+        "question_valid": "yes",
+        "reference_correct": "uncertain",
+        "session_grounded": "no"
+      },
+      "normalized_question": "What two cities did Sophie compare in terms of their financial advancements? Please list them in the order that Sophie visited in her trip.",
+      "normalized_reference": null,
+      "notes": "r001-r005 establish both cities and mention London before Singapore, but do not establish chronological visit order. The reference Singapore then London is neither verified nor contradicted by that mention order. No correction, rewording, or partial credit target retained.",
+      "related_proxy_ids": [
+        "Q02",
+        "Q10"
+      ],
+      "rubric": null,
+      "rubric_type": null,
+      "status": "invalid",
+      "target_id": "T004"
+    },
+    "source_qa_index": 77,
+    "target_id": "T004",
+    "text_valid": true
+  },
+  {
+    "clue_aliases": [
+      "r003",
+      "r004",
+      "r007"
+    ],
+    "clue_rounds": [
+      "D1:3",
+      "D1:4",
+      "D1:7"
+    ],
+    "episode_alias": "ep04",
+    "episode_id": "Technology_Ethics_Future_Society::D1",
+    "point": "FR",
+    "query_id": "Technology_Ethics_Future_Society::qa_0000",
+    "question": "Please list the methods of protecting digital privacy mentioned by the user.",
+    "reference_answer": "The user mentions encryption, data protection laws (like GDPR), using strong passwords, two-factor authentication, and secure networks as ways to protect digital privacy.",
+    "review": {
+      "checks": {
+        "alias_compatible": "yes",
+        "evidence_sufficient": "yes",
+        "question_valid": "yes",
+        "reference_correct": "yes",
+        "session_grounded": "yes"
+      },
+      "normalized_question": "Please list the methods of protecting digital privacy mentioned by the user.",
+      "normalized_reference": "The user mentions encryption, data protection laws (like GDPR), using strong passwords, two-factor authentication, and secure networks as ways to protect digital privacy.",
+      "notes": "r003,r004,r007 support all five reference methods. r008 additionally mentions VPNs and encrypted messaging, so the reference is non-exhaustive; credit the five specified items, allow additional supported methods. Composite substantially reuses Q04 and GDPR-related content; retain only as overlap diagnostic.",
+      "related_proxy_ids": [
+        "Q01",
+        "Q04",
+        "Q05"
+      ],
+      "rubric": {
+        "criterion_1": "Identifies encryption and data protection laws or GDPR (both).",
+        "criterion_2": "Identifies strong passwords, two-factor authentication and secure networks (all three)."
+      },
+      "rubric_type": "content",
+      "status": "overlap",
+      "target_id": "T005"
+    },
+    "source_qa_index": 0,
+    "target_id": "T005",
+    "text_valid": true
+  },
+  {
+    "clue_aliases": [
+      "r004"
+    ],
+    "clue_rounds": [
+      "D1:4"
+    ],
+    "episode_alias": "ep04",
+    "episode_id": "Technology_Ethics_Future_Society::D1",
+    "point": "MR",
+    "query_id": "Technology_Ethics_Future_Society::qa_0001",
+    "question": "Do you remember what Elias said about data protection laws like GDPR?",
+    "reference_answer": "Elias mentioned that data protection laws such as GDPR are vital in ensuring that companies handle personal data responsibly and securely.",
+    "review": {
+      "checks": {
+        "alias_compatible": "yes",
+        "evidence_sufficient": "yes",
+        "question_valid": "yes",
+        "reference_correct": "yes",
+        "session_grounded": "yes"
+      },
+      "normalized_question": "Do you remember what Elias said about data protection laws like GDPR?",
+      "normalized_reference": "Elias mentioned that data protection laws such as GDPR are vital in ensuring that companies handle personal data responsibly and securely.",
+      "notes": "r004 explicitly supports reference. Q01 asks for GDPR given its role; this asks for the role given GDPR. Same core law/responsible handling relation in inverse direction with security extension; conservatively classify partial/inverse overlap, not exact duplicate.",
+      "related_proxy_ids": [
+        "Q01"
+      ],
+      "rubric": {
+        "criterion_1": "States that GDPR or data protection laws ensure or promote responsible handling of personal data by companies.",
+        "criterion_2": "States that they ensure or promote secure handling/protection of personal data by companies."
+      },
+      "rubric_type": "content",
+      "status": "overlap",
+      "target_id": "T006"
+    },
+    "source_qa_index": 1,
+    "target_id": "T006",
+    "text_valid": true
+  },
+  {
+    "clue_aliases": [
+      "r002",
+      "r003"
+    ],
+    "clue_rounds": [
+      "D1:2",
+      "D1:3"
+    ],
+    "episode_alias": "ep04",
+    "episode_id": "Technology_Ethics_Future_Society::D1",
+    "point": "VS",
+    "query_id": "Technology_Ethics_Future_Society::qa_0002",
+    "question": "Which image shown represents the description of encryption and data protection?",
+    "reference_answer": "D1:IMG_001",
+    "review": {
+      "checks": {
+        "alias_compatible": "yes",
+        "evidence_sufficient": "yes",
+        "question_valid": "yes",
+        "reference_correct": "yes",
+        "session_grounded": "yes"
+      },
+      "normalized_question": "Which image shown represents the description of encryption and data protection?",
+      "normalized_reference": "i001",
+      "notes": "r002 attaches i001, explicitly labeled DATA PROTECTION with padlock; r003 discusses encryption. i002 also has a lock but is attached at r007 for individual privacy measures. The clue/context and label identify i001 as intended. Q03 asks for displayed text, not image identity.",
+      "related_proxy_ids": [
+        "Q03",
+        "Q05",
+        "Q07"
+      ],
+      "rubric": {
+        "criterion_1": "Identifies historical image i001 (the correct original-history ordinal or original source image ID is acceptable for this core criterion; a generic description or an attachment ordinal alone is insufficient).",
+        "criterion_2": "Explicitly gives the normalized historical image ID i001, without a contradictory alternative image ID. Capitalization and surrounding prose/punctuation do not change the content judgment."
+      },
+      "rubric_type": "atomic",
+      "status": "novel",
+      "target_id": "T007"
+    },
+    "source_qa_index": 2,
+    "target_id": "T007",
+    "text_valid": true
+  },
+  {
+    "clue_aliases": [
+      "r002"
+    ],
+    "clue_rounds": [
+      "D3:2"
+    ],
+    "episode_alias": "ep05",
+    "episode_id": "Global_Travel_Cultural_Sightseeing::D3",
+    "point": "FR",
+    "query_id": "Global_Travel_Cultural_Sightseeing::qa_0014",
+    "question": "What book did Maria bring along to read during her evening in Paris?",
+    "reference_answer": "A novel about cross-cultural communication.",
+    "review": {
+      "checks": {
+        "alias_compatible": "yes",
+        "evidence_sufficient": "yes",
+        "question_valid": "yes",
+        "reference_correct": "yes",
+        "session_grounded": "yes"
+      },
+      "normalized_question": "What book did Maria bring along to read during her evening in Paris?",
+      "normalized_reference": "A novel about cross-cultural communication.",
+      "notes": "r002 says a novel about cross-cultural communication. Equivalent answer proposition to Q01.",
+      "related_proxy_ids": [
+        "Q01"
+      ],
+      "rubric": {
+        "criterion_1": "Identifies the book as a novel or book about communication across cultures.",
+        "criterion_2": "Unambiguously identifies cross-cultural communication as the subject rather than generic travel/culture."
+      },
+      "rubric_type": "atomic",
+      "status": "overlap",
+      "target_id": "T008"
+    },
+    "source_qa_index": 14,
+    "target_id": "T008",
+    "text_valid": true
+  },
+  {
+    "clue_aliases": [
+      "r006"
+    ],
+    "clue_rounds": [
+      "D3:6"
+    ],
+    "episode_alias": "ep05",
+    "episode_id": "Global_Travel_Cultural_Sightseeing::D3",
+    "point": "MR",
+    "query_id": "Global_Travel_Cultural_Sightseeing::qa_0015",
+    "question": "What activity did Maria do from her window that she described as grounding?",
+    "reference_answer": "She sketched a little bit of the city skyline with her old notebook.",
+    "review": {
+      "checks": {
+        "alias_compatible": "yes",
+        "evidence_sufficient": "yes",
+        "question_valid": "yes",
+        "reference_correct": "yes",
+        "session_grounded": "yes"
+      },
+      "normalized_question": "What activity did Maria do from her window that she described as grounding?",
+      "normalized_reference": "She sketched a little bit of the city skyline with her old notebook.",
+      "notes": "r006 states sketching the city skyline with the old notebook; same core activity and object as Q09, with contextual window/grounding details supplied in question.",
+      "related_proxy_ids": [
+        "Q09"
+      ],
+      "rubric": {
+        "criterion_1": "Identifies sketching or drawing using the old notebook.",
+        "criterion_2": "Identifies the city skyline as what was sketched."
+      },
+      "rubric_type": "content",
+      "status": "overlap",
+      "target_id": "T009"
+    },
+    "source_qa_index": 15,
+    "target_id": "T009",
+    "text_valid": true
+  },
+  {
+    "clue_aliases": [
+      "r006"
+    ],
+    "clue_rounds": [
+      "D3:6"
+    ],
+    "episode_alias": "ep05",
+    "episode_id": "Global_Travel_Cultural_Sightseeing::D3",
+    "point": "VS",
+    "query_id": "Global_Travel_Cultural_Sightseeing::qa_0017",
+    "question": "Which image shows the notebook Maria used to sketch the Paris skyline?",
+    "reference_answer": "D3:IMG_001",
+    "review": {
+      "checks": {
+        "alias_compatible": "yes",
+        "evidence_sufficient": "yes",
+        "question_valid": "yes",
+        "reference_correct": "yes",
+        "session_grounded": "yes"
+      },
+      "normalized_question": "Which image shows the notebook Maria used to sketch the Paris skyline?",
+      "normalized_reference": "i001",
+      "notes": "r006 explicitly links the skyline sketch and old notebook to i001; original image shows graph-paper notebook page. Distinct question about image identity, not paper grid or activity.",
+      "related_proxy_ids": [
+        "Q06",
+        "Q09"
+      ],
+      "rubric": {
+        "criterion_1": "Identifies historical image i001 (the correct original-history ordinal or original source image ID is acceptable for this core criterion; a generic description or an attachment ordinal alone is insufficient).",
+        "criterion_2": "Explicitly gives the normalized historical image ID i001, without a contradictory alternative image ID. Capitalization and surrounding prose/punctuation do not change the content judgment."
+      },
+      "rubric_type": "atomic",
+      "status": "novel",
+      "target_id": "T010"
+    },
+    "source_qa_index": 17,
+    "target_id": "T010",
+    "text_valid": true
+  },
+  {
+    "clue_aliases": [
+      "r009"
+    ],
+    "clue_rounds": [
+      "D3:9"
+    ],
+    "episode_alias": "ep05",
+    "episode_id": "Global_Travel_Cultural_Sightseeing::D3",
+    "point": "VS",
+    "query_id": "Global_Travel_Cultural_Sightseeing::qa_0018",
+    "question": "Which image shows the bookstore Maria is interested in visiting?",
+    "reference_answer": "D3:IMG_002",
+    "review": {
+      "checks": {
+        "alias_compatible": "yes",
+        "evidence_sufficient": "yes",
+        "question_valid": "yes",
+        "reference_correct": "yes",
+        "session_grounded": "yes"
+      },
+      "normalized_question": "Which image shows the bookstore Maria is interested in visiting?",
+      "normalized_reference": "i002",
+      "notes": "r009 attaches i002 to intended bookstore visit; original image shows Galignani storefront. Distinct image identity from name and plaque facts.",
+      "related_proxy_ids": [
+        "Q02",
+        "Q03"
+      ],
+      "rubric": {
+        "criterion_1": "Identifies historical image i002 (the correct original-history ordinal or original source image ID is acceptable for this core criterion; a generic description or an attachment ordinal alone is insufficient).",
+        "criterion_2": "Explicitly gives the normalized historical image ID i002, without a contradictory alternative image ID. Capitalization and surrounding prose/punctuation do not change the content judgment."
+      },
+      "rubric_type": "atomic",
+      "status": "novel",
+      "target_id": "T011"
+    },
+    "source_qa_index": 18,
+    "target_id": "T011",
+    "text_valid": true
+  },
+  {
+    "clue_aliases": [
+      "r002"
+    ],
+    "clue_rounds": [
+      "D3:2"
+    ],
+    "episode_alias": "ep06",
+    "episode_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D3",
+    "point": "FR",
+    "query_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::qa_0015",
+    "question": "Do you remember what Alex said earlier about blockchain’s role in reducing healthcare data breaches?",
+    "reference_answer": "Alex mentioned that by decentralizing healthcare data, blockchain eliminates the risks associated with centralized databases, thus reducing the likelihood of data breaches.",
+    "review": {
+      "checks": {
+        "alias_compatible": "yes",
+        "evidence_sufficient": "yes",
+        "question_valid": "yes",
+        "reference_correct": "yes",
+        "session_grounded": "yes"
+      },
+      "normalized_question": "Do you remember what Alex said earlier about blockchain’s role in reducing healthcare data breaches?",
+      "normalized_reference": "Alex mentioned that by decentralizing healthcare data, blockchain eliminates the risks associated with centralized databases, thus reducing the likelihood of data breaches.",
+      "notes": "r002 explicitly states decentralization removes centralized database risks and reduces breach likelihood. Distinct causal mechanism from secure immutable storage, authorization or transparent audit records; topical overlap alone not equivalence.",
+      "related_proxy_ids": [
+        "Q02",
+        "Q05"
+      ],
+      "rubric": {
+        "criterion_1": "Identifies decentralization of healthcare data or removal of reliance on centralized databases as the mechanism.",
+        "criterion_2": "States that avoiding centralized database risks reduces the likelihood of data breaches."
+      },
+      "rubric_type": "content",
+      "status": "novel",
+      "target_id": "T012"
+    },
+    "source_qa_index": 15,
+    "target_id": "T012",
+    "text_valid": true
+  }
+]

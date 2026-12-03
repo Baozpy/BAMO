@@ -1,0 +1,160 @@
+{
+  "cohort_sha256": "1163d1564a6c9510dece992c611d8de8a2f392eeb88777acabdca04158e4f63f",
+  "comparison_protocol_sha256": "99a00b24efbcae034d9f1a9327dbd3e763c669161c4dd74c2e991405585bd409",
+  "episodes": [
+    {
+      "all_pairs": 120,
+      "arms": 16,
+      "budget_max": 17644,
+      "candidate_counts": {
+        "image_singleton": 3,
+        "text_image_AND": 8,
+        "text_singleton": 22
+      },
+      "episode_alias": "h8ep01",
+      "images": 3,
+      "low_image_bytes": 13693,
+      "matrix_entries": 400,
+      "positive_weight_pairs": 105,
+      "raw_pair_mass": {
+        "denominator": 17644,
+        "numerator": 16843
+      },
+      "rounds": 22,
+      "unique_budgets": 16,
+      "unique_unit_signatures": 6,
+      "units": 25,
+      "zero_weight_pairs": 15
+    },
+    {
+      "all_pairs": 91,
+      "arms": 14,
+      "budget_max": 17220,
+      "candidate_counts": {
+        "image_singleton": 2,
+        "text_image_AND": 6,
+        "text_singleton": 15
+      },
+      "episode_alias": "h8ep02",
+      "images": 2,
+      "low_image_bytes": 13247,
+      "matrix_entries": 238,
+      "positive_weight_pairs": 78,
+      "raw_pair_mass": {
+        "denominator": 2870,
+        "numerator": 2687
+      },
+      "rounds": 15,
+      "unique_budgets": 14,
+      "unique_unit_signatures": 5,
+      "units": 17,
+      "zero_weight_pairs": 13
+    },
+    {
+      "all_pairs": 91,
+      "arms": 14,
+      "budget_max": 16798,
+      "candidate_counts": {
+        "image_singleton": 2,
+        "text_image_AND": 6,
+        "text_singleton": 15
+      },
+      "episode_alias": "h8ep03",
+      "images": 2,
+      "low_image_bytes": 12103,
+      "matrix_entries": 238,
+      "positive_weight_pairs": 78,
+      "raw_pair_mass": {
+        "denominator": 8399,
+        "numerator": 7853
+      },
+      "rounds": 15,
+      "unique_budgets": 14,
+      "unique_unit_signatures": 5,
+      "units": 17,
+      "zero_weight_pairs": 13
+    },
+    {
+      "all_pairs": 91,
+      "arms": 14,
+      "budget_max": 12484,
+      "candidate_counts": {
+        "image_singleton": 2,
+        "text_image_AND": 6,
+        "text_singleton": 14
+      },
+      "episode_alias": "h8ep04",
+      "images": 2,
+      "low_image_bytes": 8550,
+      "matrix_entries": 224,
+      "positive_weight_pairs": 78,
+      "raw_pair_mass": {
+        "denominator": 12484,
+        "numerator": 11455
+      },
+      "rounds": 14,
+      "unique_budgets": 14,
+      "unique_unit_signatures": 5,
+      "units": 16,
+      "zero_weight_pairs": 13
+    },
+    {
+      "all_pairs": 91,
+      "arms": 14,
+      "budget_max": 14995,
+      "candidate_counts": {
+        "image_singleton": 2,
+        "text_image_AND": 6,
+        "text_singleton": 10
+      },
+      "episode_alias": "h8ep05",
+      "images": 2,
+      "low_image_bytes": 10984,
+      "matrix_entries": 168,
+      "positive_weight_pairs": 78,
+      "raw_pair_mass": {
+        "denominator": 2999,
+        "numerator": 2863
+      },
+      "rounds": 10,
+      "unique_budgets": 14,
+      "unique_unit_signatures": 5,
+      "units": 12,
+      "zero_weight_pairs": 13
+    }
+  ],
+  "h7_cohort_sha256": "7f36e4f3ff0f618a96709b87139a397c679e015533d787ce22c817b1e8e1e5bd",
+  "helper_sha256": "202771d5ad6abd43eaaf72c1e61d64418ae42ed0e686f3cb34484f3fbe21c56b",
+  "jpeg_version": "6.2",
+  "manifest_files": 136,
+  "manifest_sha256": "9a4296d9244bb3fc42f732c0dadd0b70c041d553b27c615eda93032e57c0c268",
+  "model_calls": 0,
+  "pillow": "13.0.0",
+  "protocol": "bamo-h8-allocation-evidence-v1",
+  "raw_dialogue_files_opened": 5,
+  "repo": "Ethan-Bei/Mem-Gallery",
+  "revision": "af912daba984e896e253016b7c7e334ef92c2a6f",
+  "scope": "original train; only selected session fields used; whole raw scenario JSON parsed; target QA fields ignored; no validation/test access",
+  "script_sha256": "2f7b5e2a47d84ff5c25bc5213e908d737511cf8d855d5f9e6a68e8231a8b3f24",
+  "source_hashes": {
+    "Entrepreneurship_Blockchain_Economics_Logistics_Nature.json": "c869195883d786b12c1ec984ca12a2b061c0aea2b5feb7f1d19cc0070392bf5b",
+    "Global_Travel_Cultural_Sightseeing.json": "775871b984df79969ac9e50d0497642d49eaa203ab09937127d6358dc7a17037",
+    "Global_Travel_Sustainable_Fashion_Design.json": "e8c5e8c36d559a25172204af98a1a012db580115061f5b1609e9d4b7b850b5d8",
+    "Real_Estate_Home_Decor_DIY_Lifestyle.json": "ace411b22e74f80f9e25e5bf12279133b9895e2f38c9347581ae45541b740fcd",
+    "Technology_Ethics_Future_Society.json": "11d931289ddd6bd9bd59a5564ccf6494d4ef59a10cdc5f320fbcf4a863c27fa2"
+  },
+  "split_sha256": "f3f969e3b7621b477db86385420f8a8c51c25c64e920ad1d4478e37cb7785c6d",
+  "status": "h8_allocation_evidence_locked",
+  "target_qa_fields_used": 0,
+  "totals": {
+    "all_pairs": 484,
+    "arms": 72,
+    "images": 11,
+    "matrix_entries": 1268,
+    "positive_weight_pairs": 417,
+    "rounds": 76,
+    "units": 87,
+    "zero_weight_pairs": 67
+  },
+  "validation_test_dialogue_files_opened": 0
+}

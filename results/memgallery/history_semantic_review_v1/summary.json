@@ -1,0 +1,217 @@
+{
+  "accepted": 139,
+  "accepted_pass_fraction": 0.5323741007194245,
+  "criterion_no": {
+    "answer_correct": 9,
+    "evidence_grounded": 2,
+    "groups_sufficient": 31,
+    "members_necessary": 32,
+    "question_valid": 8,
+    "scoring_key_valid": 20
+  },
+  "criterion_uncertain": {
+    "answer_correct": 4,
+    "evidence_grounded": 3,
+    "groups_sufficient": 4,
+    "members_necessary": 0,
+    "question_valid": 0,
+    "scoring_key_valid": 0
+  },
+  "dedup_rule": "Within an episode, collapse questions requiring semantically equivalent answer propositions; retain lowest blinded review ID. Distinct required propositions can share sources and are retained; correlations not independence.",
+  "dependencies": {
+    "AND": {
+      "accepted": 11,
+      "accepted_pass_fraction": 0.0,
+      "duplicate": 0,
+      "effective_yield": null,
+      "failed": 11,
+      "passed": 0,
+      "requested": null,
+      "retained": 0,
+      "uncertain": 0
+    },
+    "OR": {
+      "accepted": 12,
+      "accepted_pass_fraction": 0.0,
+      "duplicate": 0,
+      "effective_yield": null,
+      "failed": 12,
+      "passed": 0,
+      "requested": null,
+      "retained": 0,
+      "uncertain": 0
+    },
+    "SINGLETON": {
+      "accepted": 116,
+      "accepted_pass_fraction": 0.6379310344827587,
+      "duplicate": 24,
+      "effective_yield": null,
+      "failed": 37,
+      "passed": 74,
+      "requested": null,
+      "retained": 50,
+      "uncertain": 5
+    }
+  },
+  "duplicate": 24,
+  "effective_yield": 0.5138888888888888,
+  "episodes": {
+    "ep01": {
+      "accepted": 24,
+      "accepted_pass_fraction": 0.5833333333333334,
+      "duplicate": 2,
+      "effective_yield": 0.5833333333333334,
+      "failed": 10,
+      "passed": 14,
+      "requested": 24,
+      "retained": 12,
+      "uncertain": 0,
+      "usable": true
+    },
+    "ep02": {
+      "accepted": 24,
+      "accepted_pass_fraction": 0.375,
+      "duplicate": 3,
+      "effective_yield": 0.375,
+      "failed": 11,
+      "passed": 9,
+      "requested": 24,
+      "retained": 6,
+      "uncertain": 4,
+      "usable": true
+    },
+    "ep03": {
+      "accepted": 21,
+      "accepted_pass_fraction": 0.6190476190476191,
+      "duplicate": 3,
+      "effective_yield": 0.5416666666666666,
+      "failed": 8,
+      "passed": 13,
+      "requested": 24,
+      "retained": 10,
+      "uncertain": 0,
+      "usable": true
+    },
+    "ep04": {
+      "accepted": 23,
+      "accepted_pass_fraction": 0.6086956521739131,
+      "duplicate": 7,
+      "effective_yield": 0.5833333333333334,
+      "failed": 8,
+      "passed": 14,
+      "requested": 24,
+      "retained": 7,
+      "uncertain": 1,
+      "usable": true
+    },
+    "ep05": {
+      "accepted": 24,
+      "accepted_pass_fraction": 0.6666666666666666,
+      "duplicate": 6,
+      "effective_yield": 0.6666666666666666,
+      "failed": 8,
+      "passed": 16,
+      "requested": 24,
+      "retained": 10,
+      "uncertain": 0,
+      "usable": true
+    },
+    "ep06": {
+      "accepted": 23,
+      "accepted_pass_fraction": 0.34782608695652173,
+      "duplicate": 3,
+      "effective_yield": 0.3333333333333333,
+      "failed": 15,
+      "passed": 8,
+      "requested": 24,
+      "retained": 5,
+      "uncertain": 0,
+      "usable": true
+    }
+  },
+  "failed": 60,
+  "files": {
+    "blinded_probes.json": "e210fb3efc43e849b8e7e8bf8b4a833501bf917e0ae73d1adb4ca4f2dac888f3",
+    "locked_probes.json": "e68622f786e7d7b4c0c5067707a1d0f9dc9b5c00113baff6d0a530fbd81b31f9",
+    "private_mapping.json": "bf09f690e4da4e96baa717b49d89eb2f21ba36423b612f6904e5503cb444fb0c",
+    "review_spec.json": "4bb42f2dfee61305a6488bcdd9e6c44d55d865165478cb662a5586ffe63851d9",
+    "semantic_audit.csv": "b4c61d3b82973be9a6b6f42def2b93574e798ffc3e6c1a985f20a89fb0bc7ccd"
+  },
+  "generator_cost": {
+    "generated_tokens": 15726,
+    "prompt_tokens": 140666,
+    "seconds": 4149.2339999999995
+  },
+  "methods": {
+    "direct_generation": {
+      "accepted": 34,
+      "accepted_pass_fraction": 0.7647058823529411,
+      "duplicate": 7,
+      "effective_yield": 0.7222222222222222,
+      "failed": 6,
+      "passed": 26,
+      "requested": 36,
+      "retained": 19,
+      "uncertain": 2
+    },
+    "structure_first_evidence": {
+      "accepted": 33,
+      "accepted_pass_fraction": 0.21212121212121213,
+      "duplicate": 3,
+      "effective_yield": 0.19444444444444445,
+      "failed": 26,
+      "passed": 7,
+      "requested": 36,
+      "retained": 4,
+      "uncertain": 0
+    },
+    "structured_evidence": {
+      "accepted": 36,
+      "accepted_pass_fraction": 0.6111111111111112,
+      "duplicate": 12,
+      "effective_yield": 0.6111111111111112,
+      "failed": 11,
+      "passed": 22,
+      "requested": 36,
+      "retained": 10,
+      "uncertain": 3
+    },
+    "uniform_evidence": {
+      "accepted": 36,
+      "accepted_pass_fraction": 0.5277777777777778,
+      "duplicate": 2,
+      "effective_yield": 0.5277777777777778,
+      "failed": 17,
+      "passed": 19,
+      "requested": 36,
+      "retained": 17,
+      "uncertain": 0
+    }
+  },
+  "model_calls_this_stage": 0,
+  "packet_id": "9fe21e28a0ff0ee489ae87776d810964c3009f5e784b94c737e77b7cc2d3b725",
+  "passed": 74,
+  "protocol": "bamo-h7-semantic-review-v1",
+  "requested": 144,
+  "retained": 50,
+  "review_rule": "all six yes required; exact cited text spans and original images; question-copyable or misleading generic scoring keys rejected; no reward or target access; method labels omitted from review records but method can be inferred from structure",
+  "review_sha256": "4bb42f2dfee61305a6488bcdd9e6c44d55d865165478cb662a5586ffe63851d9",
+  "reviewer": "chatgpt_model_assisted_single_reviewer",
+  "rubric_rule": "Two fixed yes/no/uncertain criteria, 0.5 each, content only. Atomic questions use nested identification/precision criteria, not independent evidence requirements; full precision implies core identification. Accept semantic paraphrases; no credit for absent content; uncertain remains interval.",
+  "rubric_types": {
+    "atomic": 26,
+    "content": 24
+  },
+  "scope": "single model-assisted reviewer, exploratory train cohort; no independent human adjudication; no rewards or target QA used",
+  "script_sha256": "ad4fc63b287e4eec81f270f5e9e918a6ce3f568b63b072efd2793bfa36d9d701",
+  "sources": {
+    "archive_sha256": "ede6a707d55093844641fc4dd172f0c70ba18709434280c0bdfbf5043e6d7596",
+    "cohort_sha256": "7f36e4f3ff0f618a96709b87139a397c679e015533d787ce22c817b1e8e1e5bd",
+    "generation_summary_sha256": "28d506240a190e174e1738e15d181678c494f5a5b8d712d137ee933337f71dee",
+    "input_lock_sha256": "7f540b668d7bf4bfd9fe0cb71b6270fca04d3b64b48eab1a6e826225e08b2692"
+  },
+  "status": "semantic_review_and_rubrics_locked",
+  "structural_rejected": 5,
+  "uncertain": 5,
+  "usable_episodes": 6
+}

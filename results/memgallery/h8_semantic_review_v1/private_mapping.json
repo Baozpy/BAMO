@@ -1,0 +1,757 @@
+{
+  "mapping": [
+    {
+      "candidate_id": "r001",
+      "episode": "h8ep05",
+      "method": "structured_evidence",
+      "probe_id": "h8ep05__structured_evidence__p02",
+      "review_id": "B001",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "i002",
+      "episode": "h8ep05",
+      "method": "direct_generation",
+      "probe_id": "h8ep05__direct_generation__p05",
+      "review_id": "B002",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "r012",
+      "episode": "h8ep03",
+      "method": "structured_evidence",
+      "probe_id": "h8ep03__structured_evidence__p01",
+      "review_id": "B003",
+      "slot": "p01"
+    },
+    {
+      "candidate_id": "r002",
+      "episode": "h8ep05",
+      "method": "direct_generation",
+      "probe_id": "h8ep05__direct_generation__p01",
+      "review_id": "B004",
+      "slot": "p01"
+    },
+    {
+      "candidate_id": "i002",
+      "episode": "h8ep05",
+      "method": "structured_evidence",
+      "probe_id": "h8ep05__structured_evidence__p04",
+      "review_id": "B005",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "r003",
+      "episode": "h8ep05",
+      "method": "direct_generation",
+      "probe_id": "h8ep05__direct_generation__p02",
+      "review_id": "B006",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "r003",
+      "episode": "h8ep02",
+      "method": "structured_evidence",
+      "probe_id": "h8ep02__structured_evidence__p03",
+      "review_id": "B007",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "r001",
+      "episode": "h8ep05",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep05__uniform_evidence__p02",
+      "review_id": "B008",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep03",
+      "method": "structured_evidence",
+      "probe_id": "h8ep03__structured_evidence__p05",
+      "review_id": "B009",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "i003",
+      "episode": "h8ep01",
+      "method": "direct_generation",
+      "probe_id": "h8ep01__direct_generation__p05",
+      "review_id": "B010",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "r006",
+      "episode": "h8ep03",
+      "method": "structured_evidence",
+      "probe_id": "h8ep03__structured_evidence__p03",
+      "review_id": "B011",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "r009",
+      "episode": "h8ep01",
+      "method": "direct_generation",
+      "probe_id": "h8ep01__direct_generation__p01",
+      "review_id": "B012",
+      "slot": "p01"
+    },
+    {
+      "candidate_id": "r020",
+      "episode": "h8ep01",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep01__uniform_evidence__p03",
+      "review_id": "B013",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "i002",
+      "episode": "h8ep03",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep03__uniform_evidence__p04",
+      "review_id": "B014",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "r012",
+      "episode": "h8ep03",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep03__allocation_discriminative__p03",
+      "review_id": "B015",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "r002+i002",
+      "episode": "h8ep05",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep05__uniform_evidence__p06",
+      "review_id": "B016",
+      "slot": "p06"
+    },
+    {
+      "candidate_id": "r007",
+      "episode": "h8ep03",
+      "method": "direct_generation",
+      "probe_id": "h8ep03__direct_generation__p02",
+      "review_id": "B017",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "i002",
+      "episode": "h8ep03",
+      "method": "direct_generation",
+      "probe_id": "h8ep03__direct_generation__p05",
+      "review_id": "B018",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep01",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep01__allocation_discriminative__p04",
+      "review_id": "B019",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep05",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep05__uniform_evidence__p05",
+      "review_id": "B020",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "r007",
+      "episode": "h8ep01",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep01__allocation_discriminative__p02",
+      "review_id": "B021",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "r002",
+      "episode": "h8ep03",
+      "method": "direct_generation",
+      "probe_id": "h8ep03__direct_generation__p01",
+      "review_id": "B022",
+      "slot": "p01"
+    },
+    {
+      "candidate_id": "r013",
+      "episode": "h8ep01",
+      "method": "structured_evidence",
+      "probe_id": "h8ep01__structured_evidence__p02",
+      "review_id": "B023",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep03",
+      "method": "direct_generation",
+      "probe_id": "h8ep03__direct_generation__p04",
+      "review_id": "B024",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "r007+i001",
+      "episode": "h8ep03",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep03__allocation_discriminative__p06",
+      "review_id": "B025",
+      "slot": "p06"
+    },
+    {
+      "candidate_id": "r007",
+      "episode": "h8ep01",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep01__uniform_evidence__p01",
+      "review_id": "B026",
+      "slot": "p01"
+    },
+    {
+      "candidate_id": "r002+i001",
+      "episode": "h8ep02",
+      "method": "direct_generation",
+      "probe_id": "h8ep02__direct_generation__p06",
+      "review_id": "B027",
+      "slot": "p06"
+    },
+    {
+      "candidate_id": "i002",
+      "episode": "h8ep02",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep02__uniform_evidence__p05",
+      "review_id": "B028",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "r002+i002",
+      "episode": "h8ep05",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep05__allocation_discriminative__p06",
+      "review_id": "B029",
+      "slot": "p06"
+    },
+    {
+      "candidate_id": "r010",
+      "episode": "h8ep05",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep05__uniform_evidence__p03",
+      "review_id": "B030",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "r013",
+      "episode": "h8ep04",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep04__uniform_evidence__p03",
+      "review_id": "B031",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "r015",
+      "episode": "h8ep01",
+      "method": "direct_generation",
+      "probe_id": "h8ep01__direct_generation__p03",
+      "review_id": "B032",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "r013",
+      "episode": "h8ep01",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep01__allocation_discriminative__p03",
+      "review_id": "B033",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "r004+i001",
+      "episode": "h8ep04",
+      "method": "structured_evidence",
+      "probe_id": "h8ep04__structured_evidence__p06",
+      "review_id": "B034",
+      "slot": "p06"
+    },
+    {
+      "candidate_id": "r005",
+      "episode": "h8ep02",
+      "method": "structured_evidence",
+      "probe_id": "h8ep02__structured_evidence__p01",
+      "review_id": "B035",
+      "slot": "p01"
+    },
+    {
+      "candidate_id": "r002",
+      "episode": "h8ep03",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep03__uniform_evidence__p02",
+      "review_id": "B036",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep03",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep03__allocation_discriminative__p05",
+      "review_id": "B037",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep03",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep03__uniform_evidence__p05",
+      "review_id": "B038",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "r005",
+      "episode": "h8ep02",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep02__uniform_evidence__p01",
+      "review_id": "B039",
+      "slot": "p01"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep04",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep04__uniform_evidence__p04",
+      "review_id": "B040",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "r005",
+      "episode": "h8ep02",
+      "method": "direct_generation",
+      "probe_id": "h8ep02__direct_generation__p02",
+      "review_id": "B041",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "i002",
+      "episode": "h8ep05",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep05__uniform_evidence__p04",
+      "review_id": "B042",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "i002",
+      "episode": "h8ep01",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep01__allocation_discriminative__p05",
+      "review_id": "B043",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "r002",
+      "episode": "h8ep03",
+      "method": "structured_evidence",
+      "probe_id": "h8ep03__structured_evidence__p02",
+      "review_id": "B044",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "r001",
+      "episode": "h8ep02",
+      "method": "direct_generation",
+      "probe_id": "h8ep02__direct_generation__p01",
+      "review_id": "B045",
+      "slot": "p01"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep02",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep02__uniform_evidence__p04",
+      "review_id": "B046",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "r003+i001",
+      "episode": "h8ep04",
+      "method": "direct_generation",
+      "probe_id": "h8ep04__direct_generation__p06",
+      "review_id": "B047",
+      "slot": "p06"
+    },
+    {
+      "candidate_id": "r007+i001",
+      "episode": "h8ep03",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep03__uniform_evidence__p06",
+      "review_id": "B048",
+      "slot": "p06"
+    },
+    {
+      "candidate_id": "r001+i001",
+      "episode": "h8ep02",
+      "method": "structured_evidence",
+      "probe_id": "h8ep02__structured_evidence__p06",
+      "review_id": "B049",
+      "slot": "p06"
+    },
+    {
+      "candidate_id": "r012",
+      "episode": "h8ep03",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep03__uniform_evidence__p01",
+      "review_id": "B050",
+      "slot": "p01"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep05",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep05__allocation_discriminative__p05",
+      "review_id": "B051",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "r007",
+      "episode": "h8ep02",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep02__uniform_evidence__p02",
+      "review_id": "B052",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "r008",
+      "episode": "h8ep02",
+      "method": "structured_evidence",
+      "probe_id": "h8ep02__structured_evidence__p02",
+      "review_id": "B053",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "i002",
+      "episode": "h8ep04",
+      "method": "structured_evidence",
+      "probe_id": "h8ep04__structured_evidence__p05",
+      "review_id": "B054",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "r006",
+      "episode": "h8ep03",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep03__allocation_discriminative__p01",
+      "review_id": "B055",
+      "slot": "p01"
+    },
+    {
+      "candidate_id": "r004",
+      "episode": "h8ep01",
+      "method": "direct_generation",
+      "probe_id": "h8ep01__direct_generation__p02",
+      "review_id": "B056",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "r009",
+      "episode": "h8ep05",
+      "method": "structured_evidence",
+      "probe_id": "h8ep05__structured_evidence__p01",
+      "review_id": "B057",
+      "slot": "p01"
+    },
+    {
+      "candidate_id": "r003",
+      "episode": "h8ep05",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep05__allocation_discriminative__p02",
+      "review_id": "B058",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "r002+i002",
+      "episode": "h8ep05",
+      "method": "structured_evidence",
+      "probe_id": "h8ep05__structured_evidence__p06",
+      "review_id": "B059",
+      "slot": "p06"
+    },
+    {
+      "candidate_id": "r007+i001",
+      "episode": "h8ep03",
+      "method": "structured_evidence",
+      "probe_id": "h8ep03__structured_evidence__p06",
+      "review_id": "B060",
+      "slot": "p06"
+    },
+    {
+      "candidate_id": "i002",
+      "episode": "h8ep02",
+      "method": "direct_generation",
+      "probe_id": "h8ep02__direct_generation__p05",
+      "review_id": "B061",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "r013",
+      "episode": "h8ep04",
+      "method": "structured_evidence",
+      "probe_id": "h8ep04__structured_evidence__p02",
+      "review_id": "B062",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "r011",
+      "episode": "h8ep02",
+      "method": "direct_generation",
+      "probe_id": "h8ep02__direct_generation__p03",
+      "review_id": "B063",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "r003",
+      "episode": "h8ep05",
+      "method": "structured_evidence",
+      "probe_id": "h8ep05__structured_evidence__p03",
+      "review_id": "B064",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "i002",
+      "episode": "h8ep04",
+      "method": "direct_generation",
+      "probe_id": "h8ep04__direct_generation__p05",
+      "review_id": "B065",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "i002",
+      "episode": "h8ep02",
+      "method": "structured_evidence",
+      "probe_id": "h8ep02__structured_evidence__p05",
+      "review_id": "B066",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "r009",
+      "episode": "h8ep05",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep05__allocation_discriminative__p03",
+      "review_id": "B067",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep05",
+      "method": "structured_evidence",
+      "probe_id": "h8ep05__structured_evidence__p05",
+      "review_id": "B068",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "r012+i003",
+      "episode": "h8ep01",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep01__allocation_discriminative__p06",
+      "review_id": "B069",
+      "slot": "p06"
+    },
+    {
+      "candidate_id": "r005",
+      "episode": "h8ep04",
+      "method": "direct_generation",
+      "probe_id": "h8ep04__direct_generation__p02",
+      "review_id": "B070",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "i002",
+      "episode": "h8ep04",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep04__uniform_evidence__p05",
+      "review_id": "B071",
+      "slot": "p05"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep04",
+      "method": "direct_generation",
+      "probe_id": "h8ep04__direct_generation__p04",
+      "review_id": "B072",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "r002",
+      "episode": "h8ep01",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep01__allocation_discriminative__p01",
+      "review_id": "B073",
+      "slot": "p01"
+    },
+    {
+      "candidate_id": "r006+i001",
+      "episode": "h8ep03",
+      "method": "direct_generation",
+      "probe_id": "h8ep03__direct_generation__p06",
+      "review_id": "B074",
+      "slot": "p06"
+    },
+    {
+      "candidate_id": "r008",
+      "episode": "h8ep05",
+      "method": "direct_generation",
+      "probe_id": "h8ep05__direct_generation__p03",
+      "review_id": "B075",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "r008",
+      "episode": "h8ep02",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep02__uniform_evidence__p03",
+      "review_id": "B076",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep02",
+      "method": "direct_generation",
+      "probe_id": "h8ep02__direct_generation__p04",
+      "review_id": "B077",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep01",
+      "method": "structured_evidence",
+      "probe_id": "h8ep01__structured_evidence__p04",
+      "review_id": "B078",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep04",
+      "method": "structured_evidence",
+      "probe_id": "h8ep04__structured_evidence__p04",
+      "review_id": "B079",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep02",
+      "method": "structured_evidence",
+      "probe_id": "h8ep02__structured_evidence__p04",
+      "review_id": "B080",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "i002",
+      "episode": "h8ep01",
+      "method": "direct_generation",
+      "probe_id": "h8ep01__direct_generation__p04",
+      "review_id": "B081",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "r002",
+      "episode": "h8ep01",
+      "method": "structured_evidence",
+      "probe_id": "h8ep01__structured_evidence__p03",
+      "review_id": "B082",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "r014",
+      "episode": "h8ep04",
+      "method": "direct_generation",
+      "probe_id": "h8ep04__direct_generation__p03",
+      "review_id": "B083",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "r009",
+      "episode": "h8ep05",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep05__uniform_evidence__p01",
+      "review_id": "B084",
+      "slot": "p01"
+    },
+    {
+      "candidate_id": "r013",
+      "episode": "h8ep01",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep01__uniform_evidence__p02",
+      "review_id": "B085",
+      "slot": "p02"
+    },
+    {
+      "candidate_id": "r003+i002",
+      "episode": "h8ep05",
+      "method": "direct_generation",
+      "probe_id": "h8ep05__direct_generation__p06",
+      "review_id": "B086",
+      "slot": "p06"
+    },
+    {
+      "candidate_id": "r009",
+      "episode": "h8ep03",
+      "method": "uniform_evidence",
+      "probe_id": "h8ep03__uniform_evidence__p03",
+      "review_id": "B087",
+      "slot": "p03"
+    },
+    {
+      "candidate_id": "i002",
+      "episode": "h8ep03",
+      "method": "structured_evidence",
+      "probe_id": "h8ep03__structured_evidence__p04",
+      "review_id": "B088",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "i002",
+      "episode": "h8ep05",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep05__allocation_discriminative__p04",
+      "review_id": "B089",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "r012+i003",
+      "episode": "h8ep01",
+      "method": "direct_generation",
+      "probe_id": "h8ep01__direct_generation__p06",
+      "review_id": "B090",
+      "slot": "p06"
+    },
+    {
+      "candidate_id": "r001",
+      "episode": "h8ep05",
+      "method": "allocation_discriminative",
+      "probe_id": "h8ep05__allocation_discriminative__p01",
+      "review_id": "B091",
+      "slot": "p01"
+    },
+    {
+      "candidate_id": "r007",
+      "episode": "h8ep01",
+      "method": "structured_evidence",
+      "probe_id": "h8ep01__structured_evidence__p01",
+      "review_id": "B092",
+      "slot": "p01"
+    },
+    {
+      "candidate_id": "i001",
+      "episode": "h8ep05",
+      "method": "direct_generation",
+      "probe_id": "h8ep05__direct_generation__p04",
+      "review_id": "B093",
+      "slot": "p04"
+    },
+    {
+      "candidate_id": "r014",
+      "episode": "h8ep03",
+      "method": "direct_generation",
+      "probe_id": "h8ep03__direct_generation__p03",
+      "review_id": "B094",
+      "slot": "p03"
+    }
+  ],
+  "packet_id": "ad427843ef23a97352ab7492a3f58b2be09e34771a835130e58cf5ceebe2b223"
+}

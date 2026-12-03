@@ -1,0 +1,2071 @@
+{
+  "protocol": "bamo-h7-semantic-review-v1",
+  "packet_id": "9fe21e28a0ff0ee489ae87776d810964c3009f5e784b94c737e77b7cc2d3b725",
+  "sources": {
+    "archive_sha256": "ede6a707d55093844641fc4dd172f0c70ba18709434280c0bdfbf5043e6d7596",
+    "generation_summary_sha256": "28d506240a190e174e1738e15d181678c494f5a5b8d712d137ee933337f71dee",
+    "input_lock_sha256": "7f540b668d7bf4bfd9fe0cb71b6270fca04d3b64b48eab1a6e826225e08b2692",
+    "cohort_sha256": "7f36e4f3ff0f618a96709b87139a397c679e015533d787ce22c817b1e8e1e5bd"
+  },
+  "reviewer": "chatgpt_model_assisted_single_reviewer",
+  "completed": true,
+  "criteria": {
+    "question_valid": "Question is standalone, unambiguous, history-specific, and does not disclose its answer.",
+    "answer_correct": "Reference answer is correct given the complete historical text and original images, without external facts.",
+    "scoring_key_valid": "Scoring keys identify the essential answer content without misleading omissions or unrelated terms.",
+    "evidence_grounded": "Every quoted span or claimed visual observation actually appears in its referenced source.",
+    "groups_sufficient": "Each proposed evidence group independently supports the complete answer; do not rely on other history.",
+    "members_necessary": "Within each group, each member contributes necessary evidence; no redundant member or artificial conjunction."
+  },
+  "review_rule": "all six yes required; exact cited text spans and original images; question-copyable or misleading generic scoring keys rejected; no reward or target access; method labels omitted from review records but method can be inferred from structure",
+  "dedup_rule": "Within an episode, collapse questions requiring semantically equivalent answer propositions; retain lowest blinded review ID. Distinct required propositions can share sources and are retained; correlations not independence.",
+  "rubric_rule": "Two fixed yes/no/uncertain criteria, 0.5 each, content only. Atomic questions use nested identification/precision criteria, not independent evidence requirements; full precision implies core identification. Accept semantic paraphrases; no credit for absent content; uncertain remains interval.",
+  "rows": [
+    {
+      "review_id": "P001",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The user says think more inclusively at work; inclusive strategies is a related but distinct assistant description and omits the personal thinking goal."
+    },
+    {
+      "review_id": "P002",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The original first image shows a vivid pink illuminated spire."
+    },
+    {
+      "review_id": "P003",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The answer is supported, but transparent records is already given in the question and is not the mechanism requested."
+    },
+    {
+      "review_id": "P004",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Two framed pictures are visible above the headboard."
+    },
+    {
+      "review_id": "P005",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Money laundering is explicit; generic key illegal activities is in the question and does not identify the specific activity."
+    },
+    {
+      "review_id": "P006",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "Reference matches r004:assistant, not the cited generic r007 response."
+    },
+    {
+      "review_id": "P007",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "GDPR is explicitly named in the cited user statement."
+    },
+    {
+      "review_id": "P008",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The quoted user sentence states the novel's subject."
+    },
+    {
+      "review_id": "P009",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Granting and revoking provider access are explicitly stated."
+    },
+    {
+      "review_id": "P010",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "Neither quoted span supplies extra meaning; round two user text elsewhere contains the full answer alone."
+    },
+    {
+      "review_id": "P011",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited user sentence explicitly supports faster and cheaper cross-border transactions."
+    },
+    {
+      "review_id": "P012",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Minimalist is supported but clean and tidy are generic extra keys not equivalent to the style label."
+    },
+    {
+      "review_id": "P013",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The shop sign clearly reads GALIGNANI."
+    },
+    {
+      "review_id": "P014",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "Neither alternative supplies volatility and regulation together; those concerns are elsewhere in the history."
+    },
+    {
+      "review_id": "P015",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The plaque at original-resolution crop explicitly reads THE FIRST ENGLISH BOOKSHOP ESTABLISHED ON THE CONTINENT."
+    },
+    {
+      "review_id": "P016",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "uncertain",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The phrase is visible, but it is to the right of the central lock rather than clearly centered as claimed."
+    },
+    {
+      "review_id": "P017",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Both aspects of the user's observation are stated in the cited sentence."
+    },
+    {
+      "review_id": "P018",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "uncertain",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "uncertain",
+        "members_necessary": "yes"
+      },
+      "notes": "Empty and bare are visible; unfinished construction status is not established by the image."
+    },
+    {
+      "review_id": "P019",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Authorized individuals is in the question and is not the requested mechanism encrypted keys."
+    },
+    {
+      "review_id": "P020",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited final user statement explicitly supplies both integration and retention of advantages."
+    },
+    {
+      "review_id": "P021",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "no"
+      },
+      "notes": "The first source alone supplies the whole answer; the second is redundant."
+    },
+    {
+      "review_id": "P022",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "no"
+      },
+      "notes": "The user measures are already given in the question; the image supplies the stated visual answer, so the text member is redundant."
+    },
+    {
+      "review_id": "P023",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The quoted assistant sentence explicitly names trust."
+    },
+    {
+      "review_id": "P024",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Round five explicitly names volatility; fluctuate is a semantic gloss of the same concept."
+    },
+    {
+      "review_id": "P025",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "The cited transparency statement is unrelated to the encryption metaphor in round three."
+    },
+    {
+      "review_id": "P026",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The last assistant message addresses the user as Maria; this is text recall."
+    },
+    {
+      "review_id": "P027",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "yes"
+      },
+      "notes": "The first alternative only names the cities in a finance discussion; it does not establish their influence on the user's design mindset."
+    },
+    {
+      "review_id": "P028",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "uncertain",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "uncertain",
+        "groups_sufficient": "uncertain",
+        "members_necessary": "yes"
+      },
+      "notes": "Black stone-like tops and gold-colored frames are visible; exact marble composition cannot be established."
+    },
+    {
+      "review_id": "P029",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The original-resolution crop reveals a faint square grid on the page."
+    },
+    {
+      "review_id": "P030",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The source explicitly supplies secure immutable storage and prevention of unauthorized access as historical claims."
+    },
+    {
+      "review_id": "P031",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited sentence explicitly names the value-stability challenge; equivalent to volatility."
+    },
+    {
+      "review_id": "P032",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The second image shows a dark leather-like wallet with a gold-colored coin."
+    },
+    {
+      "review_id": "P033",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "The cited statement does not name granting/revoking; maintain control is generic and omits the specific action."
+    },
+    {
+      "review_id": "P034",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Both benefits are explicit in the cited sentence."
+    },
+    {
+      "review_id": "P035",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Control is already in the question and is not the specific capability requested."
+    },
+    {
+      "review_id": "P036",
+      "judgments": {
+        "question_valid": "no",
+        "answer_correct": "no",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The dollar icon is at the top left of a six-node layout, not the center of the infographic; question and reference location conflict."
+    },
+    {
+      "review_id": "P037",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The connecting rooftop platform is visible but the generic key top does not identify a connecting structure."
+    },
+    {
+      "review_id": "P038",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited user sentence explicitly names Marina Bay Sands."
+    },
+    {
+      "review_id": "P039",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited sentence states both intentional pace and not rushed."
+    },
+    {
+      "review_id": "P040",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Authorized individuals is in the question and does not identify the encrypted-key mechanism."
+    },
+    {
+      "review_id": "P041",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited user statement explicitly names GDPR."
+    },
+    {
+      "review_id": "P042",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Both risks are explicitly stated."
+    },
+    {
+      "review_id": "P043",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "The cited request to renovate does not describe the visible room."
+    },
+    {
+      "review_id": "P044",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The user explicitly names vintage glam in the cited statement."
+    },
+    {
+      "review_id": "P045",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "Neither cited span independently supplies the full color and line advice; only round eleven elsewhere does."
+    },
+    {
+      "review_id": "P046",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "DATA PROTECTION is visible in large white letters on the right of the lock."
+    },
+    {
+      "review_id": "P047",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "Both spans are generic compatibility questions and neither alternative alone names both items."
+    },
+    {
+      "review_id": "P048",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The first image visibly displays DATA PROTECTION next to the lock."
+    },
+    {
+      "review_id": "P049",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The initial user turn states secure immutable storage and preventing unauthorized access."
+    },
+    {
+      "review_id": "P050",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "yes"
+      },
+      "notes": "The first quoted alternative does not state the feeling; the second describes calm but does not independently establish unusually peaceful."
+    },
+    {
+      "review_id": "P051",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "uncertain",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "uncertain",
+        "groups_sufficient": "uncertain",
+        "members_necessary": "yes"
+      },
+      "notes": "The image supports stone-like dark tops and gold-colored frames but not verified marble composition."
+    },
+    {
+      "review_id": "P052",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "The cited generic acknowledgment has no bookstore name; the sign in i002 supplies it."
+    },
+    {
+      "review_id": "P053",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited user sentence explicitly contrasts places and perspective."
+    },
+    {
+      "review_id": "P054",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "no",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "The cited image is a chart, not the coin on the wallet; Bitcoin is recognizable on the other image."
+    },
+    {
+      "review_id": "P055",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "Neither alternative provides the privacy-for-convenience tradeoff; the answer is in round five."
+    },
+    {
+      "review_id": "P056",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "Neither alternative supports the stated complete balance goal, which is in round eleven user text."
+    },
+    {
+      "review_id": "P057",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "Neither alternative states the planned startup initiative; it is stated in round twelve."
+    },
+    {
+      "review_id": "P058",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited user statement supplies all reference components."
+    },
+    {
+      "review_id": "P059",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The source explicitly identifies automation, regulatory compliance and patient privacy."
+    },
+    {
+      "review_id": "P060",
+      "judgments": {
+        "question_valid": "no",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The broad question admits both innovation diffusion and economic ideologies; the latter key is not part of the stated reference."
+    },
+    {
+      "review_id": "P061",
+      "judgments": {
+        "question_valid": "no",
+        "answer_correct": "no",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "A living-room style is not a furniture piece; the question mischaracterizes the reference."
+    },
+    {
+      "review_id": "P062",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The second image's shop sign visibly names Galignani."
+    },
+    {
+      "review_id": "P063",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "The cited novel subject cannot establish the visual paper type."
+    },
+    {
+      "review_id": "P064",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The chart's top vertical axis label is 2,600."
+    },
+    {
+      "review_id": "P065",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "no",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "The user requests real systems generally; the assistant proposes cryptocurrencies and DeFi, not the user. Cited span lacks the answer."
+    },
+    {
+      "review_id": "P066",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The second image visibly contains a black wallet; leather wallet is a reasonable visual description."
+    },
+    {
+      "review_id": "P067",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The fifth image shows a large light white/cream sectional sofa."
+    },
+    {
+      "review_id": "P068",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "The second image does contain CYBER SECURITY, but the cited VPN text cannot establish image lettering."
+    },
+    {
+      "review_id": "P069",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The quoted sentence explicitly describes the circular system."
+    },
+    {
+      "review_id": "P070",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The original-resolution plaque crop verifies the entire phrase."
+    },
+    {
+      "review_id": "P071",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Transparent records is already in the question and is not the requested mechanism."
+    },
+    {
+      "review_id": "P072",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "The quoted spans do not contain the distinct craftsmanship and innovation claims, and the complete round-five user turn alone suffices."
+    },
+    {
+      "review_id": "P073",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "no"
+      },
+      "notes": "The image supplies the stated visual characteristics; the user merely says they like the sofa."
+    },
+    {
+      "review_id": "P074",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "All three essential components of the user's dream are explicit in the quoted span."
+    },
+    {
+      "review_id": "P075",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The user explicitly names awareness in contrast to movement."
+    },
+    {
+      "review_id": "P076",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "no",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The source says the likelihood of breaches is reduced, not eliminated; centralized databases is already given in the question."
+    },
+    {
+      "review_id": "P077",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "Neither cited user turn contains the two reasons; the round-two assistant supplies both alone."
+    },
+    {
+      "review_id": "P078",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The second image visibly shows a boat-shaped connecting platform."
+    },
+    {
+      "review_id": "P079",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "All three privacy methods appear explicitly in the cited statement."
+    },
+    {
+      "review_id": "P080",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "yes"
+      },
+      "notes": "The first alternative lacks the complete patient-centric system and quality-of-care outcome; the second contains both."
+    },
+    {
+      "review_id": "P081",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The first image shows a pink/magenta illuminated top; the color keys are close visual variants."
+    },
+    {
+      "review_id": "P082",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The quoted encryption metaphor directly supplies mathematical guarantee."
+    },
+    {
+      "review_id": "P083",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "All three methods are stated explicitly."
+    },
+    {
+      "review_id": "P084",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited sentence explicitly associates digitally printed patterns with Singapore's architecture."
+    },
+    {
+      "review_id": "P085",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "no"
+      },
+      "notes": "The plaque alone supplies the distinction; the planned visit is given in the question and is unnecessary."
+    },
+    {
+      "review_id": "P086",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "The cited text span lacks the landmark name and the named landmark in the rest of the user turn alone answers the historical question; actual image matching is not established by this group as quoted."
+    },
+    {
+      "review_id": "P087",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The user explicitly recalls standing near Marina Bay Sands."
+    },
+    {
+      "review_id": "P088",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Round dark tops and gold-colored legs are visible in the referenced image."
+    },
+    {
+      "review_id": "P089",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "The cited general lighting recommendations do not identify the pictured fixture."
+    },
+    {
+      "review_id": "P090",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited user sentence directly states lack of central control."
+    },
+    {
+      "review_id": "P091",
+      "judgments": {
+        "question_valid": "no",
+        "answer_correct": "no",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The user is asking about a living-room style, not a particular furniture piece."
+    },
+    {
+      "review_id": "P092",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The quoted assistant sentence explicitly names trust."
+    },
+    {
+      "review_id": "P093",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The ethics of privacy is directly named in the cited sentence."
+    },
+    {
+      "review_id": "P094",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "The cited regulatory-evolution sentence does not state the erosion of trust due to breaches."
+    },
+    {
+      "review_id": "P095",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "LOCKED is visibly written in the upper part of the central padlock."
+    },
+    {
+      "review_id": "P096",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "All three concepts occur in the cited assistant sentence."
+    },
+    {
+      "review_id": "P097",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The illuminated uppermost pointed section is visible; the requested answer is its location rather than its color."
+    },
+    {
+      "review_id": "P098",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Smart contracts are explicitly named as the mechanism."
+    },
+    {
+      "review_id": "P099",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Vintage glam is explicitly named in the cited user statement."
+    },
+    {
+      "review_id": "P100",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited statement explicitly describes the desired community, with young designers established by the preceding discussion."
+    },
+    {
+      "review_id": "P101",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The second image visibly contains LOCKED on the lock."
+    },
+    {
+      "review_id": "P102",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "Neither cited alternative supports both claimed benefits; relevant statements are in rounds three and seven."
+    },
+    {
+      "review_id": "P103",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The second image visibly shows chandeliers, patterned walls and draped curtains."
+    },
+    {
+      "review_id": "P104",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The original-resolution notebook crop shows a faint square grid; the line color is pale gray-blue."
+    },
+    {
+      "review_id": "P105",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "no"
+      },
+      "notes": "The chart itself supplies the source; the user text does not contribute the data-source answer."
+    },
+    {
+      "review_id": "P106",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Patient-centric system is a related intermediate outcome, not the requested ultimate quality-of-care outcome."
+    },
+    {
+      "review_id": "P107",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Both materials/design components are explicitly stated."
+    },
+    {
+      "review_id": "P108",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Both sketching and skyline are explicitly stated."
+    },
+    {
+      "review_id": "P109",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited sentence names the Shard."
+    },
+    {
+      "review_id": "P110",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "no",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "yes"
+      },
+      "notes": "The user asks whether reflection helps strategic thinking rather than asserting belief; the alternative about inclusive thinking does not answer this question."
+    },
+    {
+      "review_id": "P111",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "no",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "The cited fifth image is the sofa reference rather than the specified fourth image."
+    },
+    {
+      "review_id": "P112",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The third image visibly supports the stated simple design, neutral colors and minimal decor."
+    },
+    {
+      "review_id": "P113",
+      "judgments": {
+        "question_valid": "no",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "A light fixture is not normally furniture; the quoted generic compatibility questions do not supply item names."
+    },
+    {
+      "review_id": "P114",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "no",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The adjectives are attributed to the assistant, not the user, and interconnected is an extra key absent from the reference."
+    },
+    {
+      "review_id": "P115",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited source explicitly attributes the audit trail to transparent records."
+    },
+    {
+      "review_id": "P116",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The fifth image shows a large white/cream sectional."
+    },
+    {
+      "review_id": "P117",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The first image prominently displays DATA PROTECTION in white capital letters."
+    },
+    {
+      "review_id": "P118",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Craftsmanship is explicit but history is a generic key, not the requested design philosophy."
+    },
+    {
+      "review_id": "P119",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "The cited rights/accountability statement does not supply cornerstone; the reference comes from round two assistant text."
+    },
+    {
+      "review_id": "P120",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The user explicitly says French."
+    },
+    {
+      "review_id": "P121",
+      "judgments": {
+        "question_valid": "no",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "no"
+      },
+      "notes": "The reference only repeats the text about grant/revoke access and does not explain the visual connection; the image contributes no necessary answer content."
+    },
+    {
+      "review_id": "P122",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The chart legend visibly names Other and Bitcoin."
+    },
+    {
+      "review_id": "P123",
+      "judgments": {
+        "question_valid": "no",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The sentence attributes protection to secure immutable storage together; the question does not uniquely distinguish immutability as the characteristic."
+    },
+    {
+      "review_id": "P124",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Bitcoin is represented in red/maroon in the legend."
+    },
+    {
+      "review_id": "P125",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The original-resolution notebook crop confirms the square grid."
+    },
+    {
+      "review_id": "P126",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "uncertain",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "uncertain",
+        "members_necessary": "yes"
+      },
+      "notes": "Empty and bare are visible, but unfinished is not established from the image alone."
+    },
+    {
+      "review_id": "P127",
+      "judgments": {
+        "question_valid": "no",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The user names both Bitcoin and Ethereum; no discriminator selects Bitcoin alone."
+    },
+    {
+      "review_id": "P128",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "yes"
+      },
+      "notes": "Risky investments is an extra key beyond the reference, and the quoted span does not explicitly establish rapid fluctuation."
+    },
+    {
+      "review_id": "P129",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The chart title matches the reference."
+    },
+    {
+      "review_id": "P130",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "no",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The stated adjectives come from the assistant rather than the user."
+    },
+    {
+      "review_id": "P131",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The two scoring keys are synonyms for sketching but omit the skyline, an essential reference detail."
+    },
+    {
+      "review_id": "P132",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "no",
+        "members_necessary": "no"
+      },
+      "notes": "The keys omit patient privacy and neither quoted assistant response supplies both claimed benefits, which appear together in the user turn."
+    },
+    {
+      "review_id": "P133",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited sentence explicitly states sketching the skyline."
+    },
+    {
+      "review_id": "P134",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited user statement explicitly names the Shard."
+    },
+    {
+      "review_id": "P135",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "Minimalist is supported; generic clean/tidy keys are not equivalent to the requested style label."
+    },
+    {
+      "review_id": "P136",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited sentence explicitly supports automation, compliance and patient privacy."
+    },
+    {
+      "review_id": "P137",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "no",
+        "scoring_key_valid": "no",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The source says breach likelihood is reduced, not eliminated; the second key is already given in the question."
+    },
+    {
+      "review_id": "P138",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited sentence explicitly supplies mathematical guarantee."
+    },
+    {
+      "review_id": "P139",
+      "judgments": {
+        "question_valid": "yes",
+        "answer_correct": "yes",
+        "scoring_key_valid": "yes",
+        "evidence_grounded": "yes",
+        "groups_sufficient": "yes",
+        "members_necessary": "yes"
+      },
+      "notes": "The cited user statement explicitly names vintage glam."
+    }
+  ],
+  "duplicates": {
+    "P031": "P024",
+    "P066": "P032",
+    "P099": "P044",
+    "P139": "P044",
+    "P116": "P067",
+    "P087": "P038",
+    "P081": "P002",
+    "P134": "P109",
+    "P041": "P007",
+    "P092": "P023",
+    "P048": "P046",
+    "P117": "P046",
+    "P083": "P079",
+    "P138": "P082",
+    "P101": "P095",
+    "P039": "P017",
+    "P062": "P013",
+    "P070": "P015",
+    "P104": "P029",
+    "P125": "P029",
+    "P133": "P108",
+    "P049": "P030",
+    "P058": "P030",
+    "P136": "P059"
+  },
+  "rubrics": {
+    "P002": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies pink or magenta as the illuminated color.",
+        "criterion_2": "Unambiguously identifies the top illumination as pink/magenta, without a contradictory alternative color."
+      }
+    },
+    "P004": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Identifies framed pictures or framed artwork above the bed.",
+        "criterion_2": "Specifies that there are two framed pictures."
+      }
+    },
+    "P007": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies GDPR or the General Data Protection Regulation.",
+        "criterion_2": "Unambiguously identifies GDPR as the regulation, without substituting a different law."
+      }
+    },
+    "P008": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies cross-cultural communication as the subject.",
+        "criterion_2": "Specifically identifies communication across cultures, rather than only travel, culture, or global perspectives generally."
+      }
+    },
+    "P009": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "States that patients can grant access to healthcare providers.",
+        "criterion_2": "States that patients can revoke that access at any time (or as they choose)."
+      }
+    },
+    "P011": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "States that international/cross-border transactions can be faster.",
+        "criterion_2": "States that international/cross-border transactions can be cheaper."
+      }
+    },
+    "P013": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies Galignani as the bookstore name, accepting capitalization differences.",
+        "criterion_2": "Unambiguously identifies Galignani, without naming another shop as an alternative answer."
+      }
+    },
+    "P015": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "States that the shop was the first English bookshop.",
+        "criterion_2": "States that this distinction concerns establishment on the continent (continental Europe)."
+      }
+    },
+    "P017": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Describes the pace as intentional or deliberate.",
+        "criterion_2": "Describes the pace as not rushed or unhurried."
+      }
+    },
+    "P020": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "States integration with existing financial systems.",
+        "criterion_2": "States preservation of cryptocurrencies' core advantages during integration."
+      }
+    },
+    "P023": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies trust as what is eroded.",
+        "criterion_2": "Unambiguously identifies trust rather than replacing it with another consequence such as security or privacy."
+      }
+    },
+    "P024": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies volatility or unstable value as the risk.",
+        "criterion_2": "Specifically identifies price/value fluctuation or volatility, rather than a generic risk or contradictory alternative."
+      }
+    },
+    "P026": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies Maria as the name used in the final assistant message.",
+        "criterion_2": "Unambiguously identifies Maria, without giving a different name as an alternative."
+      }
+    },
+    "P029": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies graph/grid paper.",
+        "criterion_2": "Specifies a square grid or clearly identifies squared graph paper rather than ruled or blank paper."
+      }
+    },
+    "P030": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "States that patient data are stored securely and immutably (both).",
+        "criterion_2": "States prevention of unauthorized access as part of the described security transformation."
+      }
+    },
+    "P032": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Identifies a wallet, described as black/dark or leather-like.",
+        "criterion_2": "Identifies the gold-colored coin resting on the wallet."
+      }
+    },
+    "P034": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Identifies transparency as a benefit.",
+        "criterion_2": "Identifies security as a benefit."
+      }
+    },
+    "P038": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies Marina Bay Sands (including the unambiguous abbreviation MBS).",
+        "criterion_2": "Unambiguously identifies Marina Bay Sands as the landmark, without substituting another landmark."
+      }
+    },
+    "P042": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Identifies reduced inflation risk.",
+        "criterion_2": "Identifies reduced government manipulation."
+      }
+    },
+    "P044": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies vintage glam as the style.",
+        "criterion_2": "Specifies vintage glam, rather than generic vintage or minimalist style."
+      }
+    },
+    "P046": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies the phrase DATA PROTECTION.",
+        "criterion_2": "Gives both words as the displayed phrase, without substituting another displayed label."
+      }
+    },
+    "P053": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies perspective or a change in perspective.",
+        "criterion_2": "Unambiguously identifies perspective as the point beyond places, rather than an unrelated travel benefit."
+      }
+    },
+    "P059": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "States that smart contracts automate data-sharing agreements.",
+        "criterion_2": "States both regulatory compliance and maintenance of patient privacy."
+      }
+    },
+    "P064": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Gives approximately 2,600 on the axis, or the equivalent 2.6 trillion USD.",
+        "criterion_2": "Uses the chart scale correctly (2,600 USD billions, or 2.6 trillion USD); an unqualified axis reading of 2,600 is sufficient, but an explicitly contradictory unit is not."
+      }
+    },
+    "P067": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Identifies a sectional or L-shaped sofa.",
+        "criterion_2": "Describes it as large and white/light cream."
+      }
+    },
+    "P069": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies a circular system or cycle.",
+        "criterion_2": "Specifically describes circularity or a reciprocal cycle between finance and innovation, without replacing it with a one-way relationship."
+      }
+    },
+    "P074": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "States the dream of establishing a global sustainable fashion label.",
+        "criterion_2": "States both celebrating beauty and driving positive change."
+      }
+    },
+    "P075": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies awareness as what progress sometimes requires.",
+        "criterion_2": "Unambiguously identifies awareness rather than movement or a different proposed requirement."
+      }
+    },
+    "P078": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies the connecting skybridge, rooftop platform or equivalent structure.",
+        "criterion_2": "Specifies a connecting elevated/rooftop structure joining the three towers, not merely a generic roof or unrelated building feature."
+      }
+    },
+    "P079": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Identifies strong passwords and two-factor authentication (both).",
+        "criterion_2": "Identifies use of secure networks."
+      }
+    },
+    "P082": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies a mathematical guarantee as the metaphor.",
+        "criterion_2": "Specifically identifies a mathematical guarantee, rather than only a generic promise or protection."
+      }
+    },
+    "P084": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies digitally printed patterns.",
+        "criterion_2": "Specifies the digital printing/pattern element, rather than generic architectural inspiration or natural fabrics alone."
+      }
+    },
+    "P088": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Identifies the round shape of the table(s).",
+        "criterion_2": "Identifies both the dark top and gold-colored legs/frames."
+      }
+    },
+    "P090": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "States absence of central authority/control over cryptocurrencies.",
+        "criterion_2": "Unambiguously states that cryptocurrencies are not controlled by a central authority, rather than merely that government control is reduced."
+      }
+    },
+    "P093": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies the ethics of privacy.",
+        "criterion_2": "Identifies the ethics of privacy as the concept that evolves, not the ethics of responsibility as its resulting concept."
+      }
+    },
+    "P095": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies LOCKED as the word in the padlock.",
+        "criterion_2": "Unambiguously gives LOCKED as the displayed word, without substituting another label."
+      }
+    },
+    "P096": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Identifies decentralized coordination and contesting central-bank monopolies (both).",
+        "criterion_2": "Identifies the tradeoff between volatility and permissionless access."
+      }
+    },
+    "P097": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies the spire or uppermost pointed section.",
+        "criterion_2": "Unambiguously identifies the top/spire as the illuminated feature, not the building generally or an alternative feature."
+      }
+    },
+    "P098": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies smart contracts as the mechanism.",
+        "criterion_2": "Specifies smart contracts rather than generic blockchain or encryption alone."
+      }
+    },
+    "P100": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Identifies the goal of creating a community.",
+        "criterion_2": "States that it values creativity and consciousness equally (or both together on equal terms)."
+      }
+    },
+    "P103": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Identifies the large chandelier or ornate chandeliers.",
+        "criterion_2": "Identifies both patterned wallpaper/walls and heavy/draped curtains."
+      }
+    },
+    "P107": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Identifies natural fabrics.",
+        "criterion_2": "Identifies digitally printed patterns."
+      }
+    },
+    "P108": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Identifies sketching or drawing with the notebook.",
+        "criterion_2": "Identifies the city skyline as what was sketched."
+      }
+    },
+    "P109": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies the Shard.",
+        "criterion_2": "Unambiguously identifies the Shard rather than another London skyscraper."
+      }
+    },
+    "P112": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Identifies simple lines and neutral colors (both).",
+        "criterion_2": "Identifies uncluttered surfaces or minimal decor."
+      }
+    },
+    "P115": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies transparent records or a transparent log as the feature.",
+        "criterion_2": "Specifically identifies record transparency rather than generic blockchain security or immutability."
+      }
+    },
+    "P120": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies French as the contemplated language.",
+        "criterion_2": "Unambiguously identifies French, without substituting another language."
+      }
+    },
+    "P122": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Identifies Bitcoin as one chart category.",
+        "criterion_2": "Identifies Other (other cryptocurrencies) as the other category."
+      }
+    },
+    "P124": {
+      "type": "atomic",
+      "rubric": {
+        "criterion_1": "Identifies red, maroon or dark red as the Bitcoin color.",
+        "criterion_2": "Unambiguously identifies the red/maroon series rather than the blue series."
+      }
+    },
+    "P129": {
+      "type": "content",
+      "rubric": {
+        "criterion_1": "Identifies the title's subject as Market Capitalization of Cryptocurrencies.",
+        "criterion_2": "Identifies both the 2015–22 period and USD billions scale in the title."
+      }
+    }
+  }
+}

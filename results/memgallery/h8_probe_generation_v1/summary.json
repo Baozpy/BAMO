@@ -1,0 +1,98 @@
+{
+  "attempted_calls": 20,
+  "by_method": {
+    "allocation_discriminative": {
+      "attempted": 5,
+      "call_status": {
+        "completed": 5
+      },
+      "requested": 30,
+      "slot_status": {
+        "abstain": 6,
+        "structural_accept": 16,
+        "structural_reject": 8
+      },
+      "structural_accepted": 16
+    },
+    "direct_generation": {
+      "attempted": 5,
+      "call_status": {
+        "completed": 5
+      },
+      "requested": 30,
+      "slot_status": {
+        "structural_accept": 29,
+        "structural_reject": 1
+      },
+      "structural_accepted": 29
+    },
+    "structured_evidence": {
+      "attempted": 5,
+      "call_status": {
+        "completed": 5
+      },
+      "requested": 30,
+      "slot_status": {
+        "structural_accept": 26,
+        "structural_reject": 4
+      },
+      "structural_accepted": 26
+    },
+    "uniform_evidence": {
+      "attempted": 5,
+      "call_status": {
+        "completed": 5
+      },
+      "requested": 30,
+      "slot_status": {
+        "structural_accept": 23,
+        "structural_reject": 7
+      },
+      "structural_accepted": 23
+    }
+  },
+  "call_status": {
+    "completed": 20
+  },
+  "context_flagged_calls": 0,
+  "cost": {
+    "generated_tokens": {
+      "known_sum": 13036,
+      "missing": 0
+    },
+    "prompt_tokens": {
+      "known_sum": 116004,
+      "missing": 0
+    },
+    "seconds": {
+      "known_sum": 3727.7625890000004,
+      "missing": 0
+    }
+  },
+  "input_summary_sha256": "d27b894506609d96c377eb53eb81aae606c159d310351677674a39baf2c9b001",
+  "output_hashes": {
+    "call_ledger.json": "f4cf9a4112761deda64332f542138e038b92576633026047a5bd877bc77bd68e",
+    "probes.json": "7b750fee44dd59ee42db0bbe12d1b3625992218a112e17441dac080759f29f47",
+    "slot_records.json": "24c48772faa14f87e7f694bf724ee8150025a86cc843c09f1792d096927b9a57",
+    "state.json": "3638621793544deb1c499e6671dfbe7a21d84b55b6c5c335146900f70426b77d"
+  },
+  "planned_calls": 20,
+  "protocol": "bamo-h8-controlled-probe-generation-v1",
+  "recorded_slots": 120,
+  "requested_slots": 120,
+  "requests_sha256": "175807573b198db6339cb20ff1faf12f926d8f693905ef1bed50da84a933c5d3",
+  "reward_calls": 0,
+  "scope": "locked H8 requests; structural screening only; no target QA; no semantic judgments or reward inference; reported context not certified",
+  "script_sha256": "f8033f9701d40e96cc34c87d948ef113446e49efbe0f13c3c01a3c07f3e90245",
+  "selection_summary_sha256": "56dedfaff3f967f438a04bc9010e2d56d5a3f4f121f00983025722add26958fd",
+  "semantic_audit_complete": false,
+  "slot_status": {
+    "abstain": 6,
+    "structural_accept": 94,
+    "structural_reject": 20
+  },
+  "status": "generation_finished_semantic_audit_pending",
+  "structural_accepted": 94,
+  "target_qa_fields_used": 0,
+  "validation_test_dialogue_files_opened": 0
+}

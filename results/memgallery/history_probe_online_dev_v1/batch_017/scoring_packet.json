@@ -1,0 +1,87 @@
+{
+  "protocol": "bamo-history-online-acquisition-v1",
+  "batch": 17,
+  "scoring_rule": "Judge answer content using only the supplied fixed rubric and reference. Each criterion is yes/no/uncertain; credit paraphrases. Missing required content is no, ambiguity is uncertain. Do not infer or reward the allocation condition. Each of two criteria contributes 0.5.",
+  "answers": [
+    {
+      "response_id": "R001",
+      "probe_id": "Q01",
+      "question": "What is the main theme of the documentary 'The Third Pole'?",
+      "reference_answer": "Harmonious coexistence between humans and nature on the Tibetan Plateau",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "humans and nature",
+        "Tibetan Plateau"
+      ],
+      "rubric": {
+        "theme": "States harmonious coexistence or harmony between humans and nature as the documentary theme.",
+        "setting": "Identifies the Tibetan Plateau as the setting of that theme."
+      },
+      "answer": "Based on the provided conversation and images, there is no mention of a documentary titled \"The Third Pole.\" The discussion focuses on documentaries about Tibet's intangible cultural heritage, specifically recommending *Here Are Treasures* and mentioning *Potala Palace*. Therefore, I cannot answer your question using the available information."
+    },
+    {
+      "response_id": "R002",
+      "probe_id": "Q03",
+      "question": "What specific qualities of the pilgrims' faith are highlighted in the conversation?",
+      "reference_answer": "Pure, steadfast, and able to maintain inner peace and perseverance.",
+      "original_scoring_key": [
+        "pure",
+        "steadfast",
+        "inner peace",
+        "perseverance"
+      ],
+      "rubric": {
+        "faith": "Identifies both purity and steadfastness (or equivalent qualities) of the pilgrims' faith.",
+        "conduct": "Identifies both inner peace and perseverance as highlighted qualities."
+      },
+      "answer": "The conversation highlights that the pilgrims' faith is pure and steadfast. It emphasizes their ability to maintain inner peace and perseverance, remaining unaffected by external prosperity and temptations in today's materialistic world. They hold onto a deep-rooted faith despite the fast-paced nature of modern life."
+    },
+    {
+      "response_id": "R003",
+      "probe_id": "Q04",
+      "question": "What is the core principle suggested for the relationship between humans and nature?",
+      "reference_answer": "Harmonious coexistence and mutual dependence.",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "mutual dependence"
+      ],
+      "rubric": {
+        "harmony": "States harmonious coexistence between humans and nature.",
+        "dependence": "States mutual dependence or interdependence between humans and nature."
+      },
+      "answer": "The core principle suggested is that human activities should be in harmony with nature. Excessive deforestation leads to soil erosion and other natural disasters, highlighting the need for sustainable practices that respect environmental limits. This balance ensures ecological stability and supports resilient cultural practices shaped by unique landscapes."
+    },
+    {
+      "response_id": "R004",
+      "probe_id": "Q01",
+      "question": "What is the main theme of the documentary 'The Third Pole'?",
+      "reference_answer": "Harmonious coexistence between humans and nature on the Tibetan Plateau",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "humans and nature",
+        "Tibetan Plateau"
+      ],
+      "rubric": {
+        "theme": "States harmonious coexistence or harmony between humans and nature as the documentary theme.",
+        "setting": "Identifies the Tibetan Plateau as the setting of that theme."
+      },
+      "answer": "The provided conversation does not mention the documentary *The Third Pole* or its themes. It only discusses *Here Are Treasures* and *Potala Palace*. Therefore, based on the available information, I cannot answer your question about *The Third Pole*."
+    },
+    {
+      "response_id": "R005",
+      "probe_id": "Q04",
+      "question": "What is the core principle suggested for the relationship between humans and nature?",
+      "reference_answer": "Harmonious coexistence and mutual dependence.",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "mutual dependence"
+      ],
+      "rubric": {
+        "harmony": "States harmonious coexistence between humans and nature.",
+        "dependence": "States mutual dependence or interdependence between humans and nature."
+      },
+      "answer": "The core principle suggested is that humans should live in harmony with nature. This is highlighted by the discussion on how excessive deforestation leads to environmental degradation, emphasizing the need for sustainable practices to maintain ecological balance."
+    }
+  ],
+  "packet_id": "30efa27a3af03d02773aa730e61aeb87799b28b56bf5289f30d60da219419da6"
+}

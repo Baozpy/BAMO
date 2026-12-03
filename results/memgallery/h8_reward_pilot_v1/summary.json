@@ -1,0 +1,37 @@
+{
+  "attempted": 240,
+  "context_flagged": 0,
+  "cost": {
+    "generated_tokens": {
+      "known_sum": 11452,
+      "missing": 0
+    },
+    "prompt_tokens": {
+      "known_sum": 210040,
+      "missing": 0
+    },
+    "seconds": {
+      "known_sum": 3208.968,
+      "missing": 0
+    }
+  },
+  "counts": {
+    "answered": 0,
+    "failed": 0,
+    "queued": 0,
+    "scored": 240,
+    "started": 0,
+    "unattempted": 0
+  },
+  "exact": 240,
+  "full_plan_sha256": "72242dcdf7ba24e8569e903cf29ed4156e2e4641da2ab1aee901ce2f05f250c9",
+  "full_prospective_calls": 898,
+  "logical_cells": 272,
+  "logical_exact": 272,
+  "model_calls": 240,
+  "order_sha256": "221d11c1091f100600716abeb6084fb428f74631d36cde902e03bc2ec4c7b682",
+  "pending_batch": null,
+  "physical_cells": 240,
+  "protocol": "bamo-h8-proxy-reward-pilot-v1",
+  "scope": "posthoc h8ep01 feasibility pilot only; not representative of all five episodes; reported context not certified"
+}

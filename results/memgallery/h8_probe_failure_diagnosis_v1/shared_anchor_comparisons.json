@@ -1,0 +1,824 @@
+[
+  {
+    "anchor": "i001",
+    "episode": "h8ep01",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p04",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B078",
+        "semantic_pass": true,
+        "slot": "p04",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": "B019",
+        "semantic_pass": true,
+        "slot": "p04",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      }
+    ]
+  },
+  {
+    "anchor": "i003",
+    "episode": "h8ep01",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p05",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p05",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      }
+    ]
+  },
+  {
+    "anchor": "r002",
+    "episode": "h8ep01",
+    "observations": [
+      {
+        "method": "structured_evidence",
+        "review_id": "B082",
+        "semantic_pass": true,
+        "slot": "p03",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": "B073",
+        "semantic_pass": true,
+        "slot": "p01",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      }
+    ]
+  },
+  {
+    "anchor": "r007",
+    "episode": "h8ep01",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B026",
+        "semantic_pass": true,
+        "slot": "p01",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B092",
+        "semantic_pass": true,
+        "slot": "p01",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": "B021",
+        "semantic_pass": true,
+        "slot": "p02",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      }
+    ]
+  },
+  {
+    "anchor": "r013",
+    "episode": "h8ep01",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B085",
+        "semantic_pass": true,
+        "slot": "p02",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B023",
+        "semantic_pass": true,
+        "slot": "p02",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": "B033",
+        "semantic_pass": true,
+        "slot": "p03",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      }
+    ]
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep02",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B046",
+        "semantic_pass": true,
+        "slot": "p04",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B080",
+        "semantic_pass": true,
+        "slot": "p04",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p04",
+        "structural_reason": "Explicit abstention",
+        "structural_status": "abstain"
+      }
+    ]
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep02",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B028",
+        "semantic_pass": true,
+        "slot": "p05",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B066",
+        "semantic_pass": true,
+        "slot": "p05",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p05",
+        "structural_reason": "Explicit abstention",
+        "structural_status": "abstain"
+      }
+    ]
+  },
+  {
+    "anchor": "r001+i001",
+    "episode": "h8ep02",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p06",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B049",
+        "semantic_pass": false,
+        "slot": "p06",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p06",
+        "structural_reason": "Explicit abstention",
+        "structural_status": "abstain"
+      }
+    ]
+  },
+  {
+    "anchor": "r003",
+    "episode": "h8ep02",
+    "observations": [
+      {
+        "method": "structured_evidence",
+        "review_id": "B007",
+        "semantic_pass": true,
+        "slot": "p03",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p01",
+        "structural_reason": "Explicit abstention",
+        "structural_status": "abstain"
+      }
+    ]
+  },
+  {
+    "anchor": "r005",
+    "episode": "h8ep02",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B039",
+        "semantic_pass": true,
+        "slot": "p01",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B035",
+        "semantic_pass": true,
+        "slot": "p01",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p02",
+        "structural_reason": "Explicit abstention",
+        "structural_status": "abstain"
+      }
+    ]
+  },
+  {
+    "anchor": "r008",
+    "episode": "h8ep02",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B076",
+        "semantic_pass": true,
+        "slot": "p03",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B053",
+        "semantic_pass": true,
+        "slot": "p02",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p03",
+        "structural_reason": "Explicit abstention",
+        "structural_status": "abstain"
+      }
+    ]
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep03",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B038",
+        "semantic_pass": true,
+        "slot": "p05",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B009",
+        "semantic_pass": true,
+        "slot": "p05",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": "B037",
+        "semantic_pass": true,
+        "slot": "p05",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      }
+    ]
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep03",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B014",
+        "semantic_pass": false,
+        "slot": "p04",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B088",
+        "semantic_pass": false,
+        "slot": "p04",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p04",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      }
+    ]
+  },
+  {
+    "anchor": "r002",
+    "episode": "h8ep03",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B036",
+        "semantic_pass": true,
+        "slot": "p02",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B044",
+        "semantic_pass": true,
+        "slot": "p02",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p02",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      }
+    ]
+  },
+  {
+    "anchor": "r006",
+    "episode": "h8ep03",
+    "observations": [
+      {
+        "method": "structured_evidence",
+        "review_id": "B011",
+        "semantic_pass": true,
+        "slot": "p03",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": "B055",
+        "semantic_pass": true,
+        "slot": "p01",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      }
+    ]
+  },
+  {
+    "anchor": "r007+i001",
+    "episode": "h8ep03",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B048",
+        "semantic_pass": false,
+        "slot": "p06",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B060",
+        "semantic_pass": false,
+        "slot": "p06",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": "B025",
+        "semantic_pass": false,
+        "slot": "p06",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      }
+    ]
+  },
+  {
+    "anchor": "r012",
+    "episode": "h8ep03",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B050",
+        "semantic_pass": true,
+        "slot": "p01",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B003",
+        "semantic_pass": true,
+        "slot": "p01",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": "B015",
+        "semantic_pass": false,
+        "slot": "p03",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      }
+    ]
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep04",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B040",
+        "semantic_pass": true,
+        "slot": "p04",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B079",
+        "semantic_pass": false,
+        "slot": "p04",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p05",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      }
+    ]
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep04",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B071",
+        "semantic_pass": false,
+        "slot": "p05",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B054",
+        "semantic_pass": false,
+        "slot": "p05",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p04",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      }
+    ]
+  },
+  {
+    "anchor": "r002",
+    "episode": "h8ep04",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p01",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p01",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p01",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      }
+    ]
+  },
+  {
+    "anchor": "r004+i001",
+    "episode": "h8ep04",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p06",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B034",
+        "semantic_pass": false,
+        "slot": "p06",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p06",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      }
+    ]
+  },
+  {
+    "anchor": "r007",
+    "episode": "h8ep04",
+    "observations": [
+      {
+        "method": "structured_evidence",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p03",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p02",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      }
+    ]
+  },
+  {
+    "anchor": "r013",
+    "episode": "h8ep04",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B031",
+        "semantic_pass": true,
+        "slot": "p03",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B062",
+        "semantic_pass": true,
+        "slot": "p02",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": null,
+        "semantic_pass": null,
+        "slot": "p03",
+        "structural_reason": "Key not in reference or leaked in question",
+        "structural_status": "structural_reject"
+      }
+    ]
+  },
+  {
+    "anchor": "i001",
+    "episode": "h8ep05",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B020",
+        "semantic_pass": true,
+        "slot": "p05",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B068",
+        "semantic_pass": true,
+        "slot": "p05",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": "B051",
+        "semantic_pass": true,
+        "slot": "p05",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      }
+    ]
+  },
+  {
+    "anchor": "i002",
+    "episode": "h8ep05",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B042",
+        "semantic_pass": true,
+        "slot": "p04",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B005",
+        "semantic_pass": true,
+        "slot": "p04",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": "B089",
+        "semantic_pass": true,
+        "slot": "p04",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      }
+    ]
+  },
+  {
+    "anchor": "r001",
+    "episode": "h8ep05",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B008",
+        "semantic_pass": true,
+        "slot": "p02",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B001",
+        "semantic_pass": true,
+        "slot": "p02",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": "B091",
+        "semantic_pass": true,
+        "slot": "p01",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      }
+    ]
+  },
+  {
+    "anchor": "r002+i002",
+    "episode": "h8ep05",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B016",
+        "semantic_pass": false,
+        "slot": "p06",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B059",
+        "semantic_pass": false,
+        "slot": "p06",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": "B029",
+        "semantic_pass": false,
+        "slot": "p06",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      }
+    ]
+  },
+  {
+    "anchor": "r003",
+    "episode": "h8ep05",
+    "observations": [
+      {
+        "method": "structured_evidence",
+        "review_id": "B064",
+        "semantic_pass": true,
+        "slot": "p03",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": "B058",
+        "semantic_pass": true,
+        "slot": "p02",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      }
+    ]
+  },
+  {
+    "anchor": "r009",
+    "episode": "h8ep05",
+    "observations": [
+      {
+        "method": "uniform_evidence",
+        "review_id": "B084",
+        "semantic_pass": true,
+        "slot": "p01",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "structured_evidence",
+        "review_id": "B057",
+        "semantic_pass": true,
+        "slot": "p01",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      },
+      {
+        "method": "allocation_discriminative",
+        "review_id": "B067",
+        "semantic_pass": true,
+        "slot": "p03",
+        "structural_reason": "Mechanical checks only",
+        "structural_status": "structural_accept"
+      }
+    ]
+  }
+]

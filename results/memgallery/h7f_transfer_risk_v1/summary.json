@@ -1,0 +1,401 @@
+{
+  "archives": {
+    "history": "ede6a707d55093844641fc4dd172f0c70ba18709434280c0bdfbf5043e6d7596",
+    "proxy": "7bde7623335a44088c3ae362eada0a3f54972cd848f6ff741caf04a9a8966bc4",
+    "target": "95c98709ef1d27d9b81a4bcf5746808072bb7cabaa471dbae69e28eee9f398ea"
+  },
+  "calibration_rank": {
+    "0.05": 4,
+    "0.1": 4,
+    "0.25": 3
+  },
+  "calibration_rows": 658,
+  "coverage_note": "covered is a placeholder 1 for uncalibrated recent_first and proxy_robust; margin_only checks pair residual <= 0; report calibrated coverage separately",
+  "dependency_sha256": "11be009682e36c04cdc06cb88a195c6b985b5b7f599bbd2e7db726b6fd332e82",
+  "diagnostic_macro": [
+    {
+      "byte_difference": -577.6055720447149,
+      "delta": 0.41850801931881104,
+      "different": 0.47202486132168026,
+      "episodes": 3,
+      "image_difference": -0.17121927158356007,
+      "negative_transfer": 0.02047698172221679,
+      "nonnegative_margin_failure": 0.0,
+      "pair_residual": 0.016036150537666802,
+      "positive_transfer": 0.10633539181071265,
+      "proxy_margin": -0.044852626865290866,
+      "proxy_mean_gain": 0.03387716362303022,
+      "proxy_nonnegative": 0.29152135729277723,
+      "round_difference": -0.03731714598467509,
+      "scenarios": 3,
+      "subset": "overlap",
+      "target_gain": 0.07300472647155222,
+      "targets": 5,
+      "terminal_byte_difference": -4056.3333333333335,
+      "terminal_delta": 0.5067460317460317,
+      "terminal_different": 0.6666666666666666,
+      "terminal_image_difference": -1.0,
+      "terminal_negative_transfer": 0.0,
+      "terminal_nonnegative_margin_failure": 0.0,
+      "terminal_pair_residual": 0.0,
+      "terminal_positive_transfer": 0.0,
+      "terminal_proxy_margin": 0.0,
+      "terminal_proxy_mean_gain": 0.0,
+      "terminal_proxy_nonnegative": 0.6666666666666666,
+      "terminal_round_difference": 0.0,
+      "terminal_target_gain": 0.0
+    },
+    {
+      "byte_difference": -474.63816791046844,
+      "delta": 0.7144989265438371,
+      "different": 0.6007911887893052,
+      "episodes": 5,
+      "image_difference": -0.1762421412545886,
+      "negative_transfer": 0.17123232151133408,
+      "nonnegative_margin_failure": 0.11277483372082465,
+      "pair_residual": 0.14282752515391728,
+      "positive_transfer": 0.11822969203091101,
+      "proxy_margin": -0.01518507311214718,
+      "proxy_mean_gain": 0.0581831757290605,
+      "proxy_nonnegative": 0.48982205019855807,
+      "round_difference": -0.5026914625386474,
+      "scenarios": 4,
+      "subset": "novel",
+      "target_gain": -0.023647469892152172,
+      "targets": 6,
+      "terminal_byte_difference": -4122.875,
+      "terminal_delta": 0.9726934523809524,
+      "terminal_different": 0.625,
+      "terminal_image_difference": -1.0,
+      "terminal_negative_transfer": 0.25,
+      "terminal_nonnegative_margin_failure": 0.25,
+      "terminal_pair_residual": 0.1875,
+      "terminal_positive_transfer": 0.25,
+      "terminal_proxy_margin": 0.0,
+      "terminal_proxy_mean_gain": 0.0,
+      "terminal_proxy_nonnegative": 0.625,
+      "terminal_round_difference": 0.0,
+      "terminal_target_gain": -0.0625
+    }
+  ],
+  "diagnostic_rows": 164,
+  "feature_rows": 94,
+  "folds": [
+    {
+      "calibration_scenarios": 3,
+      "global_delta": 1.15,
+      "heldout": "Entrepreneurship_Blockchain_Economics_Logistics_Nature",
+      "heldout_global_delta": 1.1,
+      "heldout_pair_residual": 0.7708333333333334,
+      "heldout_self_offset": 0.0,
+      "pair_residual": 1.0833333333333333,
+      "self_offset": 0.08333333333333326
+    },
+    {
+      "calibration_scenarios": 3,
+      "global_delta": 1.1,
+      "heldout": "Global_Travel_Cultural_Sightseeing",
+      "heldout_global_delta": 1.15,
+      "heldout_pair_residual": 1.0,
+      "heldout_self_offset": 0.0,
+      "pair_residual": 1.0833333333333333,
+      "self_offset": 0.08333333333333326
+    },
+    {
+      "calibration_scenarios": 3,
+      "global_delta": 1.15,
+      "heldout": "Real_Estate_Home_Decor_DIY_Lifestyle",
+      "heldout_global_delta": 1.0833333333333333,
+      "heldout_pair_residual": 1.0833333333333333,
+      "heldout_self_offset": 0.08333333333333326,
+      "pair_residual": 1.0,
+      "self_offset": 0.0
+    },
+    {
+      "calibration_scenarios": 3,
+      "global_delta": 1.15,
+      "heldout": "Technology_Ethics_Future_Society",
+      "heldout_global_delta": 0.6428571428571428,
+      "heldout_pair_residual": 0.0,
+      "heldout_self_offset": 0.0,
+      "pair_residual": 1.0833333333333333,
+      "self_offset": 0.08333333333333326
+    }
+  ],
+  "model_calls": 0,
+  "novel_scenarios": 4,
+  "novel_targets": 6,
+  "policy_macro": [
+    {
+      "covered": 1.0,
+      "episodes": 5,
+      "gain": 0.0,
+      "harm": 0.0,
+      "method": "recent_first",
+      "regret": 0.22148437549310857,
+      "reward": 0.4580513791989522,
+      "scenarios": 4,
+      "switch": 0.0,
+      "targets": 6,
+      "terminal_covered": 1.0,
+      "terminal_gain": 0.0,
+      "terminal_harm": 0.0,
+      "terminal_regret": 0.125,
+      "terminal_reward": 0.875,
+      "terminal_switch": 0.0
+    },
+    {
+      "covered": 1.0,
+      "episodes": 5,
+      "gain": -0.023647469892152162,
+      "harm": 0.17123232151133408,
+      "method": "proxy_robust",
+      "regret": 0.24513184538526073,
+      "reward": 0.4344039093068002,
+      "scenarios": 4,
+      "switch": 0.6007911887893052,
+      "targets": 6,
+      "terminal_covered": 1.0,
+      "terminal_gain": -0.0625,
+      "terminal_harm": 0.25,
+      "terminal_regret": 0.1875,
+      "terminal_reward": 0.8125,
+      "terminal_switch": 0.625
+    },
+    {
+      "covered": 0.6483676273639215,
+      "episodes": 5,
+      "gain": 0.08024445794244456,
+      "harm": 0.009982106339468303,
+      "method": "proxy_margin_only",
+      "regret": 0.141239917550664,
+      "reward": 0.5382958371413968,
+      "scenarios": 4,
+      "switch": 0.2806087217461255,
+      "targets": 6,
+      "terminal_covered": 0.75,
+      "terminal_gain": 0.0,
+      "terminal_harm": 0.0,
+      "terminal_regret": 0.125,
+      "terminal_reward": 0.875,
+      "terminal_switch": 0.0
+    },
+    {
+      "covered": 0.9543177597497801,
+      "episodes": 5,
+      "gain": 0.0,
+      "harm": 0.0,
+      "method": "loso_global_delta",
+      "regret": 0.22148437549310857,
+      "reward": 0.4580513791989522,
+      "scenarios": 4,
+      "switch": 0.0,
+      "targets": 6,
+      "terminal_covered": 0.875,
+      "terminal_gain": 0.0,
+      "terminal_harm": 0.0,
+      "terminal_regret": 0.125,
+      "terminal_reward": 0.875,
+      "terminal_switch": 0.0
+    },
+    {
+      "covered": 0.971689672801636,
+      "episodes": 5,
+      "gain": 0.0,
+      "harm": 0.0,
+      "method": "loso_self_offset",
+      "regret": 0.22148437549310857,
+      "reward": 0.4580513791989522,
+      "scenarios": 4,
+      "switch": 0.0,
+      "targets": 6,
+      "terminal_covered": 1.0,
+      "terminal_gain": 0.0,
+      "terminal_harm": 0.0,
+      "terminal_regret": 0.125,
+      "terminal_reward": 0.875,
+      "terminal_switch": 0.0
+    },
+    {
+      "covered": 0.9900178936605317,
+      "episodes": 5,
+      "gain": 0.0,
+      "harm": 0.0,
+      "method": "loso_pair_residual",
+      "regret": 0.22148437549310857,
+      "reward": 0.4580513791989522,
+      "scenarios": 4,
+      "switch": 0.0,
+      "targets": 6,
+      "terminal_covered": 1.0,
+      "terminal_gain": 0.0,
+      "terminal_harm": 0.0,
+      "terminal_regret": 0.125,
+      "terminal_reward": 0.875,
+      "terminal_switch": 0.0
+    },
+    {
+      "covered": 1.0,
+      "episodes": 5,
+      "gain": 0.0,
+      "harm": 0.0,
+      "method": "universal_delta_2",
+      "regret": 0.22148437549310857,
+      "reward": 0.4580513791989522,
+      "scenarios": 4,
+      "switch": 0.0,
+      "targets": 6,
+      "terminal_covered": 1.0,
+      "terminal_gain": 0.0,
+      "terminal_harm": 0.0,
+      "terminal_regret": 0.125,
+      "terminal_reward": 0.875,
+      "terminal_switch": 0.0
+    }
+  ],
+  "protocol": "bamo-h7f-posthoc-transfer-risk-v1",
+  "scope": "post-hoc exploratory; scenario-held-out calibration on original-train novel targets; no test data, no inference; full proxy only; no distribution-free guarantee",
+  "script_sha256": "36b387bba1cbec9d7e9c7f2db2cc5b44a427f91e36ed5c89c805ff8d000de455",
+  "simultaneous_coverage": [
+    {
+      "all_budgets_covered": 0,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "proxy_margin_only",
+      "scenario": "Entrepreneurship_Blockchain_Economics_Logistics_Nature"
+    },
+    {
+      "all_budgets_covered": 0,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "proxy_margin_only",
+      "scenario": "Global_Travel_Cultural_Sightseeing"
+    },
+    {
+      "all_budgets_covered": 0,
+      "any_harm": 1,
+      "any_switch": 1,
+      "method": "proxy_margin_only",
+      "scenario": "Real_Estate_Home_Decor_DIY_Lifestyle"
+    },
+    {
+      "all_budgets_covered": 1,
+      "any_harm": 0,
+      "any_switch": 1,
+      "method": "proxy_margin_only",
+      "scenario": "Technology_Ethics_Future_Society"
+    },
+    {
+      "all_budgets_covered": 1,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "loso_global_delta",
+      "scenario": "Entrepreneurship_Blockchain_Economics_Logistics_Nature"
+    },
+    {
+      "all_budgets_covered": 0,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "loso_global_delta",
+      "scenario": "Global_Travel_Cultural_Sightseeing"
+    },
+    {
+      "all_budgets_covered": 1,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "loso_global_delta",
+      "scenario": "Real_Estate_Home_Decor_DIY_Lifestyle"
+    },
+    {
+      "all_budgets_covered": 1,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "loso_global_delta",
+      "scenario": "Technology_Ethics_Future_Society"
+    },
+    {
+      "all_budgets_covered": 1,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "loso_self_offset",
+      "scenario": "Entrepreneurship_Blockchain_Economics_Logistics_Nature"
+    },
+    {
+      "all_budgets_covered": 1,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "loso_self_offset",
+      "scenario": "Global_Travel_Cultural_Sightseeing"
+    },
+    {
+      "all_budgets_covered": 0,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "loso_self_offset",
+      "scenario": "Real_Estate_Home_Decor_DIY_Lifestyle"
+    },
+    {
+      "all_budgets_covered": 1,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "loso_self_offset",
+      "scenario": "Technology_Ethics_Future_Society"
+    },
+    {
+      "all_budgets_covered": 1,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "loso_pair_residual",
+      "scenario": "Entrepreneurship_Blockchain_Economics_Logistics_Nature"
+    },
+    {
+      "all_budgets_covered": 1,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "loso_pair_residual",
+      "scenario": "Global_Travel_Cultural_Sightseeing"
+    },
+    {
+      "all_budgets_covered": 0,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "loso_pair_residual",
+      "scenario": "Real_Estate_Home_Decor_DIY_Lifestyle"
+    },
+    {
+      "all_budgets_covered": 1,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "loso_pair_residual",
+      "scenario": "Technology_Ethics_Future_Society"
+    },
+    {
+      "all_budgets_covered": 1,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "universal_delta_2",
+      "scenario": "Entrepreneurship_Blockchain_Economics_Logistics_Nature"
+    },
+    {
+      "all_budgets_covered": 1,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "universal_delta_2",
+      "scenario": "Global_Travel_Cultural_Sightseeing"
+    },
+    {
+      "all_budgets_covered": 1,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "universal_delta_2",
+      "scenario": "Real_Estate_Home_Decor_DIY_Lifestyle"
+    },
+    {
+      "all_budgets_covered": 1,
+      "any_harm": 0,
+      "any_switch": 0,
+      "method": "universal_delta_2",
+      "scenario": "Technology_Ethics_Future_Society"
+    }
+  ]
+}

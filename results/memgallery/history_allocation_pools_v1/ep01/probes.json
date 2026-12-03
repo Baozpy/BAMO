@@ -1,0 +1,379 @@
+[
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 173,
+        "source_id": "r006:user",
+        "start": 0,
+        "support": "Despite the volatility, many believe that the future of global finance lies in cryptocurrencies, as they offer the potential for faster, cheaper transactions across borders.",
+        "unit_id": "r006:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:user"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q01",
+    "question": "What potential benefit for international transactions is attributed to cryptocurrencies?",
+    "reference_answer": "Faster and cheaper transactions across borders",
+    "rubric": {
+      "criterion_1": "States that international/cross-border transactions can be faster.",
+      "criterion_2": "States that international/cross-border transactions can be cheaper."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "faster",
+      "cheaper",
+      "across borders"
+    ],
+    "source_probe_id": "ep01:direct_generation:06",
+    "source_review_id": "P011"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 174,
+        "source_id": "r011:user",
+        "start": 0,
+        "support": "Ultimately, the role of cryptocurrencies in global finance will depend on how well they can integrate with existing financial systems while maintaining their core advantages.",
+        "unit_id": "r011:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r011:user"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q02",
+    "question": "What condition does the user state is necessary for determining the future role of cryptocurrencies in global finance?",
+    "reference_answer": "How well they can integrate with existing financial systems while maintaining their core advantages.",
+    "rubric": {
+      "criterion_1": "States integration with existing financial systems.",
+      "criterion_2": "States preservation of cryptocurrencies' core advantages during integration."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "integrate with existing financial systems",
+      "maintaining their core advantages"
+    ],
+    "source_probe_id": "ep01:uniform_evidence:06",
+    "source_review_id": "P020"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 61,
+        "source_id": "r005:user",
+        "start": 0,
+        "support": "One challenge, though, is the volatility of cryptocurrencies.",
+        "unit_id": "r005:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r005:user"
+      ]
+    ],
+    "method": "structured_evidence",
+    "probe_id": "Q03",
+    "question": "What specific risk associated with cryptocurrencies is highlighted by the user in round 5?",
+    "reference_answer": "Volatility",
+    "rubric": {
+      "criterion_1": "Identifies volatility or unstable value as the risk.",
+      "criterion_2": "Specifically identifies price/value fluctuation or volatility, rather than a generic risk or contradictory alternative."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "volatility",
+      "fluctuate"
+    ],
+    "source_probe_id": "ep01:structured_evidence:04",
+    "source_review_id": "P024"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "The image shows a black textured wallet with a gold Bitcoin coin resting on top",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q04",
+    "question": "What physical object is depicted in the second image?",
+    "reference_answer": "A black leather wallet with a gold coin",
+    "rubric": {
+      "criterion_1": "Identifies a wallet, described as black/dark or leather-like.",
+      "criterion_2": "Identifies the gold-colored coin resting on the wallet."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "wallet",
+      "leather",
+      "gold coin"
+    ],
+    "source_probe_id": "ep01:direct_generation:03",
+    "source_review_id": "P032"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 142,
+        "source_id": "r004:user",
+        "start": 0,
+        "support": "Blockchain technology, the foundation of most cryptocurrencies, offers transparency and security, making transactions safer and more reliable.",
+        "unit_id": "r004:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:user"
+      ]
+    ],
+    "method": "structured_evidence",
+    "probe_id": "Q05",
+    "question": "According to the user in round 4, what two benefits does blockchain technology offer?",
+    "reference_answer": "Transparency and security",
+    "rubric": {
+      "criterion_1": "Identifies transparency as a benefit.",
+      "criterion_2": "Identifies security as a benefit."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "transparency",
+      "security"
+    ],
+    "source_probe_id": "ep01:structured_evidence:06",
+    "source_review_id": "P034"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 154,
+        "source_id": "r003:user",
+        "start": 0,
+        "support": "Unlike traditional currencies, cryptocurrencies are not controlled by any central authority, which can reduce inflation risks and government manipulation.",
+        "unit_id": "r003:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:user"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q06",
+    "question": "According to the user, what specific risks are reduced because cryptocurrencies lack a central authority?",
+    "reference_answer": "Inflation risks and government manipulation.",
+    "rubric": {
+      "criterion_1": "Identifies reduced inflation risk.",
+      "criterion_2": "Identifies reduced government manipulation."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "inflation risks",
+      "government manipulation"
+    ],
+    "source_probe_id": "ep01:uniform_evidence:02",
+    "source_review_id": "P042"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The top-most label on the vertical Y-axis reads '$2,600'.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "method": "structured_evidence",
+    "probe_id": "Q07",
+    "question": "What is the approximate market capitalization value shown at the top of the Y-axis in the chart?",
+    "reference_answer": "$2,600",
+    "rubric": {
+      "criterion_1": "Gives approximately 2,600 on the axis, or the equivalent 2.6 trillion USD.",
+      "criterion_2": "Uses the chart scale correctly (2,600 USD billions, or 2.6 trillion USD); an unqualified axis reading of 2,600 is sufficient, but an explicitly contradictory unit is not."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "2600",
+      "$2,600"
+    ],
+    "source_probe_id": "ep01:structured_evidence:02",
+    "source_review_id": "P064"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 154,
+        "source_id": "r003:user",
+        "start": 0,
+        "support": "Unlike traditional currencies, cryptocurrencies are not controlled by any central authority, which can reduce inflation risks and government manipulation.",
+        "unit_id": "r003:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:user"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q08",
+    "question": "According to the conversation, what is one advantage of cryptocurrencies regarding government control?",
+    "reference_answer": "They are not controlled by any central authority",
+    "rubric": {
+      "criterion_1": "States absence of central authority/control over cryptocurrencies.",
+      "criterion_2": "Unambiguously states that cryptocurrencies are not controlled by a central authority, rather than merely that government control is reduced."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "not controlled",
+      "central authority"
+    ],
+    "source_probe_id": "ep01:direct_generation:04",
+    "source_review_id": "P090"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 182,
+        "source_id": "r001:assistant",
+        "start": 0,
+        "support": "A natural bridge is cryptocurrencies and DeFi: they embody decentralized coordination, contest central-bank monopolies, and force us to weigh volatility versus permissionless access.",
+        "unit_id": "r001:assistant:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r001:assistant"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q09",
+    "question": "What specific economic concepts does the assistant suggest cryptocurrencies and DeFi embody?",
+    "reference_answer": "Decentralized coordination, contesting central-bank monopolies, and weighing volatility versus permissionless access.",
+    "rubric": {
+      "criterion_1": "Identifies decentralized coordination and contesting central-bank monopolies (both).",
+      "criterion_2": "Identifies the tradeoff between volatility and permissionless access."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "decentralized coordination",
+      "contest central-bank monopolies",
+      "volatility versus permissionless access"
+    ],
+    "source_probe_id": "ep01:uniform_evidence:01",
+    "source_review_id": "P096"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The legend on the right side of the chart lists 'Other' and 'Bitcoin'",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q10",
+    "question": "Which two categories are compared in the stacked area chart?",
+    "reference_answer": "Bitcoin and Other",
+    "rubric": {
+      "criterion_1": "Identifies Bitcoin as one chart category.",
+      "criterion_2": "Identifies Other (other cryptocurrencies) as the other category."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "Bitcoin",
+      "Other"
+    ],
+    "source_probe_id": "ep01:direct_generation:02",
+    "source_review_id": "P122"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The legend on the right side of the chart shows a red triangle next to the label 'Bitcoin'.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "method": "structured_evidence",
+    "probe_id": "Q11",
+    "question": "According to the chart's legend, which color represents Bitcoin?",
+    "reference_answer": "Red",
+    "rubric": {
+      "criterion_1": "Identifies red, maroon or dark red as the Bitcoin color.",
+      "criterion_2": "Unambiguously identifies the red/maroon series rather than the blue series."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "red",
+      "maroon"
+    ],
+    "source_probe_id": "ep01:structured_evidence:01",
+    "source_review_id": "P124"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The chart title reads 'Market Capitalization of Cryptocurrencies, 2015-22 (USD Billions)'",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q12",
+    "question": "What is the title of the chart showing cryptocurrency market capitalization?",
+    "reference_answer": "Market Capitalization of Cryptocurrencies, 2015-22 (USD Billions)",
+    "rubric": {
+      "criterion_1": "Identifies the title's subject as Market Capitalization of Cryptocurrencies.",
+      "criterion_2": "Identifies both the 2015–22 period and USD billions scale in the title."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "Market Capitalization of Cryptocurrencies",
+      "2015-22"
+    ],
+    "source_probe_id": "ep01:direct_generation:01",
+    "source_review_id": "P129"
+  }
+]

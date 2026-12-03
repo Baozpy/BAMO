@@ -1,0 +1,28 @@
+{
+  "protocol": "bamo-history-probe-pilot-v2",
+  "input_histories_sha256": "f370157fdb365d94869c0ab387bb131d5f58889e870f18703b1fdd41ede201eb",
+  "model": "qwen3.5:27b",
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "context": 16384,
+  "max_tokens": 4096,
+  "temperature": 0,
+  "seed": 2026,
+  "think": false,
+  "methods": [
+    "uniform_evidence",
+    "direct_generation",
+    "structured_evidence"
+  ],
+  "probes_per_method": 6,
+  "episode_aliases": [
+    "ep01",
+    "ep02",
+    "ep03",
+    "ep04",
+    "ep05",
+    "ep06"
+  ],
+  "script_sha256": "07e0962a3d7365c7077cd5b8b393dd6a40f3a5d17952ff3d127ef6278b275fd4",
+  "max_span_chars": 360,
+  "scope": "train development only; no QA or target rewards; no retries; partial batches diagnostic only"
+}

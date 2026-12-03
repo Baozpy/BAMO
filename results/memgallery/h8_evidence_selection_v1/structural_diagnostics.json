@@ -1,0 +1,2377 @@
+[
+  {
+    "episode": "h8ep01",
+    "exact": {
+      "coverage": {
+        "all_pairs": 120,
+        "positive_pairs": 105,
+        "weighted": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "weighted_float": 1.0
+      },
+      "example_optimal_ids": [
+        "r001",
+        "r006",
+        "r012",
+        "i001",
+        "i002",
+        "r012+i003"
+      ],
+      "optimal_sets": 660,
+      "quota_feasible_sets": 36960,
+      "uniform_expected_weighted": {
+        "denominator": 175258067985,
+        "numerator": 153678192781
+      },
+      "uniform_optimal_probability": {
+        "denominator": 56,
+        "numerator": 1
+      },
+      "unique_stratum_masks": [
+        7,
+        3,
+        4
+      ]
+    },
+    "methods": {
+      "allocation_discriminative": {
+        "coverage": {
+          "all_pairs": 120,
+          "positive_pairs": 105,
+          "weighted": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "weighted_float": 1.0
+        },
+        "gap_to_optimum": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "steps": [
+          {
+            "candidate_id": "r002",
+            "coverage": {
+              "all_pairs": 64,
+              "positive_pairs": 56,
+              "weighted": {
+                "denominator": 72256470,
+                "numerator": 40729097
+              },
+              "weighted_float": 0.5636740488429618
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 72256470,
+              "numerator": 40729097
+            },
+            "slot": "p01",
+            "units": [
+              "r002"
+            ]
+          },
+          {
+            "candidate_id": "r007",
+            "coverage": {
+              "all_pairs": 88,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 101159058,
+                "numerator": 81210803
+              },
+              "weighted_float": 0.8028030767150877
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 19453665,
+              "numerator": 4651936
+            },
+            "slot": "p02",
+            "units": [
+              "r007"
+            ]
+          },
+          {
+            "candidate_id": "r013",
+            "coverage": {
+              "all_pairs": 100,
+              "positive_pairs": 89,
+              "weighted": {
+                "denominator": 168598430,
+                "numerator": 154243129
+              },
+              "weighted_float": 0.9148550730869796
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 19453665,
+              "numerator": 2179822
+            },
+            "slot": "p03",
+            "units": [
+              "r013"
+            ]
+          },
+          {
+            "candidate_id": "i001",
+            "coverage": {
+              "all_pairs": 112,
+              "positive_pairs": 98,
+              "weighted": {
+                "denominator": 758692935,
+                "numerator": 729725201
+              },
+              "weighted_float": 0.9618188958092776
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 1517385870,
+              "numerator": 71262241
+            },
+            "slot": "p04",
+            "units": [
+              "i001"
+            ]
+          },
+          {
+            "candidate_id": "i002",
+            "coverage": {
+              "all_pairs": 118,
+              "positive_pairs": 103,
+              "weighted": {
+                "denominator": 252897645,
+                "numerator": 250117951
+              },
+              "weighted_float": 0.9890086204638244
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 68972085,
+              "numerator": 1875332
+            },
+            "slot": "p05",
+            "units": [
+              "i002"
+            ]
+          },
+          {
+            "candidate_id": "r012+i003",
+            "coverage": {
+              "all_pairs": 120,
+              "positive_pairs": 105,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "text_image_AND",
+            "marginal": {
+              "denominator": 252897645,
+              "numerator": 2779694
+            },
+            "slot": "p06",
+            "units": [
+              "r012",
+              "i003"
+            ]
+          }
+        ]
+      },
+      "direct_generation": {
+        "coverage": null,
+        "reason": "Free anchor selection only measured after generation"
+      },
+      "structured_evidence": {
+        "coverage": {
+          "all_pairs": 119,
+          "positive_pairs": 104,
+          "weighted": {
+            "denominator": 758692935,
+            "numerator": 752035937
+          },
+          "weighted_float": 0.9912257018710738
+        },
+        "gap_to_optimum": {
+          "denominator": 758692935,
+          "numerator": 6656998
+        },
+        "steps": [
+          {
+            "candidate_id": "r007",
+            "coverage": {
+              "all_pairs": 64,
+              "positive_pairs": 56,
+              "weighted": {
+                "denominator": 4817098,
+                "numerator": 2568231
+              },
+              "weighted_float": 0.533149003819312
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 4817098,
+              "numerator": 2568231
+            },
+            "slot": "p01",
+            "units": [
+              "r007"
+            ]
+          },
+          {
+            "candidate_id": "r013",
+            "coverage": {
+              "all_pairs": 88,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 505795290,
+                "numerator": 383014999
+              },
+              "weighted_float": 0.7572529965630957
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 19453665,
+              "numerator": 4359644
+            },
+            "slot": "p02",
+            "units": [
+              "r013"
+            ]
+          },
+          {
+            "candidate_id": "r002",
+            "coverage": {
+              "all_pairs": 100,
+              "positive_pairs": 89,
+              "weighted": {
+                "denominator": 168598430,
+                "numerator": 154243129
+              },
+              "weighted_float": 0.9148550730869796
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 19453665,
+              "numerator": 3065938
+            },
+            "slot": "p03",
+            "units": [
+              "r002"
+            ]
+          },
+          {
+            "candidate_id": "i001",
+            "coverage": {
+              "all_pairs": 112,
+              "positive_pairs": 98,
+              "weighted": {
+                "denominator": 758692935,
+                "numerator": 729725201
+              },
+              "weighted_float": 0.9618188958092776
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 1517385870,
+              "numerator": 71262241
+            },
+            "slot": "p04",
+            "units": [
+              "i001"
+            ]
+          },
+          {
+            "candidate_id": "i003",
+            "coverage": {
+              "all_pairs": 118,
+              "positive_pairs": 103,
+              "weighted": {
+                "denominator": 758692935,
+                "numerator": 747297401
+              },
+              "weighted_float": 0.9849800446606242
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 50579529,
+              "numerator": 1171480
+            },
+            "slot": "p05",
+            "units": [
+              "i003"
+            ]
+          },
+          {
+            "candidate_id": "r009+i002",
+            "coverage": {
+              "all_pairs": 119,
+              "positive_pairs": 104,
+              "weighted": {
+                "denominator": 758692935,
+                "numerator": 752035937
+              },
+              "weighted_float": 0.9912257018710738
+            },
+            "kind": "text_image_AND",
+            "marginal": {
+              "denominator": 7663565,
+              "numerator": 47864
+            },
+            "slot": "p06",
+            "units": [
+              "r009",
+              "i002"
+            ]
+          }
+        ]
+      },
+      "uniform_evidence": {
+        "coverage": {
+          "all_pairs": 112,
+          "positive_pairs": 97,
+          "weighted": {
+            "denominator": 168598430,
+            "numerator": 144482963
+          },
+          "weighted_float": 0.8569650559616717
+        },
+        "gap_to_optimum": {
+          "denominator": 168598430,
+          "numerator": 24115467
+        },
+        "steps": [
+          {
+            "candidate_id": "r007",
+            "coverage": {
+              "all_pairs": 64,
+              "positive_pairs": 56,
+              "weighted": {
+                "denominator": 4817098,
+                "numerator": 2568231
+              },
+              "weighted_float": 0.533149003819312
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 4817098,
+              "numerator": 2568231
+            },
+            "slot": "p01",
+            "units": [
+              "r007"
+            ]
+          },
+          {
+            "candidate_id": "r013",
+            "coverage": {
+              "all_pairs": 88,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 505795290,
+                "numerator": 383014999
+              },
+              "weighted_float": 0.7572529965630957
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 19453665,
+              "numerator": 4359644
+            },
+            "slot": "p02",
+            "units": [
+              "r013"
+            ]
+          },
+          {
+            "candidate_id": "r020",
+            "coverage": {
+              "all_pairs": 88,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 505795290,
+                "numerator": 383014999
+              },
+              "weighted_float": 0.7572529965630957
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p03",
+            "units": [
+              "r020"
+            ]
+          },
+          {
+            "candidate_id": "i001",
+            "coverage": {
+              "all_pairs": 104,
+              "positive_pairs": 90,
+              "weighted": {
+                "denominator": 505795290,
+                "numerator": 416174701
+              },
+              "weighted_float": 0.8228125275741496
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 84299215,
+              "numerator": 5526617
+            },
+            "slot": "p04",
+            "units": [
+              "i001"
+            ]
+          },
+          {
+            "candidate_id": "i003",
+            "coverage": {
+              "all_pairs": 112,
+              "positive_pairs": 97,
+              "weighted": {
+                "denominator": 168598430,
+                "numerator": 144482963
+              },
+              "weighted_float": 0.8569650559616717
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 252897645,
+              "numerator": 8637094
+            },
+            "slot": "p05",
+            "units": [
+              "i003"
+            ]
+          },
+          {
+            "candidate_id": "r011+i003",
+            "coverage": {
+              "all_pairs": 112,
+              "positive_pairs": 97,
+              "weighted": {
+                "denominator": 168598430,
+                "numerator": 144482963
+              },
+              "weighted_float": 0.8569650559616717
+            },
+            "kind": "text_image_AND",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p06",
+            "units": [
+              "r011",
+              "i003"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "episode": "h8ep02",
+    "exact": {
+      "coverage": {
+        "all_pairs": 91,
+        "positive_pairs": 78,
+        "weighted": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "weighted_float": 1.0
+      },
+      "example_optimal_ids": [
+        "r001",
+        "r004",
+        "r008",
+        "i001",
+        "i002",
+        "r001+i001"
+      ],
+      "optimal_sets": 576,
+      "quota_feasible_sets": 2730,
+      "uniform_expected_weighted": {
+        "denominator": 44057073060,
+        "numerator": 38943186067
+      },
+      "uniform_optimal_probability": {
+        "denominator": 455,
+        "numerator": 96
+      },
+      "unique_stratum_masks": [
+        7,
+        1,
+        2
+      ]
+    },
+    "methods": {
+      "allocation_discriminative": {
+        "coverage": {
+          "all_pairs": 91,
+          "positive_pairs": 78,
+          "weighted": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "weighted_float": 1.0
+        },
+        "gap_to_optimum": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "steps": [
+          {
+            "candidate_id": "r003",
+            "coverage": {
+              "all_pairs": 49,
+              "positive_pairs": 42,
+              "weighted": {
+                "denominator": 132039180,
+                "numerator": 73798229
+              },
+              "weighted_float": 0.5589115973001347
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 132039180,
+              "numerator": 73798229
+            },
+            "slot": "p01",
+            "units": [
+              "r003"
+            ]
+          },
+          {
+            "candidate_id": "r005",
+            "coverage": {
+              "all_pairs": 69,
+              "positive_pairs": 60,
+              "weighted": {
+                "denominator": 484143660,
+                "numerator": 399837937
+              },
+              "weighted_float": 0.825866307946695
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 363107745,
+              "numerator": 96933323
+            },
+            "slot": "p02",
+            "units": [
+              "r005"
+            ]
+          },
+          {
+            "candidate_id": "r008",
+            "coverage": {
+              "all_pairs": 79,
+              "positive_pairs": 69,
+              "weighted": {
+                "denominator": 414980280,
+                "numerator": 394712309
+              },
+              "weighted_float": 0.9511591948417404
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 2904861960,
+              "numerator": 363958541
+            },
+            "slot": "p03",
+            "units": [
+              "r008"
+            ]
+          },
+          {
+            "candidate_id": "i001",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 75,
+              "weighted": {
+                "denominator": 207490140,
+                "numerator": 204418739
+              },
+              "weighted_float": 0.9851973640771556
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 414980280,
+              "numerator": 14125169
+            },
+            "slot": "p04",
+            "units": [
+              "i001"
+            ]
+          },
+          {
+            "candidate_id": "i002",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 207490140,
+              "numerator": 3071401
+            },
+            "slot": "p05",
+            "units": [
+              "i002"
+            ]
+          },
+          {
+            "candidate_id": "r001+i001",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "text_image_AND",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p06",
+            "units": [
+              "r001",
+              "i001"
+            ]
+          }
+        ]
+      },
+      "direct_generation": {
+        "coverage": null,
+        "reason": "Free anchor selection only measured after generation"
+      },
+      "structured_evidence": {
+        "coverage": {
+          "all_pairs": 91,
+          "positive_pairs": 78,
+          "weighted": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "weighted_float": 1.0
+        },
+        "gap_to_optimum": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "steps": [
+          {
+            "candidate_id": "r005",
+            "coverage": {
+              "all_pairs": 49,
+              "positive_pairs": 42,
+              "weighted": {
+                "denominator": 132039180,
+                "numerator": 73492469
+              },
+              "weighted_float": 0.5565959209986006
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 132039180,
+              "numerator": 73492469
+            },
+            "slot": "p01",
+            "units": [
+              "r005"
+            ]
+          },
+          {
+            "candidate_id": "r008",
+            "coverage": {
+              "all_pairs": 69,
+              "positive_pairs": 60,
+              "weighted": {
+                "denominator": 24207183,
+                "numerator": 19539595
+              },
+              "weighted_float": 0.8071816947886914
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 1452430980,
+              "numerator": 363958541
+            },
+            "slot": "p02",
+            "units": [
+              "r008"
+            ]
+          },
+          {
+            "candidate_id": "r003",
+            "coverage": {
+              "all_pairs": 79,
+              "positive_pairs": 69,
+              "weighted": {
+                "denominator": 414980280,
+                "numerator": 394712309
+              },
+              "weighted_float": 0.9511591948417404
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 2904861960,
+              "numerator": 418234763
+            },
+            "slot": "p03",
+            "units": [
+              "r003"
+            ]
+          },
+          {
+            "candidate_id": "i001",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 75,
+              "weighted": {
+                "denominator": 207490140,
+                "numerator": 204418739
+              },
+              "weighted_float": 0.9851973640771556
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 414980280,
+              "numerator": 14125169
+            },
+            "slot": "p04",
+            "units": [
+              "i001"
+            ]
+          },
+          {
+            "candidate_id": "i002",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 207490140,
+              "numerator": 3071401
+            },
+            "slot": "p05",
+            "units": [
+              "i002"
+            ]
+          },
+          {
+            "candidate_id": "r001+i001",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "text_image_AND",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p06",
+            "units": [
+              "r001",
+              "i001"
+            ]
+          }
+        ]
+      },
+      "uniform_evidence": {
+        "coverage": {
+          "all_pairs": 87,
+          "positive_pairs": 74,
+          "weighted": {
+            "denominator": 10758748,
+            "numerator": 9556851
+          },
+          "weighted_float": 0.8882865366862389
+        },
+        "gap_to_optimum": {
+          "denominator": 10758748,
+          "numerator": 1201897
+        },
+        "steps": [
+          {
+            "candidate_id": "r005",
+            "coverage": {
+              "all_pairs": 49,
+              "positive_pairs": 42,
+              "weighted": {
+                "denominator": 132039180,
+                "numerator": 73492469
+              },
+              "weighted_float": 0.5565959209986006
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 132039180,
+              "numerator": 73492469
+            },
+            "slot": "p01",
+            "units": [
+              "r005"
+            ]
+          },
+          {
+            "candidate_id": "r007",
+            "coverage": {
+              "all_pairs": 49,
+              "positive_pairs": 42,
+              "weighted": {
+                "denominator": 132039180,
+                "numerator": 73492469
+              },
+              "weighted_float": 0.5565959209986006
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p02",
+            "units": [
+              "r007"
+            ]
+          },
+          {
+            "candidate_id": "r008",
+            "coverage": {
+              "all_pairs": 69,
+              "positive_pairs": 60,
+              "weighted": {
+                "denominator": 24207183,
+                "numerator": 19539595
+              },
+              "weighted_float": 0.8071816947886914
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 1452430980,
+              "numerator": 363958541
+            },
+            "slot": "p03",
+            "units": [
+              "r008"
+            ]
+          },
+          {
+            "candidate_id": "i001",
+            "coverage": {
+              "all_pairs": 81,
+              "positive_pairs": 69,
+              "weighted": {
+                "denominator": 363107745,
+                "numerator": 312438019
+              },
+              "weighted_float": 0.8604553973366775
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 4715685,
+              "numerator": 251222
+            },
+            "slot": "p04",
+            "units": [
+              "i001"
+            ]
+          },
+          {
+            "candidate_id": "i002",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 74,
+              "weighted": {
+                "denominator": 10758748,
+                "numerator": 9556851
+              },
+              "weighted_float": 0.8882865366862389
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 207490140,
+              "numerator": 5774687
+            },
+            "slot": "p05",
+            "units": [
+              "i002"
+            ]
+          },
+          {
+            "candidate_id": "r001+i001",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 74,
+              "weighted": {
+                "denominator": 10758748,
+                "numerator": 9556851
+              },
+              "weighted_float": 0.8882865366862389
+            },
+            "kind": "text_image_AND",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p06",
+            "units": [
+              "r001",
+              "i001"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "episode": "h8ep03",
+    "exact": {
+      "coverage": {
+        "all_pairs": 91,
+        "positive_pairs": 78,
+        "weighted": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "weighted_float": 1.0
+      },
+      "example_optimal_ids": [
+        "r001",
+        "r004",
+        "r008",
+        "i001",
+        "i002",
+        "r005+i001"
+      ],
+      "optimal_sets": 576,
+      "quota_feasible_sets": 2730,
+      "uniform_expected_weighted": {
+        "denominator": 643803860700,
+        "numerator": 563206808687
+      },
+      "uniform_optimal_probability": {
+        "denominator": 455,
+        "numerator": 96
+      },
+      "unique_stratum_masks": [
+        7,
+        1,
+        2
+      ]
+    },
+    "methods": {
+      "allocation_discriminative": {
+        "coverage": {
+          "all_pairs": 91,
+          "positive_pairs": 78,
+          "weighted": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "weighted_float": 1.0
+        },
+        "gap_to_optimum": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "steps": [
+          {
+            "candidate_id": "r006",
+            "coverage": {
+              "all_pairs": 49,
+              "positive_pairs": 42,
+              "weighted": {
+                "denominator": 1414953540,
+                "numerator": 804726317
+              },
+              "weighted_float": 0.5687298517236121
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 1414953540,
+              "numerator": 804726317
+            },
+            "slot": "p01",
+            "units": [
+              "r006"
+            ]
+          },
+          {
+            "candidate_id": "r002",
+            "coverage": {
+              "all_pairs": 69,
+              "positive_pairs": 60,
+              "weighted": {
+                "denominator": 157217060,
+                "numerator": 130985089
+              },
+              "weighted_float": 0.8331480629392255
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 353738385,
+              "numerator": 93534871
+            },
+            "slot": "p02",
+            "units": [
+              "r002"
+            ]
+          },
+          {
+            "candidate_id": "r012",
+            "coverage": {
+              "all_pairs": 79,
+              "positive_pairs": 69,
+              "weighted": {
+                "denominator": 404272440,
+                "numerator": 384785107
+              },
+              "weighted_float": 0.9517965335455466
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 2829907080,
+              "numerator": 335764147
+            },
+            "slot": "p03",
+            "units": [
+              "r012"
+            ]
+          },
+          {
+            "candidate_id": "i002",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 75,
+              "weighted": {
+                "denominator": 2245958,
+                "numerator": 2212129
+              },
+              "weighted_float": 0.984937830538238
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 404272440,
+              "numerator": 13398113
+            },
+            "slot": "p04",
+            "units": [
+              "i002"
+            ]
+          },
+          {
+            "candidate_id": "i001",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 2245958,
+              "numerator": 33829
+            },
+            "slot": "p05",
+            "units": [
+              "i001"
+            ]
+          },
+          {
+            "candidate_id": "r007+i001",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "text_image_AND",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p06",
+            "units": [
+              "r007",
+              "i001"
+            ]
+          }
+        ]
+      },
+      "direct_generation": {
+        "coverage": null,
+        "reason": "Free anchor selection only measured after generation"
+      },
+      "structured_evidence": {
+        "coverage": {
+          "all_pairs": 91,
+          "positive_pairs": 78,
+          "weighted": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "weighted_float": 1.0
+        },
+        "gap_to_optimum": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "steps": [
+          {
+            "candidate_id": "r012",
+            "coverage": {
+              "all_pairs": 40,
+              "positive_pairs": 36,
+              "weighted": {
+                "denominator": 1414953540,
+                "numerator": 669891659
+              },
+              "weighted_float": 0.47343721193842164
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 1414953540,
+              "numerator": 669891659
+            },
+            "slot": "p01",
+            "units": [
+              "r012"
+            ]
+          },
+          {
+            "candidate_id": "r002",
+            "coverage": {
+              "all_pairs": 69,
+              "positive_pairs": 60,
+              "weighted": {
+                "denominator": 39304265,
+                "numerator": 31098376
+              },
+              "weighted_float": 0.7912214107044109
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 1414953540,
+              "numerator": 449649877
+            },
+            "slot": "p02",
+            "units": [
+              "r002"
+            ]
+          },
+          {
+            "candidate_id": "r006",
+            "coverage": {
+              "all_pairs": 79,
+              "positive_pairs": 69,
+              "weighted": {
+                "denominator": 404272440,
+                "numerator": 384785107
+              },
+              "weighted_float": 0.9517965335455466
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 2829907080,
+              "numerator": 454412677
+            },
+            "slot": "p03",
+            "units": [
+              "r006"
+            ]
+          },
+          {
+            "candidate_id": "i002",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 75,
+              "weighted": {
+                "denominator": 2245958,
+                "numerator": 2212129
+              },
+              "weighted_float": 0.984937830538238
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 404272440,
+              "numerator": 13398113
+            },
+            "slot": "p04",
+            "units": [
+              "i002"
+            ]
+          },
+          {
+            "candidate_id": "i001",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 2245958,
+              "numerator": 33829
+            },
+            "slot": "p05",
+            "units": [
+              "i001"
+            ]
+          },
+          {
+            "candidate_id": "r007+i001",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "text_image_AND",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p06",
+            "units": [
+              "r007",
+              "i001"
+            ]
+          }
+        ]
+      },
+      "uniform_evidence": {
+        "coverage": {
+          "all_pairs": 87,
+          "positive_pairs": 74,
+          "weighted": {
+            "denominator": 1414953540,
+            "numerator": 1231866287
+          },
+          "weighted_float": 0.8706054666642977
+        },
+        "gap_to_optimum": {
+          "denominator": 1414953540,
+          "numerator": 183087253
+        },
+        "steps": [
+          {
+            "candidate_id": "r012",
+            "coverage": {
+              "all_pairs": 40,
+              "positive_pairs": 36,
+              "weighted": {
+                "denominator": 1414953540,
+                "numerator": 669891659
+              },
+              "weighted_float": 0.47343721193842164
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 1414953540,
+              "numerator": 669891659
+            },
+            "slot": "p01",
+            "units": [
+              "r012"
+            ]
+          },
+          {
+            "candidate_id": "r002",
+            "coverage": {
+              "all_pairs": 69,
+              "positive_pairs": 60,
+              "weighted": {
+                "denominator": 39304265,
+                "numerator": 31098376
+              },
+              "weighted_float": 0.7912214107044109
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 1414953540,
+              "numerator": 449649877
+            },
+            "slot": "p02",
+            "units": [
+              "r002"
+            ]
+          },
+          {
+            "candidate_id": "r009",
+            "coverage": {
+              "all_pairs": 69,
+              "positive_pairs": 60,
+              "weighted": {
+                "denominator": 39304265,
+                "numerator": 31098376
+              },
+              "weighted_float": 0.7912214107044109
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p03",
+            "units": [
+              "r009"
+            ]
+          },
+          {
+            "candidate_id": "i002",
+            "coverage": {
+              "all_pairs": 81,
+              "positive_pairs": 69,
+              "weighted": {
+                "denominator": 1414953540,
+                "numerator": 1192016057
+              },
+              "weighted_float": 0.8424418352280316
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 202136220,
+              "numerator": 10353503
+            },
+            "slot": "p04",
+            "units": [
+              "i002"
+            ]
+          },
+          {
+            "candidate_id": "i001",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 74,
+              "weighted": {
+                "denominator": 1414953540,
+                "numerator": 1231866287
+              },
+              "weighted_float": 0.8706054666642977
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 6737874,
+              "numerator": 189763
+            },
+            "slot": "p05",
+            "units": [
+              "i001"
+            ]
+          },
+          {
+            "candidate_id": "r007+i001",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 74,
+              "weighted": {
+                "denominator": 1414953540,
+                "numerator": 1231866287
+              },
+              "weighted_float": 0.8706054666642977
+            },
+            "kind": "text_image_AND",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p06",
+            "units": [
+              "r007",
+              "i001"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "episode": "h8ep04",
+    "exact": {
+      "coverage": {
+        "all_pairs": 91,
+        "positive_pairs": 78,
+        "weighted": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "weighted_float": 1.0
+      },
+      "example_optimal_ids": [
+        "r001",
+        "r004",
+        "r008",
+        "i001",
+        "i002",
+        "r002+i001"
+      ],
+      "optimal_sets": 504,
+      "quota_feasible_sets": 2184,
+      "uniform_expected_weighted": {
+        "denominator": 3852728880,
+        "numerator": 3411166519
+      },
+      "uniform_optimal_probability": {
+        "denominator": 13,
+        "numerator": 3
+      },
+      "unique_stratum_masks": [
+        7,
+        1,
+        3
+      ]
+    },
+    "methods": {
+      "allocation_discriminative": {
+        "coverage": {
+          "all_pairs": 91,
+          "positive_pairs": 78,
+          "weighted": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "weighted_float": 1.0
+        },
+        "gap_to_optimum": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "steps": [
+          {
+            "candidate_id": "r002",
+            "coverage": {
+              "all_pairs": 49,
+              "positive_pairs": 42,
+              "weighted": {
+                "denominator": 39691575,
+                "numerator": 22317578
+              },
+              "weighted_float": 0.562274941218634
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 39691575,
+              "numerator": 22317578
+            },
+            "slot": "p01",
+            "units": [
+              "r002"
+            ]
+          },
+          {
+            "candidate_id": "r007",
+            "coverage": {
+              "all_pairs": 69,
+              "positive_pairs": 60,
+              "weighted": {
+                "denominator": 26461050,
+                "numerator": 21979457
+              },
+              "weighted_float": 0.8306343474654256
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 15876630,
+              "numerator": 4260643
+            },
+            "slot": "p02",
+            "units": [
+              "r007"
+            ]
+          },
+          {
+            "candidate_id": "r013",
+            "coverage": {
+              "all_pairs": 79,
+              "positive_pairs": 69,
+              "weighted": {
+                "denominator": 11340450,
+                "numerator": 10774759
+              },
+              "weighted_float": 0.9501174115665604
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 39691575,
+              "numerator": 4742471
+            },
+            "slot": "p03",
+            "units": [
+              "r013"
+            ]
+          },
+          {
+            "candidate_id": "i002",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 75,
+              "weighted": {
+                "denominator": 11340450,
+                "numerator": 11162321
+              },
+              "weighted_float": 0.9842925986182206
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 5670225,
+              "numerator": 193781
+            },
+            "slot": "p04",
+            "units": [
+              "i002"
+            ]
+          },
+          {
+            "candidate_id": "i001",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 11340450,
+              "numerator": 178129
+            },
+            "slot": "p05",
+            "units": [
+              "i001"
+            ]
+          },
+          {
+            "candidate_id": "r004+i001",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "text_image_AND",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p06",
+            "units": [
+              "r004",
+              "i001"
+            ]
+          }
+        ]
+      },
+      "direct_generation": {
+        "coverage": null,
+        "reason": "Free anchor selection only measured after generation"
+      },
+      "structured_evidence": {
+        "coverage": {
+          "all_pairs": 91,
+          "positive_pairs": 78,
+          "weighted": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "weighted_float": 1.0
+        },
+        "gap_to_optimum": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "steps": [
+          {
+            "candidate_id": "r002",
+            "coverage": {
+              "all_pairs": 49,
+              "positive_pairs": 42,
+              "weighted": {
+                "denominator": 39691575,
+                "numerator": 22317578
+              },
+              "weighted_float": 0.562274941218634
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 39691575,
+              "numerator": 22317578
+            },
+            "slot": "p01",
+            "units": [
+              "r002"
+            ]
+          },
+          {
+            "candidate_id": "r013",
+            "coverage": {
+              "all_pairs": 69,
+              "positive_pairs": 60,
+              "weighted": {
+                "denominator": 2646105,
+                "numerator": 2120168
+              },
+              "weighted_float": 0.8012410694209036
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 39691575,
+              "numerator": 9484942
+            },
+            "slot": "p02",
+            "units": [
+              "r013"
+            ]
+          },
+          {
+            "candidate_id": "r007",
+            "coverage": {
+              "all_pairs": 79,
+              "positive_pairs": 69,
+              "weighted": {
+                "denominator": 11340450,
+                "numerator": 10774759
+              },
+              "weighted_float": 0.9501174115665604
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 79383150,
+              "numerator": 11818273
+            },
+            "slot": "p03",
+            "units": [
+              "r007"
+            ]
+          },
+          {
+            "candidate_id": "i001",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 75,
+              "weighted": {
+                "denominator": 3780150,
+                "numerator": 3710339
+              },
+              "weighted_float": 0.9815322143301192
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 5670225,
+              "numerator": 178129
+            },
+            "slot": "p04",
+            "units": [
+              "i001"
+            ]
+          },
+          {
+            "candidate_id": "i002",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 3780150,
+              "numerator": 69811
+            },
+            "slot": "p05",
+            "units": [
+              "i002"
+            ]
+          },
+          {
+            "candidate_id": "r004+i001",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "text_image_AND",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p06",
+            "units": [
+              "r004",
+              "i001"
+            ]
+          }
+        ]
+      },
+      "uniform_evidence": {
+        "coverage": {
+          "all_pairs": 87,
+          "positive_pairs": 74,
+          "weighted": {
+            "denominator": 4410175,
+            "numerator": 3893992
+          },
+          "weighted_float": 0.8829563452697455
+        },
+        "gap_to_optimum": {
+          "denominator": 4410175,
+          "numerator": 516183
+        },
+        "steps": [
+          {
+            "candidate_id": "r002",
+            "coverage": {
+              "all_pairs": 49,
+              "positive_pairs": 42,
+              "weighted": {
+                "denominator": 39691575,
+                "numerator": 22317578
+              },
+              "weighted_float": 0.562274941218634
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 39691575,
+              "numerator": 22317578
+            },
+            "slot": "p01",
+            "units": [
+              "r002"
+            ]
+          },
+          {
+            "candidate_id": "r001",
+            "coverage": {
+              "all_pairs": 49,
+              "positive_pairs": 42,
+              "weighted": {
+                "denominator": 39691575,
+                "numerator": 22317578
+              },
+              "weighted_float": 0.562274941218634
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p02",
+            "units": [
+              "r001"
+            ]
+          },
+          {
+            "candidate_id": "r013",
+            "coverage": {
+              "all_pairs": 69,
+              "positive_pairs": 60,
+              "weighted": {
+                "denominator": 2646105,
+                "numerator": 2120168
+              },
+              "weighted_float": 0.8012410694209036
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 39691575,
+              "numerator": 9484942
+            },
+            "slot": "p03",
+            "units": [
+              "r013"
+            ]
+          },
+          {
+            "candidate_id": "i001",
+            "coverage": {
+              "all_pairs": 81,
+              "positive_pairs": 69,
+              "weighted": {
+                "denominator": 8820350,
+                "numerator": 7482861
+              },
+              "weighted_float": 0.8483632735662417
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 3780150,
+              "numerator": 178129
+            },
+            "slot": "p04",
+            "units": [
+              "i001"
+            ]
+          },
+          {
+            "candidate_id": "i002",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 74,
+              "weighted": {
+                "denominator": 4410175,
+                "numerator": 3893992
+              },
+              "weighted_float": 0.8829563452697455
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 1260050,
+              "numerator": 43589
+            },
+            "slot": "p05",
+            "units": [
+              "i002"
+            ]
+          },
+          {
+            "candidate_id": "r004+i001",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 74,
+              "weighted": {
+                "denominator": 4410175,
+                "numerator": 3893992
+              },
+              "weighted_float": 0.8829563452697455
+            },
+            "kind": "text_image_AND",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p06",
+            "units": [
+              "r004",
+              "i001"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "episode": "h8ep05",
+    "exact": {
+      "coverage": {
+        "all_pairs": 91,
+        "positive_pairs": 78,
+        "weighted": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "weighted_float": 1.0
+      },
+      "example_optimal_ids": [
+        "r001",
+        "r003",
+        "r006",
+        "i001",
+        "i002",
+        "r001+i001"
+      ],
+      "optimal_sets": 180,
+      "quota_feasible_sets": 720,
+      "uniform_expected_weighted": {
+        "denominator": 2763510750,
+        "numerator": 2430008939
+      },
+      "uniform_optimal_probability": {
+        "denominator": 4,
+        "numerator": 1
+      },
+      "unique_stratum_masks": [
+        6,
+        1,
+        2
+      ]
+    },
+    "methods": {
+      "allocation_discriminative": {
+        "coverage": {
+          "all_pairs": 91,
+          "positive_pairs": 78,
+          "weighted": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "weighted_float": 1.0
+        },
+        "gap_to_optimum": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "steps": [
+          {
+            "candidate_id": "r001",
+            "coverage": {
+              "all_pairs": 49,
+              "positive_pairs": 42,
+              "weighted": {
+                "denominator": 92117025,
+                "numerator": 53637712
+              },
+              "weighted_float": 0.5822779448207321
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 92117025,
+              "numerator": 53637712
+            },
+            "slot": "p01",
+            "units": [
+              "r001"
+            ]
+          },
+          {
+            "candidate_id": "r003",
+            "coverage": {
+              "all_pairs": 69,
+              "positive_pairs": 60,
+              "weighted": {
+                "denominator": 6141135,
+                "numerator": 5137892
+              },
+              "weighted_float": 0.8366355730658909
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 92117025,
+              "numerator": 23430668
+            },
+            "slot": "p02",
+            "units": [
+              "r003"
+            ]
+          },
+          {
+            "candidate_id": "r009",
+            "coverage": {
+              "all_pairs": 79,
+              "positive_pairs": 69,
+              "weighted": {
+                "denominator": 184234050,
+                "numerator": 175639073
+              },
+              "weighted_float": 0.9533475109514229
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 26319150,
+              "numerator": 3071759
+            },
+            "slot": "p03",
+            "units": [
+              "r009"
+            ]
+          },
+          {
+            "candidate_id": "i002",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 75,
+              "weighted": {
+                "denominator": 92117025,
+                "numerator": 90799477
+              },
+              "weighted_float": 0.9856970196334499
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 20470450,
+              "numerator": 662209
+            },
+            "slot": "p04",
+            "units": [
+              "i002"
+            ]
+          },
+          {
+            "candidate_id": "i001",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 92117025,
+              "numerator": 1317548
+            },
+            "slot": "p05",
+            "units": [
+              "i001"
+            ]
+          },
+          {
+            "candidate_id": "r002+i002",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "text_image_AND",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p06",
+            "units": [
+              "r002",
+              "i002"
+            ]
+          }
+        ]
+      },
+      "direct_generation": {
+        "coverage": null,
+        "reason": "Free anchor selection only measured after generation"
+      },
+      "structured_evidence": {
+        "coverage": {
+          "all_pairs": 91,
+          "positive_pairs": 78,
+          "weighted": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "weighted_float": 1.0
+        },
+        "gap_to_optimum": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "steps": [
+          {
+            "candidate_id": "r009",
+            "coverage": {
+              "all_pairs": 40,
+              "positive_pairs": 36,
+              "weighted": {
+                "denominator": 13159575,
+                "numerator": 6143518
+              },
+              "weighted_float": 0.4668477515421281
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 13159575,
+              "numerator": 6143518
+            },
+            "slot": "p01",
+            "units": [
+              "r009"
+            ]
+          },
+          {
+            "candidate_id": "r001",
+            "coverage": {
+              "all_pairs": 69,
+              "positive_pairs": 60,
+              "weighted": {
+                "denominator": 1228227,
+                "numerator": 1001867
+              },
+              "weighted_float": 0.8157018205917962
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 92117025,
+              "numerator": 32135399
+            },
+            "slot": "p02",
+            "units": [
+              "r001"
+            ]
+          },
+          {
+            "candidate_id": "r003",
+            "coverage": {
+              "all_pairs": 79,
+              "positive_pairs": 69,
+              "weighted": {
+                "denominator": 184234050,
+                "numerator": 175639073
+              },
+              "weighted_float": 0.9533475109514229
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 184234050,
+              "numerator": 25359023
+            },
+            "slot": "p03",
+            "units": [
+              "r003"
+            ]
+          },
+          {
+            "candidate_id": "i002",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 75,
+              "weighted": {
+                "denominator": 92117025,
+                "numerator": 90799477
+              },
+              "weighted_float": 0.9856970196334499
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 20470450,
+              "numerator": 662209
+            },
+            "slot": "p04",
+            "units": [
+              "i002"
+            ]
+          },
+          {
+            "candidate_id": "i001",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 92117025,
+              "numerator": 1317548
+            },
+            "slot": "p05",
+            "units": [
+              "i001"
+            ]
+          },
+          {
+            "candidate_id": "r002+i002",
+            "coverage": {
+              "all_pairs": 91,
+              "positive_pairs": 78,
+              "weighted": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "weighted_float": 1.0
+            },
+            "kind": "text_image_AND",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p06",
+            "units": [
+              "r002",
+              "i002"
+            ]
+          }
+        ]
+      },
+      "uniform_evidence": {
+        "coverage": {
+          "all_pairs": 87,
+          "positive_pairs": 74,
+          "weighted": {
+            "denominator": 92117025,
+            "numerator": 82252619
+          },
+          "weighted_float": 0.8929144096870258
+        },
+        "gap_to_optimum": {
+          "denominator": 92117025,
+          "numerator": 9864406
+        },
+        "steps": [
+          {
+            "candidate_id": "r009",
+            "coverage": {
+              "all_pairs": 40,
+              "positive_pairs": 36,
+              "weighted": {
+                "denominator": 13159575,
+                "numerator": 6143518
+              },
+              "weighted_float": 0.4668477515421281
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 13159575,
+              "numerator": 6143518
+            },
+            "slot": "p01",
+            "units": [
+              "r009"
+            ]
+          },
+          {
+            "candidate_id": "r001",
+            "coverage": {
+              "all_pairs": 69,
+              "positive_pairs": 60,
+              "weighted": {
+                "denominator": 1228227,
+                "numerator": 1001867
+              },
+              "weighted_float": 0.8157018205917962
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 92117025,
+              "numerator": 32135399
+            },
+            "slot": "p02",
+            "units": [
+              "r001"
+            ]
+          },
+          {
+            "candidate_id": "r010",
+            "coverage": {
+              "all_pairs": 69,
+              "positive_pairs": 60,
+              "weighted": {
+                "denominator": 1228227,
+                "numerator": 1001867
+              },
+              "weighted_float": 0.8157018205917962
+            },
+            "kind": "text_singleton",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p03",
+            "units": [
+              "r010"
+            ]
+          },
+          {
+            "candidate_id": "i002",
+            "coverage": {
+              "all_pairs": 81,
+              "positive_pairs": 69,
+              "weighted": {
+                "denominator": 92117025,
+                "numerator": 79782358
+              },
+              "weighted_float": 0.8660978575893001
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 92117025,
+              "numerator": 4642333
+            },
+            "slot": "p04",
+            "units": [
+              "i002"
+            ]
+          },
+          {
+            "candidate_id": "i001",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 74,
+              "weighted": {
+                "denominator": 92117025,
+                "numerator": 82252619
+              },
+              "weighted_float": 0.8929144096870258
+            },
+            "kind": "image_singleton",
+            "marginal": {
+              "denominator": 92117025,
+              "numerator": 2470261
+            },
+            "slot": "p05",
+            "units": [
+              "i001"
+            ]
+          },
+          {
+            "candidate_id": "r002+i002",
+            "coverage": {
+              "all_pairs": 87,
+              "positive_pairs": 74,
+              "weighted": {
+                "denominator": 92117025,
+                "numerator": 82252619
+              },
+              "weighted_float": 0.8929144096870258
+            },
+            "kind": "text_image_AND",
+            "marginal": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "slot": "p06",
+            "units": [
+              "r002",
+              "i002"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

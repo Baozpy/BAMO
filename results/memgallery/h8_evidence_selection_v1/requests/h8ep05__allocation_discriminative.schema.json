@@ -1,0 +1,344 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "p01": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "enum": [
+            "ABSTAIN",
+            "r001"
+          ],
+          "type": "string"
+        },
+        "question": {
+          "type": "string"
+        },
+        "reference_answer": {
+          "type": "string"
+        },
+        "scoring_key": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4,
+          "minItems": 0,
+          "type": "array"
+        },
+        "visual_details": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "detail": {
+                "type": "string"
+              },
+              "image_id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "image_id",
+              "detail"
+            ],
+            "type": "object"
+          },
+          "maxItems": 1,
+          "minItems": 0,
+          "type": "array"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "question",
+        "reference_answer",
+        "scoring_key",
+        "visual_details"
+      ],
+      "type": "object"
+    },
+    "p02": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "enum": [
+            "ABSTAIN",
+            "r003"
+          ],
+          "type": "string"
+        },
+        "question": {
+          "type": "string"
+        },
+        "reference_answer": {
+          "type": "string"
+        },
+        "scoring_key": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4,
+          "minItems": 0,
+          "type": "array"
+        },
+        "visual_details": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "detail": {
+                "type": "string"
+              },
+              "image_id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "image_id",
+              "detail"
+            ],
+            "type": "object"
+          },
+          "maxItems": 1,
+          "minItems": 0,
+          "type": "array"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "question",
+        "reference_answer",
+        "scoring_key",
+        "visual_details"
+      ],
+      "type": "object"
+    },
+    "p03": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "enum": [
+            "ABSTAIN",
+            "r009"
+          ],
+          "type": "string"
+        },
+        "question": {
+          "type": "string"
+        },
+        "reference_answer": {
+          "type": "string"
+        },
+        "scoring_key": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4,
+          "minItems": 0,
+          "type": "array"
+        },
+        "visual_details": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "detail": {
+                "type": "string"
+              },
+              "image_id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "image_id",
+              "detail"
+            ],
+            "type": "object"
+          },
+          "maxItems": 1,
+          "minItems": 0,
+          "type": "array"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "question",
+        "reference_answer",
+        "scoring_key",
+        "visual_details"
+      ],
+      "type": "object"
+    },
+    "p04": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "enum": [
+            "ABSTAIN",
+            "i002"
+          ],
+          "type": "string"
+        },
+        "question": {
+          "type": "string"
+        },
+        "reference_answer": {
+          "type": "string"
+        },
+        "scoring_key": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4,
+          "minItems": 0,
+          "type": "array"
+        },
+        "visual_details": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "detail": {
+                "type": "string"
+              },
+              "image_id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "image_id",
+              "detail"
+            ],
+            "type": "object"
+          },
+          "maxItems": 1,
+          "minItems": 0,
+          "type": "array"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "question",
+        "reference_answer",
+        "scoring_key",
+        "visual_details"
+      ],
+      "type": "object"
+    },
+    "p05": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "enum": [
+            "ABSTAIN",
+            "i001"
+          ],
+          "type": "string"
+        },
+        "question": {
+          "type": "string"
+        },
+        "reference_answer": {
+          "type": "string"
+        },
+        "scoring_key": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4,
+          "minItems": 0,
+          "type": "array"
+        },
+        "visual_details": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "detail": {
+                "type": "string"
+              },
+              "image_id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "image_id",
+              "detail"
+            ],
+            "type": "object"
+          },
+          "maxItems": 1,
+          "minItems": 0,
+          "type": "array"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "question",
+        "reference_answer",
+        "scoring_key",
+        "visual_details"
+      ],
+      "type": "object"
+    },
+    "p06": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "enum": [
+            "ABSTAIN",
+            "r002+i002"
+          ],
+          "type": "string"
+        },
+        "question": {
+          "type": "string"
+        },
+        "reference_answer": {
+          "type": "string"
+        },
+        "scoring_key": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4,
+          "minItems": 0,
+          "type": "array"
+        },
+        "visual_details": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "detail": {
+                "type": "string"
+              },
+              "image_id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "image_id",
+              "detail"
+            ],
+            "type": "object"
+          },
+          "maxItems": 1,
+          "minItems": 0,
+          "type": "array"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "question",
+        "reference_answer",
+        "scoring_key",
+        "visual_details"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "p01",
+    "p02",
+    "p03",
+    "p04",
+    "p05",
+    "p06"
+  ],
+  "type": "object"
+}

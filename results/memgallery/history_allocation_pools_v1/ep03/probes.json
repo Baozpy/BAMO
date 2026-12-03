@@ -1,0 +1,320 @@
+[
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The top section of the tall, pointed building is lit with bright pink lights.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "method": "structure_first_evidence",
+    "probe_id": "Q01",
+    "question": "What distinct color illuminates the very top spire of the skyscraper in the first image?",
+    "reference_answer": "pink",
+    "rubric": {
+      "criterion_1": "Identifies pink or magenta as the illuminated color.",
+      "criterion_2": "Unambiguously identifies the top illumination as pink/magenta, without a contradictory alternative color."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "pink"
+    ],
+    "source_probe_id": "ep03:structure_first_evidence:02",
+    "source_review_id": "P002"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 240,
+        "source_id": "r004:user",
+        "start": 101,
+        "support": " I remember standing near Marina Bay Sands, looking out over the skyline — it felt like witnessing the future of urban design and progress.",
+        "unit_id": "r004:user:02"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:user"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q02",
+    "question": "What specific landmark in Singapore did the user recall standing near while looking out over the skyline?",
+    "reference_answer": "Marina Bay Sands",
+    "rubric": {
+      "criterion_1": "Identifies Marina Bay Sands (including the unambiguous abbreviation MBS).",
+      "criterion_2": "Unambiguously identifies Marina Bay Sands as the landmark, without substituting another landmark."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "marina bay sands",
+      "mbs"
+    ],
+    "source_probe_id": "ep03:direct_generation:03",
+    "source_review_id": "P038"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 121,
+        "source_id": "r009:user",
+        "start": 8,
+        "support": " I think of it as a circular system — finance fuels innovation, and innovation gives back through sustainability.",
+        "unit_id": "r009:user:02"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r009:user"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q03",
+    "question": "How does the user describe the relationship between finance and innovation?",
+    "reference_answer": "A circular system",
+    "rubric": {
+      "criterion_1": "Identifies a circular system or cycle.",
+      "criterion_2": "Specifically describes circularity or a reciprocal cycle between finance and innovation, without replacing it with a one-way relationship."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "circular system",
+      "cycle"
+    ],
+    "source_probe_id": "ep03:uniform_evidence:04",
+    "source_review_id": "P069"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 271,
+        "source_id": "r011:user",
+        "start": 49,
+        "support": " My dream is to establish a global sustainable fashion label that not only celebrates beauty but also drives positive change — a brand that stands as firmly as London’s skyline and shines as brightly as Singapore’s lights.",
+        "unit_id": "r011:user:02"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r011:user"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q04",
+    "question": "What is the user's dream for their fashion label?",
+    "reference_answer": "To establish a global sustainable fashion label that celebrates beauty and drives positive change",
+    "rubric": {
+      "criterion_1": "States the dream of establishing a global sustainable fashion label.",
+      "criterion_2": "States both celebrating beauty and driving positive change."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "global sustainable fashion label",
+      "celebrates beauty",
+      "drives positive change"
+    ],
+    "source_probe_id": "ep03:uniform_evidence:05",
+    "source_review_id": "P074"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "A large, boat-shaped structure connects the tops of the three main towers.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q05",
+    "question": "What distinctive feature connects the three towers of the hotel complex in the second image?",
+    "reference_answer": "A skybridge",
+    "rubric": {
+      "criterion_1": "Identifies the connecting skybridge, rooftop platform or equivalent structure.",
+      "criterion_2": "Specifies a connecting elevated/rooftop structure joining the three towers, not merely a generic roof or unrelated building feature."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "skybridge",
+      "bridge",
+      "platform"
+    ],
+    "source_probe_id": "ep03:uniform_evidence:02",
+    "source_review_id": "P078"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 135,
+        "source_id": "r006:user",
+        "start": 8,
+        "support": " For example, my latest collection blends natural fabrics with digitally printed patterns inspired by Singapore’s architecture.",
+        "unit_id": "r006:user:02"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:user"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q06",
+    "question": "What specific design element in the user's latest collection is inspired by Singapore's architecture?",
+    "reference_answer": "Digitally printed patterns",
+    "rubric": {
+      "criterion_1": "Identifies digitally printed patterns.",
+      "criterion_2": "Specifies the digital printing/pattern element, rather than generic architectural inspiration or natural fabrics alone."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "digitally printed patterns",
+      "digital prints"
+    ],
+    "source_probe_id": "ep03:direct_generation:06",
+    "source_review_id": "P084"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The uppermost pointed section of the skyscraper is lit in pink.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "method": "structured_evidence",
+    "probe_id": "Q07",
+    "question": "What specific architectural feature of the building in the first image is illuminated with bright pink lights?",
+    "reference_answer": "The spire / top section",
+    "rubric": {
+      "criterion_1": "Identifies the spire or uppermost pointed section.",
+      "criterion_2": "Unambiguously identifies the top/spire as the illuminated feature, not the building generally or an alternative feature."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "spire",
+      "top",
+      "peak",
+      "tip"
+    ],
+    "source_probe_id": "ep03:structured_evidence:02",
+    "source_review_id": "P097"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 94,
+        "source_id": "r013:user",
+        "start": 15,
+        "support": " I want to create a community that values creativity and consciousness equally.",
+        "unit_id": "r013:user:02"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r013:user"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q08",
+    "question": "What does the user hope to create for young designers?",
+    "reference_answer": "A community that values creativity and consciousness equally",
+    "rubric": {
+      "criterion_1": "Identifies the goal of creating a community.",
+      "criterion_2": "States that it values creativity and consciousness equally (or both together on equal terms)."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "community",
+      "creativity",
+      "consciousness"
+    ],
+    "source_probe_id": "ep03:uniform_evidence:06",
+    "source_review_id": "P100"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 135,
+        "source_id": "r006:user",
+        "start": 8,
+        "support": " For example, my latest collection blends natural fabrics with digitally printed patterns inspired by Singapore’s architecture.",
+        "unit_id": "r006:user:02"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:user"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q09",
+    "question": "What does the user say their latest collection blends?",
+    "reference_answer": "Natural fabrics with digitally printed patterns",
+    "rubric": {
+      "criterion_1": "Identifies natural fabrics.",
+      "criterion_2": "Identifies digitally printed patterns."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "natural fabrics",
+      "digitally printed patterns"
+    ],
+    "source_probe_id": "ep03:uniform_evidence:03",
+    "source_review_id": "P107"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 184,
+        "source_id": "r002:user",
+        "start": 110,
+        "support": " I still remember looking up at the Shard; it seemed to pierce the clouds.",
+        "unit_id": "r002:user:02"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:user"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q10",
+    "question": "Which specific skyscraper in London did the user describe as seeming to pierce the clouds?",
+    "reference_answer": "The Shard",
+    "rubric": {
+      "criterion_1": "Identifies the Shard.",
+      "criterion_2": "Unambiguously identifies the Shard rather than another London skyscraper."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "the shard",
+      "shard"
+    ],
+    "source_probe_id": "ep03:direct_generation:01",
+    "source_review_id": "P109"
+  }
+]

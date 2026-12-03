@@ -1,0 +1,320 @@
+[
+  {
+    "allocation": "000:DD",
+    "answer_bytes": 0,
+    "arm_id": "A00",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [],
+    "memory_bytes": 0,
+    "retained_rounds": 0,
+    "total_rounds": 11,
+    "user_bytes": 0
+  },
+  {
+    "allocation": "100:DD",
+    "answer_bytes": 169,
+    "arm_id": "A01",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [
+      "r001",
+      "r002"
+    ],
+    "memory_bytes": 502,
+    "retained_rounds": 2,
+    "total_rounds": 11,
+    "user_bytes": 333
+  },
+  {
+    "allocation": "010:DD",
+    "answer_bytes": 226,
+    "arm_id": "A02",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [
+      "r003",
+      "r004",
+      "r005"
+    ],
+    "memory_bytes": 710,
+    "retained_rounds": 3,
+    "total_rounds": 11,
+    "user_bytes": 484
+  },
+  {
+    "allocation": "110:DD",
+    "answer_bytes": 395,
+    "arm_id": "A03",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [
+      "r001",
+      "r002",
+      "r003",
+      "r004",
+      "r005"
+    ],
+    "memory_bytes": 1212,
+    "retained_rounds": 5,
+    "total_rounds": 11,
+    "user_bytes": 817
+  },
+  {
+    "allocation": "001:DD",
+    "answer_bytes": 778,
+    "arm_id": "A04",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010",
+      "r011"
+    ],
+    "memory_bytes": 1704,
+    "retained_rounds": 6,
+    "total_rounds": 11,
+    "user_bytes": 926
+  },
+  {
+    "allocation": "101:DD",
+    "answer_bytes": 947,
+    "arm_id": "A05",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [
+      "r001",
+      "r002",
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010",
+      "r011"
+    ],
+    "memory_bytes": 2206,
+    "retained_rounds": 8,
+    "total_rounds": 11,
+    "user_bytes": 1259
+  },
+  {
+    "allocation": "011:DD",
+    "answer_bytes": 1004,
+    "arm_id": "A06",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [
+      "r003",
+      "r004",
+      "r005",
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010",
+      "r011"
+    ],
+    "memory_bytes": 2414,
+    "retained_rounds": 9,
+    "total_rounds": 11,
+    "user_bytes": 1410
+  },
+  {
+    "allocation": "111:DD",
+    "answer_bytes": 1173,
+    "arm_id": "A07",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [
+      "r001",
+      "r002",
+      "r003",
+      "r004",
+      "r005",
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010",
+      "r011"
+    ],
+    "memory_bytes": 2916,
+    "retained_rounds": 11,
+    "total_rounds": 11,
+    "user_bytes": 1743
+  },
+  {
+    "allocation": "001:LD",
+    "answer_bytes": 778,
+    "arm_id": "A08",
+    "image_bytes": 3423,
+    "image_hashes": [
+      "5e8a3aa00fc4d7285ded9b65a8c04efffc460f785cef866159f2e2d589317cb5"
+    ],
+    "image_ids": [
+      "i001"
+    ],
+    "kept_rounds": [
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010",
+      "r011"
+    ],
+    "memory_bytes": 5127,
+    "retained_rounds": 6,
+    "total_rounds": 11,
+    "user_bytes": 926
+  },
+  {
+    "allocation": "111:LD",
+    "answer_bytes": 1173,
+    "arm_id": "A09",
+    "image_bytes": 3423,
+    "image_hashes": [
+      "5e8a3aa00fc4d7285ded9b65a8c04efffc460f785cef866159f2e2d589317cb5"
+    ],
+    "image_ids": [
+      "i001"
+    ],
+    "kept_rounds": [
+      "r001",
+      "r002",
+      "r003",
+      "r004",
+      "r005",
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010",
+      "r011"
+    ],
+    "memory_bytes": 6339,
+    "retained_rounds": 11,
+    "total_rounds": 11,
+    "user_bytes": 1743
+  },
+  {
+    "allocation": "001:DL",
+    "answer_bytes": 778,
+    "arm_id": "A10",
+    "image_bytes": 5222,
+    "image_hashes": [
+      "19f9aae32378c6d8aaa723acd37af99ca2d5a54a58aba9996a5d5853a714af47"
+    ],
+    "image_ids": [
+      "i002"
+    ],
+    "kept_rounds": [
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010",
+      "r011"
+    ],
+    "memory_bytes": 6926,
+    "retained_rounds": 6,
+    "total_rounds": 11,
+    "user_bytes": 926
+  },
+  {
+    "allocation": "111:DL",
+    "answer_bytes": 1173,
+    "arm_id": "A11",
+    "image_bytes": 5222,
+    "image_hashes": [
+      "19f9aae32378c6d8aaa723acd37af99ca2d5a54a58aba9996a5d5853a714af47"
+    ],
+    "image_ids": [
+      "i002"
+    ],
+    "kept_rounds": [
+      "r001",
+      "r002",
+      "r003",
+      "r004",
+      "r005",
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010",
+      "r011"
+    ],
+    "memory_bytes": 8138,
+    "retained_rounds": 11,
+    "total_rounds": 11,
+    "user_bytes": 1743
+  },
+  {
+    "allocation": "001:LL",
+    "answer_bytes": 778,
+    "arm_id": "A12",
+    "image_bytes": 8645,
+    "image_hashes": [
+      "5e8a3aa00fc4d7285ded9b65a8c04efffc460f785cef866159f2e2d589317cb5",
+      "19f9aae32378c6d8aaa723acd37af99ca2d5a54a58aba9996a5d5853a714af47"
+    ],
+    "image_ids": [
+      "i001",
+      "i002"
+    ],
+    "kept_rounds": [
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010",
+      "r011"
+    ],
+    "memory_bytes": 10349,
+    "retained_rounds": 6,
+    "total_rounds": 11,
+    "user_bytes": 926
+  },
+  {
+    "allocation": "111:LL",
+    "answer_bytes": 1173,
+    "arm_id": "A13",
+    "image_bytes": 8645,
+    "image_hashes": [
+      "5e8a3aa00fc4d7285ded9b65a8c04efffc460f785cef866159f2e2d589317cb5",
+      "19f9aae32378c6d8aaa723acd37af99ca2d5a54a58aba9996a5d5853a714af47"
+    ],
+    "image_ids": [
+      "i001",
+      "i002"
+    ],
+    "kept_rounds": [
+      "r001",
+      "r002",
+      "r003",
+      "r004",
+      "r005",
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010",
+      "r011"
+    ],
+    "memory_bytes": 11561,
+    "retained_rounds": 11,
+    "total_rounds": 11,
+    "user_bytes": 1743
+  }
+]

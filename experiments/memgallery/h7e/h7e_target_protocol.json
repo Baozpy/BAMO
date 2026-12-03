@@ -1,0 +1,141 @@
+{
+  "answer_model": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "name": "qwen3.5:27b",
+    "num_ctx": 8192,
+    "num_predict": 512,
+    "seed": 2026,
+    "temperature": 0,
+    "think": false
+  },
+  "budget": "same locked 94 arms and actual memory byte breakpoints; weights interval width/Bmax with last breakpoint zero; report terminal separately",
+  "calibration": "H7f separate protocol; no calibration or test claim from H7e; do not open Step26D",
+  "cohort_sha256": "7f36e4f3ff0f618a96709b87139a397c679e015533d787ce22c817b1e8e1e5bd",
+  "decision_lock_sha256": "1c4abc5956bd7412a5a3d3b1bd137797f201d31904851bf8c9adb31407cb52ff",
+  "eligibility": {
+    "clue": "nonempty list of round IDs; all in selected session",
+    "point_excluded": [
+      "AR",
+      "KR",
+      "CD"
+    ],
+    "question_image": "absent or false/empty",
+    "selection": "all structural candidates in original source order; no cap, no reward-based selection; stable source QA index; zero candidates reported",
+    "session_id": "exactly [selected session_id]",
+    "text": "nonempty question and answer strings checked only after metadata inventory"
+  },
+  "h7d_archive_sha256": "2522c1136f3ff21df32fc4b43607d5f0e7280934f043f4527e4cbcc8293aa4f2",
+  "inference": "all approved target questions x all feasible candidate arms (each arm once per target); no automatic retry; failed or uncertain stays interval, no zero imputation; explicit separate transport recovery only if documented; no new model inference in metadata stage",
+  "matrix_sha256": "83232b5514945f1a0794194e05a9f80a3a3d993bc7117fdc82d59f157d19b1da",
+  "oracle_archive_sha256": "7bde7623335a44088c3ae362eada0a3f54972cd848f6ff741caf04a9a8966bc4",
+  "primary": {
+    "aggregation": "mean targets within episode, mean eligible episodes within scenario, equal eligible scenario weights; report all six original episodes including no-target episodes; no seed-level inference",
+    "comparators": [
+      "proxy nominal mean, cheapest tie",
+      "recent-first lexicographic newest retained rounds then newest retained image aliases, cheapest tie",
+      "uniform feasible arms exact expected reward, no sampling"
+    ],
+    "method": "full proxy robust rho=0.5 pre-query fixed choice; exact H6 tie rule cheapest feasible within epsilon",
+    "metric": "budget-weighted mean target reward difference robust minus recent-first; report all paired comparator differences, target regret against per-target best feasible arm and target mean optimum as distinct hindsight oracles; terminal budget separate",
+    "population": "semantically valid novel targets; equal target weight per eligible episode; report eligible episodes/scenarios and non-novel separately",
+    "reward": "answer correctness; no evidence gate"
+  },
+  "protocol": "bamo-h7e-target-transfer-v1",
+  "reference_summary_sha256": "0d5dd6bd41356440b7853cab1a658d4ab6c740a77ed6c3d964541fb0f2ff2993",
+  "render": "reuse exact H7c arm prompt prefix and exact stored low JPEG bytes; replace only evaluation question suffix; alias references normalized using fixed history mapping where unambiguous; no reference or clue in prompt; verify bytes/hashes before each call",
+  "scope": "exploratory original-train cohort; no final test; six original episodes fixed; no replacement",
+  "secondary": {
+    "contrast": "retrospective LP min_p range(S p - y) for each target and feasible budget, rho in {0,.25,.5,1}; target rewards only post hoc; not a deployable calibrated bound",
+    "prequery_partial": "fixed H7d sequential WTM answer trace seed0 at floor(N*f), f=0.25,0.5,0.75,1.0; use last observed state if certified earlier; report actual calls, proxy gaps and target reward; never continue after early certification for this diagnostic",
+    "query_aware": "lexical text coverage baseline allowed question only, no reference/clue: unique lowercase ASCII alphanumeric query tokens intersect unique retained user+assistant text tokens; maximize count then cheapest feasible; compare separately from pre-query policies",
+    "uncertainty": "retain intervals; paired differences use conservative interval arithmetic with exact zero for same chosen arm; no complete-case headline if any target reward unknown; report interval coverage"
+  },
+  "selected_episodes": [
+    {
+      "eligible": true,
+      "episode_alias": "ep01",
+      "episode_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D5",
+      "episode_rank": "0340215ecb177c840740776d7da0a5b191d876672bd7c4121a9596d44319ffda",
+      "images": 2,
+      "reasons": [],
+      "rounds": 11,
+      "scenario": "Entrepreneurship_Blockchain_Economics_Logistics_Nature",
+      "scenario_rank": "0dc5c44c6af10f30a49c01d2fd6cfaadb285b234b8123b3d1f3a24b40b872189",
+      "session_id": "D5"
+    },
+    {
+      "eligible": true,
+      "episode_alias": "ep02",
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D4",
+      "episode_rank": "150bdb0097ee2b73d8a9122c788494781b4a4ab6a915319f3308a3f474e53ac4",
+      "images": 7,
+      "reasons": [],
+      "rounds": 19,
+      "scenario": "Real_Estate_Home_Decor_DIY_Lifestyle",
+      "scenario_rank": "1b942c1e39559082f89367a7d06a5c08bacd1ff7c1eb6cd50a540f805f1255b8",
+      "session_id": "D4"
+    },
+    {
+      "eligible": true,
+      "episode_alias": "ep03",
+      "episode_id": "Global_Travel_Sustainable_Fashion_Design::D9",
+      "episode_rank": "051c1b36c532c73237e78bfa76fef362c98f6f05cf14eb1c7aaeec04fae30e16",
+      "images": 2,
+      "reasons": [],
+      "rounds": 14,
+      "scenario": "Global_Travel_Sustainable_Fashion_Design",
+      "scenario_rank": "633778fa7d3f943c28d59271ec1b343e117e7de56ea9c15ec66ef0622964480e",
+      "session_id": "D9"
+    },
+    {
+      "eligible": true,
+      "episode_alias": "ep04",
+      "episode_id": "Technology_Ethics_Future_Society::D1",
+      "episode_rank": "17e47b56eb6c57acf348365821d8e2d6e9e22c9429be2e0ae551107b7b8bb381",
+      "images": 2,
+      "reasons": [],
+      "rounds": 12,
+      "scenario": "Technology_Ethics_Future_Society",
+      "scenario_rank": "b862f09facf01ea96302345e7be31914eeb88d6bdeeedb5ed2fb0ab4f0cd2d1e",
+      "session_id": "D1"
+    },
+    {
+      "eligible": true,
+      "episode_alias": "ep05",
+      "episode_id": "Global_Travel_Cultural_Sightseeing::D3",
+      "episode_rank": "06f33b66ef0df5aa28f50e4e91434041285697bf49a65af71c1be7fe77583410",
+      "images": 2,
+      "reasons": [],
+      "rounds": 13,
+      "scenario": "Global_Travel_Cultural_Sightseeing",
+      "scenario_rank": "ba725984e78b5cf53971abc8b5dea8b4c583bab9ba1fe0a6f62ce441edc1ce65",
+      "session_id": "D3"
+    },
+    {
+      "eligible": true,
+      "episode_alias": "ep06",
+      "episode_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D3",
+      "episode_rank": "10f15c485496b8f1ca565a8f9a59f5a4bec9e03f9558b01308f80e0fbf5b7de0",
+      "images": 2,
+      "reasons": [],
+      "rounds": 11,
+      "scenario": "Entrepreneurship_Blockchain_Economics_Logistics_Nature",
+      "scenario_rank": "0dc5c44c6af10f30a49c01d2fd6cfaadb285b234b8123b3d1f3a24b40b872189",
+      "session_id": "D3"
+    }
+  ],
+  "semantic_audit": {
+    "novelty": "compare target answer propositions against all 50 locked proxy probes in same episode; semantically equivalent question/answer proposition excluded from primary novel subset but retained in separately reported overlap diagnostic; ambiguous novelty excluded from primary; no replacements",
+    "rubric": "two fixed binary content criteria with semantic paraphrases; atomic nested precision implies core identification; yes/no/uncertain; each 0.5; lock before inference; no allocation or reward in judging packet; single model-assisted reviewer, not independent human validation",
+    "rule": "before target inference: validate question, reference and answerability using complete selected session and original images only; reject cross-session, missing/ambiguous reference, unsupported answer, questions requiring external information or query image, unresolved alias mapping; report reasons and all denominators"
+  },
+  "source_hashes": {
+    "Entrepreneurship_Blockchain_Economics_Logistics_Nature.json": "c869195883d786b12c1ec984ca12a2b061c0aea2b5feb7f1d19cc0070392bf5b",
+    "Global_Travel_Cultural_Sightseeing.json": "775871b984df79969ac9e50d0497642d49eaa203ab09937127d6358dc7a17037",
+    "Global_Travel_Sustainable_Fashion_Design.json": "e8c5e8c36d559a25172204af98a1a012db580115061f5b1609e9d4b7b850b5d8",
+    "Real_Estate_Home_Decor_DIY_Lifestyle.json": "ace411b22e74f80f9e25e5bf12279133b9895e2f38c9347581ae45541b740fcd",
+    "Technology_Ethics_Future_Society.json": "11d931289ddd6bd9bd59a5564ccf6494d4ef59a10cdc5f320fbcf4a863c27fa2"
+  },
+  "split_sha256": "f3f969e3b7621b477db86385420f8a8c51c25c64e920ad1d4478e37cb7785c6d",
+  "status": "pre_target_access_protocol"
+}

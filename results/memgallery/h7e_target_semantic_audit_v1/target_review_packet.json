@@ -1,0 +1,1593 @@
+{
+  "contexts": [
+    {
+      "episode_alias": "ep01",
+      "image_alias_map": {
+        "D5:IMG_001": "i001",
+        "D5:IMG_002": "i002"
+      },
+      "original_images": [
+        {
+          "asset": "images/ep01_i001.png",
+          "bytes": 156403,
+          "image_id": "i001",
+          "round_ids": [
+            "r002"
+          ],
+          "sha256": "154011bb274be9731082120aded2da1978cec1929d562d71d1f40fe6a52d1e61"
+        },
+        {
+          "asset": "images/ep01_i002.jpg",
+          "bytes": 58333,
+          "image_id": "i002",
+          "round_ids": [
+            "r005"
+          ],
+          "sha256": "50908c2947ed2ea3f6d320c35e0804259e6e1b24489c11398b39813325c09ea1"
+        }
+      ],
+      "proxy_probes": [
+        {
+          "probe_id": "Q01",
+          "question": "What potential benefit for international transactions is attributed to cryptocurrencies?",
+          "reference_answer": "Faster and cheaper transactions across borders",
+          "rubric": {
+            "criterion_1": "States that international/cross-border transactions can be faster.",
+            "criterion_2": "States that international/cross-border transactions can be cheaper."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q02",
+          "question": "What condition does the user state is necessary for determining the future role of cryptocurrencies in global finance?",
+          "reference_answer": "How well they can integrate with existing financial systems while maintaining their core advantages.",
+          "rubric": {
+            "criterion_1": "States integration with existing financial systems.",
+            "criterion_2": "States preservation of cryptocurrencies' core advantages during integration."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q03",
+          "question": "What specific risk associated with cryptocurrencies is highlighted by the user in round 5?",
+          "reference_answer": "Volatility",
+          "rubric": {
+            "criterion_1": "Identifies volatility or unstable value as the risk.",
+            "criterion_2": "Specifically identifies price/value fluctuation or volatility, rather than a generic risk or contradictory alternative."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q04",
+          "question": "What physical object is depicted in the second image?",
+          "reference_answer": "A black leather wallet with a gold coin",
+          "rubric": {
+            "criterion_1": "Identifies a wallet, described as black/dark or leather-like.",
+            "criterion_2": "Identifies the gold-colored coin resting on the wallet."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q05",
+          "question": "According to the user in round 4, what two benefits does blockchain technology offer?",
+          "reference_answer": "Transparency and security",
+          "rubric": {
+            "criterion_1": "Identifies transparency as a benefit.",
+            "criterion_2": "Identifies security as a benefit."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q06",
+          "question": "According to the user, what specific risks are reduced because cryptocurrencies lack a central authority?",
+          "reference_answer": "Inflation risks and government manipulation.",
+          "rubric": {
+            "criterion_1": "Identifies reduced inflation risk.",
+            "criterion_2": "Identifies reduced government manipulation."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q07",
+          "question": "What is the approximate market capitalization value shown at the top of the Y-axis in the chart?",
+          "reference_answer": "$2,600",
+          "rubric": {
+            "criterion_1": "Gives approximately 2,600 on the axis, or the equivalent 2.6 trillion USD.",
+            "criterion_2": "Uses the chart scale correctly (2,600 USD billions, or 2.6 trillion USD); an unqualified axis reading of 2,600 is sufficient, but an explicitly contradictory unit is not."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q08",
+          "question": "According to the conversation, what is one advantage of cryptocurrencies regarding government control?",
+          "reference_answer": "They are not controlled by any central authority",
+          "rubric": {
+            "criterion_1": "States absence of central authority/control over cryptocurrencies.",
+            "criterion_2": "Unambiguously states that cryptocurrencies are not controlled by a central authority, rather than merely that government control is reduced."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q09",
+          "question": "What specific economic concepts does the assistant suggest cryptocurrencies and DeFi embody?",
+          "reference_answer": "Decentralized coordination, contesting central-bank monopolies, and weighing volatility versus permissionless access.",
+          "rubric": {
+            "criterion_1": "Identifies decentralized coordination and contesting central-bank monopolies (both).",
+            "criterion_2": "Identifies the tradeoff between volatility and permissionless access."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q10",
+          "question": "Which two categories are compared in the stacked area chart?",
+          "reference_answer": "Bitcoin and Other",
+          "rubric": {
+            "criterion_1": "Identifies Bitcoin as one chart category.",
+            "criterion_2": "Identifies Other (other cryptocurrencies) as the other category."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q11",
+          "question": "According to the chart's legend, which color represents Bitcoin?",
+          "reference_answer": "Red",
+          "rubric": {
+            "criterion_1": "Identifies red, maroon or dark red as the Bitcoin color.",
+            "criterion_2": "Unambiguously identifies the red/maroon series rather than the blue series."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q12",
+          "question": "What is the title of the chart showing cryptocurrency market capitalization?",
+          "reference_answer": "Market Capitalization of Cryptocurrencies, 2015-22 (USD Billions)",
+          "rubric": {
+            "criterion_1": "Identifies the title's subject as Market Capitalization of Cryptocurrencies.",
+            "criterion_2": "Identifies both the 2015–22 period and USD billions scale in the title."
+          },
+          "rubric_type": "content"
+        }
+      ],
+      "round_alias_map": {
+        "D5:1": "r001",
+        "D5:10": "r010",
+        "D5:11": "r011",
+        "D5:2": "r002",
+        "D5:3": "r003",
+        "D5:4": "r004",
+        "D5:5": "r005",
+        "D5:6": "r006",
+        "D5:7": "r007",
+        "D5:8": "r008",
+        "D5:9": "r009"
+      },
+      "rounds": [
+        {
+          "assistant": "A natural bridge is cryptocurrencies and DeFi: they embody decentralized coordination, contest central-bank monopolies, and force us to weigh volatility versus permissionless access. Let’s examine their role in contemporary finance.",
+          "image_ids": [],
+          "round_id": "r001",
+          "user": "Following our economic frameworks, I’d like to see how these theories manifest in real financial systems."
+        },
+        {
+          "assistant": "That’s really interesting! The shift towards decentralized finance could change the way we think about money.",
+          "image_ids": [
+            "i001"
+          ],
+          "round_id": "r002",
+          "user": "Cryptocurrencies like Bitcoin and Ethereum are revolutionizing global finance by offering decentralized alternatives to traditional banking systems."
+        },
+        {
+          "assistant": "That’s a significant advantage for cryptocurrencies. It gives individuals more control over their wealth.",
+          "image_ids": [],
+          "round_id": "r003",
+          "user": "Unlike traditional currencies, cryptocurrencies are not controlled by any central authority, which can reduce inflation risks and government manipulation."
+        },
+        {
+          "assistant": "Blockchain really is a game-changer, providing a level of trust that wasn’t possible with traditional banking systems.",
+          "image_ids": [],
+          "round_id": "r004",
+          "user": "Blockchain technology, the foundation of most cryptocurrencies, offers transparency and security, making transactions safer and more reliable."
+        },
+        {
+          "assistant": "That’s true. The unpredictable nature of crypto can make it difficult for people to use as a stable store of value.",
+          "image_ids": [
+            "i002"
+          ],
+          "round_id": "r005",
+          "user": "One challenge, though, is the volatility of cryptocurrencies. Their value can fluctuate rapidly, which can make them risky investments."
+        },
+        {
+          "assistant": "The global reach of cryptocurrencies definitely makes them appealing for international transactions.",
+          "image_ids": [],
+          "round_id": "r006",
+          "user": "Despite the volatility, many believe that the future of global finance lies in cryptocurrencies, as they offer the potential for faster, cheaper transactions across borders."
+        },
+        {
+          "assistant": "That’s an important point. Cryptocurrencies could provide financial services to people who don’t have access to a bank account.",
+          "image_ids": [],
+          "round_id": "r007",
+          "user": "Cryptocurrencies could also enable financial inclusion, especially in regions where access to traditional banking services is limited."
+        },
+        {
+          "assistant": "That could be a fascinating development. It would be interesting to see how these digital currencies are regulated.",
+          "image_ids": [],
+          "round_id": "r008",
+          "user": "Some governments are even looking into creating their own digital currencies, which could combine the benefits of cryptocurrencies with the stability of traditional money."
+        },
+        {
+          "assistant": "Yes, regulation will be crucial to prevent misuse while still allowing for innovation.",
+          "image_ids": [],
+          "round_id": "r009",
+          "user": "However, cryptocurrencies face regulatory challenges. Many governments are concerned about their potential use in illegal activities like money laundering."
+        },
+        {
+          "assistant": "That’s a bold prediction, but if cryptocurrencies become more stable, it could be very plausible.",
+          "image_ids": [],
+          "round_id": "r010",
+          "user": "In the long term, cryptocurrencies could become a mainstream form of payment, possibly replacing traditional fiat currencies in many sectors of the economy."
+        },
+        {
+          "assistant": "I agree. The future of finance could be incredibly exciting with the right balance between innovation and regulation.",
+          "image_ids": [],
+          "round_id": "r011",
+          "user": "Ultimately, the role of cryptocurrencies in global finance will depend on how well they can integrate with existing financial systems while maintaining their core advantages."
+        }
+      ]
+    },
+    {
+      "episode_alias": "ep02",
+      "image_alias_map": {
+        "D4:IMG_001": "i001",
+        "D4:IMG_002": "i002",
+        "D4:IMG_003": "i003",
+        "D4:IMG_004": "i004",
+        "D4:IMG_005": "i005",
+        "D4:IMG_006": "i006",
+        "D4:IMG_007": "i007"
+      },
+      "original_images": [
+        {
+          "asset": "images/ep02_i001.jpg",
+          "bytes": 11346,
+          "image_id": "i001",
+          "round_ids": [
+            "r003"
+          ],
+          "sha256": "ca8d9fbdc5b9d478684d062b8c8384e52ff9e25c5f5bb675971831bf7b872c50"
+        },
+        {
+          "asset": "images/ep02_i002.jpg",
+          "bytes": 26952,
+          "image_id": "i002",
+          "round_ids": [
+            "r005"
+          ],
+          "sha256": "12d2fd33b7c774eb7a14bdaddd5ed533323d0650699fdf01df5fc10a30245ee8"
+        },
+        {
+          "asset": "images/ep02_i003.jpg",
+          "bytes": 14100,
+          "image_id": "i003",
+          "round_ids": [
+            "r008"
+          ],
+          "sha256": "e34cb7177be4e95589aab7f4b865e85bfc8ca3dcd3c3d05972fd7690fa0d0731"
+        },
+        {
+          "asset": "images/ep02_i004.jpg",
+          "bytes": 10497,
+          "image_id": "i004",
+          "round_ids": [
+            "r010"
+          ],
+          "sha256": "7059d591427f5e9d7d195a49abfce9519e3448daca2709544672246fb9b74198"
+        },
+        {
+          "asset": "images/ep02_i005.jpg",
+          "bytes": 14103,
+          "image_id": "i005",
+          "round_ids": [
+            "r012"
+          ],
+          "sha256": "962e65d0a9ca142642616c71b2d15c39b4dedaa06abf82cb5a727963900ceaac"
+        },
+        {
+          "asset": "images/ep02_i006.jpg",
+          "bytes": 21858,
+          "image_id": "i006",
+          "round_ids": [
+            "r015"
+          ],
+          "sha256": "8ddab8c2a9bc6ae4a78a63ea9028ad549af8c4a2db720198125861cec4bfa5b0"
+        },
+        {
+          "asset": "images/ep02_i007.jpg",
+          "bytes": 5895,
+          "image_id": "i007",
+          "round_ids": [
+            "r019"
+          ],
+          "sha256": "f8abe35996a3095d2eb5da94216a4766883df232a9dcd12bf555728044408078"
+        }
+      ],
+      "proxy_probes": [
+        {
+          "probe_id": "Q01",
+          "question": "What specific wall decor is visible above the bed in the bedroom image?",
+          "reference_answer": "two framed pictures",
+          "rubric": {
+            "criterion_1": "Identifies framed pictures or framed artwork above the bed.",
+            "criterion_2": "Specifies that there are two framed pictures."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q02",
+          "question": "Which specific design style did the user initially express interest in before considering their bedroom?",
+          "reference_answer": "Vintage glam",
+          "rubric": {
+            "criterion_1": "Identifies vintage glam as the style.",
+            "criterion_2": "Specifies vintage glam, rather than generic vintage or minimalist style."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q03",
+          "question": "What type of sofa is shown in the fifth image?",
+          "reference_answer": "A large, white sectional sofa",
+          "rubric": {
+            "criterion_1": "Identifies a sectional or L-shaped sofa.",
+            "criterion_2": "Describes it as large and white/light cream."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q04",
+          "question": "What design features does the coffee table in the sixth image have?",
+          "reference_answer": "It has a round shape, a dark top, and gold legs.",
+          "rubric": {
+            "criterion_1": "Identifies the round shape of the table(s).",
+            "criterion_2": "Identifies both the dark top and gold-colored legs/frames."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q05",
+          "question": "What specific design elements are visible in the vintage glam living room reference photo?",
+          "reference_answer": "The room features a large chandelier, patterned wallpaper, and heavy drapes.",
+          "rubric": {
+            "criterion_1": "Identifies the large chandelier or ornate chandeliers.",
+            "criterion_2": "Identifies both patterned wallpaper/walls and heavy/draped curtains."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q06",
+          "question": "How does the bedroom in the third image reflect a minimalist style?",
+          "reference_answer": "It features simple lines, neutral colors, and uncluttered surfaces.",
+          "rubric": {
+            "criterion_1": "Identifies simple lines and neutral colors (both).",
+            "criterion_2": "Identifies uncluttered surfaces or minimal decor."
+          },
+          "rubric_type": "content"
+        }
+      ],
+      "round_alias_map": {
+        "D4:1": "r001",
+        "D4:10": "r010",
+        "D4:11": "r011",
+        "D4:12": "r012",
+        "D4:13": "r013",
+        "D4:14": "r014",
+        "D4:15": "r015",
+        "D4:16": "r016",
+        "D4:17": "r017",
+        "D4:18": "r018",
+        "D4:19": "r019",
+        "D4:2": "r002",
+        "D4:3": "r003",
+        "D4:4": "r004",
+        "D4:5": "r005",
+        "D4:6": "r006",
+        "D4:7": "r007",
+        "D4:8": "r008",
+        "D4:9": "r009"
+      },
+      "rounds": [
+        {
+          "assistant": "I love that! It's so common for one creative project to spark a much bigger vision. Moving from individual decor items to anchoring furniture is definitely a big step, but it's where the room's personality really comes to life. I can absolutely help you connect those dots. To get a better sense of the space and the 'puzzle' you're solving, could you share a photo of your living room? That would be a great starting point.",
+          "image_ids": [],
+          "round_id": "r001",
+          "user": "Hi again! So, I actually started on those paper craft art pieces we talked about, and it's really highlighted how much I want to overhaul the whole living room. I've been looking at my sketches and a Pinterest board I made, but I'm struggling to see how to make the big pieces—like the sofa and a new media console—fit with the vibe I want. It's a bigger puzzle than I thought."
+        },
+        {
+          "assistant": "Hi! I'd be happy to help. Could you upload a picture of your living room so I can get a better sense of the space and give you some advice?",
+          "image_ids": [],
+          "round_id": "r002",
+          "user": "Hi, I want to renovate my living room. I have some ideas, but I'm not sure how to make them work."
+        },
+        {
+          "assistant": "Thanks for sharing! Your living room space looks nice. I noticed the walls are white, and the furniture is quite simple. Do you already have a style in mind, or are you still deciding?",
+          "image_ids": [
+            "i001"
+          ],
+          "round_id": "r003",
+          "user": "Here’s what my living room looks like right now."
+        },
+        {
+          "assistant": "Vintage glam style usually requires some high-end decorations and dramatic furniture, which could increase the cost. If you can share some reference photos of vintage glam living rooms, I can help you balance the budget and style.",
+          "image_ids": [],
+          "round_id": "r004",
+          "user": "I really like the vintage glam style, but my budget is limited, and I’m not sure if it suits my current living room."
+        },
+        {
+          "assistant": "These styles are indeed very elegant! To achieve vintage glam in your current space, you could consider using vintage-inspired decor, intricate wallpaper, and golden elements. Have you thought about using wallpaper to add a vintage vibe?",
+          "image_ids": [
+            "i002"
+          ],
+          "round_id": "r005",
+          "user": "Here are some vintage glam living room designs I found."
+        },
+        {
+          "assistant": "You could choose wallpaper with vintage elements but in lighter tones. This way, you can keep the vintage style without making the space feel too heavy. Additionally, you might want to use light curtains and soft furnishings to balance the atmosphere.",
+          "image_ids": [],
+          "round_id": "r006",
+          "user": "Wallpaper sounds good, but it might feel a bit heavy. Do you have any suggestions?"
+        },
+        {
+          "assistant": "That’s a great point. Could you upload a picture of your bedroom? I can help you figure out how to make the living room and bedroom work together without clashing in style.",
+          "image_ids": [],
+          "round_id": "r007",
+          "user": "I’m also thinking that vintage style might not go well with my bedroom’s minimalist style."
+        },
+        {
+          "assistant": "From this bedroom photo, it’s clear that your bedroom has a minimalist style, giving it a clean and tidy feel. To make the living room and bedroom more coordinated, minimalist style might be a better choice for the living room. Have you considered going for a minimalist style in the living room as well?",
+          "image_ids": [
+            "i003"
+          ],
+          "round_id": "r008",
+          "user": "Here’s what my bedroom looks like."
+        },
+        {
+          "assistant": "Minimalist style doesn’t have to be plain. The key is in the clever use of tones, materials, and lighting to enrich the space. If you’re up for it, you could share some minimalist living room images you like, and we can discuss specific design ideas.",
+          "image_ids": [],
+          "round_id": "r009",
+          "user": "Minimalist style does suit my bedroom, but won’t it be a bit too plain?"
+        },
+        {
+          "assistant": "This minimalist living room looks modern and cozy! If you like this style, consider using light-colored furniture and adding small plants and artwork. Since you were already thinking about adding easy-to-care-for plants like succulents at home, bringing a few of them into the living room—on the coffee table, TV console, or a side table—would fit this look perfectly. This will help keep it simple while adding depth to the space.",
+          "image_ids": [
+            "i004"
+          ],
+          "round_id": "r010",
+          "user": "Here’s a minimalist living room style I like. What do you think?"
+        },
+        {
+          "assistant": "The sofa is an important element in minimalist style. You could choose a sofa with simple lines in light gray, beige, or soft blue. If you have any particular sofa styles in mind, feel free to upload a picture, and we can discuss it further.",
+          "image_ids": [],
+          "round_id": "r011",
+          "user": "I really like these designs, but I’m not sure which sofa to choose."
+        },
+        {
+          "assistant": "This sofa is perfect for minimalist style. It has simple lines and soft colors. You can add some cozy cushions to enhance comfort. If you add a minimalist coffee table next to the sofa, it’ll make the space feel even more harmonious.",
+          "image_ids": [
+            "i005"
+          ],
+          "round_id": "r012",
+          "user": "Here’s a sofa I like. Does it fit the minimalist style?"
+        },
+        {
+          "assistant": "For a coffee table, you could go for a modern minimalist design, like one with a glass top or wooden elements. Do you have a few coffee table options in mind? If you do, you can upload them, and I can give you some pairing suggestions.",
+          "image_ids": [],
+          "round_id": "r013",
+          "user": "I haven’t decided on a coffee table yet. I want something simple but with a bit of design flair."
+        },
+        {
+          "assistant": "Perfect, a mood board is a fantastic way to organize ideas. I’m ready to take a look whenever you are.",
+          "image_ids": [],
+          "round_id": "r014",
+          "user": "That’s a great idea. I’ve been saving a few on a mood board. Let me find the one I’m leaning towards the most."
+        },
+        {
+          "assistant": "This coffee table has a very simple design. I really like the combination of wood and glass—it’s modern but still cozy. For your living room, I recommend choosing a smaller coffee table that doesn’t take up too much space.",
+          "image_ids": [
+            "i006"
+          ],
+          "round_id": "r015",
+          "user": "Here’s a coffee table I like. Does it fit the minimalist style?"
+        },
+        {
+          "assistant": "Plants would definitely add life to a minimalist living room. You could choose smaller plants, like hanging plants or small potted plants on the table.",
+          "image_ids": [],
+          "round_id": "r016",
+          "user": "Okay, I understand. Now I’m thinking about adding some plants to decorate the living room. Do you think plants would make the space more lively?"
+        },
+        {
+          "assistant": "Spider plants, air plants, and other small plants are perfect for minimalist spaces. They don’t take up much room but bring a touch of nature to the space. You could place them in corners or next to the sofa for some vibrant accents.",
+          "image_ids": [],
+          "round_id": "r017",
+          "user": "What small plants would be suitable for a minimalist style?"
+        },
+        {
+          "assistant": "For minimalist style, lighting fixtures are usually simple and have clean lines. You could choose pendant lights, floor lamps, or table lamps, but make sure the lighting is soft. Do you have any lighting designs you’ve already chosen? If you do, feel free to share, and we can review them together.",
+          "image_ids": [],
+          "round_id": "r018",
+          "user": "Great! Now I know what to choose for the plants and coffee table. What about lighting?"
+        },
+        {
+          "assistant": "This lighting fixture fits the minimalist style perfectly. It has simple lines and a modern feel. You could go for warm-toned lighting to create a cozy atmosphere. If you choose a pendant light, make sure the light isn’t too bright, so it doesn’t affect the overall ambiance.",
+          "image_ids": [
+            "i007"
+          ],
+          "round_id": "r019",
+          "user": "Here’s the lighting fixture I like. Does it fit the minimalist style?"
+        }
+      ]
+    },
+    {
+      "episode_alias": "ep03",
+      "image_alias_map": {
+        "D9:IMG_001": "i001",
+        "D9:IMG_002": "i002"
+      },
+      "original_images": [
+        {
+          "asset": "images/ep03_i001.jpg",
+          "bytes": 1808851,
+          "image_id": "i001",
+          "round_ids": [
+            "r002"
+          ],
+          "sha256": "1c46a7b4391be7ca826523d26d795339cfb7d0a5a8f3c2ff04e00e241229213b"
+        },
+        {
+          "asset": "images/ep03_i002.jpg",
+          "bytes": 458621,
+          "image_id": "i002",
+          "round_ids": [
+            "r004"
+          ],
+          "sha256": "78c3b5afe07b1da11e23f030ae86c6917709931784e49e453546ead2ef62b163"
+        }
+      ],
+      "proxy_probes": [
+        {
+          "probe_id": "Q01",
+          "question": "What distinct color illuminates the very top spire of the skyscraper in the first image?",
+          "reference_answer": "pink",
+          "rubric": {
+            "criterion_1": "Identifies pink or magenta as the illuminated color.",
+            "criterion_2": "Unambiguously identifies the top illumination as pink/magenta, without a contradictory alternative color."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q02",
+          "question": "What specific landmark in Singapore did the user recall standing near while looking out over the skyline?",
+          "reference_answer": "Marina Bay Sands",
+          "rubric": {
+            "criterion_1": "Identifies Marina Bay Sands (including the unambiguous abbreviation MBS).",
+            "criterion_2": "Unambiguously identifies Marina Bay Sands as the landmark, without substituting another landmark."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q03",
+          "question": "How does the user describe the relationship between finance and innovation?",
+          "reference_answer": "A circular system",
+          "rubric": {
+            "criterion_1": "Identifies a circular system or cycle.",
+            "criterion_2": "Specifically describes circularity or a reciprocal cycle between finance and innovation, without replacing it with a one-way relationship."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q04",
+          "question": "What is the user's dream for their fashion label?",
+          "reference_answer": "To establish a global sustainable fashion label that celebrates beauty and drives positive change",
+          "rubric": {
+            "criterion_1": "States the dream of establishing a global sustainable fashion label.",
+            "criterion_2": "States both celebrating beauty and driving positive change."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q05",
+          "question": "What distinctive feature connects the three towers of the hotel complex in the second image?",
+          "reference_answer": "A skybridge",
+          "rubric": {
+            "criterion_1": "Identifies the connecting skybridge, rooftop platform or equivalent structure.",
+            "criterion_2": "Specifies a connecting elevated/rooftop structure joining the three towers, not merely a generic roof or unrelated building feature."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q06",
+          "question": "What specific design element in the user's latest collection is inspired by Singapore's architecture?",
+          "reference_answer": "Digitally printed patterns",
+          "rubric": {
+            "criterion_1": "Identifies digitally printed patterns.",
+            "criterion_2": "Specifies the digital printing/pattern element, rather than generic architectural inspiration or natural fabrics alone."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q07",
+          "question": "What specific architectural feature of the building in the first image is illuminated with bright pink lights?",
+          "reference_answer": "The spire / top section",
+          "rubric": {
+            "criterion_1": "Identifies the spire or uppermost pointed section.",
+            "criterion_2": "Unambiguously identifies the top/spire as the illuminated feature, not the building generally or an alternative feature."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q08",
+          "question": "What does the user hope to create for young designers?",
+          "reference_answer": "A community that values creativity and consciousness equally",
+          "rubric": {
+            "criterion_1": "Identifies the goal of creating a community.",
+            "criterion_2": "States that it values creativity and consciousness equally (or both together on equal terms)."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q09",
+          "question": "What does the user say their latest collection blends?",
+          "reference_answer": "Natural fabrics with digitally printed patterns",
+          "rubric": {
+            "criterion_1": "Identifies natural fabrics.",
+            "criterion_2": "Identifies digitally printed patterns."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q10",
+          "question": "Which specific skyscraper in London did the user describe as seeming to pierce the clouds?",
+          "reference_answer": "The Shard",
+          "rubric": {
+            "criterion_1": "Identifies the Shard.",
+            "criterion_2": "Unambiguously identifies the Shard rather than another London skyscraper."
+          },
+          "rubric_type": "atomic"
+        }
+      ],
+      "round_alias_map": {
+        "D9:1": "r001",
+        "D9:10": "r010",
+        "D9:11": "r011",
+        "D9:12": "r012",
+        "D9:13": "r013",
+        "D9:14": "r014",
+        "D9:2": "r002",
+        "D9:3": "r003",
+        "D9:4": "r004",
+        "D9:5": "r005",
+        "D9:6": "r006",
+        "D9:7": "r007",
+        "D9:8": "r008",
+        "D9:9": "r009"
+      },
+      "rounds": [
+        {
+          "assistant": "Absolutely! London’s financial district has this fascinating balance between history and innovation. You can sense its centuries-old legacy, yet it’s constantly reinventing itself to stay relevant. What caught your attention the most during your time there?",
+          "image_ids": [],
+          "round_id": "r001",
+          "user": "I’ve been thinking a lot about how global finance is evolving, especially in cities like London and Singapore. When I visited London, the energy in the financial district was electrifying. It felt like the heartbeat of the city."
+        },
+        {
+          "assistant": "That’s such a great interpretation. The Shard is like a physical manifestation of London’s growth — grounded in tradition yet always reaching higher. It’s amazing how a building can embody a city’s financial confidence.",
+          "image_ids": [
+            "i001"
+          ],
+          "round_id": "r002",
+          "user": "The architecture really stood out to me — the blend of classic stone structures with modern glass skyscrapers. I still remember looking up at the Shard; it seemed to pierce the clouds. To me, it symbolizes ambition and forward momentum."
+        },
+        {
+          "assistant": "Singapore’s energy is distinct, isn’t it? It’s futuristic, efficient, and deeply interconnected. Its skyline feels like a statement about innovation and discipline. What was your impression of its financial landscape?",
+          "image_ids": [],
+          "round_id": "r003",
+          "user": "Exactly. That sense of upward motion inspires me as a designer. I often think of my collections in the same way — respecting heritage while experimenting with the future. Singapore, on the other hand, gave me a completely different feeling when I visited."
+        },
+        {
+          "assistant": "Marina Bay Sands is definitely an icon of modern ambition. It’s not just architecture; it’s a symbol of how vision and investment can reshape an entire nation. How do you see that spirit influencing your own work?",
+          "image_ids": [
+            "i002"
+          ],
+          "round_id": "r004",
+          "user": "It’s remarkable how seamlessly Singapore integrates technology into everyday life, including finance. I remember standing near Marina Bay Sands, looking out over the skyline — it felt like witnessing the future of urban design and progress."
+        },
+        {
+          "assistant": "That’s such a thoughtful synthesis. It’s like you’re translating economic and cultural philosophies into design language — timeless structure from London and technological precision from Singapore.",
+          "image_ids": [],
+          "round_id": "r005",
+          "user": "Both cities — London and Singapore — influence me deeply. London’s historical richness reminds me to honor craftsmanship, while Singapore’s forward-thinking energy encourages innovation. I’ve started incorporating both perspectives into my sustainable fashion collections."
+        },
+        {
+          "assistant": "That sounds incredible! It shows how design can bridge disciplines — art, technology, and even economics. Do you ever think about how the growth of global finance might influence sustainable fashion?",
+          "image_ids": [],
+          "round_id": "r006",
+          "user": "Exactly! For example, my latest collection blends natural fabrics with digitally printed patterns inspired by Singapore’s architecture. It’s my way of merging sustainability with the precision of modern engineering."
+        },
+        {
+          "assistant": "That’s a profound point. You’re right — sustainability and finance share a common thread: longevity. True value lies in what endures. Have you been exploring any partnerships to support that vision?",
+          "image_ids": [],
+          "round_id": "r007",
+          "user": "Definitely. Financial growth can empower sustainability. More investments mean more resources for research, ethical production, and green innovation. I think finance can become a force for good if it prioritizes long-term value over short-term profit."
+        },
+        {
+          "assistant": "That’s exciting! Finding partners who share your values can make all the difference. It’s like building a creative ecosystem — one that supports both artistry and responsibility.",
+          "image_ids": [],
+          "round_id": "r008",
+          "user": "Yes, actually. I’ve been meeting with a few investors who specialize in eco-conscious ventures. They’re interested in how design can influence consumer awareness. It feels like the beginning of something meaningful."
+        },
+        {
+          "assistant": "That’s such a powerful way to put it. The idea of circularity applies beautifully to both fashion and finance. It’s all about designing systems that regenerate rather than deplete.",
+          "image_ids": [],
+          "round_id": "r009",
+          "user": "Exactly. I think of it as a circular system — finance fuels innovation, and innovation gives back through sustainability. It’s a cycle that benefits everyone if managed with care."
+        },
+        {
+          "assistant": "That’s an insightful reflection. Both cities are living examples of how innovation and accountability can coexist. They’ve each built reputations on adaptability and purpose.",
+          "image_ids": [],
+          "round_id": "r010",
+          "user": "I couldn’t agree more. Looking back at my travels, I realize how much cities like London and Singapore have shaped my mindset — not just creatively but also strategically. They’ve shown me that progress doesn’t have to come at the cost of ethics."
+        },
+        {
+          "assistant": "That’s such an inspiring vision, Sophie. It captures everything you’ve been working toward — a harmony between artistry, responsibility, and ambition.",
+          "image_ids": [],
+          "round_id": "r011",
+          "user": "Yes, and that’s exactly the balance I strive for. My dream is to establish a global sustainable fashion label that not only celebrates beauty but also drives positive change — a brand that stands as firmly as London’s skyline and shines as brightly as Singapore’s lights."
+        },
+        {
+          "assistant": "That’s wonderful! Mentorship can multiply impact. With your experience and global perspective, you’ll be able to guide others to design not just for style but for sustainability.",
+          "image_ids": [],
+          "round_id": "r012",
+          "user": "Thank you. It feels like this journey — from my travels to my collections — has been preparing me for that next step. I’m planning to launch an initiative that supports young designers in creating sustainable fashion startups."
+        },
+        {
+          "assistant": "Beautifully said. It’s the perfect synthesis of your journey — from inspiration to influence. London gave you resilience, Singapore gave you innovation, and together, they’ve shaped your philosophy as a designer and a leader.",
+          "image_ids": [],
+          "round_id": "r013",
+          "user": "That’s my hope. I want to create a community that values creativity and consciousness equally. If finance can empower that movement — just like it drives the growth of cities — then fashion truly can become a global language for change."
+        },
+        {
+          "assistant": "That’s the essence of meaningful art — creation that unites rather than divides. Your journey from fashion to purpose truly mirrors the evolution of global cities themselves: grounded, evolving, and full of hope.",
+          "image_ids": [],
+          "round_id": "r014",
+          "user": "Exactly. It’s amazing how travel and reflection can reveal what really matters. I used to design to express myself; now I design to connect — with people, cultures, and the planet itself."
+        }
+      ]
+    },
+    {
+      "episode_alias": "ep04",
+      "image_alias_map": {
+        "D1:IMG_001": "i001",
+        "D1:IMG_002": "i002"
+      },
+      "original_images": [
+        {
+          "asset": "images/ep04_i001.jpg",
+          "bytes": 19881,
+          "image_id": "i001",
+          "round_ids": [
+            "r002"
+          ],
+          "sha256": "582a8883828d02ab019b1d10e7abdd4a2d885b0b4f0fcff8317bdc1c5ef90745"
+        },
+        {
+          "asset": "images/ep04_i002.jpg",
+          "bytes": 27096,
+          "image_id": "i002",
+          "round_ids": [
+            "r007"
+          ],
+          "sha256": "eb620d3314369a03d8d29a765e2ac61583671a07644be7ccec309b37dc4d7f56"
+        }
+      ],
+      "proxy_probes": [
+        {
+          "probe_id": "Q01",
+          "question": "Which specific regulation is mentioned by the user as playing a vital role in ensuring companies handle personal data responsibly?",
+          "reference_answer": "GDPR",
+          "rubric": {
+            "criterion_1": "Identifies GDPR or the General Data Protection Regulation.",
+            "criterion_2": "Unambiguously identifies GDPR as the regulation, without substituting a different law."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q02",
+          "question": "What does the assistant state is eroded by data breaches, in addition to security?",
+          "reference_answer": "Trust",
+          "rubric": {
+            "criterion_1": "Identifies trust as what is eroded.",
+            "criterion_2": "Unambiguously identifies trust rather than replacing it with another consequence such as security or privacy."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q03",
+          "question": "What specific phrase is displayed in large letters on the digital interface shown in the first image?",
+          "reference_answer": "DATA PROTECTION",
+          "rubric": {
+            "criterion_1": "Identifies the phrase DATA PROTECTION.",
+            "criterion_2": "Gives both words as the displayed phrase, without substituting another displayed label."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q04",
+          "question": "What three specific methods does the user suggest individuals can use to protect their privacy?",
+          "reference_answer": "Strong passwords, two-factor authentication, and secure networks",
+          "rubric": {
+            "criterion_1": "Identifies strong passwords and two-factor authentication (both).",
+            "criterion_2": "Identifies use of secure networks."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q05",
+          "question": "According to the assistant, what does encryption transform privacy into?",
+          "reference_answer": "A mathematical guarantee",
+          "rubric": {
+            "criterion_1": "Identifies a mathematical guarantee as the metaphor.",
+            "criterion_2": "Specifically identifies a mathematical guarantee, rather than only a generic promise or protection."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q06",
+          "question": "According to the assistant, what concept evolves into something larger when algorithms begin to interpret personal data?",
+          "reference_answer": "The ethics of privacy",
+          "rubric": {
+            "criterion_1": "Identifies the ethics of privacy.",
+            "criterion_2": "Identifies the ethics of privacy as the concept that evolves, not the ethics of responsibility as its resulting concept."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q07",
+          "question": "What specific word is written inside the padlock icon in the second image?",
+          "reference_answer": "LOCKED",
+          "rubric": {
+            "criterion_1": "Identifies LOCKED as the word in the padlock.",
+            "criterion_2": "Unambiguously gives LOCKED as the displayed word, without substituting another label."
+          },
+          "rubric_type": "atomic"
+        }
+      ],
+      "round_alias_map": {
+        "D1:1": "r001",
+        "D1:10": "r010",
+        "D1:11": "r011",
+        "D1:12": "r012",
+        "D1:2": "r002",
+        "D1:3": "r003",
+        "D1:4": "r004",
+        "D1:5": "r005",
+        "D1:6": "r006",
+        "D1:7": "r007",
+        "D1:8": "r008",
+        "D1:9": "r009"
+      },
+      "rounds": [
+        {
+          "assistant": "That’s an insightful observation. In the digital era, data is not just information — it’s an extension of identity. That makes privacy not merely a technical issue, but a deeply human one.",
+          "image_ids": [],
+          "round_id": "r001",
+          "user": "It’s remarkable how much of our identity now lives online — our memories, medical records, even our habits. Sometimes it feels like our data has become a mirror of who we are."
+        },
+        {
+          "assistant": "It’s true. With the rise of cyber threats and pervasive data collection, protecting personal information has become a cornerstone of digital trust.",
+          "image_ids": [
+            "i001"
+          ],
+          "round_id": "r002",
+          "user": "Digital privacy is becoming increasingly important, as more of our personal information is stored and shared online."
+        },
+        {
+          "assistant": "Exactly. Encryption transforms privacy from a promise into a mathematical guarantee — one of the few true shields in cyberspace.",
+          "image_ids": [],
+          "round_id": "r003",
+          "user": "One of the best ways to protect digital privacy is through encryption, which ensures that data remains unreadable without the proper key."
+        },
+        {
+          "assistant": "These frameworks are crucial. They remind institutions that privacy isn’t optional — it’s a right, central to public trust and accountability.",
+          "image_ids": [],
+          "round_id": "r004",
+          "user": "Data protection laws, such as GDPR, play a vital role in ensuring companies handle personal data responsibly and securely."
+        },
+        {
+          "assistant": "That’s a significant challenge. The opacity of digital systems means people often trade their privacy for convenience without realizing the cost.",
+          "image_ids": [],
+          "round_id": "r005",
+          "user": "However, there’s still a gap in public awareness about how data is being collected, shared, and used by companies."
+        },
+        {
+          "assistant": "Transparency transforms protection into partnership — it empowers users to make informed choices about the digital systems they rely on.",
+          "image_ids": [],
+          "round_id": "r006",
+          "user": "It’s crucial for businesses to not only protect data but also be transparent about their data practices, building trust with consumers."
+        },
+        {
+          "assistant": "Absolutely. Personal vigilance complements institutional responsibility — both are needed for genuine digital safety.",
+          "image_ids": [
+            "i002"
+          ],
+          "round_id": "r007",
+          "user": "On an individual level, people can also protect their privacy by using strong passwords, two-factor authentication, and secure networks."
+        },
+        {
+          "assistant": "Indeed. These tools shift the balance of power back toward the individual, reminding us that digital freedom begins with digital literacy.",
+          "image_ids": [],
+          "round_id": "r008",
+          "user": "The rise of privacy-focused technologies, such as VPNs and encrypted messaging apps, is empowering people to take control over their digital privacy."
+        },
+        {
+          "assistant": "Each breach erodes more than security — it erodes trust. And once trust is lost, rebuilding it becomes far harder than encrypting a file.",
+          "image_ids": [],
+          "round_id": "r009",
+          "user": "Data breaches have become more common, and the consequences of personal data being compromised can be severe."
+        },
+        {
+          "assistant": "True. Regulation must evolve as fast as innovation does — otherwise the gap between what’s possible and what’s protected keeps widening.",
+          "image_ids": [],
+          "round_id": "r010",
+          "user": "Governments and organizations need to continue strengthening privacy laws to keep pace with emerging technology and protect citizens’ data."
+        },
+        {
+          "assistant": "That balance defines our digital era. The question isn’t just how to protect data, but how to preserve humanity in a world run by data.",
+          "image_ids": [],
+          "round_id": "r011",
+          "user": "Ultimately, digital privacy is about balancing convenience and security, ensuring that personal information is protected while still enjoying the benefits of technology."
+        },
+        {
+          "assistant": "That’s a profound question. The moment algorithms begin to interpret or act on personal data, the ethics of privacy evolve into something much larger — the ethics of responsibility. Perhaps that’s where our next discussion should lead.",
+          "image_ids": [],
+          "round_id": "r012",
+          "user": "It makes me wonder — if privacy is the foundation of trust, what happens when we begin entrusting machines with decisions about our lives, like in medicine or law?"
+        }
+      ]
+    },
+    {
+      "episode_alias": "ep05",
+      "image_alias_map": {
+        "D3:IMG_001": "i001",
+        "D3:IMG_002": "i002"
+      },
+      "original_images": [
+        {
+          "asset": "images/ep05_i001.jpg",
+          "bytes": 7532769,
+          "image_id": "i001",
+          "round_ids": [
+            "r006"
+          ],
+          "sha256": "55ed779633aeed5653ba0c06c0d51fb096f2e99075c86f143a13100745955928"
+        },
+        {
+          "asset": "images/ep05_i002.jpg",
+          "bytes": 4316926,
+          "image_id": "i002",
+          "round_ids": [
+            "r009"
+          ],
+          "sha256": "5958816c25409a7c01b0a0a0e001f24d3588dc9f7ae588169ecf3b66e1822abe"
+        }
+      ],
+      "proxy_probes": [
+        {
+          "probe_id": "Q01",
+          "question": "What specific subject matter is the novel the user brought along about?",
+          "reference_answer": "Cross-cultural communication",
+          "rubric": {
+            "criterion_1": "Identifies cross-cultural communication as the subject.",
+            "criterion_2": "Specifically identifies communication across cultures, rather than only travel, culture, or global perspectives generally."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q02",
+          "question": "What is the name displayed on the sign above the bookstore window?",
+          "reference_answer": "GALIGNANI",
+          "rubric": {
+            "criterion_1": "Identifies Galignani as the bookstore name, accepting capitalization differences.",
+            "criterion_2": "Unambiguously identifies Galignani, without naming another shop as an alternative answer."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q03",
+          "question": "According to the plaque on the wall, what distinction does this bookstore hold?",
+          "reference_answer": "It is the first English bookshop established on the continent.",
+          "rubric": {
+            "criterion_1": "States that the shop was the first English bookshop.",
+            "criterion_2": "States that this distinction concerns establishment on the continent (continental Europe)."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q04",
+          "question": "What observation did the user make about how Parisians manage their daily routines?",
+          "reference_answer": "Their sense of pace feels intentional, not rushed.",
+          "rubric": {
+            "criterion_1": "Describes the pace as intentional or deliberate.",
+            "criterion_2": "Describes the pace as not rushed or unhurried."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q05",
+          "question": "What name does the assistant use to address the user in the final message of the conversation?",
+          "reference_answer": "Maria",
+          "rubric": {
+            "criterion_1": "Identifies Maria as the name used in the final assistant message.",
+            "criterion_2": "Unambiguously identifies Maria, without giving a different name as an alternative."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q06",
+          "question": "What specific type of grid pattern is visible on the paper in the first image?",
+          "reference_answer": "Graph paper",
+          "rubric": {
+            "criterion_1": "Identifies graph/grid paper.",
+            "criterion_2": "Specifies a square grid or clearly identifies squared graph paper rather than ruled or blank paper."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q07",
+          "question": "What does the user feel travel is about, beyond just places?",
+          "reference_answer": "Perspective",
+          "rubric": {
+            "criterion_1": "Identifies perspective or a change in perspective.",
+            "criterion_2": "Unambiguously identifies perspective as the point beyond places, rather than an unrelated travel benefit."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q08",
+          "question": "What does the user believe progress sometimes requires instead of movement?",
+          "reference_answer": "Awareness",
+          "rubric": {
+            "criterion_1": "Identifies awareness as what progress sometimes requires.",
+            "criterion_2": "Unambiguously identifies awareness rather than movement or a different proposed requirement."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q09",
+          "question": "What activity did the user mention doing with their old notebook earlier in the evening?",
+          "reference_answer": "Sketching the city skyline",
+          "rubric": {
+            "criterion_1": "Identifies sketching or drawing with the notebook.",
+            "criterion_2": "Identifies the city skyline as what was sketched."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q10",
+          "question": "What language does the user consider buying a book in?",
+          "reference_answer": "French",
+          "rubric": {
+            "criterion_1": "Identifies French as the contemplated language.",
+            "criterion_2": "Unambiguously identifies French, without substituting another language."
+          },
+          "rubric_type": "atomic"
+        }
+      ],
+      "round_alias_map": {
+        "D3:1": "r001",
+        "D3:10": "r010",
+        "D3:11": "r011",
+        "D3:12": "r012",
+        "D3:13": "r013",
+        "D3:2": "r002",
+        "D3:3": "r003",
+        "D3:4": "r004",
+        "D3:5": "r005",
+        "D3:6": "r006",
+        "D3:7": "r007",
+        "D3:8": "r008",
+        "D3:9": "r009"
+      },
+      "rounds": [
+        {
+          "assistant": "Absolutely. A quiet evening with a book can feel like the perfect counterbalance to a full day of discovery.",
+          "image_ids": [],
+          "round_id": "r001",
+          "user": "Tonight feels unusually peaceful. After walking around Paris all day, I just want to unwind with a good book. Do you ever get that feeling after a long day of exploring?"
+        },
+        {
+          "assistant": "That sounds like a great pairing—your experiences today probably make the book even more vivid.",
+          "image_ids": [],
+          "round_id": "r002",
+          "user": "I brought along a novel about cross-cultural communication. It’s funny how reading about global perspectives while traveling gives everything extra meaning."
+        },
+        {
+          "assistant": "It aligns beautifully with your reflective personality. Paris has a way of slowing the mind despite being a major city.",
+          "image_ids": [],
+          "round_id": "r003",
+          "user": "Yes, especially after observing how Parisians manage their daily routines. Their sense of pace feels intentional, not rushed."
+        },
+        {
+          "assistant": "Your ability to reflect on these contrasts is one of your strengths—as a mentor and as a financial strategist.",
+          "image_ids": [],
+          "round_id": "r004",
+          "user": "Exactly. It also makes me think about my team back home. We often prioritize efficiency, but not always balance."
+        },
+        {
+          "assistant": "Very true. People often forget that financial strategies are shaped by human behavior, culture, and values.",
+          "image_ids": [],
+          "round_id": "r005",
+          "user": "Thank you. I want to encourage them to see beyond spreadsheets sometimes. There’s creativity in finance too."
+        },
+        {
+          "assistant": "That sounds lovely! Sketching is such a mindful way to capture your emotional impression of a place.",
+          "image_ids": [
+            "i001"
+          ],
+          "round_id": "r006",
+          "user": "While reading earlier, I paused to sketch a little bit of the city skyline from my window with my old notebook. It felt grounding."
+        },
+        {
+          "assistant": "I do. Reflection builds clarity, and clarity supports better long-term decisions—especially in your field.",
+          "image_ids": [],
+          "round_id": "r007",
+          "user": "Do you think reflective activities like that help make someone better at strategic thinking?"
+        },
+        {
+          "assistant": "That’s beautifully put. Growth can come from quiet evenings just as much as from big adventures.",
+          "image_ids": [],
+          "round_id": "r008",
+          "user": "I guess this trip is teaching me that progress doesn’t always require movement. Sometimes it just requires awareness."
+        },
+        {
+          "assistant": "That’s a wonderful idea! Bookstores reveal so much about a culture’s interests and aspirations.",
+          "image_ids": [
+            "i002"
+          ],
+          "round_id": "r009",
+          "user": "I might visit a local bookstore tomorrow. I love seeing what people in different countries like to read."
+        },
+        {
+          "assistant": "And a meaningful souvenir. A book always carries more personal value than a typical gift.",
+          "image_ids": [],
+          "round_id": "r010",
+          "user": "Maybe I’ll buy something in French. Even if I read slowly, it’ll be a nice challenge."
+        },
+        {
+          "assistant": "That aligns perfectly with your career goals in developing sustainable and inclusive strategies.",
+          "image_ids": [],
+          "round_id": "r011",
+          "user": "You’re right. Plus, reading different cultural narratives might help me think more inclusively at work."
+        },
+        {
+          "assistant": "Exactly. And your reflections show how deeply you engage with your experiences.",
+          "image_ids": [],
+          "round_id": "r012",
+          "user": "I feel centered tonight. It’s a good reminder that travel isn’t just about places—it’s about perspective."
+        },
+        {
+          "assistant": "Always here for you, Maria. I’m glad the night brought you a moment of stillness.",
+          "image_ids": [],
+          "round_id": "r013",
+          "user": "Thanks for listening. This calm evening actually means a lot after such an eventful day."
+        }
+      ]
+    },
+    {
+      "episode_alias": "ep06",
+      "image_alias_map": {
+        "D3:IMG_001": "i001",
+        "D3:IMG_002": "i002"
+      },
+      "original_images": [
+        {
+          "asset": "images/ep06_i001.jpg",
+          "bytes": 66918,
+          "image_id": "i001",
+          "round_ids": [
+            "r001"
+          ],
+          "sha256": "5c42764ca483c4ec22f62dcafc8ccf89a2d2e6104d9ec9c981a79788be84dc36"
+        },
+        {
+          "asset": "images/ep06_i002.jpg",
+          "bytes": 21702,
+          "image_id": "i002",
+          "round_ids": [
+            "r006"
+          ],
+          "sha256": "401a7392cf6656d02c9cfb5c890549da56e220afd0d09e83dcc5c268f44c615f"
+        }
+      ],
+      "proxy_probes": [
+        {
+          "probe_id": "Q01",
+          "question": "What specific control does blockchain allow patients to maintain over their health data?",
+          "reference_answer": "The ability to grant and revoke access to different healthcare providers at any time.",
+          "rubric": {
+            "criterion_1": "States that patients can grant access to healthcare providers.",
+            "criterion_2": "States that patients can revoke that access at any time (or as they choose)."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q02",
+          "question": "According to the conversation, how does blockchain technology specifically transform healthcare data security?",
+          "reference_answer": "By ensuring patient data is stored in a secure, immutable way and preventing unauthorized access.",
+          "rubric": {
+            "criterion_1": "States that patient data are stored securely and immutably (both).",
+            "criterion_2": "States prevention of unauthorized access as part of the described security transformation."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q03",
+          "question": "What function do smart contracts serve regarding data sharing agreements in the context of blockchain healthcare?",
+          "reference_answer": "They automate data sharing agreements to ensure compliance with regulations while maintaining patient privacy.",
+          "rubric": {
+            "criterion_1": "States that smart contracts automate data-sharing agreements.",
+            "criterion_2": "States both regulatory compliance and maintenance of patient privacy."
+          },
+          "rubric_type": "content"
+        },
+        {
+          "probe_id": "Q04",
+          "question": "What mechanism is described as automating data sharing agreements to ensure regulatory compliance?",
+          "reference_answer": "Smart contracts",
+          "rubric": {
+            "criterion_1": "Identifies smart contracts as the mechanism.",
+            "criterion_2": "Specifies smart contracts rather than generic blockchain or encryption alone."
+          },
+          "rubric_type": "atomic"
+        },
+        {
+          "probe_id": "Q05",
+          "question": "According to the conversation, what specific feature of blockchain provides an audit trail that increases trust?",
+          "reference_answer": "Transparent records",
+          "rubric": {
+            "criterion_1": "Identifies transparent records or a transparent log as the feature.",
+            "criterion_2": "Specifically identifies record transparency rather than generic blockchain security or immutability."
+          },
+          "rubric_type": "atomic"
+        }
+      ],
+      "round_alias_map": {
+        "D3:1": "r001",
+        "D3:10": "r010",
+        "D3:11": "r011",
+        "D3:2": "r002",
+        "D3:3": "r003",
+        "D3:4": "r004",
+        "D3:5": "r005",
+        "D3:6": "r006",
+        "D3:7": "r007",
+        "D3:8": "r008",
+        "D3:9": "r009"
+      },
+      "rounds": [
+        {
+          "assistant": "That's impressive! Blockchain could offer healthcare a new level of data integrity.",
+          "image_ids": [
+            "i001"
+          ],
+          "round_id": "r001",
+          "user": "As we mentioned before, blockchain technology is transforming healthcare data security by ensuring that patient data is stored in a secure, immutable way, preventing unauthorized access."
+        },
+        {
+          "assistant": "That’s a huge advantage, especially given how vulnerable centralized systems can be.",
+          "image_ids": [],
+          "round_id": "r002",
+          "user": "By decentralizing healthcare data, blockchain eliminates the risks associated with centralized databases, reducing the likelihood of data breaches."
+        },
+        {
+          "assistant": "Having a transparent log of who accessed the data definitely increases accountability.",
+          "image_ids": [],
+          "round_id": "r003",
+          "user": "Blockchain’s ability to provide transparent records means that every access to patient data is logged, offering an audit trail that increases trust."
+        },
+        {
+          "assistant": "That’s a big step forward in protecting sensitive patient information.",
+          "image_ids": [],
+          "round_id": "r004",
+          "user": "Furthermore, blockchain ensures that only authorized individuals can access specific health data through encrypted keys, making it much harder for hackers to compromise."
+        },
+        {
+          "assistant": "That’s a great way to make data-sharing both secure and efficient.",
+          "image_ids": [],
+          "round_id": "r005",
+          "user": "Smart contracts on the blockchain can automate data sharing agreements, ensuring that healthcare providers comply with regulations while maintaining patient privacy."
+        },
+        {
+          "assistant": "That level of control is empowering for patients, especially when it comes to their personal health information.",
+          "image_ids": [
+            "i002"
+          ],
+          "round_id": "r006",
+          "user": "Blockchain also allows patients to maintain control of their health data, giving them the ability to grant and revoke access to different healthcare providers at any time."
+        },
+        {
+          "assistant": "It’s great that patients could make more informed choices about who has access to their health data.",
+          "image_ids": [],
+          "round_id": "r007",
+          "user": "This level of patient autonomy could lead to more informed decision-making, as patients can ensure their data is only shared with trusted medical professionals."
+        },
+        {
+          "assistant": "It’s reassuring to know that healthcare systems could be more resilient against fraud.",
+          "image_ids": [],
+          "round_id": "r008",
+          "user": "Blockchain could also help eliminate fraudulent medical records by verifying the integrity of patient data, ensuring that no one can tamper with health information."
+        },
+        {
+          "assistant": "I agree. It could transform how healthcare providers operate while improving patient outcomes.",
+          "image_ids": [],
+          "round_id": "r009",
+          "user": "The adoption of blockchain in healthcare could lead to a more secure, efficient, and patient-centric system that ultimately improves the quality of care."
+        },
+        {
+          "assistant": "The future of blockchain in healthcare looks very promising, especially with all the potential benefits it brings.",
+          "image_ids": [],
+          "round_id": "r010",
+          "user": "As blockchain continues to evolve, we could see even more innovative applications that further enhance data security and streamline healthcare processes."
+        },
+        {
+          "assistant": "Exactly. The trade-offs between regulation, incentives, and market structure don’t just shape healthcare tech—they mirror broader economic ideologies. In the future, Let’s map these ideas to the major schools of economic thought to frame the adoption paths next.",
+          "image_ids": [],
+          "round_id": "r011",
+          "user": "Stepping back, these technical choices seem to reflect bigger questions about how innovation should spread across an economy."
+        }
+      ]
+    }
+  ],
+  "model_calls": 0,
+  "packet_id": "8a1cc1ec3678bfefd70b0cb6dc5924581e16589adebeb2add66064090b3baef5",
+  "protocol": "bamo-h7e-target-transfer-v1",
+  "review_rules": {
+    "novelty": "compare target answer propositions against all 50 locked proxy probes in same episode; semantically equivalent question/answer proposition excluded from primary novel subset but retained in separately reported overlap diagnostic; ambiguous novelty excluded from primary; no replacements",
+    "rubric": "two fixed binary content criteria with semantic paraphrases; atomic nested precision implies core identification; yes/no/uncertain; each 0.5; lock before inference; no allocation or reward in judging packet; single model-assisted reviewer, not independent human validation",
+    "rule": "before target inference: validate question, reference and answerability using complete selected session and original images only; reject cross-session, missing/ambiguous reference, unsupported answer, questions requiring external information or query image, unresolved alias mapping; report reasons and all denominators"
+  },
+  "source_locks": {
+    "candidates_sha256": "55130c2cc5e8f41c3ca0996709f706b0878915b6ec361bdf5390b7d359108b7c",
+    "cohort_sha256": "7f36e4f3ff0f618a96709b87139a397c679e015533d787ce22c817b1e8e1e5bd",
+    "decision_lock_sha256": "1c4abc5956bd7412a5a3d3b1bd137797f201d31904851bf8c9adb31407cb52ff",
+    "generation_archive_sha256": "ede6a707d55093844641fc4dd172f0c70ba18709434280c0bdfbf5043e6d7596",
+    "inventory_summary_sha256": "52f572b89dd5ee3d559e4a1df0a39e9ad8a901ecd86ce87fdbf0a4f95062b7a6",
+    "oracle_archive_sha256": "7bde7623335a44088c3ae362eada0a3f54972cd848f6ff741caf04a9a8966bc4",
+    "protocol_sha256": "a5db21a07832ef4254fbda13ff5aa6c7845c4a78672dec762c0867e4db2ab632",
+    "source_hashes": {
+      "Entrepreneurship_Blockchain_Economics_Logistics_Nature.json": "c869195883d786b12c1ec984ca12a2b061c0aea2b5feb7f1d19cc0070392bf5b",
+      "Global_Travel_Cultural_Sightseeing.json": "775871b984df79969ac9e50d0497642d49eaa203ab09937127d6358dc7a17037",
+      "Global_Travel_Sustainable_Fashion_Design.json": "e8c5e8c36d559a25172204af98a1a012db580115061f5b1609e9d4b7b850b5d8",
+      "Real_Estate_Home_Decor_DIY_Lifestyle.json": "ace411b22e74f80f9e25e5bf12279133b9895e2f38c9347581ae45541b740fcd",
+      "Technology_Ethics_Future_Society.json": "11d931289ddd6bd9bd59a5564ccf6494d4ef59a10cdc5f320fbcf4a863c27fa2"
+    }
+  },
+  "stage": "target_semantic_review_pending",
+  "targets": [
+    {
+      "clue_aliases": [
+        "r002",
+        "r003",
+        "r004",
+        "r006"
+      ],
+      "clue_rounds": [
+        "D5:2",
+        "D5:3",
+        "D5:4",
+        "D5:6"
+      ],
+      "episode_alias": "ep01",
+      "episode_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D5",
+      "point": "FR",
+      "query_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::qa_0022",
+      "question": "What are the key benefits of cryptocurrencies have been mentioned?",
+      "reference_answer": "Cryptocurrencies offer decentralized alternatives to traditional banking systems, reduce inflation risks and government manipulation, provide transparency and security through blockchain technology, and offer faster, cheaper transactions across borders.",
+      "source_qa_index": 22,
+      "target_id": "T001",
+      "text_valid": true
+    },
+    {
+      "clue_aliases": [
+        "r005"
+      ],
+      "clue_rounds": [
+        "D5:5"
+      ],
+      "episode_alias": "ep01",
+      "episode_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D5",
+      "point": "VS",
+      "query_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::qa_0024",
+      "question": "Which image represents the discussion on the concept of managing cryptocurrencies?",
+      "reference_answer": "D5:IMG_002",
+      "source_qa_index": 24,
+      "target_id": "T002",
+      "text_valid": true
+    },
+    {
+      "clue_aliases": [
+        "r010"
+      ],
+      "clue_rounds": [
+        "D4:10"
+      ],
+      "episode_alias": "ep02",
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D4",
+      "point": "VS",
+      "query_id": "Real_Estate_Home_Decor_DIY_Lifestyle::qa_0016",
+      "question": "In which picture shared did the user show a reference for a minimalist style living room?",
+      "reference_answer": "D4:IMG_004",
+      "source_qa_index": 16,
+      "target_id": "T003",
+      "text_valid": true
+    },
+    {
+      "clue_aliases": [
+        "r001",
+        "r005",
+        "r007"
+      ],
+      "clue_rounds": [
+        "D9:1",
+        "D9:5",
+        "D9:7"
+      ],
+      "episode_alias": "ep03",
+      "episode_id": "Global_Travel_Sustainable_Fashion_Design::D9",
+      "point": "MR",
+      "query_id": "Global_Travel_Sustainable_Fashion_Design::qa_0077",
+      "question": "What two cities did Sophie compare in terms of their financial advancements? Please list them in the order that Sophie visited in her trip.",
+      "reference_answer": "Singapore and London.",
+      "source_qa_index": 77,
+      "target_id": "T004",
+      "text_valid": true
+    },
+    {
+      "clue_aliases": [
+        "r003",
+        "r004",
+        "r007"
+      ],
+      "clue_rounds": [
+        "D1:3",
+        "D1:4",
+        "D1:7"
+      ],
+      "episode_alias": "ep04",
+      "episode_id": "Technology_Ethics_Future_Society::D1",
+      "point": "FR",
+      "query_id": "Technology_Ethics_Future_Society::qa_0000",
+      "question": "Please list the methods of protecting digital privacy mentioned by the user.",
+      "reference_answer": "The user mentions encryption, data protection laws (like GDPR), using strong passwords, two-factor authentication, and secure networks as ways to protect digital privacy.",
+      "source_qa_index": 0,
+      "target_id": "T005",
+      "text_valid": true
+    },
+    {
+      "clue_aliases": [
+        "r004"
+      ],
+      "clue_rounds": [
+        "D1:4"
+      ],
+      "episode_alias": "ep04",
+      "episode_id": "Technology_Ethics_Future_Society::D1",
+      "point": "MR",
+      "query_id": "Technology_Ethics_Future_Society::qa_0001",
+      "question": "Do you remember what Elias said about data protection laws like GDPR?",
+      "reference_answer": "Elias mentioned that data protection laws such as GDPR are vital in ensuring that companies handle personal data responsibly and securely.",
+      "source_qa_index": 1,
+      "target_id": "T006",
+      "text_valid": true
+    },
+    {
+      "clue_aliases": [
+        "r002",
+        "r003"
+      ],
+      "clue_rounds": [
+        "D1:2",
+        "D1:3"
+      ],
+      "episode_alias": "ep04",
+      "episode_id": "Technology_Ethics_Future_Society::D1",
+      "point": "VS",
+      "query_id": "Technology_Ethics_Future_Society::qa_0002",
+      "question": "Which image shown represents the description of encryption and data protection?",
+      "reference_answer": "D1:IMG_001",
+      "source_qa_index": 2,
+      "target_id": "T007",
+      "text_valid": true
+    },
+    {
+      "clue_aliases": [
+        "r002"
+      ],
+      "clue_rounds": [
+        "D3:2"
+      ],
+      "episode_alias": "ep05",
+      "episode_id": "Global_Travel_Cultural_Sightseeing::D3",
+      "point": "FR",
+      "query_id": "Global_Travel_Cultural_Sightseeing::qa_0014",
+      "question": "What book did Maria bring along to read during her evening in Paris?",
+      "reference_answer": "A novel about cross-cultural communication.",
+      "source_qa_index": 14,
+      "target_id": "T008",
+      "text_valid": true
+    },
+    {
+      "clue_aliases": [
+        "r006"
+      ],
+      "clue_rounds": [
+        "D3:6"
+      ],
+      "episode_alias": "ep05",
+      "episode_id": "Global_Travel_Cultural_Sightseeing::D3",
+      "point": "MR",
+      "query_id": "Global_Travel_Cultural_Sightseeing::qa_0015",
+      "question": "What activity did Maria do from her window that she described as grounding?",
+      "reference_answer": "She sketched a little bit of the city skyline with her old notebook.",
+      "source_qa_index": 15,
+      "target_id": "T009",
+      "text_valid": true
+    },
+    {
+      "clue_aliases": [
+        "r006"
+      ],
+      "clue_rounds": [
+        "D3:6"
+      ],
+      "episode_alias": "ep05",
+      "episode_id": "Global_Travel_Cultural_Sightseeing::D3",
+      "point": "VS",
+      "query_id": "Global_Travel_Cultural_Sightseeing::qa_0017",
+      "question": "Which image shows the notebook Maria used to sketch the Paris skyline?",
+      "reference_answer": "D3:IMG_001",
+      "source_qa_index": 17,
+      "target_id": "T010",
+      "text_valid": true
+    },
+    {
+      "clue_aliases": [
+        "r009"
+      ],
+      "clue_rounds": [
+        "D3:9"
+      ],
+      "episode_alias": "ep05",
+      "episode_id": "Global_Travel_Cultural_Sightseeing::D3",
+      "point": "VS",
+      "query_id": "Global_Travel_Cultural_Sightseeing::qa_0018",
+      "question": "Which image shows the bookstore Maria is interested in visiting?",
+      "reference_answer": "D3:IMG_002",
+      "source_qa_index": 18,
+      "target_id": "T011",
+      "text_valid": true
+    },
+    {
+      "clue_aliases": [
+        "r002"
+      ],
+      "clue_rounds": [
+        "D3:2"
+      ],
+      "episode_alias": "ep06",
+      "episode_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D3",
+      "point": "FR",
+      "query_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::qa_0015",
+      "question": "Do you remember what Alex said earlier about blockchain’s role in reducing healthcare data breaches?",
+      "reference_answer": "Alex mentioned that by decentralizing healthcare data, blockchain eliminates the risks associated with centralized databases, thus reducing the likelihood of data breaches.",
+      "source_qa_index": 15,
+      "target_id": "T012",
+      "text_valid": true
+    }
+  ]
+}

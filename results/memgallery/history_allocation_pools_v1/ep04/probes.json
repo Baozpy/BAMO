@@ -1,0 +1,217 @@
+[
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 122,
+        "source_id": "r004:user",
+        "start": 0,
+        "support": "Data protection laws, such as GDPR, play a vital role in ensuring companies handle personal data responsibly and securely.",
+        "unit_id": "r004:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:user"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q01",
+    "question": "Which specific regulation is mentioned by the user as playing a vital role in ensuring companies handle personal data responsibly?",
+    "reference_answer": "GDPR",
+    "rubric": {
+      "criterion_1": "Identifies GDPR or the General Data Protection Regulation.",
+      "criterion_2": "Unambiguously identifies GDPR as the regulation, without substituting a different law."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "gdpr"
+    ],
+    "source_probe_id": "ep04:direct_generation:04",
+    "source_review_id": "P007"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 56,
+        "source_id": "r009:assistant",
+        "start": 0,
+        "support": "Each breach erodes more than security — it erodes trust.",
+        "unit_id": "r009:assistant:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r009:assistant"
+      ]
+    ],
+    "method": "structured_evidence",
+    "probe_id": "Q02",
+    "question": "What does the assistant state is eroded by data breaches, in addition to security?",
+    "reference_answer": "Trust",
+    "rubric": {
+      "criterion_1": "Identifies trust as what is eroded.",
+      "criterion_2": "Unambiguously identifies trust rather than replacing it with another consequence such as security or privacy."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "trust"
+    ],
+    "source_probe_id": "ep04:structured_evidence:05",
+    "source_review_id": "P023"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The text 'DATA PROTECTION' is clearly visible in white capital letters on the right side of the holographic display.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q03",
+    "question": "What specific phrase is displayed in large letters on the digital interface shown in the first image?",
+    "reference_answer": "DATA PROTECTION",
+    "rubric": {
+      "criterion_1": "Identifies the phrase DATA PROTECTION.",
+      "criterion_2": "Gives both words as the displayed phrase, without substituting another displayed label."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "data protection"
+    ],
+    "source_probe_id": "ep04:direct_generation:01",
+    "source_review_id": "P046"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 136,
+        "source_id": "r007:user",
+        "start": 0,
+        "support": "On an individual level, people can also protect their privacy by using strong passwords, two-factor authentication, and secure networks.",
+        "unit_id": "r007:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r007:user"
+      ]
+    ],
+    "method": "structured_evidence",
+    "probe_id": "Q04",
+    "question": "What three specific methods does the user suggest individuals can use to protect their privacy?",
+    "reference_answer": "Strong passwords, two-factor authentication, and secure networks",
+    "rubric": {
+      "criterion_1": "Identifies strong passwords and two-factor authentication (both).",
+      "criterion_2": "Identifies use of secure networks."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "strong passwords",
+      "two-factor authentication",
+      "secure networks"
+    ],
+    "source_probe_id": "ep04:structured_evidence:06",
+    "source_review_id": "P079"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 128,
+        "source_id": "r003:assistant",
+        "start": 8,
+        "support": " Encryption transforms privacy from a promise into a mathematical guarantee — one of the few true shields in cyberspace.",
+        "unit_id": "r003:assistant:02"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:assistant"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q05",
+    "question": "According to the assistant, what does encryption transform privacy into?",
+    "reference_answer": "A mathematical guarantee",
+    "rubric": {
+      "criterion_1": "Identifies a mathematical guarantee as the metaphor.",
+      "criterion_2": "Specifically identifies a mathematical guarantee, rather than only a generic promise or protection."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "mathematical guarantee"
+    ],
+    "source_probe_id": "ep04:direct_generation:02",
+    "source_review_id": "P082"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 181,
+        "source_id": "r012:assistant",
+        "start": 27,
+        "support": " The moment algorithms begin to interpret or act on personal data, the ethics of privacy evolve into something much larger — the ethics of responsibility.",
+        "unit_id": "r012:assistant:02"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r012:assistant"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q06",
+    "question": "According to the assistant, what concept evolves into something larger when algorithms begin to interpret personal data?",
+    "reference_answer": "The ethics of privacy",
+    "rubric": {
+      "criterion_1": "Identifies the ethics of privacy.",
+      "criterion_2": "Identifies the ethics of privacy as the concept that evolves, not the ethics of responsibility as its resulting concept."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "ethics of privacy"
+    ],
+    "source_probe_id": "ep04:uniform_evidence:06",
+    "source_review_id": "P093"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "The word 'LOCKED' is visible inside the top part of the padlock graphic.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "method": "structured_evidence",
+    "probe_id": "Q07",
+    "question": "What specific word is written inside the padlock icon in the second image?",
+    "reference_answer": "LOCKED",
+    "rubric": {
+      "criterion_1": "Identifies LOCKED as the word in the padlock.",
+      "criterion_2": "Unambiguously gives LOCKED as the displayed word, without substituting another label."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "locked"
+    ],
+    "source_probe_id": "ep04:structured_evidence:03",
+    "source_review_id": "P095"
+  }
+]

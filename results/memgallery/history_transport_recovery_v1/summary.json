@@ -1,0 +1,99 @@
+{
+  "by_episode": {
+    "ep01": {
+      "cells": 168,
+      "exact": 168
+    },
+    "ep02": {
+      "cells": 144,
+      "exact": 144
+    },
+    "ep03": {
+      "cells": 140,
+      "exact": 140
+    },
+    "ep04": {
+      "cells": 98,
+      "exact": 98
+    },
+    "ep05": {
+      "cells": 140,
+      "exact": 140
+    },
+    "ep06": {
+      "cells": 70,
+      "exact": 70
+    }
+  },
+  "combined_attempts": 811,
+  "combined_exact": 760,
+  "combined_mean_reward_bounds": [
+    0.41973684210526313,
+    0.41973684210526313
+  ],
+  "complete_exact_oracle": true,
+  "config_hashes": {
+    "ep01": "0b4d75fc07f9b98c4ee5444c3b473b7eb824147da6f2bbc25b8061e49625fd21",
+    "ep02": "598c30b872231bb8c6798f20eba53b3fe4ad6391fb1727be10050e80a9723423",
+    "ep03": "3cb8fe757b72f391d2e148cfbe79198a0a21db93dd297e25847ee01574fc33c2",
+    "ep04": "38a9d16226538862b4af52a69efb559416a4a1e9a9e0ad6b1d03829bf5706d82",
+    "ep05": "c0b410dacfe78644b1430f6c9a6f125479c8f46f5b4694644e20dc0d4a935c1b",
+    "ep06": "14a738bc3504c166d42d9202ef2a88262bb2f51de7945b555af0e5de02b7b2e4"
+  },
+  "order_sha256": "a00dcd31a9878c33c419b9ec0ef7359b2f2e0737cea409d9e6433b8a36ca3f49",
+  "original_attempted": 760,
+  "original_cost": {
+    "generated_tokens": {
+      "known_sum": 33422,
+      "missing": 51
+    },
+    "prompt_tokens": {
+      "known_sum": 575783,
+      "missing": 51
+    },
+    "seconds": {
+      "known_sum": 10438.073999999999,
+      "missing": 0
+    }
+  },
+  "original_exact": 709,
+  "original_failed": 51,
+  "original_state_sha256": "ab83e79ac133341c889c3b558562d9079fdeb98fac56ec907dfda39e8eacbb0e",
+  "protocol": "bamo-h7-transport-recovery-v1",
+  "recovery_attempted": 51,
+  "recovery_batch_status": "closed",
+  "recovery_cost": {
+    "generated_tokens": {
+      "known_sum": 2528,
+      "missing": 0
+    },
+    "prompt_tokens": {
+      "known_sum": 35190,
+      "missing": 0
+    },
+    "seconds": {
+      "known_sum": 770.542,
+      "missing": 0
+    }
+  },
+  "recovery_counts": {
+    "scored": 51
+  },
+  "recovery_eligible": 51,
+  "scope": "separate transport-recovery overlay; original failures retained; no policy efficiency measured",
+  "total_cells": 760,
+  "total_recorded_cost": {
+    "generated_tokens": {
+      "known_sum": 35950,
+      "missing": 51
+    },
+    "prompt_tokens": {
+      "known_sum": 610973,
+      "missing": 51
+    },
+    "seconds": {
+      "known_sum": 11208.615999999993,
+      "missing": 0
+    }
+  }
+}

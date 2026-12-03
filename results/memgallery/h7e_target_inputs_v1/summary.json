@@ -1,0 +1,99 @@
+{
+  "approved": 11,
+  "by_episode": {
+    "ep01": {
+      "episode_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D5",
+      "invalid": 0,
+      "novel": 1,
+      "novel_cells": 14,
+      "overlap": 1,
+      "overlap_cells": 14,
+      "scenario": "Entrepreneurship_Blockchain_Economics_Logistics_Nature",
+      "uncertain": 0
+    },
+    "ep02": {
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D4",
+      "invalid": 0,
+      "novel": 1,
+      "novel_cells": 24,
+      "overlap": 0,
+      "overlap_cells": 0,
+      "scenario": "Real_Estate_Home_Decor_DIY_Lifestyle",
+      "uncertain": 0
+    },
+    "ep03": {
+      "episode_id": "Global_Travel_Sustainable_Fashion_Design::D9",
+      "invalid": 1,
+      "novel": 0,
+      "novel_cells": 0,
+      "overlap": 0,
+      "overlap_cells": 0,
+      "scenario": "Global_Travel_Sustainable_Fashion_Design",
+      "uncertain": 0
+    },
+    "ep04": {
+      "episode_id": "Technology_Ethics_Future_Society::D1",
+      "invalid": 0,
+      "novel": 1,
+      "novel_cells": 14,
+      "overlap": 2,
+      "overlap_cells": 28,
+      "scenario": "Technology_Ethics_Future_Society",
+      "uncertain": 0
+    },
+    "ep05": {
+      "episode_id": "Global_Travel_Cultural_Sightseeing::D3",
+      "invalid": 0,
+      "novel": 2,
+      "novel_cells": 28,
+      "overlap": 2,
+      "overlap_cells": 28,
+      "scenario": "Global_Travel_Cultural_Sightseeing",
+      "uncertain": 0
+    },
+    "ep06": {
+      "episode_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D3",
+      "invalid": 0,
+      "novel": 1,
+      "novel_cells": 14,
+      "overlap": 0,
+      "overlap_cells": 0,
+      "scenario": "Entrepreneurship_Blockchain_Economics_Logistics_Nature",
+      "uncertain": 0
+    }
+  },
+  "cells_by_subset": {
+    "novel": 94,
+    "overlap": 70
+  },
+  "cells_sha256": "c6d775cd1960ad6cac7dfb7ff827544c31540d2c1f4f616dd8dfbac546f9dc5b",
+  "config_hashes": {
+    "ep01": "0b4d75fc07f9b98c4ee5444c3b473b7eb824147da6f2bbc25b8061e49625fd21",
+    "ep02": "598c30b872231bb8c6798f20eba53b3fe4ad6391fb1727be10050e80a9723423",
+    "ep03": "3cb8fe757b72f391d2e148cfbe79198a0a21db93dd297e25847ee01574fc33c2",
+    "ep04": "38a9d16226538862b4af52a69efb559416a4a1e9a9e0ad6b1d03829bf5706d82",
+    "ep05": "c0b410dacfe78644b1430f6c9a6f125479c8f46f5b4694644e20dc0d4a935c1b",
+    "ep06": "14a738bc3504c166d42d9202ef2a88262bb2f51de7945b555af0e5de02b7b2e4"
+  },
+  "counts": {
+    "invalid": 1,
+    "novel": 6,
+    "overlap": 5
+  },
+  "decision_lock_sha256": "1c4abc5956bd7412a5a3d3b1bd137797f201d31904851bf8c9adb31407cb52ff",
+  "decisions_sha256": "a0931cccaea41fa9d4884cbddf45536c4a3176ea5c3e528507c2dfe6be5c3789",
+  "locked_targets_sha256": "6982d9fd01631f18a5f5cc79f0dd3785f330208c4f6c19e50333103a3a4afdda",
+  "model_calls": 0,
+  "novel_episodes": 5,
+  "novel_image_id_questions": 5,
+  "novel_scenarios": 4,
+  "packet_id": "8a1cc1ec3678bfefd70b0cb6dc5924581e16589adebeb2add66064090b3baef5",
+  "packet_sha256": "2b6b7535f2913505467f4a8ae4ac931770633680c4297a61fca48ad40e5f8fea",
+  "planned_cells": 164,
+  "protocol": "bamo-h7e-target-transfer-v1",
+  "protocol_sha256": "a5db21a07832ef4254fbda13ff5aa6c7845c4a78672dec762c0867e4db2ab632",
+  "scope": "Single model-assisted review. Novel means distinct requested proposition, not disjoint evidence; partial/composite overlap excluded from primary. VS tests historical image identity, not proof of visual dependence. No target inference.",
+  "source_archive_sha256": "7bde7623335a44088c3ae362eada0a3f54972cd848f6ff741caf04a9a8966bc4",
+  "status": "target_rubrics_and_inputs_locked",
+  "structural_candidates": 12
+}

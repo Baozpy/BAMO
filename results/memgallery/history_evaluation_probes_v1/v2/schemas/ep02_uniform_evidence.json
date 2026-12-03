@@ -1,0 +1,373 @@
+{
+  "type": "object",
+  "properties": {
+    "p01": {
+      "type": "object",
+      "properties": {
+        "question": {
+          "type": "string"
+        },
+        "reference_answer": {
+          "type": "string"
+        },
+        "scoring_key": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "maxItems": 4
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "unit_id": {
+                  "type": "string",
+                  "enum": [
+                    "r002:user:01",
+                    "r002:user:02",
+                    "r002:assistant:01",
+                    "r002:assistant:02",
+                    "r002:assistant:03"
+                  ]
+                },
+                "visual_detail": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "unit_id",
+                "visual_detail"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "maxItems": 1
+          },
+          "minItems": 1,
+          "maxItems": 1
+        }
+      },
+      "required": [
+        "question",
+        "reference_answer",
+        "scoring_key",
+        "groups"
+      ],
+      "additionalProperties": false
+    },
+    "p02": {
+      "type": "object",
+      "properties": {
+        "question": {
+          "type": "string"
+        },
+        "reference_answer": {
+          "type": "string"
+        },
+        "scoring_key": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "maxItems": 4
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "unit_id": {
+                  "type": "string",
+                  "enum": [
+                    "r005:user:01",
+                    "r005:assistant:01",
+                    "r005:assistant:02",
+                    "r005:assistant:03",
+                    "i002"
+                  ]
+                },
+                "visual_detail": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "unit_id",
+                "visual_detail"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "maxItems": 1
+          },
+          "minItems": 1,
+          "maxItems": 1
+        }
+      },
+      "required": [
+        "question",
+        "reference_answer",
+        "scoring_key",
+        "groups"
+      ],
+      "additionalProperties": false
+    },
+    "p03": {
+      "type": "object",
+      "properties": {
+        "question": {
+          "type": "string"
+        },
+        "reference_answer": {
+          "type": "string"
+        },
+        "scoring_key": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "maxItems": 4
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "unit_id": {
+                  "type": "string",
+                  "enum": [
+                    "r008:user:01",
+                    "r008:assistant:01",
+                    "r008:assistant:02",
+                    "r008:assistant:03",
+                    "i003"
+                  ]
+                },
+                "visual_detail": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "unit_id",
+                "visual_detail"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "maxItems": 1
+          },
+          "minItems": 1,
+          "maxItems": 1
+        }
+      },
+      "required": [
+        "question",
+        "reference_answer",
+        "scoring_key",
+        "groups"
+      ],
+      "additionalProperties": false
+    },
+    "p04": {
+      "type": "object",
+      "properties": {
+        "question": {
+          "type": "string"
+        },
+        "reference_answer": {
+          "type": "string"
+        },
+        "scoring_key": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "maxItems": 4
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "unit_id": {
+                  "type": "string",
+                  "enum": [
+                    "r012:user:01",
+                    "r012:user:02",
+                    "r012:assistant:01",
+                    "r012:assistant:02",
+                    "r012:assistant:03",
+                    "r012:assistant:04",
+                    "i005"
+                  ]
+                },
+                "visual_detail": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "unit_id",
+                "visual_detail"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "maxItems": 1
+          },
+          "minItems": 1,
+          "maxItems": 1
+        }
+      },
+      "required": [
+        "question",
+        "reference_answer",
+        "scoring_key",
+        "groups"
+      ],
+      "additionalProperties": false
+    },
+    "p05": {
+      "type": "object",
+      "properties": {
+        "question": {
+          "type": "string"
+        },
+        "reference_answer": {
+          "type": "string"
+        },
+        "scoring_key": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "maxItems": 4
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "unit_id": {
+                  "type": "string",
+                  "enum": [
+                    "r015:user:01",
+                    "r015:user:02",
+                    "r015:assistant:01",
+                    "r015:assistant:02",
+                    "r015:assistant:03",
+                    "i006"
+                  ]
+                },
+                "visual_detail": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "unit_id",
+                "visual_detail"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "maxItems": 1
+          },
+          "minItems": 1,
+          "maxItems": 1
+        }
+      },
+      "required": [
+        "question",
+        "reference_answer",
+        "scoring_key",
+        "groups"
+      ],
+      "additionalProperties": false
+    },
+    "p06": {
+      "type": "object",
+      "properties": {
+        "question": {
+          "type": "string"
+        },
+        "reference_answer": {
+          "type": "string"
+        },
+        "scoring_key": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "maxItems": 4
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "unit_id": {
+                  "type": "string",
+                  "enum": [
+                    "r018:user:01",
+                    "r018:user:02",
+                    "r018:user:03",
+                    "r018:assistant:01",
+                    "r018:assistant:02",
+                    "r018:assistant:03",
+                    "r018:assistant:04"
+                  ]
+                },
+                "visual_detail": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "unit_id",
+                "visual_detail"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "maxItems": 1
+          },
+          "minItems": 1,
+          "maxItems": 1
+        }
+      },
+      "required": [
+        "question",
+        "reference_answer",
+        "scoring_key",
+        "groups"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "p01",
+    "p02",
+    "p03",
+    "p04",
+    "p05",
+    "p06"
+  ],
+  "additionalProperties": false
+}

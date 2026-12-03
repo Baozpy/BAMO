@@ -1,0 +1,29 @@
+{
+  "archive_sha256": "9994f318219b88761f0f6e4155e49841ce717816f849907ccde1bd6cb31580fc",
+  "context": {
+    "context_certified": false,
+    "max_generated": 775,
+    "max_prompt": 10859,
+    "max_reported_total": 11547
+  },
+  "criteria": 6,
+  "generation_summary_sha256": "2005def7c1a4c7e920aeb7c2b174b9fad9ef324333571b6187e90ee2ccf5e950",
+  "histories": 5,
+  "macro_accepted_structural_coverage": {
+    "allocation_discriminative": 0.570242660264308,
+    "direct_generation": 0.9724559793662557,
+    "structured_evidence": 0.9203126322874873,
+    "uniform_evidence": 0.8088060110268753
+  },
+  "model_calls": 0,
+  "original_images": 11,
+  "packet_id": "ad427843ef23a97352ab7492a3f58b2be09e34771a835130e58cf5ceebe2b223",
+  "private_diagnostics_sha256": "b6c65503aa8159cddb926d35d9fd124a74672fc18d894ccbda9e6fcbc3562ed6",
+  "private_mapping_sha256": "d2bd01aa906dc7aed8fabad6483befbfdfeda113e4b12c54e6d045278681af2a",
+  "protocol": "bamo-h8-semantic-review-v1",
+  "raw_responses_verified": 20,
+  "review_records": 94,
+  "scope": "method-label-blinded, allocation-blind review; original train only; no target QA or reward access",
+  "script_sha256": "fbffc90262ac18e9062d552b0f9b18507398a16a7b3bd3c0669175bcb9c0bf37",
+  "status": "semantic_review_pending"
+}

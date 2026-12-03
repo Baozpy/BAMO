@@ -1,0 +1,927 @@
+{
+  "adhp_failed_slots": [
+    {
+      "anchor": "r002",
+      "episode": "h8ep04",
+      "kind": "text_singleton",
+      "method": "allocation_discriminative",
+      "planned_ordered_marginal": {
+        "denominator": 39691575,
+        "float": 0.562274941218634,
+        "numerator": 22317578
+      },
+      "planned_standalone": {
+        "denominator": 39691575,
+        "float": 0.562274941218634,
+        "numerator": 22317578
+      },
+      "planned_unique": {
+        "denominator": 13230525,
+        "float": 0.120302784658961,
+        "numerator": 1591669
+      },
+      "proposal": {
+        "candidate_id": "r002",
+        "question": "According to the user's statement in round 2, what specific type of technology is contrasted with systems used to end life?",
+        "reference_answer": "technology we might soon use to design it",
+        "scoring_key": [
+          "design it",
+          "end life"
+        ],
+        "visual_details": []
+      },
+      "proposed_candidate": "r002",
+      "review_id": null,
+      "semantic_judgments": null,
+      "semantic_loss_share": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "semantic_notes": null,
+      "semantic_pass": null,
+      "slot": "p01",
+      "structural_loss_share": {
+        "denominator": 27217080,
+        "float": 0.3013244991747829,
+        "numerator": 8201173
+      },
+      "structural_reason": "Key not in reference or leaked in question",
+      "structural_status": "structural_reject"
+    },
+    {
+      "anchor": "r007",
+      "episode": "h8ep04",
+      "kind": "text_singleton",
+      "method": "allocation_discriminative",
+      "planned_ordered_marginal": {
+        "denominator": 15876630,
+        "float": 0.26835940624679167,
+        "numerator": 4260643
+      },
+      "planned_standalone": {
+        "denominator": 39691575,
+        "float": 0.5590158112899274,
+        "numerator": 22188218
+      },
+      "planned_unique": {
+        "denominator": 4410175,
+        "float": 0.11704365473025446,
+        "numerator": 516183
+      },
+      "proposal": {
+        "candidate_id": "r007",
+        "question": "What metaphor does the assistant employ in round 7 to describe the precarious balance between ambition and fear regarding genetic progress?",
+        "reference_answer": "walking a genetic tightrope",
+        "scoring_key": [
+          "genetic tightrope",
+          "ambition",
+          "fear"
+        ],
+        "visual_details": []
+      },
+      "proposed_candidate": "r007",
+      "review_id": null,
+      "semantic_judgments": null,
+      "semantic_loss_share": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "semantic_notes": null,
+      "semantic_pass": null,
+      "slot": "p02",
+      "structural_loss_share": {
+        "denominator": 27217080,
+        "float": 0.29806536924607635,
+        "numerator": 8112469
+      },
+      "structural_reason": "Key not in reference or leaked in question",
+      "structural_status": "structural_reject"
+    },
+    {
+      "anchor": "r003",
+      "episode": "h8ep02",
+      "kind": "text_singleton",
+      "method": "allocation_discriminative",
+      "planned_ordered_marginal": {
+        "denominator": 132039180,
+        "float": 0.5589115973001347,
+        "numerator": 73798229
+      },
+      "planned_standalone": {
+        "denominator": 132039180,
+        "float": 0.5589115973001347,
+        "numerator": 73798229
+      },
+      "planned_unique": {
+        "denominator": 10758748,
+        "float": 0.11171346331376104,
+        "numerator": 1201897
+      },
+      "proposal": {
+        "candidate_id": "ABSTAIN",
+        "question": "",
+        "reference_answer": "",
+        "scoring_key": [],
+        "visual_details": []
+      },
+      "proposed_candidate": "ABSTAIN",
+      "review_id": null,
+      "semantic_judgments": null,
+      "semantic_loss_share": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "semantic_notes": null,
+      "semantic_pass": null,
+      "slot": "p01",
+      "structural_loss_share": {
+        "denominator": 4979763360,
+        "float": 0.29323096409143423,
+        "numerator": 1460220811
+      },
+      "structural_reason": "Explicit abstention",
+      "structural_status": "abstain"
+    },
+    {
+      "anchor": "r005",
+      "episode": "h8ep02",
+      "kind": "text_singleton",
+      "method": "allocation_discriminative",
+      "planned_ordered_marginal": {
+        "denominator": 363107745,
+        "float": 0.2669547106465603,
+        "numerator": 96933323
+      },
+      "planned_standalone": {
+        "denominator": 132039180,
+        "float": 0.5565959209986006,
+        "numerator": 73492469
+      },
+      "planned_unique": {
+        "denominator": 96828732,
+        "float": 0.10939778701222691,
+        "numerator": 10592849
+      },
+      "proposal": {
+        "candidate_id": "ABSTAIN",
+        "question": "",
+        "reference_answer": "",
+        "scoring_key": [],
+        "visual_details": []
+      },
+      "proposed_candidate": "ABSTAIN",
+      "review_id": null,
+      "semantic_judgments": null,
+      "semantic_loss_share": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "semantic_notes": null,
+      "semantic_pass": null,
+      "slot": "p02",
+      "structural_loss_share": {
+        "denominator": 4979763360,
+        "float": 0.2909152877899001,
+        "numerator": 1448689291
+      },
+      "structural_reason": "Explicit abstention",
+      "structural_status": "abstain"
+    },
+    {
+      "anchor": "r008",
+      "episode": "h8ep02",
+      "kind": "text_singleton",
+      "method": "allocation_discriminative",
+      "planned_ordered_marginal": {
+        "denominator": 2904861960,
+        "float": 0.12529288689504545,
+        "numerator": 363958541
+      },
+      "planned_standalone": {
+        "denominator": 1452430980,
+        "float": 0.49611634351120765,
+        "numerator": 720574747
+      },
+      "planned_unique": {
+        "denominator": 121035915,
+        "float": 0.09302885015575749,
+        "numerator": 11259832
+      },
+      "proposal": {
+        "candidate_id": "ABSTAIN",
+        "question": "",
+        "reference_answer": "",
+        "scoring_key": [],
+        "visual_details": []
+      },
+      "proposed_candidate": "ABSTAIN",
+      "review_id": null,
+      "semantic_judgments": null,
+      "semantic_loss_share": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "semantic_notes": null,
+      "semantic_pass": null,
+      "slot": "p03",
+      "structural_loss_share": {
+        "denominator": 995952672,
+        "float": 0.25775489158986864,
+        "numerator": 256711673
+      },
+      "structural_reason": "Explicit abstention",
+      "structural_status": "abstain"
+    },
+    {
+      "anchor": "r013",
+      "episode": "h8ep04",
+      "kind": "text_singleton",
+      "method": "allocation_discriminative",
+      "planned_ordered_marginal": {
+        "denominator": 39691575,
+        "float": 0.11948306410113481,
+        "numerator": 4742471
+      },
+      "planned_standalone": {
+        "denominator": 39691575,
+        "float": 0.4742657352347444,
+        "numerator": 18824354
+      },
+      "planned_unique": {
+        "denominator": 8820350,
+        "float": 0.08765037668573243,
+        "numerator": 773107
+      },
+      "proposal": {
+        "candidate_id": "r013",
+        "question": "In round 13, the user describes a shift in human evolution; what specific comparison is made regarding how humanity is being taught to act?",
+        "reference_answer": "teaching humanity to act like gods",
+        "scoring_key": [
+          "act like gods",
+          "machines to act like humans"
+        ],
+        "visual_details": []
+      },
+      "proposed_candidate": "r013",
+      "review_id": null,
+      "semantic_judgments": null,
+      "semantic_loss_share": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "semantic_notes": null,
+      "semantic_pass": null,
+      "slot": "p03",
+      "structural_loss_share": {
+        "denominator": 136085400,
+        "float": 0.24566383315182966,
+        "numerator": 33431261
+      },
+      "structural_reason": "Key not in reference or leaked in question",
+      "structural_status": "structural_reject"
+    },
+    {
+      "anchor": "r002",
+      "episode": "h8ep03",
+      "kind": "text_singleton",
+      "method": "allocation_discriminative",
+      "planned_ordered_marginal": {
+        "denominator": 353738385,
+        "float": 0.2644182112156135,
+        "numerator": 93534871
+      },
+      "planned_standalone": {
+        "denominator": 1414953540,
+        "float": 0.5539244694917687,
+        "numerator": 783777389
+      },
+      "planned_unique": {
+        "denominator": 282990708,
+        "float": 0.11458915110385885,
+        "numerator": 32427665
+      },
+      "proposal": {
+        "candidate_id": "r002",
+        "question": "According to the recap of entrepreneurial basics, what should be treated as fast feedback?",
+        "reference_answer": "failure",
+        "scoring_key": [
+          "treat failure as fast feedback"
+        ],
+        "visual_details": []
+      },
+      "proposed_candidate": "r002",
+      "review_id": null,
+      "semantic_judgments": null,
+      "semantic_loss_share": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "semantic_notes": null,
+      "semantic_pass": null,
+      "slot": "p02",
+      "structural_loss_share": {
+        "denominator": 628868240,
+        "float": 0.12264836112569463,
+        "numerator": 77129659
+      },
+      "structural_reason": "Key not in reference or leaked in question",
+      "structural_status": "structural_reject"
+    },
+    {
+      "anchor": "i002",
+      "episode": "h8ep04",
+      "kind": "image_singleton",
+      "method": "allocation_discriminative",
+      "planned_ordered_marginal": {
+        "denominator": 5670225,
+        "float": 0.03417518705166021,
+        "numerator": 193781
+      },
+      "planned_standalone": {
+        "denominator": 515475,
+        "float": 0.17643144672389544,
+        "numerator": 90946
+      },
+      "planned_unique": {
+        "denominator": 3780150,
+        "float": 0.018467785669880825,
+        "numerator": 69811
+      },
+      "proposal": {
+        "candidate_id": "i002",
+        "question": "In the graphic illustrating ethics in medical research, what specific scientific symbol is depicted inside the right-hand pan of the balance scale?",
+        "reference_answer": "DNA double helix",
+        "scoring_key": [
+          "DNA double helix",
+          "right-hand pan"
+        ],
+        "visual_details": [
+          {
+            "detail": "A white DNA double helix structure is visible inside the right pan of the scale.",
+            "image_id": "i002"
+          }
+        ]
+      },
+      "proposed_candidate": "i002",
+      "review_id": null,
+      "semantic_judgments": null,
+      "semantic_loss_share": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "semantic_notes": null,
+      "semantic_pass": null,
+      "slot": "p04",
+      "structural_loss_share": {
+        "denominator": 45361800,
+        "float": 0.0774450528859084,
+        "numerator": 3513047
+      },
+      "structural_reason": "Key not in reference or leaked in question",
+      "structural_status": "structural_reject"
+    },
+    {
+      "anchor": "i001",
+      "episode": "h8ep02",
+      "kind": "image_singleton",
+      "method": "allocation_discriminative",
+      "planned_ordered_marginal": {
+        "denominator": 414980280,
+        "float": 0.034038169235415236,
+        "numerator": 14125169
+      },
+      "planned_standalone": {
+        "denominator": 103745070,
+        "float": 0.18255775431063856,
+        "numerator": 18939467
+      },
+      "planned_unique": {
+        "denominator": 138326760,
+        "float": 0.01231033677070149,
+        "numerator": 1702849
+      },
+      "proposal": {
+        "candidate_id": "ABSTAIN",
+        "question": "",
+        "reference_answer": "",
+        "scoring_key": [],
+        "visual_details": []
+      },
+      "proposed_candidate": "ABSTAIN",
+      "review_id": null,
+      "semantic_judgments": null,
+      "semantic_loss_share": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "semantic_notes": null,
+      "semantic_pass": null,
+      "slot": "p04",
+      "structural_loss_share": {
+        "denominator": 8512416,
+        "float": 0.07151988342674982,
+        "numerator": 608807
+      },
+      "structural_reason": "Explicit abstention",
+      "structural_status": "abstain"
+    },
+    {
+      "anchor": "i002",
+      "episode": "h8ep02",
+      "kind": "image_singleton",
+      "method": "allocation_discriminative",
+      "planned_ordered_marginal": {
+        "denominator": 207490140,
+        "float": 0.014802635922844334,
+        "numerator": 3071401
+      },
+      "planned_standalone": {
+        "denominator": 11527230,
+        "float": 0.14709457519282604,
+        "numerator": 1695593
+      },
+      "planned_unique": {
+        "denominator": 207490140,
+        "float": 0.014802635922844334,
+        "numerator": 3071401
+      },
+      "proposal": {
+        "candidate_id": "ABSTAIN",
+        "question": "",
+        "reference_answer": "",
+        "scoring_key": [],
+        "visual_details": []
+      },
+      "proposed_candidate": "ABSTAIN",
+      "review_id": null,
+      "semantic_judgments": null,
+      "semantic_loss_share": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "semantic_notes": null,
+      "semantic_pass": null,
+      "slot": "p05",
+      "structural_loss_share": {
+        "denominator": 207490140,
+        "float": 0.06375142934502816,
+        "numerator": 13227793
+      },
+      "structural_reason": "Explicit abstention",
+      "structural_status": "abstain"
+    },
+    {
+      "anchor": "i001",
+      "episode": "h8ep04",
+      "kind": "image_singleton",
+      "method": "allocation_discriminative",
+      "planned_ordered_marginal": {
+        "denominator": 11340450,
+        "float": 0.01570740138177938,
+        "numerator": 178129
+      },
+      "planned_standalone": {
+        "denominator": 378015,
+        "float": 0.1543483724190839,
+        "numerator": 58346
+      },
+      "planned_unique": {
+        "denominator": 5670225,
+        "float": 0.010933781287338686,
+        "numerator": 61997
+      },
+      "proposal": {
+        "candidate_id": "i001",
+        "question": "What specific laboratory instrument is being held by the gloved hand in the foreground of the image?",
+        "reference_answer": "pipette",
+        "scoring_key": [
+          "pipette",
+          "gloved hand"
+        ],
+        "visual_details": [
+          {
+            "detail": "A blue-gloved hand holds a pipette with a clear tip over a small vial.",
+            "image_id": "i001"
+          }
+        ]
+      },
+      "proposed_candidate": "i001",
+      "review_id": null,
+      "semantic_judgments": null,
+      "semantic_loss_share": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "semantic_notes": null,
+      "semantic_pass": null,
+      "slot": "p05",
+      "structural_loss_share": {
+        "denominator": 1134045,
+        "float": 0.06108311398577658,
+        "numerator": 69271
+      },
+      "structural_reason": "Key not in reference or leaked in question",
+      "structural_status": "structural_reject"
+    },
+    {
+      "anchor": "i002",
+      "episode": "h8ep03",
+      "kind": "image_singleton",
+      "method": "allocation_discriminative",
+      "planned_ordered_marginal": {
+        "denominator": 404272440,
+        "float": 0.03314129699269137,
+        "numerator": 13398113
+      },
+      "planned_standalone": {
+        "denominator": 101068110,
+        "float": 0.1728175484828993,
+        "numerator": 17466343
+      },
+      "planned_unique": {
+        "denominator": 404272440,
+        "float": 0.01807912753092939,
+        "numerator": 7308893
+      },
+      "proposal": {
+        "candidate_id": "i002",
+        "question": "What specific geometric shape is used for the tables in the four distinct meeting areas located on the right side of the floor plan?",
+        "reference_answer": "square",
+        "scoring_key": [
+          "square tables"
+        ],
+        "visual_details": [
+          {
+            "detail": "four square tables with chairs arranged around them in the right-hand section of the office layout",
+            "image_id": "i002"
+          }
+        ]
+      },
+      "proposed_candidate": "i002",
+      "review_id": null,
+      "semantic_judgments": null,
+      "semantic_loss_share": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "semantic_notes": null,
+      "semantic_pass": null,
+      "slot": "p04",
+      "structural_loss_share": {
+        "denominator": 269514960,
+        "float": 0.02613833755276516,
+        "numerator": 7044673
+      },
+      "structural_reason": "Key not in reference or leaked in question",
+      "structural_status": "structural_reject"
+    },
+    {
+      "anchor": "r001+i001",
+      "episode": "h8ep02",
+      "kind": "text_image_AND",
+      "method": "allocation_discriminative",
+      "planned_ordered_marginal": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "planned_standalone": {
+        "denominator": 1536964,
+        "float": 0.07619762076405173,
+        "numerator": 117113
+      },
+      "planned_unique": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "proposal": {
+        "candidate_id": "ABSTAIN",
+        "question": "",
+        "reference_answer": "",
+        "scoring_key": [],
+        "visual_details": []
+      },
+      "proposed_candidate": "ABSTAIN",
+      "review_id": null,
+      "semantic_judgments": null,
+      "semantic_loss_share": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "semantic_notes": null,
+      "semantic_pass": null,
+      "slot": "p06",
+      "structural_loss_share": {
+        "denominator": 829960560,
+        "float": 0.02282754375701901,
+        "numerator": 18945961
+      },
+      "structural_reason": "Explicit abstention",
+      "structural_status": "abstain"
+    },
+    {
+      "anchor": "r004+i001",
+      "episode": "h8ep04",
+      "kind": "text_image_AND",
+      "method": "allocation_discriminative",
+      "planned_ordered_marginal": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "planned_standalone": {
+        "denominator": 237,
+        "float": 0.05485232067510549,
+        "numerator": 13
+      },
+      "planned_unique": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "proposal": {
+        "candidate_id": "r004+i001",
+        "question": "Combining the user's concern in round 4 about societal divisions with the visual evidence of genetic analysis, what specific type of data visualization is shown on the screen that represents the biological basis for these potential divisions?",
+        "reference_answer": "electropherogram or DNA sequencing bands",
+        "scoring_key": [
+          "societal divisions",
+          "DNA sequencing bands"
+        ],
+        "visual_details": [
+          {
+            "detail": "A computer monitor displays vertical columns of colored peaks/bands representing genetic data.",
+            "image_id": "i001"
+          }
+        ]
+      },
+      "proposed_candidate": "r004+i001",
+      "review_id": null,
+      "semantic_judgments": null,
+      "semantic_loss_share": {
+        "denominator": 1,
+        "float": 0.0,
+        "numerator": 0
+      },
+      "semantic_notes": null,
+      "semantic_pass": null,
+      "slot": "p06",
+      "structural_loss_share": {
+        "denominator": 3780150,
+        "float": 0.0164181315556261,
+        "numerator": 62063
+      },
+      "structural_reason": "Key not in reference or leaked in question",
+      "structural_status": "structural_reject"
+    }
+  ],
+  "method_macro": {
+    "allocation_discriminative": {
+      "accepted": 0.570242660264308,
+      "by_kind": {
+        "image_singleton": {
+          "requested": 10,
+          "semantic_pass": 5,
+          "structural_status": {
+            "abstain": 2,
+            "structural_accept": 5,
+            "structural_reject": 3
+          }
+        },
+        "text_image_AND": {
+          "requested": 5,
+          "semantic_pass": 0,
+          "structural_status": {
+            "abstain": 1,
+            "structural_accept": 3,
+            "structural_reject": 1
+          }
+        },
+        "text_singleton": {
+          "requested": 15,
+          "semantic_pass": 7,
+          "structural_status": {
+            "abstain": 3,
+            "structural_accept": 8,
+            "structural_reject": 4
+          }
+        }
+      },
+      "planned": 1.0,
+      "reasons": {
+        "Explicit abstention": {
+          "count": 6,
+          "macro_structural_loss_share": 0.2
+        },
+        "Key not in reference or leaked in question": {
+          "count": 8,
+          "macro_structural_loss_share": 0.22975733973569196
+        }
+      },
+      "semantic_loss": 0.043632796365058776,
+      "structural_loss": 0.42975733973569197,
+      "validated": 0.5266098638992492
+    },
+    "direct_generation": {
+      "accepted": 0.9724559793662557,
+      "by_kind": {
+        "image_singleton": {
+          "requested": 10,
+          "semantic_pass": 6,
+          "structural_status": {
+            "structural_accept": 10
+          }
+        },
+        "text_image_AND": {
+          "requested": 5,
+          "semantic_pass": 0,
+          "structural_status": {
+            "structural_accept": 5
+          }
+        },
+        "text_singleton": {
+          "requested": 15,
+          "semantic_pass": 14,
+          "structural_status": {
+            "structural_accept": 14,
+            "structural_reject": 1
+          }
+        }
+      },
+      "planned": null,
+      "reasons": {
+        "Key not in reference or leaked in question": {
+          "count": 1,
+          "macro_structural_loss_share": null
+        }
+      },
+      "semantic_loss": 0.022919407860523138,
+      "structural_loss": null,
+      "validated": 0.9495365715057325
+    },
+    "structured_evidence": {
+      "accepted": 0.9203126322874873,
+      "by_kind": {
+        "image_singleton": {
+          "requested": 10,
+          "semantic_pass": 6,
+          "structural_status": {
+            "structural_accept": 9,
+            "structural_reject": 1
+          }
+        },
+        "text_image_AND": {
+          "requested": 5,
+          "semantic_pass": 0,
+          "structural_status": {
+            "structural_accept": 4,
+            "structural_reject": 1
+          }
+        },
+        "text_singleton": {
+          "requested": 15,
+          "semantic_pass": 13,
+          "structural_status": {
+            "structural_accept": 13,
+            "structural_reject": 2
+          }
+        }
+      },
+      "planned": 0.9982451403742146,
+      "reasons": {
+        "Key not in reference or leaked in question": {
+          "count": 4,
+          "macro_structural_loss_share": 0.07793250808672743
+        }
+      },
+      "semantic_loss": 0.036711531584868826,
+      "structural_loss": 0.07793250808672743,
+      "validated": 0.8836011007026185
+    },
+    "uniform_evidence": {
+      "accepted": 0.8088060110268753,
+      "by_kind": {
+        "image_singleton": {
+          "requested": 10,
+          "semantic_pass": 6,
+          "structural_status": {
+            "structural_accept": 8,
+            "structural_reject": 2
+          }
+        },
+        "text_image_AND": {
+          "requested": 5,
+          "semantic_pass": 0,
+          "structural_status": {
+            "structural_accept": 2,
+            "structural_reject": 3
+          }
+        },
+        "text_singleton": {
+          "requested": 15,
+          "semantic_pass": 13,
+          "structural_status": {
+            "structural_accept": 13,
+            "structural_reject": 2
+          }
+        }
+      },
+      "planned": 0.878345562853796,
+      "reasons": {
+        "Key not in reference or leaked in question": {
+          "count": 7,
+          "macro_structural_loss_share": 0.06953955182692063
+        }
+      },
+      "semantic_loss": 0.020676738196321716,
+      "structural_loss": 0.06953955182692063,
+      "validated": 0.7881292728305536
+    }
+  },
+  "model_calls": 0,
+  "protocol": "bamo-h8-posthoc-probe-failure-diagnosis-v1",
+  "reward_sizing": [
+    {
+      "arms": 16,
+      "episode": "h8ep01",
+      "exact_query_groups": 15,
+      "prospective_calls": 240,
+      "valid_by_method": {
+        "allocation_discriminative": 5,
+        "direct_generation": 5,
+        "structured_evidence": 4,
+        "uniform_evidence": 3
+      }
+    },
+    {
+      "arms": 14,
+      "episode": "h8ep02",
+      "exact_query_groups": 14,
+      "prospective_calls": 196,
+      "valid_by_method": {
+        "allocation_discriminative": 0,
+        "direct_generation": 4,
+        "structured_evidence": 5,
+        "uniform_evidence": 5
+      }
+    },
+    {
+      "arms": 14,
+      "episode": "h8ep03",
+      "exact_query_groups": 11,
+      "prospective_calls": 154,
+      "valid_by_method": {
+        "allocation_discriminative": 2,
+        "direct_generation": 4,
+        "structured_evidence": 4,
+        "uniform_evidence": 4
+      }
+    },
+    {
+      "arms": 14,
+      "episode": "h8ep04",
+      "exact_query_groups": 5,
+      "prospective_calls": 70,
+      "valid_by_method": {
+        "allocation_discriminative": 0,
+        "direct_generation": 2,
+        "structured_evidence": 1,
+        "uniform_evidence": 2
+      }
+    },
+    {
+      "arms": 14,
+      "episode": "h8ep05",
+      "exact_query_groups": 17,
+      "prospective_calls": 238,
+      "valid_by_method": {
+        "allocation_discriminative": 5,
+        "direct_generation": 5,
+        "structured_evidence": 5,
+        "uniform_evidence": 5
+      }
+    }
+  ],
+  "scope": "posthoc structural attribution only; no observed reward discrimination; no causal or independent generalization claim",
+  "script_sha256": "ffd2adf3d8ebbc7de306a072fd41c50bc9325d328669a904ac7527c8a6333d8c",
+  "shared_anchor_disagreements": 13,
+  "shared_anchor_groups": 29,
+  "slots": 120,
+  "source_summary_sha256": "bac403b3bbd8c432406d6746eddbdd5a388b83a5e33bbcc7ea0418e709cf7631",
+  "status": "h8_failure_diagnosis_complete_reward_decision_pending",
+  "target_qa_fields_used": 0,
+  "validation_test_dialogue_files_opened": 0
+}

@@ -1,0 +1,66 @@
+Answer the evaluation question using the provided historical conversation and available images. Treat historical image IDs as fixed identifiers, not as proof that an image is available. Use historical text when sufficient. If evidence is insufficient, say so. Do not invent facts. Answer directly in at most 80 words. For a question asking which image, return the exact historical image ID or IDs only.
+Available image attachments in order: attachment 1 = i001; attachment 2 = i002; attachment 3 = i003.
+
+Historical conversation:
+Round r001
+User: Recently, while browsing design blogs, I realized my living room still lacks warmth. Maybe I should think more about soft furnishings.
+
+Assistant: Soft furnishings are a great way to add personality without structural changes. What aspects are you thinking about—rugs, cushions, throws, or curtains?
+
+Round r002
+User: I think a rug might make the space cozier, but I don’t know how to choose the right size.
+
+Historical image IDs: i001
+
+Assistant: A good rule is: if it’s for the living room, the rug should anchor the main area. Ideally, the front legs of your sofa should sit on the rug. This helps define the space.
+
+Round r003
+User: What if the rug is too small? Will that look strange?
+
+Assistant: A rug that’s too small can make a room feel fragmented. It’s better to size up when in doubt. Larger rugs create cohesion.
+
+Round r004
+User: I also want some cushions. Should they match the sofa strictly?
+
+Historical image IDs: i002
+
+Assistant: Not necessarily. Coordinated contrast works well—same palette, different patterns or textures. It adds depth without clutter.
+
+Round r005
+User: I’m thinking beige, gray, and maybe a bit of muted gold. Does that still fit minimalist style?
+
+Assistant: Absolutely. Minimalist doesn’t forbid accent colors; it discourages complexity. Muted gold works as a subtle highlight.
+
+Round r006
+User: What about a throw blanket? I’m afraid it might look messy.
+
+Historical image IDs: i003
+
+Assistant: Only if draped without intention. Folding it neatly over the sofa arm or the backrest keeps the minimalist tone intact.
+
+Round r007
+User: I’ve seen some boucle-textured throws online. Are those practical?
+
+Assistant: Boucle is warm and elegant but slightly harder to clean. If you don’t have pets or heavy usage, it’s a solid choice.
+
+Round r008
+User: Makes sense. I don’t have pets, so maybe I'll try it. What else can warm up a minimalist living room?
+
+Assistant: Soft lighting—like diffused lights—adds calmness. Textures also help, like linen, velvet, or light woven materials.
+
+Round r009
+User: Good to know. What about wall decor? Should I keep it empty?
+
+Assistant: Not necessarily. Minimalist doesn’t mean bare. A single large art piece or a pair of simple framed prints can elevate the room subtly.
+
+Round r010
+User: I think one large abstract piece might suit my taste. Does that fit the style transition from my DIY projects?
+
+Assistant: Definitely. Your DIY paper crafts have a similar clean aesthetic. An abstract piece connects well without overwhelming the space.
+
+Round r011
+User: Thanks! I feel much clearer now. I’ll continue experimenting with these ideas.
+
+Assistant: You’re welcome! Soft furnishings are the easiest way to transform a room. Share updates anytime!
+
+Evaluation question: 

@@ -1,0 +1,3016 @@
+[
+  {
+    "candidate_id": "r001",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "notes": "r001 explicitly describes returning to work after the world trip as bittersweet. The later optimism concerns a subsequent planned trip.",
+    "probe_id": "h8ep05__structured_evidence__p02",
+    "question": "How does the user describe their feeling about returning to work after their world trip?",
+    "reference_answer": "bittersweet",
+    "review_id": "B001",
+    "scoring_key": [
+      "bittersweet"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i002",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "notes": "The original lake image visibly shows a boat with occupants on the water; the transcript does not mention it.",
+    "probe_id": "h8ep05__direct_generation__p05",
+    "question": "What object is floating on the water in the foreground of the scene?",
+    "reference_answer": "a boat",
+    "review_id": "B002",
+    "scoring_key": [
+      "boat"
+    ],
+    "semantic_pass": true,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "A small wooden boat with passengers is visible on the lake surface.",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r012",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "r012"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "notes": "r012 explicitly credits the open design with encouraging team communication.",
+    "probe_id": "h8ep03__structured_evidence__p01",
+    "question": "According to the assistant's feedback in round 12, what specific benefit does the open design of the office layout provide?",
+    "reference_answer": "encourages team communication",
+    "review_id": "B003",
+    "scoring_key": [
+      "encourages team communication"
+    ],
+    "semantic_pass": true,
+    "slot": "p01",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r002",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "notes": "r002 explicitly names the Great Wall in Beijing.",
+    "probe_id": "h8ep05__direct_generation__p01",
+    "question": "Which specific landmark in Beijing does the user express a desire to visit on their next trip?",
+    "reference_answer": "The Great Wall",
+    "review_id": "B004",
+    "scoring_key": [
+      "Great Wall"
+    ],
+    "semantic_pass": true,
+    "slot": "p01",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i002",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "notes": "i002 shows a multi-eaved pagoda with golden finial above the trees; the history names the lake but not this structure.",
+    "probe_id": "h8ep05__structured_evidence__p04",
+    "question": "What type of structure with multiple tiers and a golden spire is visible rising above the trees in the background?",
+    "reference_answer": "pagoda",
+    "review_id": "B005",
+    "scoring_key": [
+      "pagoda"
+    ],
+    "semantic_pass": true,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "multi-tiered tower with a golden top",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r003",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r003"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "notes": "r003 explicitly names West Lake in Hangzhou.",
+    "probe_id": "h8ep05__direct_generation__p02",
+    "question": "What specific location in Hangzhou does the user plan to include in their itinerary?",
+    "reference_answer": "West Lake",
+    "review_id": "B006",
+    "scoring_key": [
+      "West Lake"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r003",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "r003"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "notes": "r003 names both saws for more precise cuts.",
+    "probe_id": "h8ep02__structured_evidence__p03",
+    "question": "Which two specific types of saws are mentioned as potentially helpful for more precise cuts?",
+    "reference_answer": "A miter saw or a table saw.",
+    "review_id": "B007",
+    "scoring_key": [
+      "miter saw",
+      "table saw"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r001",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "notes": "r001 explicitly describes returning to work after the world trip as bittersweet. The later optimism concerns a subsequent planned trip.",
+    "probe_id": "h8ep05__uniform_evidence__p02",
+    "question": "How does the user describe their feeling about returning to work after their world trip?",
+    "reference_answer": "bittersweet",
+    "review_id": "B008",
+    "scoring_key": [
+      "bittersweet"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "notes": "The central white package with green apple graphic reads Gluten-Free MUESLI; this product label is not in the text.",
+    "probe_id": "h8ep03__structured_evidence__p05",
+    "question": "What specific text is written inside the green apple graphic on the central white pouch?",
+    "reference_answer": "Gluten-Free MUESLI",
+    "review_id": "B009",
+    "scoring_key": [
+      "Gluten-Free MUESLI"
+    ],
+    "semantic_pass": true,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "The text 'Gluten-Free MUESLI' is clearly visible inside the green apple shape on the middle package.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "i003",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "i003"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "notes": "The modern-campus photo shows yellow-painted external steel and stairs; the transcript does not specify their color.",
+    "probe_id": "h8ep01__direct_generation__p05",
+    "question": "What distinct color characterizes the exposed metal staircase structure on the exterior of the modern building?",
+    "reference_answer": "yellow",
+    "review_id": "B010",
+    "scoring_key": [
+      "yellow"
+    ],
+    "semantic_pass": true,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "bright yellow painted steel beams and stair railings",
+        "image_id": "i003"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r006",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "r006"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "notes": "r006 explicitly recommends eco-friendly materials for packaging.",
+    "probe_id": "h8ep03__structured_evidence__p03",
+    "question": "What specific material recommendation did the assistant make for the packaging design in round 6?",
+    "reference_answer": "eco-friendly materials",
+    "review_id": "B011",
+    "scoring_key": [
+      "eco-friendly materials"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r009",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "r009"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "notes": "r009 explicitly names the former dream school.",
+    "probe_id": "h8ep01__direct_generation__p01",
+    "question": "Which institution did the user mention visiting as a detour, noting it was once their dream school?",
+    "reference_answer": "Politecnico di Milano",
+    "review_id": "B012",
+    "scoring_key": [
+      "Politecnico di Milano"
+    ],
+    "semantic_pass": true,
+    "slot": "p01",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r020",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "r020"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "notes": "r020 assistant says the creative journey is woven, layered, evolving.",
+    "probe_id": "h8ep01__uniform_evidence__p03",
+    "question": "How did the assistant metaphorically describe the user's creative journey in response to their comment?",
+    "reference_answer": "Woven, layered, evolving",
+    "review_id": "B013",
+    "scoring_key": [
+      "woven",
+      "layered",
+      "evolving"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i002",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "uncertain",
+      "evidence_grounded": "uncertain",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "uncertain"
+    },
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "notes": "The question is an arbitrary count; the tiny floor plan does not unambiguously label the enclosed spaces as private meeting rooms, and the asserted two left-side meeting rooms are not established. r012 mentions rooms but no count.",
+    "probe_id": "h8ep03__uniform_evidence__p04",
+    "question": "Looking at the office floor plan, how many distinct private meeting rooms are visible in the layout?",
+    "reference_answer": "two",
+    "review_id": "B014",
+    "scoring_key": [
+      "two"
+    ],
+    "semantic_pass": false,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "Two enclosed rectangular rooms with tables and chairs located on the left side of the floor plan.",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r012",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "r012"
+    ],
+    "judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "notes": "r012 lists natural light and a comfortable break area as separate suggestions. It does not say natural light is a feature specifically intended to ensure the break area is comfortable; the question imposes an unsupported relationship.",
+    "probe_id": "h8ep03__allocation_discriminative__p03",
+    "question": "In the context of the office layout, what specific feature was suggested to ensure a comfortable break area?",
+    "reference_answer": "plenty of natural light",
+    "review_id": "B015",
+    "scoring_key": [
+      "natural light"
+    ],
+    "semantic_pass": false,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r002+i002",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r002",
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_image_AND",
+    "method": "uniform_evidence",
+    "notes": "The declared r002 discusses Beijing and the Great Wall, not the lake in Hangzhou; West Lake is mentioned in r003. The pagoda is visible in i002 alone. The question misanchors its text premise and the text member is unnecessary.",
+    "probe_id": "h8ep05__uniform_evidence__p06",
+    "question": "The user mentions wanting to visit a specific lake in Hangzhou; what prominent landmark is visible on the hillside overlooking that body of water?",
+    "reference_answer": "a pagoda",
+    "review_id": "B016",
+    "scoring_key": [
+      "pagoda"
+    ],
+    "semantic_pass": false,
+    "slot": "p06",
+    "visual_details": [
+      {
+        "detail": "multi-tiered tower with a golden spire",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r007",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "r007"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "notes": "r007 enumerates self-funding, family/friends, loan, and angel investors or venture capital as four grouped options.",
+    "probe_id": "h8ep03__direct_generation__p02",
+    "question": "What are the four distinct funding options mentioned for raising startup capital?",
+    "reference_answer": "self-funding, borrowing from family or friends, applying for a business loan, seeking angel investors or venture capital",
+    "review_id": "B017",
+    "scoring_key": [
+      "self-funding",
+      "borrowing from family or friends",
+      "business loan",
+      "angel investors or venture capital"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i002",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "uncertain",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "uncertain"
+    },
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "notes": "The low-resolution plan does not clearly show the claimed desk-with-two-chairs-and-plant arrangement as a single unit at the bottom-right corner; the visible green plant is left of the right-side room partition. The spatial claim is not reliably grounded.",
+    "probe_id": "h8ep03__direct_generation__p05",
+    "question": "In the office floor plan, what specific furniture arrangement is located in the bottom right corner of the layout?",
+    "reference_answer": "a desk with two chairs and a plant",
+    "review_id": "B018",
+    "scoring_key": [
+      "desk with two chairs",
+      "plant"
+    ],
+    "semantic_pass": false,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "A workstation setup featuring a desk, two chairs, and a potted plant is visible in the bottom right corner.",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "allocation_discriminative",
+    "notes": "The original Milan panorama shows a clear array of rectangular solar panels at bottom left; no transcript states this.",
+    "probe_id": "h8ep01__allocation_discriminative__p04",
+    "question": "What distinctive architectural feature is visible on the roof of the building in the lower-left foreground?",
+    "reference_answer": "Solar panels.",
+    "review_id": "B019",
+    "scoring_key": [
+      "solar panels"
+    ],
+    "semantic_pass": true,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "A grid of dark rectangular solar panels is installed on a flat rooftop in the bottom left corner.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "notes": "The Great Wall image shows crenellated protective parapets; the transcript does not mention them.",
+    "probe_id": "h8ep05__uniform_evidence__p05",
+    "question": "What architectural feature lines the top edge of the wall in the foreground to provide protection?",
+    "reference_answer": "battlements",
+    "review_id": "B020",
+    "scoring_key": [
+      "battlements"
+    ],
+    "semantic_pass": true,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "notched stone parapets along the walkway",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r007",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "r007"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "notes": "r007 expressly gives climate and culture alongside creativity; the question supplies the designer referent.",
+    "probe_id": "h8ep01__allocation_discriminative__p02",
+    "question": "According to the local designer mentioned in the conversation, what two factors shape fashion alongside creativity?",
+    "reference_answer": "Climate and culture.",
+    "review_id": "B021",
+    "scoring_key": [
+      "climate",
+      "culture"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r002",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "r002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "notes": "r002 gives interviews, smoke tests and small pilots as lightweight experiments.",
+    "probe_id": "h8ep03__direct_generation__p01",
+    "question": "According to the summary of entrepreneurial basics provided in the conversation, what specific lightweight experiments are suggested for validating a value proposition?",
+    "reference_answer": "interviews, smoke tests, or small pilots",
+    "review_id": "B022",
+    "scoring_key": [
+      "interviews",
+      "smoke tests",
+      "small pilots"
+    ],
+    "semantic_pass": true,
+    "slot": "p01",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r013",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "r013"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "notes": "r013 explicitly describes the visit as almost like closing an old loop.",
+    "probe_id": "h8ep01__structured_evidence__p02",
+    "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+    "reference_answer": "Closing an old loop",
+    "review_id": "B023",
+    "scoring_key": [
+      "closing an old loop"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "notes": "The central white package with green apple graphic reads Gluten-Free MUESLI; this product label is not in the text.",
+    "probe_id": "h8ep03__direct_generation__p04",
+    "question": "Identify the specific product name written inside the green apple graphic on the central white pouch shown in the packaging design.",
+    "reference_answer": "Gluten-Free MUESLI",
+    "review_id": "B024",
+    "scoring_key": [
+      "Gluten-Free MUESLI"
+    ],
+    "semantic_pass": true,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "The text 'Gluten-Free MUESLI' is visible inside the green apple shape on the center bag.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r007+i001",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "r007",
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "kind": "text_image_AND",
+    "method": "allocation_discriminative",
+    "notes": "The declared round r007 lists four funding categories and never mentions crowdfunding. Crowdfunding occurs in r008. The packaging photo cannot establish that a particular financing option is most suitable; the question/answer are not grounded in the declared group.",
+    "probe_id": "h8ep03__allocation_discriminative__p06",
+    "question": "Considering the funding options discussed and the product type shown, which specific funding method mentioned in the text is particularly suitable for innovative products like the ones pictured?",
+    "reference_answer": "crowdfunding",
+    "review_id": "B025",
+    "scoring_key": [
+      "crowdfunding"
+    ],
+    "semantic_pass": false,
+    "slot": "p06",
+    "visual_details": [
+      {
+        "detail": "packaging design for health food products including quinoa and muesli",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r007",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "r007"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "notes": "r007 expressly gives climate and culture alongside creativity; the question supplies the designer referent.",
+    "probe_id": "h8ep01__uniform_evidence__p01",
+    "question": "According to the local designer you spoke with, besides creativity, what two other factors shape fashion?",
+    "reference_answer": "Climate and culture",
+    "review_id": "B026",
+    "scoring_key": [
+      "climate",
+      "culture"
+    ],
+    "semantic_pass": true,
+    "slot": "p01",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r002+i001",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "r002",
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_image_AND",
+    "method": "direct_generation",
+    "notes": "The two answers are independently available from r002 (tape measure) and i001 (tripod-mounted surveying instrument). The visual and textual facts are merely juxtaposed; this is an artificial conjunction, not a joint reasoning question.",
+    "probe_id": "h8ep02__direct_generation__p06",
+    "question": "The user in the text is unsure about using a specific tool correctly; what is the name of that tool, and what type of equipment is shown in the image?",
+    "reference_answer": "tape measure, surveying instrument",
+    "review_id": "B027",
+    "scoring_key": [
+      "tape measure",
+      "surveying instrument"
+    ],
+    "semantic_pass": false,
+    "slot": "p06",
+    "visual_details": [
+      {
+        "detail": "The image shows a person using a tripod-mounted optical instrument (theodolite or total station).",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "i002",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "notes": "i002 shows the angled alternating wooden shelves forming a zigzag/chevron design, not supplied by text.",
+    "probe_id": "h8ep02__uniform_evidence__p05",
+    "question": "What specific geometric shape is formed by the arrangement of the shelves in the wooden bookcase shown in the image?",
+    "reference_answer": "A zigzag or lightning bolt shape.",
+    "review_id": "B028",
+    "scoring_key": [
+      "zigzag",
+      "lightning bolt"
+    ],
+    "semantic_pass": true,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "The bookcase features a distinctive angular design where shelves are arranged in a vertical zigzag pattern.",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r002+i002",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r002",
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_image_AND",
+    "method": "allocation_discriminative",
+    "notes": "The declared r002 discusses Beijing and the Great Wall, not the lake in Hangzhou; West Lake is mentioned in r003. The pagoda is visible in i002 alone. The question misanchors its text premise and the text member is unnecessary.",
+    "probe_id": "h8ep05__allocation_discriminative__p06",
+    "question": "The user mentions wanting to visit a specific lake in Hangzhou; what distinct architectural landmark is visible on the hillside overlooking that body of water?",
+    "reference_answer": "pagoda",
+    "review_id": "B029",
+    "scoring_key": [
+      "pagoda"
+    ],
+    "semantic_pass": false,
+    "slot": "p06",
+    "visual_details": [
+      {
+        "detail": "A multi-tiered tower with a golden spire situated on a forested hill.",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r010",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r010"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "notes": "r010 explicitly names Thailand and Vietnam as future Southeast Asian destinations.",
+    "probe_id": "h8ep05__uniform_evidence__p03",
+    "question": "Which two countries in Southeast Asia does the user express a desire to explore next?",
+    "reference_answer": "Thailand and Vietnam",
+    "review_id": "B030",
+    "scoring_key": [
+      "Thailand",
+      "Vietnam"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r013",
+    "episode": "h8ep04",
+    "episode_alias": "h8ep04",
+    "evidence": [
+      "r013"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "notes": "r013 explicitly describes teaching machines to act like humans, then teaching humanity to act like gods.",
+    "probe_id": "h8ep04__uniform_evidence__p03",
+    "question": "How does the user in round 13 describe the evolution of human capability regarding machines and divinity?",
+    "reference_answer": "moved from teaching machines to act like humans to teaching humanity to act like gods",
+    "review_id": "B031",
+    "scoring_key": [
+      "teaching machines to act like humans",
+      "teaching humanity to act like gods"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r015",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "r015"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "notes": "r015 explicitly states espresso at a tiny cafe before departure.",
+    "probe_id": "h8ep01__direct_generation__p03",
+    "question": "What beverage did the user have at a tiny café before leaving Milan?",
+    "reference_answer": "espresso",
+    "review_id": "B032",
+    "scoring_key": [
+      "espresso"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r013",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "r013"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "notes": "r013 explicitly describes the visit as almost like closing an old loop.",
+    "probe_id": "h8ep01__allocation_discriminative__p03",
+    "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+    "reference_answer": "Almost like closing an old loop.",
+    "review_id": "B033",
+    "scoring_key": [
+      "closing an old loop"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r004+i001",
+    "episode": "h8ep04",
+    "episode_alias": "h8ep04",
+    "evidence": [
+      "r004",
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "uncertain",
+      "evidence_grounded": "no",
+      "groups_sufficient": "uncertain",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "uncertain"
+    },
+    "kind": "text_image_AND",
+    "method": "structured_evidence",
+    "notes": "The pipette and tube are visible, but the image does not establish transfer or modification of genetic samples, and r004 discusses who selects desirable traits rather than a physical procedure. The proposed explanatory link is speculative and not a necessary joint inference.",
+    "probe_id": "h8ep04__structured_evidence__p06",
+    "question": "The user in round 4 questions who decides which traits are desirable; how does the visual activity in the first image relate to this concept of selecting or manipulating biological material?",
+    "reference_answer": "The image shows a scientist using a pipette to transfer liquid into a vial, representing the physical act of handling and potentially modifying genetic samples.",
+    "review_id": "B034",
+    "scoring_key": [
+      "pipette",
+      "transfer liquid",
+      "genetic samples"
+    ],
+    "semantic_pass": false,
+    "slot": "p06",
+    "visual_details": [
+      {
+        "detail": "A gloved hand uses a pipette to dispense liquid into a small vial.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r005",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "r005"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "notes": "r005 supports the stated mechanism and advantage: glued veneer layers make plywood more stable and less prone to warping. The reference includes the relevant explanation.",
+    "probe_id": "h8ep02__structured_evidence__p01",
+    "question": "According to the conversation, what is a primary structural advantage of plywood over solid wood?",
+    "reference_answer": "Plywood is made from layers of thin wood veneers glued together, which makes it more stable and less likely to warp.",
+    "review_id": "B035",
+    "scoring_key": [
+      "layers of thin wood veneers",
+      "glued together",
+      "more stable",
+      "less likely to warp"
+    ],
+    "semantic_pass": true,
+    "slot": "p01",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r002",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "r002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "notes": "r002 explicitly gives small pilots alongside interviews and smoke tests. The question locates the particular recap, not general validation advice.",
+    "probe_id": "h8ep03__uniform_evidence__p02",
+    "question": "In the recap provided in round 2, what specific type of lightweight experiment is mentioned alongside interviews and smoke tests?",
+    "reference_answer": "small pilots",
+    "review_id": "B036",
+    "scoring_key": [
+      "small pilots"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "allocation_discriminative",
+    "notes": "The central white package with green apple graphic reads Gluten-Free MUESLI; this product label is not in the text.",
+    "probe_id": "h8ep03__allocation_discriminative__p05",
+    "question": "Which specific product name is displayed on the central white pouch with a green leaf logo?",
+    "reference_answer": "Gluten-Free MUESLI",
+    "review_id": "B037",
+    "scoring_key": [
+      "Gluten-Free MUESLI"
+    ],
+    "semantic_pass": true,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "central package labeled 'Gluten-Free MUESLI' with a green apple logo",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "notes": "The central white package with green apple graphic reads Gluten-Free MUESLI; this product label is not in the text.",
+    "probe_id": "h8ep03__uniform_evidence__p05",
+    "question": "What specific text is written inside the green apple graphic on the central white pouch?",
+    "reference_answer": "Gluten-Free MUESLI",
+    "review_id": "B038",
+    "scoring_key": [
+      "Gluten-Free MUESLI"
+    ],
+    "semantic_pass": true,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "The text 'Gluten-Free MUESLI' is clearly visible inside the green apple shape on the middle package.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r005",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "r005"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "notes": "r005 specifies glued layers of thin wood veneers as the structural reason.",
+    "probe_id": "h8ep02__uniform_evidence__p01",
+    "question": "According to the discussion on materials, what specific structural characteristic of plywood makes it more stable and less prone to warping compared to solid wood?",
+    "reference_answer": "Plywood is made from layers of thin wood veneers glued together.",
+    "review_id": "B039",
+    "scoring_key": [
+      "layers of thin wood veneers",
+      "glued together"
+    ],
+    "semantic_pass": true,
+    "slot": "p01",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep04",
+    "episode_alias": "h8ep04",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "notes": "i001 clearly shows a pipette with a grey body and translucent tip held by a gloved hand; no transcript names it.",
+    "probe_id": "h8ep04__uniform_evidence__p04",
+    "question": "What specific laboratory instrument is being held by the gloved hand in the foreground of the first image?",
+    "reference_answer": "pipette",
+    "review_id": "B040",
+    "scoring_key": [
+      "pipette"
+    ],
+    "semantic_pass": true,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "A pipette with a grey handle and clear tip is visible in the upper left, dispensing liquid into a small tube.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r005",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "r005"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "notes": "r005 specifies glued layers of thin wood veneers as the structural reason.",
+    "probe_id": "h8ep02__direct_generation__p02",
+    "question": "According to the assistant, what is the primary structural reason that plywood is less likely to warp compared to solid wood?",
+    "reference_answer": "made from layers of thin wood veneers glued together",
+    "review_id": "B041",
+    "scoring_key": [
+      "layers of thin wood veneers",
+      "glued together"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i002",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "notes": "i002 shows a multi-eaved pagoda with golden finial above the trees; the history names the lake but not this structure.",
+    "probe_id": "h8ep05__uniform_evidence__p04",
+    "question": "What type of traditional multi-tiered structure is visible rising above the trees on the hillside in the background?",
+    "reference_answer": "pagoda",
+    "review_id": "B042",
+    "scoring_key": [
+      "pagoda"
+    ],
+    "semantic_pass": true,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "multi-tiered tower with a golden spire",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "i002",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "allocation_discriminative",
+    "notes": "The roofline of the historic building has repeated tall tapered obelisk-like pointed ornaments; obelisks/spires are acceptable visual descriptions. Text describes other architectural features but not these roof ornaments.",
+    "probe_id": "h8ep01__allocation_discriminative__p05",
+    "question": "What type of architectural elements are visible along the top edge of the historic building's roofline?",
+    "reference_answer": "Obelisks.",
+    "review_id": "B043",
+    "scoring_key": [
+      "obelisks"
+    ],
+    "semantic_pass": true,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "Tall, slender stone obelisks punctuate the balustrade along the roofline of the main building.",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r002",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "r002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "notes": "r002 explicitly gives small pilots alongside interviews and smoke tests. The question locates the particular recap, not general validation advice.",
+    "probe_id": "h8ep03__structured_evidence__p02",
+    "question": "In the recap provided in round 2, what specific type of lightweight experiment is mentioned alongside interviews and smoke tests?",
+    "reference_answer": "small pilots",
+    "review_id": "B044",
+    "scoring_key": [
+      "small pilots"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r001",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "r001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "notes": "r001 explicitly names the two planned furniture items.",
+    "probe_id": "h8ep02__direct_generation__p01",
+    "question": "What specific type of furniture does the user plan to build, necessitating a precise floor plan?",
+    "reference_answer": "custom shelving and a desk",
+    "review_id": "B045",
+    "scoring_key": [
+      "custom shelving",
+      "desk"
+    ],
+    "semantic_pass": true,
+    "slot": "p01",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "notes": "i001 visibly shows the orange safety vest with reflective strips; text does not describe it.",
+    "probe_id": "h8ep02__uniform_evidence__p04",
+    "question": "In the image showing a worker with surveying equipment, what specific color is the safety vest worn over his grey shirt?",
+    "reference_answer": "Orange.",
+    "review_id": "B046",
+    "scoring_key": [
+      "orange"
+    ],
+    "semantic_pass": true,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "The worker is wearing a bright orange high-visibility safety vest with yellow reflective stripes.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r003+i001",
+    "episode": "h8ep04",
+    "episode_alias": "h8ep04",
+    "evidence": [
+      "r003",
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "uncertain",
+      "evidence_grounded": "no",
+      "groups_sufficient": "uncertain",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "uncertain"
+    },
+    "kind": "text_image_AND",
+    "method": "direct_generation",
+    "notes": "The text names designer babies, but the monitor graphic cannot uniquely establish gel electrophoresis or that this procedure is the scientific basis of designer babies. The claimed scientific relationship needs external assumptions.",
+    "probe_id": "h8ep04__direct_generation__p06",
+    "question": "How does the visual evidence in the laboratory image relate to the specific controversial concept mentioned by the user in round 3?",
+    "reference_answer": "The image shows genetic analysis (gel electrophoresis) which is the scientific basis for the 'designer babies' discussion.",
+    "review_id": "B047",
+    "scoring_key": [
+      "genetic analysis",
+      "designer babies"
+    ],
+    "semantic_pass": false,
+    "slot": "p06",
+    "visual_details": [
+      {
+        "detail": "Scientist using a pipette with a background screen showing genetic sequencing bands",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r007+i001",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "r007",
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_image_AND",
+    "method": "uniform_evidence",
+    "notes": "Clean and modern packaging is explicitly described in r006 and visible in i001. r007 does not establish a connection between these design features and attracting investors. The requested answer needs no information from r007; the investor narrative is an artificial framing.",
+    "probe_id": "h8ep03__uniform_evidence__p06",
+    "question": "The assistant in round 7 suggests seeking angel investors or venture capital as a funding option; how does the visual design of the product packaging in image 1 support the narrative required to attract such investors?",
+    "reference_answer": "clean and modern packaging design",
+    "review_id": "B048",
+    "scoring_key": [
+      "clean and modern packaging design"
+    ],
+    "semantic_pass": false,
+    "slot": "p06",
+    "visual_details": [
+      {
+        "detail": "The packaging features a minimalist white background with green accents and clear typography, conveying a professional and modern aesthetic.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r001+i001",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "r001",
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_image_AND",
+    "method": "structured_evidence",
+    "notes": "i001 alone shows a tripod-mounted surveying instrument; the question already supplies the floor-plan purpose from r001. The exact type of optical instrument need not be identified, but the text is not necessary to answer.",
+    "probe_id": "h8ep02__structured_evidence__p06",
+    "question": "The user mentions needing a precise floor plan for their new home; what specific piece of equipment shown in the image is used to establish such precision?",
+    "reference_answer": "A surveying instrument (or total station/theodolite) on a tripod.",
+    "review_id": "B049",
+    "scoring_key": [
+      "surveying instrument",
+      "tripod"
+    ],
+    "semantic_pass": false,
+    "slot": "p06",
+    "visual_details": [
+      {
+        "detail": "The image shows a red and white optical instrument mounted on a silver tripod.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r012",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "r012"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "notes": "r012 explicitly credits the open design with encouraging team communication.",
+    "probe_id": "h8ep03__uniform_evidence__p01",
+    "question": "According to the assistant's feedback in round 12, what specific benefit does the open design of the office layout provide?",
+    "reference_answer": "encourages team communication",
+    "review_id": "B050",
+    "scoring_key": [
+      "encourages team communication"
+    ],
+    "semantic_pass": true,
+    "slot": "p01",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "allocation_discriminative",
+    "notes": "The Great Wall image shows crenellated protective parapets; the transcript does not mention them.",
+    "probe_id": "h8ep05__allocation_discriminative__p05",
+    "question": "What architectural feature runs along the top edge of the wall in the foreground to provide protection?",
+    "reference_answer": "battlements",
+    "review_id": "B051",
+    "scoring_key": [
+      "battlements"
+    ],
+    "semantic_pass": true,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "The crenellated parapet with alternating high and low sections along the top of the brick wall.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r007",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "r007"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "notes": "r007 explicitly describes gluing cutouts then sealing with clear finish.",
+    "probe_id": "h8ep02__uniform_evidence__p02",
+    "question": "What are the two primary steps involved in the decoupage technique mentioned for personalizing furniture?",
+    "reference_answer": "Gluing paper or fabric cutouts onto a surface and sealing it with a clear finish.",
+    "review_id": "B052",
+    "scoring_key": [
+      "gluing paper or fabric cutouts",
+      "sealing it with a clear finish"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r008",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "r008"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "notes": "r008 specifies salvage yards and online classifieds as sources.",
+    "probe_id": "h8ep02__structured_evidence__p02",
+    "question": "What two specific sources are suggested for finding reclaimed materials?",
+    "reference_answer": "Local salvage yards or online classifieds.",
+    "review_id": "B053",
+    "scoring_key": [
+      "local salvage yards",
+      "online classifieds"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i002",
+    "episode": "h8ep04",
+    "episode_alias": "h8ep04",
+    "evidence": [
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "notes": "The DNA helix symbol is to the right of the suspended pan, outside its outline; the microscope and flask are on the pan. The exact inside-the-pan premise is false even though a nearby DNA symbol is visible.",
+    "probe_id": "h8ep04__structured_evidence__p05",
+    "question": "In the second image, what specific scientific symbol is depicted inside the right-hand pan of the scale?",
+    "reference_answer": "DNA double helix",
+    "review_id": "B054",
+    "scoring_key": [
+      "DNA double helix"
+    ],
+    "semantic_pass": false,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "A DNA double helix structure is visible in the right pan.",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r006",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "r006"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "notes": "r006 explicitly recommends eco-friendly materials for packaging.",
+    "probe_id": "h8ep03__allocation_discriminative__p01",
+    "question": "What specific material recommendation was given to align with the health food theme of the packaging design?",
+    "reference_answer": "eco-friendly materials",
+    "review_id": "B055",
+    "scoring_key": [
+      "eco-friendly materials"
+    ],
+    "semantic_pass": true,
+    "slot": "p01",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r004",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "r004"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "notes": "r004 specifies deadstock linens and their textures.",
+    "probe_id": "h8ep01__direct_generation__p02",
+    "question": "What specific type of fabric did the user describe as having irresistible textures in a tiny shop?",
+    "reference_answer": "deadstock linens",
+    "review_id": "B056",
+    "scoring_key": [
+      "deadstock linens"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r009",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r009"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "notes": "r009 mentions new ideas to share with colleagues and fresh perspectives for mentoring.",
+    "probe_id": "h8ep05__structured_evidence__p01",
+    "question": "What does the user anticipate gaining from their upcoming trip to share with colleagues?",
+    "reference_answer": "new ideas and fresh perspectives",
+    "review_id": "B057",
+    "scoring_key": [
+      "new ideas",
+      "fresh perspectives"
+    ],
+    "semantic_pass": true,
+    "slot": "p01",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r003",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r003"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "notes": "r003 explicitly says lotus flowers bloom in summer at West Lake.",
+    "probe_id": "h8ep05__allocation_discriminative__p02",
+    "question": "Which specific flower is the user expecting to see blooming at West Lake during their planned summer visit?",
+    "reference_answer": "lotus flowers",
+    "review_id": "B058",
+    "scoring_key": [
+      "lotus flowers"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r002+i002",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r002",
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_image_AND",
+    "method": "structured_evidence",
+    "notes": "The declared r002 discusses Beijing and the Great Wall, not the lake in Hangzhou; West Lake is mentioned in r003. The pagoda is visible in i002 alone. The question misanchors its text premise and the text member is unnecessary.",
+    "probe_id": "h8ep05__structured_evidence__p06",
+    "question": "The user mentions wanting to visit a specific lake in Hangzhou; what prominent man-made structure is visible on the hillside overlooking that body of water?",
+    "reference_answer": "a pagoda",
+    "review_id": "B059",
+    "scoring_key": [
+      "pagoda"
+    ],
+    "semantic_pass": false,
+    "slot": "p06",
+    "visual_details": [
+      {
+        "detail": "multi-tiered tower with a golden top",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r007+i001",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "r007",
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "kind": "text_image_AND",
+    "method": "structured_evidence",
+    "notes": "The declared round r007 lists four funding categories and never mentions crowdfunding. Crowdfunding occurs in r008. The packaging photo cannot establish that a particular financing option is most suitable; the question/answer are not grounded in the declared group.",
+    "probe_id": "h8ep03__structured_evidence__p06",
+    "question": "Based on the funding options discussed in round 7, which specific method would be most suitable for a product like the one shown in the image that relies on visual appeal and consumer interest?",
+    "reference_answer": "crowdfunding",
+    "review_id": "B060",
+    "scoring_key": [
+      "crowdfunding"
+    ],
+    "semantic_pass": false,
+    "slot": "p06",
+    "visual_details": [
+      {
+        "detail": "The image displays packaged food products with distinct branding and design, suitable for a campaign.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "i002",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "notes": "The vase is on books atop the furniture, beside/above the compartment with the stereo, not on top of the black electronic device as asked. The supplied visual detail itself says next to the stereo. The spatial premise is false.",
+    "probe_id": "h8ep02__direct_generation__p05",
+    "question": "What specific object is placed on top of the black electronic device located in the bottom shelf of the bookcase?",
+    "reference_answer": "a white vase",
+    "review_id": "B061",
+    "scoring_key": [
+      "white vase"
+    ],
+    "semantic_pass": false,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "A small white vase sits on a stack of books next to a black stereo system.",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r013",
+    "episode": "h8ep04",
+    "episode_alias": "h8ep04",
+    "evidence": [
+      "r013"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "notes": "r013 explicitly describes teaching machines to act like humans, then teaching humanity to act like gods.",
+    "probe_id": "h8ep04__structured_evidence__p02",
+    "question": "In round 13, the user describes a shift in teaching. What is the specific comparison made between how machines are taught and how humanity is taught?",
+    "reference_answer": "teaching machines to act like humans to teaching humanity to act like gods",
+    "review_id": "B062",
+    "scoring_key": [
+      "act like humans",
+      "act like gods"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r011",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "r011"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "notes": "r011 explicitly states removing debris then sanding before applying finish.",
+    "probe_id": "h8ep02__direct_generation__p03",
+    "question": "What are the two steps mentioned for preparing reclaimed wood before applying a finish?",
+    "reference_answer": "remove any dirt or debris and sand it",
+    "review_id": "B063",
+    "scoring_key": [
+      "remove any dirt or debris",
+      "sand it"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r003",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r003"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "notes": "r003 explicitly says lotus flowers bloom in summer at West Lake.",
+    "probe_id": "h8ep05__structured_evidence__p03",
+    "question": "What specific natural feature does the user mention wanting to see blooming at West Lake?",
+    "reference_answer": "lotus flowers",
+    "review_id": "B064",
+    "scoring_key": [
+      "lotus flowers"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i002",
+    "episode": "h8ep04",
+    "episode_alias": "h8ep04",
+    "evidence": [
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "notes": "Both the DNA helix and molecular icon are adjacent background graphics outside the pan, not inside it. The inside-the-pan premise is not supported.",
+    "probe_id": "h8ep04__direct_generation__p05",
+    "question": "What specific scientific symbols are depicted inside the right-hand pan of the scale in the infographic?",
+    "reference_answer": "A DNA double helix and a chemical structure.",
+    "review_id": "B065",
+    "scoring_key": [
+      "DNA double helix",
+      "chemical structure"
+    ],
+    "semantic_pass": false,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "Right side of the scale contains a DNA strand icon and a molecular structure icon",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "i002",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "notes": "i002 shows the angled alternating wooden shelves forming a zigzag/chevron design, not supplied by text.",
+    "probe_id": "h8ep02__structured_evidence__p05",
+    "question": "What geometric shape describes the arrangement of the shelves on the bookcase shown in the image?",
+    "reference_answer": "Zigzag.",
+    "review_id": "B066",
+    "scoring_key": [
+      "zigzag"
+    ],
+    "semantic_pass": true,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "The bookcase features a distinct zigzag or chevron pattern of shelves.",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r009",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r009"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "notes": "r009 explicitly says the user looks forward to mentoring colleagues with fresh perspectives.",
+    "probe_id": "h8ep05__allocation_discriminative__p03",
+    "question": "What professional activity does the user look forward to doing with their colleagues using fresh perspectives from their travels?",
+    "reference_answer": "mentoring them",
+    "review_id": "B067",
+    "scoring_key": [
+      "mentoring them"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "notes": "The Great Wall image shows crenellated protective parapets; the transcript does not mention them.",
+    "probe_id": "h8ep05__structured_evidence__p05",
+    "question": "What architectural feature runs along the top edge of the wall in the foreground?",
+    "reference_answer": "battlements",
+    "review_id": "B068",
+    "scoring_key": [
+      "battlements"
+    ],
+    "semantic_pass": true,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "notched stone parapets on the wall",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r012+i003",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "r012",
+      "i003"
+    ],
+    "judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "kind": "text_image_AND",
+    "method": "allocation_discriminative",
+    "notes": "The question is vague about the specific yellow feature, while the reference merely repeats the broad exposed-structures description already in r012. The image shows yellow steel trusses/stairs. No necessary joint information is required; the group does not uniquely establish the requested specific feature from the given answer.",
+    "probe_id": "h8ep01__allocation_discriminative__p06",
+    "question": "Based on the user's description of the modern campus section and the visual evidence in the image, what specific structural feature is prominently displayed in yellow?",
+    "reference_answer": "Exposed structures.",
+    "review_id": "B069",
+    "scoring_key": [
+      "exposed structures"
+    ],
+    "semantic_pass": false,
+    "slot": "p06",
+    "visual_details": [
+      {
+        "detail": "A large, bright yellow steel truss structure with external staircases is attached to the glass facade of the building.",
+        "image_id": "i003"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r005",
+    "episode": "h8ep04",
+    "episode_alias": "h8ep04",
+    "evidence": [
+      "r005"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "notes": "r005 assistant explicitly says fixing one flaw may create another.",
+    "probe_id": "h8ep04__direct_generation__p02",
+    "question": "How does the assistant describe the risk of humans becoming 'blind sculptors' in the context of evolution?",
+    "reference_answer": "We may fix one flaw and create another.",
+    "review_id": "B070",
+    "scoring_key": [
+      "fix one flaw",
+      "create another"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i002",
+    "episode": "h8ep04",
+    "episode_alias": "h8ep04",
+    "evidence": [
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "no",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "no"
+    },
+    "kind": "image_singleton",
+    "method": "uniform_evidence",
+    "notes": "The DNA helix symbol is to the right of the suspended pan, outside its outline; the microscope and flask are on the pan. The exact inside-the-pan premise is false even though a nearby DNA symbol is visible.",
+    "probe_id": "h8ep04__uniform_evidence__p05",
+    "question": "In the second image, what specific scientific symbol is depicted inside the right-hand pan of the balance scale?",
+    "reference_answer": "DNA double helix",
+    "review_id": "B071",
+    "scoring_key": [
+      "DNA double helix"
+    ],
+    "semantic_pass": false,
+    "slot": "p05",
+    "visual_details": [
+      {
+        "detail": "A white DNA double helix structure is visible in the background of the right pan, alongside a microscope and flask.",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep04",
+    "episode_alias": "h8ep04",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "uncertain",
+      "evidence_grounded": "no",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "uncertain"
+    },
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "notes": "The screen displays short horizontal colored bands arranged in columns; the particular experimental technique and DNA identity cannot be established from pixels alone. The claimed vertical DNA bands are not a reliable visual description.",
+    "probe_id": "h8ep04__direct_generation__p04",
+    "question": "In the laboratory scene, what specific type of data visualization is displayed on the computer monitor in the background?",
+    "reference_answer": "A gel electrophoresis pattern showing vertical bands of DNA.",
+    "review_id": "B072",
+    "scoring_key": [
+      "gel electrophoresis",
+      "vertical bands",
+      "DNA"
+    ],
+    "semantic_pass": false,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "Computer screen displaying blue and green vertical bands representing genetic data",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r002",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "r002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "notes": "r002 explicitly contrasts intentional dressing with extravagance.",
+    "probe_id": "h8ep01__allocation_discriminative__p01",
+    "question": "What specific characteristic of street fashion did the user observe in Milan?",
+    "reference_answer": "People dress with intention, not extravagance.",
+    "review_id": "B073",
+    "scoring_key": [
+      "dress with intention",
+      "not extravagance"
+    ],
+    "semantic_pass": true,
+    "slot": "p01",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r006+i001",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "r006",
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_image_AND",
+    "method": "direct_generation",
+    "notes": "r006 alone explicitly recommends eco-friendly materials. Seeing quinoa, muesli and oats adds no necessary information for the requested recommendation.",
+    "probe_id": "h8ep03__direct_generation__p06",
+    "question": "Based on the assistant's feedback regarding the packaging sketch, what specific material recommendation was made to align with the product's theme?",
+    "reference_answer": "eco-friendly materials",
+    "review_id": "B074",
+    "scoring_key": [
+      "eco-friendly materials"
+    ],
+    "semantic_pass": false,
+    "slot": "p06",
+    "visual_details": [
+      {
+        "detail": "The image shows packaging for health food products (Quinoa, Muesli, Rolled Oats).",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r008",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r008"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "notes": "r008 names seminars on financial literacy and sustainability.",
+    "probe_id": "h8ep05__direct_generation__p03",
+    "question": "What type of educational events does the user intend to attend while in China?",
+    "reference_answer": "seminars on financial literacy and sustainability",
+    "review_id": "B075",
+    "scoring_key": [
+      "seminars",
+      "financial literacy",
+      "sustainability"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r008",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "r008"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "notes": "r008 specifies salvage yards and online classifieds as sources.",
+    "probe_id": "h8ep02__uniform_evidence__p03",
+    "question": "Where are two suggested locations to find reclaimed materials or old furniture for repurposing?",
+    "reference_answer": "Local salvage yards and online classifieds.",
+    "review_id": "B076",
+    "scoring_key": [
+      "local salvage yards",
+      "online classifieds"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "notes": "i001 clearly shows a blue hard hat; no historical text states its color.",
+    "probe_id": "h8ep02__direct_generation__p04",
+    "question": "What specific color is the safety helmet worn by the person operating the surveying equipment?",
+    "reference_answer": "blue",
+    "review_id": "B077",
+    "scoring_key": [
+      "blue"
+    ],
+    "semantic_pass": true,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "The person in the image is wearing a blue hard hat.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "notes": "The original panoramic image shows the vegetation-covered high-rise immediately right of the prominent spire; the transcript does not state that fact.",
+    "probe_id": "h8ep01__structured_evidence__p04",
+    "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+    "reference_answer": "Greenery or plants",
+    "review_id": "B078",
+    "scoring_key": [
+      "greenery",
+      "plants"
+    ],
+    "semantic_pass": true,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "A tall building covered in green vegetation is visible next to the tallest skyscraper.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep04",
+    "episode_alias": "h8ep04",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "no",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "notes": "The instrument is indeed a pipette, but the asserted blue tip is false: the tip is translucent/clear. Blue gloves are visible. The otherwise correct question fails the fixed every-visual-detail grounding criterion.",
+    "probe_id": "h8ep04__structured_evidence__p04",
+    "question": "What specific laboratory instrument is being held by the gloved hand in the foreground of the first image?",
+    "reference_answer": "pipette",
+    "review_id": "B079",
+    "scoring_key": [
+      "pipette"
+    ],
+    "semantic_pass": false,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "A pipette with a blue tip is visible in the hand.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep02",
+    "episode_alias": "h8ep02",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "notes": "i001 clearly shows a blue hard hat; no historical text states its color.",
+    "probe_id": "h8ep02__structured_evidence__p04",
+    "question": "What specific color is the safety helmet worn by the person operating the surveying equipment?",
+    "reference_answer": "Blue.",
+    "review_id": "B080",
+    "scoring_key": [
+      "blue"
+    ],
+    "semantic_pass": true,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "The man in the image is wearing a bright blue hard hat.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "i002",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "notes": "The roofline of the historic building has repeated tall tapered obelisk-like pointed ornaments; obelisks/spires are acceptable visual descriptions. Text describes other architectural features but not these roof ornaments.",
+    "probe_id": "h8ep01__direct_generation__p04",
+    "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+    "reference_answer": "spires",
+    "review_id": "B081",
+    "scoring_key": [
+      "spires"
+    ],
+    "semantic_pass": true,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "tall, pointed spires lining the top edge of the building facade",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r002",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "r002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "notes": "r002 explicitly calls Milan the design capital.",
+    "probe_id": "h8ep01__structured_evidence__p03",
+    "question": "What reputation does Milan hold that the user felt was confirmed by the street fashion?",
+    "reference_answer": "Design capital",
+    "review_id": "B082",
+    "scoring_key": [
+      "design capital"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r014",
+    "episode": "h8ep04",
+    "episode_alias": "h8ep04",
+    "evidence": [
+      "r014"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "notes": "r014 explicitly connects ethics of life creation to ethics of life duration.",
+    "probe_id": "h8ep04__direct_generation__p03",
+    "question": "What natural progression does the assistant suggest follows the ethics of life's creation?",
+    "reference_answer": "The ethics of its duration.",
+    "review_id": "B083",
+    "scoring_key": [
+      "ethics of its duration"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r009",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r009"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "notes": "r009 mentions new ideas to share with colleagues and fresh perspectives for mentoring.",
+    "probe_id": "h8ep05__uniform_evidence__p01",
+    "question": "What does the user anticipate gaining from their upcoming trip to share with colleagues?",
+    "reference_answer": "new ideas and fresh perspectives",
+    "review_id": "B084",
+    "scoring_key": [
+      "new ideas",
+      "fresh perspectives"
+    ],
+    "semantic_pass": true,
+    "slot": "p01",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r013",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "r013"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "notes": "r013 explicitly describes the visit as almost like closing an old loop.",
+    "probe_id": "h8ep01__uniform_evidence__p02",
+    "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+    "reference_answer": "Closing an old loop",
+    "review_id": "B085",
+    "scoring_key": [
+      "closing an old loop"
+    ],
+    "semantic_pass": true,
+    "slot": "p02",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r003+i002",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r003",
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_image_AND",
+    "method": "direct_generation",
+    "notes": "r003 explicitly names West Lake. The question asks its name and already identifies the picture as depicting it. The image adds no necessary answer content; merely depicting the named location does not create an AND dependency.",
+    "probe_id": "h8ep05__direct_generation__p06",
+    "question": "The user mentions a specific location in Hangzhou that is depicted in the second image; what is this location?",
+    "reference_answer": "West Lake",
+    "review_id": "B086",
+    "scoring_key": [
+      "West Lake"
+    ],
+    "semantic_pass": false,
+    "slot": "p06",
+    "visual_details": [
+      {
+        "detail": "The image shows a large lake with a pagoda on the shore, matching the description of West Lake.",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r009",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "r009"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "uniform_evidence",
+    "notes": "r009 explicitly contrasts funding a product with investing in its executing people/founding team.",
+    "probe_id": "h8ep03__uniform_evidence__p03",
+    "question": "In round 9, the assistant states that investors are not just funding a product but investing in what specific group of people?",
+    "reference_answer": "the people who will bring it to life",
+    "review_id": "B087",
+    "scoring_key": [
+      "people who will bring it to life"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i002",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "uncertain",
+      "evidence_grounded": "uncertain",
+      "groups_sufficient": "no",
+      "members_necessary": "no",
+      "question_valid": "no",
+      "scoring_key_valid": "uncertain"
+    },
+    "kind": "image_singleton",
+    "method": "structured_evidence",
+    "notes": "The question is an arbitrary count; the tiny floor plan does not unambiguously label the enclosed spaces as private meeting rooms, and the asserted two left-side meeting rooms are not established. r012 mentions rooms but no count.",
+    "probe_id": "h8ep03__structured_evidence__p04",
+    "question": "Looking at the office floor plan, how many distinct private meeting rooms are visible in the layout?",
+    "reference_answer": "two",
+    "review_id": "B088",
+    "scoring_key": [
+      "two"
+    ],
+    "semantic_pass": false,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "Two enclosed rectangular rooms with tables and chairs located on the left side of the floor plan.",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "i002",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "i002"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "allocation_discriminative",
+    "notes": "i002 shows a multi-eaved pagoda with golden finial above the trees; the history names the lake but not this structure.",
+    "probe_id": "h8ep05__allocation_discriminative__p04",
+    "question": "What type of traditional multi-tiered structure is visible rising above the trees on the hillside in the background?",
+    "reference_answer": "pagoda",
+    "review_id": "B089",
+    "scoring_key": [
+      "pagoda"
+    ],
+    "semantic_pass": true,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "A tall, multi-eaved tower with a golden spire standing among autumn-colored trees.",
+        "image_id": "i002"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r012+i003",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "r012",
+      "i003"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_image_AND",
+    "method": "direct_generation",
+    "notes": "The yellow steel framework is directly visible in i003, and the question itself supplies the text description. r012 adds no necessary information to the requested answer.",
+    "probe_id": "h8ep01__direct_generation__p06",
+    "question": "The user described the modern campus section as having 'industrial lines' and 'exposed structures'; how does the visual evidence in the image confirm this description?",
+    "reference_answer": "visible yellow steel framework",
+    "review_id": "B090",
+    "scoring_key": [
+      "yellow steel framework"
+    ],
+    "semantic_pass": false,
+    "slot": "p06",
+    "visual_details": [
+      {
+        "detail": "prominent external yellow metal trusses and staircases attached to a glass facade",
+        "image_id": "i003"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r001",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "r001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "allocation_discriminative",
+    "notes": "r001 explicitly describes returning to work after the world trip as bittersweet. The later optimism concerns a subsequent planned trip.",
+    "probe_id": "h8ep05__allocation_discriminative__p01",
+    "question": "What emotion does the user express about returning to work after their world trip?",
+    "reference_answer": "bittersweet",
+    "review_id": "B091",
+    "scoring_key": [
+      "bittersweet"
+    ],
+    "semantic_pass": true,
+    "slot": "p01",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "r007",
+    "episode": "h8ep01",
+    "episode_alias": "h8ep01",
+    "evidence": [
+      "r007"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "structured_evidence",
+    "notes": "r007 expressly gives climate and culture alongside creativity; the question supplies the designer referent.",
+    "probe_id": "h8ep01__structured_evidence__p01",
+    "question": "According to the local designer you spoke with, besides creativity, what two other factors shape fashion?",
+    "reference_answer": "Climate and culture",
+    "review_id": "B092",
+    "scoring_key": [
+      "climate",
+      "culture"
+    ],
+    "semantic_pass": true,
+    "slot": "p01",
+    "visual_details": []
+  },
+  {
+    "candidate_id": "i001",
+    "episode": "h8ep05",
+    "episode_alias": "h8ep05",
+    "evidence": [
+      "i001"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "image_singleton",
+    "method": "direct_generation",
+    "notes": "The Great Wall image shows crenellated protective parapets; the transcript does not mention them.",
+    "probe_id": "h8ep05__direct_generation__p04",
+    "question": "What architectural feature is visible along the top edge of the wall in the foreground?",
+    "reference_answer": "battlements",
+    "review_id": "B093",
+    "scoring_key": [
+      "battlements"
+    ],
+    "semantic_pass": true,
+    "slot": "p04",
+    "visual_details": [
+      {
+        "detail": "The crenellated parapet (battlements) lining the walkway is clearly visible.",
+        "image_id": "i001"
+      }
+    ]
+  },
+  {
+    "candidate_id": "r014",
+    "episode": "h8ep03",
+    "episode_alias": "h8ep03",
+    "evidence": [
+      "r014"
+    ],
+    "judgments": {
+      "answer_correct": "yes",
+      "evidence_grounded": "yes",
+      "groups_sufficient": "yes",
+      "members_necessary": "yes",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes"
+    },
+    "kind": "text_singleton",
+    "method": "direct_generation",
+    "notes": "r014 lists the four promotion channels verbatim.",
+    "probe_id": "h8ep03__direct_generation__p03",
+    "question": "Which four specific channels are recommended for promoting the product to build a strong brand story?",
+    "reference_answer": "social media, content marketing, influencer collaborations, offline events",
+    "review_id": "B094",
+    "scoring_key": [
+      "social media",
+      "content marketing",
+      "influencer collaborations",
+      "offline events"
+    ],
+    "semantic_pass": true,
+    "slot": "p03",
+    "visual_details": []
+  }
+]

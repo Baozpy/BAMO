@@ -1,0 +1,85 @@
+{
+  "protocol": "bamo-history-online-acquisition-v1",
+  "batch": 16,
+  "scoring_rule": "Judge answer content using only the supplied fixed rubric and reference. Each criterion is yes/no/uncertain; credit paraphrases. Missing required content is no, ambiguity is uncertain. Do not infer or reward the allocation condition. Each of two criteria contributes 0.5.",
+  "answers": [
+    {
+      "response_id": "R001",
+      "probe_id": "Q01",
+      "question": "What is the main theme of the documentary 'The Third Pole'?",
+      "reference_answer": "Harmonious coexistence between humans and nature on the Tibetan Plateau",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "humans and nature",
+        "Tibetan Plateau"
+      ],
+      "rubric": {
+        "theme": "States harmonious coexistence or harmony between humans and nature as the documentary theme.",
+        "setting": "Identifies the Tibetan Plateau as the setting of that theme."
+      },
+      "answer": "Based on the provided conversation and images, there is no mention of a documentary titled \"The Third Pole.\" The discussion focuses exclusively on the documentaries *Here Are Treasures* and *Potala Palace*. Therefore, I cannot answer your question using the available information."
+    },
+    {
+      "response_id": "R002",
+      "probe_id": "Q01",
+      "question": "What is the main theme of the documentary 'The Third Pole'?",
+      "reference_answer": "Harmonious coexistence between humans and nature on the Tibetan Plateau",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "humans and nature",
+        "Tibetan Plateau"
+      ],
+      "rubric": {
+        "theme": "States harmonious coexistence or harmony between humans and nature as the documentary theme.",
+        "setting": "Identifies the Tibetan Plateau as the setting of that theme."
+      },
+      "answer": "Based on the conversation history, the main theme of the documentary *The Third Pole* is the harmonious coexistence between humans and nature on the Tibetan Plateau. It explores the interdependence between humans and animals, the use of natural resources, cultural heritage, life on grassland pastures, the significance of water, and the connection between the mountains and the people."
+    },
+    {
+      "response_id": "R003",
+      "probe_id": "Q02",
+      "question": "What visual element on the poster for 'Here Are Treasures' is described as giving a sense of vitality and hope?",
+      "reference_answer": "The two running girls",
+      "original_scoring_key": [
+        "two running girls",
+        "running girls"
+      ],
+      "rubric": {
+        "subject": "Identifies the girls on the poster as the relevant visual element.",
+        "detail": "Specifies that there are two girls and that they are running."
+      },
+      "answer": "The two running girls on the poster are described as giving a sense of vitality and hope."
+    },
+    {
+      "response_id": "R004",
+      "probe_id": "Q04",
+      "question": "What is the core principle suggested for the relationship between humans and nature?",
+      "reference_answer": "Harmonious coexistence and mutual dependence.",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "mutual dependence"
+      ],
+      "rubric": {
+        "harmony": "States harmonious coexistence between humans and nature.",
+        "dependence": "States mutual dependence or interdependence between humans and nature."
+      },
+      "answer": "The core principle suggested is harmonious coexistence and mutual dependence. Humans must respect natural laws and avoid disrupting the ecological balance when utilizing resources, as disregarding these principles can lead to severe environmental consequences like soil erosion and climate instability."
+    },
+    {
+      "response_id": "R005",
+      "probe_id": "Q04",
+      "question": "What is the core principle suggested for the relationship between humans and nature?",
+      "reference_answer": "Harmonious coexistence and mutual dependence.",
+      "original_scoring_key": [
+        "harmonious coexistence",
+        "mutual dependence"
+      ],
+      "rubric": {
+        "harmony": "States harmonious coexistence between humans and nature.",
+        "dependence": "States mutual dependence or interdependence between humans and nature."
+      },
+      "answer": "The core principle suggested for the relationship between humans and nature is harmonious coexistence and mutual dependence. Humans must respect natural laws and avoid disrupting the ecological balance to ensure sustainable survival."
+    }
+  ],
+  "packet_id": "3e48dc796cf27a1e877aaf44c079e153f471cb4850dc7bee5642ee55133cf4a1"
+}

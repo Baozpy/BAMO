@@ -1,0 +1,466 @@
+{
+  "calls": {
+    "h9ep01__i001": {
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 208,
+      "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+      "prompt_tokens": 976,
+      "raw_sha256": "1eff2d23927e843aee8371d20a296ffbcdc6ba56b22b019468e724e459171a8c",
+      "request_body_sha256": "32495f0ec7726fd5436b859f021ef58fe41e1aea7e1129848bd6fb2a662832aa",
+      "seconds": 56.041982,
+      "slots": [
+        {
+          "proposal": {
+            "question": "What color is the spoon being held by the person on the left side of the image?",
+            "reference_answer": "pink",
+            "scoring_key": [
+              "pink"
+            ],
+            "status": "OK",
+            "visual_detail": "The spoon is clearly visible in the upper left portion of the image, held by fingers, and its color is distinctly pink."
+          },
+          "slot": "p01",
+          "status": "structural_accept"
+        },
+        {
+          "proposal": {
+            "question": "Which utensil is being used to lift noodles from the yellow plate?",
+            "reference_answer": "chopsticks",
+            "scoring_key": [
+              "chopsticks"
+            ],
+            "status": "OK",
+            "visual_detail": "In the center-right area of the image, two light-colored sticks are inserted into the noodles on the yellow plate, indicating they are chopsticks."
+          },
+          "slot": "p02",
+          "status": "structural_accept"
+        }
+      ],
+      "status": "completed"
+    },
+    "h9ep01__i002": {
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 223,
+      "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+      "prompt_tokens": 4223,
+      "raw_sha256": "8364c573a7296d149c47b0e04369cec26973d39423340bda16e580c3dc6de519",
+      "request_body_sha256": "8cafcfbbe13787e8e2ef856d36add9a494bbd984791113f58115bb480fa579e2",
+      "seconds": 94.274212,
+      "slots": [
+        {
+          "proposal": {
+            "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+            "reference_answer": "CONCOURSE",
+            "scoring_key": [
+              "CONCOURSE"
+            ],
+            "status": "OK",
+            "visual_detail": "The text is visible in small black capital letters on the white wall panel immediately above the glass doors at the base of the wooden ramp structure."
+          },
+          "slot": "p01",
+          "status": "structural_accept"
+        },
+        {
+          "proposal": {
+            "question": "What type of architectural feature covers the open space between the upper floors to allow natural light into the atrium?",
+            "reference_answer": "glass skylight",
+            "scoring_key": [
+              "glass skylight"
+            ],
+            "status": "OK",
+            "visual_detail": "The ceiling of the central void is composed of a grid of metal beams holding large panes of transparent glass, revealing the sky above."
+          },
+          "slot": "p02",
+          "status": "structural_accept"
+        }
+      ],
+      "status": "completed"
+    },
+    "h9ep02__i001": {
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 226,
+      "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+      "prompt_tokens": 2812,
+      "raw_sha256": "19f4c3f247516db69c5a59208e4d1b004d3d204dfe4ffb3fd60f9c1fb81a2082",
+      "request_body_sha256": "7035cb336cd98f5ea53fb13103d9a4817fb37d8dfa2c54d86501684b9c037de9",
+      "seconds": 70.032425,
+      "slots": [
+        {
+          "proposal": {
+            "question": "What color is the outermost border strip of the rug?",
+            "reference_answer": "The outermost border strip of the rug is dark blue.",
+            "scoring_key": [
+              "dark blue",
+              "outermost border"
+            ],
+            "status": "OK",
+            "visual_detail": "Visible along the left edge of the image, the narrowest band at the very edge of the rug is a solid dark blue color."
+          },
+          "reason": "key leaked in question",
+          "slot": "p01",
+          "status": "structural_reject"
+        },
+        {
+          "proposal": {
+            "question": "What type of surface is the rug placed on?",
+            "reference_answer": "The rug is placed on a wooden floor.",
+            "scoring_key": [
+              "wooden floor",
+              "hardwood"
+            ],
+            "status": "OK",
+            "visual_detail": "In the upper left corner of the image, the surface beneath the rug shows wood grain and planks characteristic of a hardwood floor."
+          },
+          "reason": "key not present in reference",
+          "slot": "p02",
+          "status": "structural_reject"
+        }
+      ],
+      "status": "completed"
+    },
+    "h9ep02__i002": {
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 211,
+      "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+      "prompt_tokens": 4264,
+      "raw_sha256": "19f9eccb6731d97302525974ec795b2bed226f8d2ca554b1dee6aace12f22683",
+      "request_body_sha256": "9cff26d55375986ea69b7867c4db01ab16cf8a12bf79f1dda3e96d3726a93636",
+      "seconds": 92.824687,
+      "slots": [
+        {
+          "proposal": {
+            "question": "What color are the vertical stripes on the pillow placed to the right of the yellow grid-patterned cushion?",
+            "reference_answer": "The vertical stripes on the dark green corduroy pillow are a slightly lighter shade of green.",
+            "scoring_key": [
+              "vertical stripes",
+              "dark green corduroy pillow",
+              "lighter shade of green"
+            ],
+            "status": "ABSTAIN",
+            "visual_detail": ""
+          },
+          "reason": "nonempty abstention",
+          "slot": "p01",
+          "status": "structural_reject"
+        },
+        {
+          "proposal": {
+            "question": "What type of material is the speaker mounted on the wall made of?",
+            "reference_answer": "The speaker appears to be made of wood with a dark finish.",
+            "scoring_key": [
+              "wood",
+              "dark finish"
+            ],
+            "status": "ABSTAIN",
+            "visual_detail": ""
+          },
+          "reason": "nonempty abstention",
+          "slot": "p02",
+          "status": "structural_reject"
+        }
+      ],
+      "status": "completed"
+    },
+    "h9ep02__i003": {
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 190,
+      "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+      "prompt_tokens": 3842,
+      "raw_sha256": "1330bff507196202f7eb85487441c7a359f050324cdd522daac528d4f3d192dd",
+      "request_body_sha256": "623e4985cbfbd3027a43bc41bb62b0355af2b0c64f43d6feb467a5ecbbc01431",
+      "seconds": 81.536458,
+      "slots": [
+        {
+          "proposal": {
+            "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+            "reference_answer": "blue",
+            "scoring_key": [
+              "blue"
+            ],
+            "status": "OK",
+            "visual_detail": "The blue trim is visible along the bottom edge and side edges of the white crocheted blanket."
+          },
+          "slot": "p01",
+          "status": "structural_accept"
+        },
+        {
+          "proposal": {
+            "question": "How many seat cushions are visible on the brown leather sofa?",
+            "reference_answer": "three",
+            "scoring_key": [
+              "three"
+            ],
+            "status": "OK",
+            "visual_detail": "There are three distinct rectangular seat cushions arranged horizontally across the seating area of the sofa."
+          },
+          "slot": "p02",
+          "status": "structural_accept"
+        }
+      ],
+      "status": "completed"
+    },
+    "h9ep03__i001": {
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 197,
+      "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+      "prompt_tokens": 4264,
+      "raw_sha256": "5198455460b5ec53955589db3a36d1f515d754b3b5711248447798f211c95b67",
+      "request_body_sha256": "8787ce8ac3dfb32f4a52fcaecd74ac558670ecec28fe08853fcb31026d7c743b",
+      "seconds": 90.954031,
+      "slots": [
+        {
+          "proposal": {
+            "question": "What color are the clouds in the sky above the tower?",
+            "reference_answer": "pink",
+            "scoring_key": [
+              "pink"
+            ],
+            "status": "OK",
+            "visual_detail": "The clouds filling the upper portion of the image, particularly behind and around the top of the tower, are illuminated with a distinct pink hue."
+          },
+          "slot": "p01",
+          "status": "structural_accept"
+        },
+        {
+          "proposal": {
+            "question": "What is the color of the metal structure of the large tower?",
+            "reference_answer": "gold",
+            "scoring_key": [
+              "gold"
+            ],
+            "status": "OK",
+            "visual_detail": "The entire lattice framework of the central tower, from its base to its spire, is bathed in a bright golden light."
+          },
+          "slot": "p02",
+          "status": "structural_accept"
+        }
+      ],
+      "status": "completed"
+    },
+    "h9ep03__i002": {
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 191,
+      "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+      "prompt_tokens": 4208,
+      "raw_sha256": "2199fc7bd6da604a0f312dc25a0ee9ffedb3d735a99975687eb0990a7a08516f",
+      "request_body_sha256": "3f9da374d0e8d60a716ead266ae2b0a718ec21158ebdc1d3e96912c82cfedfe8",
+      "seconds": 88.91195,
+      "slots": [
+        {
+          "proposal": {
+            "question": "What color are the trees in the large park area shown in the foreground?",
+            "reference_answer": "The trees are green.",
+            "scoring_key": [
+              "green"
+            ],
+            "status": "OK",
+            "visual_detail": "The lower half of the image shows a dense canopy of trees with varying shades of green."
+          },
+          "slot": "p01",
+          "status": "structural_accept"
+        },
+        {
+          "proposal": {
+            "question": "What structure spans across the body of water in the background?",
+            "reference_answer": "A suspension bridge.",
+            "scoring_key": [
+              "suspension bridge"
+            ],
+            "status": "OK",
+            "visual_detail": "In the upper left quadrant, a long bridge with tall towers and cables is visible crossing the river."
+          },
+          "slot": "p02",
+          "status": "structural_accept"
+        }
+      ],
+      "status": "completed"
+    },
+    "h9ep04__i001": {
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 219,
+      "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+      "prompt_tokens": 358,
+      "raw_sha256": "aa93e23072d89b08e3fb4dd55d2e195bb3774a951630711c090b4911da9cd7a0",
+      "request_body_sha256": "b6ab3fd2945f950082082cb9a9d84eacca2a12bf6a266cdae6980541667aff1b",
+      "seconds": 38.965511,
+      "slots": [
+        {
+          "proposal": {
+            "question": "What color are the legs of the robotic device positioned between the two soldiers?",
+            "reference_answer": "The legs of the robotic device are silver.",
+            "scoring_key": [
+              "silver",
+              "legs"
+            ],
+            "status": "OK",
+            "visual_detail": "The four metallic legs supporting the central body of the robot are clearly visible and reflect light, appearing silver in color."
+          },
+          "reason": "key leaked in question",
+          "slot": "p01",
+          "status": "structural_reject"
+        },
+        {
+          "proposal": {
+            "question": "What type of headgear is worn by both individuals in the image?",
+            "reference_answer": "Both individuals are wearing camouflage helmets.",
+            "scoring_key": [
+              "camouflage helmets",
+              "helmets"
+            ],
+            "status": "OK",
+            "visual_detail": "The soldier on the left and the soldier on the right are both wearing protective headgear with a patterned camouflage design."
+          },
+          "slot": "p02",
+          "status": "structural_accept"
+        }
+      ],
+      "status": "completed"
+    },
+    "h9ep04__i002": {
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 195,
+      "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+      "prompt_tokens": 343,
+      "raw_sha256": "f3ad11fa2d72cc8410d339c274521946ba34bcf8c666406235e9621fd878e7cf",
+      "request_body_sha256": "fc1ca4729489a134081dc120f0734d42f00bbefe8097e727b377ac54ee15aa28",
+      "seconds": 36.264226,
+      "slots": [
+        {
+          "proposal": {
+            "question": "What color is the sky in the upper left portion of the image?",
+            "reference_answer": "The sky in the upper left portion is orange.",
+            "scoring_key": [
+              "orange",
+              "upper left"
+            ],
+            "status": "OK",
+            "visual_detail": "The gradient in the top-left corner transitions from a reddish-orange hue to gray."
+          },
+          "reason": "key leaked in question",
+          "slot": "p01",
+          "status": "structural_reject"
+        },
+        {
+          "proposal": {
+            "question": "How many drones are visible in the image?",
+            "reference_answer": "There are nine drones visible.",
+            "scoring_key": [
+              "nine",
+              "drones"
+            ],
+            "status": "OK",
+            "visual_detail": "Counting each distinct aircraft silhouette reveals a total of nine objects."
+          },
+          "reason": "key leaked in question",
+          "slot": "p02",
+          "status": "structural_reject"
+        }
+      ],
+      "status": "completed"
+    },
+    "h9ep05__i001": {
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 195,
+      "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+      "prompt_tokens": 296,
+      "raw_sha256": "d27feb3569356b20b5c64a62be339413287f00b19d3e794872a2b6554f4bba2d",
+      "request_body_sha256": "c51e87b49ff8604870a6fb4b08bcef562caa746f40644b39e89dfb1a00106173",
+      "seconds": 35.161903,
+      "slots": [
+        {
+          "proposal": {
+            "question": "What color is the shirt worn by the person standing on the left side of the image?",
+            "reference_answer": "black",
+            "scoring_key": [
+              "black"
+            ],
+            "status": "OK",
+            "visual_detail": "The person's torso and arms are visible, showing a solid dark-colored long-sleeved shirt."
+          },
+          "slot": "p01",
+          "status": "structural_accept"
+        },
+        {
+          "proposal": {
+            "question": "What is the shape of the large white graphic displayed on the screen behind the person?",
+            "reference_answer": "apple",
+            "scoring_key": [
+              "apple"
+            ],
+            "status": "OK",
+            "visual_detail": "A large white silhouette resembling a fruit with a bite taken out of the right side is visible in the background."
+          },
+          "slot": "p02",
+          "status": "structural_accept"
+        }
+      ],
+      "status": "completed"
+    },
+    "h9ep05__i002": {
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 175,
+      "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+      "prompt_tokens": 312,
+      "raw_sha256": "cf8f46cd4d5bcdc65bc6a3340e2bfd5515857815b7071a3b909f6ee609811d80",
+      "request_body_sha256": "7ce7574380c4c6414198bb30d443dc6acfdc9edde852a9386fc17b56450ff060",
+      "seconds": 31.800365,
+      "slots": [
+        {
+          "proposal": {
+            "question": "What color is the car positioned on the assembly line?",
+            "reference_answer": "white",
+            "scoring_key": [
+              "white"
+            ],
+            "status": "OK",
+            "visual_detail": "The main vehicle in the foreground has a white exterior paint finish."
+          },
+          "slot": "p01",
+          "status": "structural_accept"
+        },
+        {
+          "proposal": {
+            "question": "Which part of the car is open and raised upwards?",
+            "reference_answer": "trunk lid",
+            "scoring_key": [
+              "trunk lid"
+            ],
+            "status": "OK",
+            "visual_detail": "The rear hatch or trunk lid of the white car is in an elevated, open position."
+          },
+          "slot": "p02",
+          "status": "structural_accept"
+        }
+      ],
+      "status": "completed"
+    }
+  },
+  "order": [
+    "h9ep01__i001",
+    "h9ep01__i002",
+    "h9ep02__i001",
+    "h9ep02__i002",
+    "h9ep02__i003",
+    "h9ep03__i001",
+    "h9ep03__i002",
+    "h9ep04__i001",
+    "h9ep04__i002",
+    "h9ep05__i001",
+    "h9ep05__i002"
+  ],
+  "pool_summary_sha256": "bb95aa36981eb8150645cda55a20abf69abbc02c5c8bcd471bef2956d4ce6766",
+  "protocol": "bamo-h9-visual-probes-v1",
+  "requests_sha256": "d51701316c7847f107640a72dc5777399de40a13d6bb83b766806a683f22d2af",
+  "script_sha256": "f81313fa611c8e46cb5acc353c61f82e2d048db27d763b0ade2376c5b3899786"
+}

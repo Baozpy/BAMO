@@ -1,0 +1,89 @@
+{
+  "attempted": 760,
+  "by_episode": {
+    "ep01": {
+      "answered_unscored": 0,
+      "attempted": 168,
+      "cells": 168,
+      "exact": 155,
+      "failed": 13,
+      "partial": 0
+    },
+    "ep02": {
+      "answered_unscored": 0,
+      "attempted": 144,
+      "cells": 144,
+      "exact": 136,
+      "failed": 8,
+      "partial": 0
+    },
+    "ep03": {
+      "answered_unscored": 0,
+      "attempted": 140,
+      "cells": 140,
+      "exact": 132,
+      "failed": 8,
+      "partial": 0
+    },
+    "ep04": {
+      "answered_unscored": 0,
+      "attempted": 98,
+      "cells": 98,
+      "exact": 94,
+      "failed": 4,
+      "partial": 0
+    },
+    "ep05": {
+      "answered_unscored": 0,
+      "attempted": 140,
+      "cells": 140,
+      "exact": 128,
+      "failed": 12,
+      "partial": 0
+    },
+    "ep06": {
+      "answered_unscored": 0,
+      "attempted": 70,
+      "cells": 70,
+      "exact": 64,
+      "failed": 6,
+      "partial": 0
+    }
+  },
+  "config_hashes": {
+    "ep01": "0b4d75fc07f9b98c4ee5444c3b473b7eb824147da6f2bbc25b8061e49625fd21",
+    "ep02": "598c30b872231bb8c6798f20eba53b3fe4ad6391fb1727be10050e80a9723423",
+    "ep03": "3cb8fe757b72f391d2e148cfbe79198a0a21db93dd297e25847ee01574fc33c2",
+    "ep04": "38a9d16226538862b4af52a69efb559416a4a1e9a9e0ad6b1d03829bf5706d82",
+    "ep05": "c0b410dacfe78644b1430f6c9a6f125479c8f46f5b4694644e20dc0d4a935c1b",
+    "ep06": "14a738bc3504c166d42d9202ef2a88262bb2f51de7945b555af0e5de02b7b2e4"
+  },
+  "cost": {
+    "generated_tokens": {
+      "known_sum": 33422,
+      "missing": 51
+    },
+    "prompt_tokens": {
+      "known_sum": 575783,
+      "missing": 51
+    },
+    "seconds": {
+      "known_sum": 10438.07400000001,
+      "missing": 0
+    }
+  },
+  "counts": {
+    "answered": 0,
+    "failed": 51,
+    "queued": 0,
+    "scored": 709,
+    "started": 0,
+    "unattempted": 0
+  },
+  "exact": 709,
+  "order_sha256": "a00dcd31a9878c33c419b9ec0ef7359b2f2e0737cea409d9e6433b8a36ca3f49",
+  "pending_batch": null,
+  "protocol": "bamo-h7-reward-collection-v1",
+  "scope": "fixed oracle collection; no policy efficiency measured; exactness conditional on reviewer",
+  "total_cells": 760
+}

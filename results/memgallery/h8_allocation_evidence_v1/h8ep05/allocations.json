@@ -1,0 +1,310 @@
+[
+  {
+    "allocation": "000:DD",
+    "answer_bytes": 0,
+    "arm_id": "A00",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [],
+    "memory_bytes": 0,
+    "retained_rounds": 0,
+    "total_rounds": 10,
+    "user_bytes": 0
+  },
+  {
+    "allocation": "100:DD",
+    "answer_bytes": 272,
+    "arm_id": "A01",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [
+      "r001",
+      "r002"
+    ],
+    "memory_bytes": 680,
+    "retained_rounds": 2,
+    "total_rounds": 10,
+    "user_bytes": 408
+  },
+  {
+    "allocation": "010:DD",
+    "answer_bytes": 587,
+    "arm_id": "A02",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [
+      "r003",
+      "r004",
+      "r005"
+    ],
+    "memory_bytes": 1318,
+    "retained_rounds": 3,
+    "total_rounds": 10,
+    "user_bytes": 731
+  },
+  {
+    "allocation": "110:DD",
+    "answer_bytes": 859,
+    "arm_id": "A03",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [
+      "r001",
+      "r002",
+      "r003",
+      "r004",
+      "r005"
+    ],
+    "memory_bytes": 1998,
+    "retained_rounds": 5,
+    "total_rounds": 10,
+    "user_bytes": 1139
+  },
+  {
+    "allocation": "001:DD",
+    "answer_bytes": 997,
+    "arm_id": "A04",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010"
+    ],
+    "memory_bytes": 2013,
+    "retained_rounds": 5,
+    "total_rounds": 10,
+    "user_bytes": 1016
+  },
+  {
+    "allocation": "101:DD",
+    "answer_bytes": 1269,
+    "arm_id": "A05",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [
+      "r001",
+      "r002",
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010"
+    ],
+    "memory_bytes": 2693,
+    "retained_rounds": 7,
+    "total_rounds": 10,
+    "user_bytes": 1424
+  },
+  {
+    "allocation": "011:DD",
+    "answer_bytes": 1584,
+    "arm_id": "A06",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [
+      "r003",
+      "r004",
+      "r005",
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010"
+    ],
+    "memory_bytes": 3331,
+    "retained_rounds": 8,
+    "total_rounds": 10,
+    "user_bytes": 1747
+  },
+  {
+    "allocation": "111:DD",
+    "answer_bytes": 1856,
+    "arm_id": "A07",
+    "image_bytes": 0,
+    "image_hashes": [],
+    "image_ids": [],
+    "kept_rounds": [
+      "r001",
+      "r002",
+      "r003",
+      "r004",
+      "r005",
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010"
+    ],
+    "memory_bytes": 4011,
+    "retained_rounds": 10,
+    "total_rounds": 10,
+    "user_bytes": 2155
+  },
+  {
+    "allocation": "001:DL",
+    "answer_bytes": 997,
+    "arm_id": "A08",
+    "image_bytes": 4909,
+    "image_hashes": [
+      "4684ad69d866bac665bb6d766156756516e765714a26f7c037c2341e618a6099"
+    ],
+    "image_ids": [
+      "i002"
+    ],
+    "kept_rounds": [
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010"
+    ],
+    "memory_bytes": 6922,
+    "retained_rounds": 5,
+    "total_rounds": 10,
+    "user_bytes": 1016
+  },
+  {
+    "allocation": "001:LD",
+    "answer_bytes": 997,
+    "arm_id": "A09",
+    "image_bytes": 6075,
+    "image_hashes": [
+      "f686d78c830794a141249411abc02fec7f0c83e9b3170d630a3975f557935d6f"
+    ],
+    "image_ids": [
+      "i001"
+    ],
+    "kept_rounds": [
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010"
+    ],
+    "memory_bytes": 8088,
+    "retained_rounds": 5,
+    "total_rounds": 10,
+    "user_bytes": 1016
+  },
+  {
+    "allocation": "111:DL",
+    "answer_bytes": 1856,
+    "arm_id": "A10",
+    "image_bytes": 4909,
+    "image_hashes": [
+      "4684ad69d866bac665bb6d766156756516e765714a26f7c037c2341e618a6099"
+    ],
+    "image_ids": [
+      "i002"
+    ],
+    "kept_rounds": [
+      "r001",
+      "r002",
+      "r003",
+      "r004",
+      "r005",
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010"
+    ],
+    "memory_bytes": 8920,
+    "retained_rounds": 10,
+    "total_rounds": 10,
+    "user_bytes": 2155
+  },
+  {
+    "allocation": "111:LD",
+    "answer_bytes": 1856,
+    "arm_id": "A11",
+    "image_bytes": 6075,
+    "image_hashes": [
+      "f686d78c830794a141249411abc02fec7f0c83e9b3170d630a3975f557935d6f"
+    ],
+    "image_ids": [
+      "i001"
+    ],
+    "kept_rounds": [
+      "r001",
+      "r002",
+      "r003",
+      "r004",
+      "r005",
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010"
+    ],
+    "memory_bytes": 10086,
+    "retained_rounds": 10,
+    "total_rounds": 10,
+    "user_bytes": 2155
+  },
+  {
+    "allocation": "001:LL",
+    "answer_bytes": 997,
+    "arm_id": "A12",
+    "image_bytes": 10984,
+    "image_hashes": [
+      "f686d78c830794a141249411abc02fec7f0c83e9b3170d630a3975f557935d6f",
+      "4684ad69d866bac665bb6d766156756516e765714a26f7c037c2341e618a6099"
+    ],
+    "image_ids": [
+      "i001",
+      "i002"
+    ],
+    "kept_rounds": [
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010"
+    ],
+    "memory_bytes": 12997,
+    "retained_rounds": 5,
+    "total_rounds": 10,
+    "user_bytes": 1016
+  },
+  {
+    "allocation": "111:LL",
+    "answer_bytes": 1856,
+    "arm_id": "A13",
+    "image_bytes": 10984,
+    "image_hashes": [
+      "f686d78c830794a141249411abc02fec7f0c83e9b3170d630a3975f557935d6f",
+      "4684ad69d866bac665bb6d766156756516e765714a26f7c037c2341e618a6099"
+    ],
+    "image_ids": [
+      "i001",
+      "i002"
+    ],
+    "kept_rounds": [
+      "r001",
+      "r002",
+      "r003",
+      "r004",
+      "r005",
+      "r006",
+      "r007",
+      "r008",
+      "r009",
+      "r010"
+    ],
+    "memory_bytes": 14995,
+    "retained_rounds": 10,
+    "total_rounds": 10,
+    "user_bytes": 2155
+  }
+]

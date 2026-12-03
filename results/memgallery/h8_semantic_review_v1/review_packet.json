@@ -1,0 +1,2241 @@
+{
+  "criteria": {
+    "answer_correct": "Reference answer is correct and complete given the full original history and original images, without external facts.",
+    "evidence_grounded": "Every claimed fact and visual detail is actually present in the referenced source; the specified visual observation is concrete and relevant.",
+    "groups_sufficient": "The declared single evidence group alone suffices for the entire answer; other rounds, images, and outside facts are not needed.",
+    "members_necessary": "Every member of the declared group contributes distinct necessary information. For image singleton, the answer requires a concrete visible detail not already supplied by history text. For text-image AND, neither modality alone nor redundant evidence elsewhere in the history suffices; do not accept artificial conjunctions.",
+    "question_valid": "Standalone, unambiguous, history-specific question; no answer leakage, arbitrary counting, or mere historical image ID identification.",
+    "scoring_key_valid": "The supplied phrases identify the essential answer content, without misleading omissions or irrelevant phrases."
+  },
+  "histories": [
+    {
+      "episode_alias": "h8ep01",
+      "images": [
+        {
+          "asset": "images/h8ep01/i001.jpg",
+          "bytes": 7140180,
+          "image_id": "i001",
+          "round_ids": [
+            "r001"
+          ],
+          "sha256": "3ebb6d7ca836f7d03ffb78b7303198c176f0b15680c8f49942cfa7da0e56aeb1"
+        },
+        {
+          "asset": "images/h8ep01/i002.jpg",
+          "bytes": 516865,
+          "image_id": "i002",
+          "round_ids": [
+            "r010"
+          ],
+          "sha256": "111e462102ccbe21131652e86ab42fcb09563e83b530d15c82666129b3f60fd8"
+        },
+        {
+          "asset": "images/h8ep01/i003.jpg",
+          "bytes": 5288533,
+          "image_id": "i003",
+          "round_ids": [
+            "r012"
+          ],
+          "sha256": "b9052e1a92ee00379dee54625fbe645d6fb2f0c37370c375286f1ec2b61cfb7f"
+        }
+      ],
+      "rounds": [
+        {
+          "assistant": "Milan radiates creativity. What stood out to you in such a short visit?",
+          "image_ids": [
+            "i001"
+          ],
+          "round_id": "r001",
+          "user": "I made a short stop in Milan on my way to Rome. Even just a few hours felt inspiring."
+        },
+        {
+          "assistant": "That minimal yet expressive style aligns beautifully with sustainable design principles.",
+          "image_ids": [],
+          "round_id": "r002",
+          "user": "The street fashion! People dress with intention, not extravagance. Milan truly lives up to its reputation as the design capital."
+        },
+        {
+          "assistant": "Sounds like a natural extension of what you love: structure meeting subtlety.",
+          "image_ids": [],
+          "round_id": "r003",
+          "user": "Lots of neutral tones with sharp silhouettes — almost architectural."
+        },
+        {
+          "assistant": "Linen always brings authenticity. Did it spark ideas for future pieces?",
+          "image_ids": [],
+          "round_id": "r004",
+          "user": "I visited a tiny fabric shop with deadstock linens. The textures were irresistible."
+        },
+        {
+          "assistant": "That combination would speak beautifully to Milan’s aesthetic.",
+          "image_ids": [],
+          "round_id": "r005",
+          "user": "Definitely. I’m imagining relaxed forms with structured edges."
+        },
+        {
+          "assistant": "What perspectives did they share?",
+          "image_ids": [],
+          "round_id": "r006",
+          "user": "I also chatted with a local designer about how fashion changes across regions."
+        },
+        {
+          "assistant": "An insightful point — it echoes what you observed in Singapore.",
+          "image_ids": [],
+          "round_id": "r007",
+          "user": "They said fashion is shaped by climate and culture as much as by creativity."
+        },
+        {
+          "assistant": "And you understand that language through textures, tones, and silhouettes.",
+          "image_ids": [],
+          "round_id": "r008",
+          "user": "Yes. Cities feel like conversations, each speaking a different visual language."
+        },
+        {
+          "assistant": "That’s amazing! Politecnico di Milano has such a strong reputation in design and engineering. How did it feel to walk around the campus you once dreamed of attending?",
+          "image_ids": [],
+          "round_id": "r009",
+          "user": "I also made a small detour to visit Politecnico di Milano. It used to be my dream school when I was younger."
+        },
+        {
+          "assistant": "I’d love to see it! The combination of classical architecture and modern design values is one of Polimi’s signatures.",
+          "image_ids": [
+            "i002"
+          ],
+          "round_id": "r010",
+          "user": "It felt surreal—almost like revisiting an old aspiration. The campus atmosphere was full of creative energy. I took a picture of one of the historic buildings."
+        },
+        {
+          "assistant": "It’s beautiful. You can really sense Milan’s design heritage in its architecture. No wonder the city is called a capital of both fashion and design.",
+          "image_ids": [],
+          "round_id": "r011",
+          "user": "Here it is—this building has such a strong presence. The arches, the ornamentation, the symmetry… everything feels like a dialogue between tradition and innovation."
+        },
+        {
+          "assistant": "That must have been inspiring! Polimi’s modern facilities often emphasize transparency and structure—perfect metaphors for contemporary design thinking.",
+          "image_ids": [
+            "i003"
+          ],
+          "round_id": "r012",
+          "user": "I also visited a more modern section of the campus. The contrast was striking—industrial lines, exposed structures, reflective glass… It almost felt like walking through a design lab."
+        },
+        {
+          "assistant": "That’s a beautiful feeling—dreams can evolve, and sometimes revisiting them gives clarity. It sounds like the visit fueled your creative spirit.",
+          "image_ids": [],
+          "round_id": "r013",
+          "user": "Exactly. Walking there reminded me why I pursued design in the first place. Even if I didn’t study here, visiting still felt meaningful—almost like closing an old loop."
+        },
+        {
+          "assistant": "And you’re carrying that same spirit forward—polishing your own style while staying rooted in thoughtful design. Milan seems to have added another layer to your journey.",
+          "image_ids": [],
+          "round_id": "r014",
+          "user": "It really did. Being surrounded by so much design history and innovation made me appreciate my own path even more."
+        },
+        {
+          "assistant": "Italy has a way of infusing beauty into the smallest rituals.",
+          "image_ids": [],
+          "round_id": "r015",
+          "user": "Before I left, I had espresso at a tiny café. Even that felt intentionally designed."
+        },
+        {
+          "assistant": "A perfect creative warm-up before diving into Rome’s depth of history.",
+          "image_ids": [],
+          "round_id": "r016",
+          "user": "This little stopover refreshed me. I feel ready for Rome now."
+        },
+        {
+          "assistant": "It realigns inspiration with purpose.",
+          "image_ids": [],
+          "round_id": "r017",
+          "user": "I love how travel resets my creative rhythm."
+        },
+        {
+          "assistant": "You’ll encounter a rich blend of stone, light, and timeless geometry.",
+          "image_ids": [],
+          "round_id": "r018",
+          "user": "Exactly. I’m curious what new textures I’ll find in Rome."
+        },
+        {
+          "assistant": "Your mind is a tapestry — every place adds a new thread.",
+          "image_ids": [],
+          "round_id": "r019",
+          "user": "I already feel ideas forming in my head."
+        },
+        {
+          "assistant": "It’s precisely how your creative journey feels: woven, layered, evolving.",
+          "image_ids": [],
+          "round_id": "r020",
+          "user": "That’s a lovely way to put it."
+        },
+        {
+          "assistant": "And those quiet details often shape the strongest designs.",
+          "image_ids": [],
+          "round_id": "r021",
+          "user": "This trip is teaching me to pay attention to quiet details."
+        },
+        {
+          "assistant": "And your work will reflect those voices with grace.",
+          "image_ids": [],
+          "round_id": "r022",
+          "user": "I’ll keep listening to what each place has to say."
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep02",
+      "images": [
+        {
+          "asset": "images/h8ep02/i001.jpg",
+          "bytes": 28184,
+          "image_id": "i001",
+          "round_ids": [
+            "r002"
+          ],
+          "sha256": "abf8f41cc82acbee2de3a25641718146977d77786b50c4c0e127fe73b1cc0983"
+        },
+        {
+          "asset": "images/h8ep02/i002.jpg",
+          "bytes": 39585,
+          "image_id": "i002",
+          "round_ids": [
+            "r003"
+          ],
+          "sha256": "5fae268b62e016eece48c466aa6e61fa219ce784f0fb6046392b6d0abee2d697"
+        }
+      ],
+      "rounds": [
+        {
+          "assistant": "That's fantastic news, Lin Wei, congratulations! It's so exciting to move from house-hunting to home-making. Applying your designer's eye to your own space must be a dream. Starting with a precise floor plan is a brilliant, methodical approach. It's the foundation for everything else. What tools have you gathered so far for the job?",
+          "image_ids": [],
+          "round_id": "r001",
+          "user": "I took your advice and did one last walkthrough. I'm officially moving forward with the purchase! While the paperwork is being processed, my mind is already jumping ahead to the fun part: planning the interior. I want to build some custom shelving and a desk, so the first thing I need is a precise floor plan. I'm getting my basic tools ready to go in and get accurate measurements as soon as I get the keys."
+        },
+        {
+          "assistant": "Make sure the tape measure is straight and not bent when you take measurements. Also, double-check your readings.",
+          "image_ids": [
+            "i001"
+          ],
+          "round_id": "r002",
+          "user": "I think so. I have a tape measure, but I'm not sure if I'm using it correctly."
+        },
+        {
+          "assistant": "It depends on the complexity of your projects. For more precise cuts, a miter saw or a table saw could be helpful.",
+          "image_ids": [
+            "i002"
+          ],
+          "round_id": "r003",
+          "user": "I have a basic saw. Do I need a more advanced one?"
+        },
+        {
+          "assistant": "Of course. The material is just as important as the tool. What options are you weighing up?",
+          "image_ids": [],
+          "round_id": "r004",
+          "user": "Okay, that's helpful, thanks. I'll stick with what I have for now. Thinking about the actual wood I'll be cutting for those projects, I'm trying to figure out the best option."
+        },
+        {
+          "assistant": "Plywood is made from layers of thin wood veneers glued together, which makes it more stable and less likely to warp. Solid wood is, well, solid all the way through, but it can be more prone to warping depending on the type of wood and how it's used.",
+          "image_ids": [],
+          "round_id": "r005",
+          "user": "What's the difference between plywood and solid wood?"
+        },
+        {
+          "assistant": "That sounds like a great project! You're probably thinking of decoupage. It's a fantastic way to personalize a piece and make it one-of-a-kind.",
+          "image_ids": [],
+          "round_id": "r006",
+          "user": "Okay, that's really helpful. I'm thinking of getting a simple, unfinished plywood cabinet, and I want to give it a unique look. I saw a technique online for applying paper patterns to furniture, but I can't remember the name..."
+        },
+        {
+          "assistant": "Decoupage involves gluing paper or fabric cutouts onto a surface and then sealing it with a clear finish. You can find detailed tutorials online.",
+          "image_ids": [],
+          "round_id": "r007",
+          "user": "I'm not sure how to do decoupage. Can you explain?"
+        },
+        {
+          "assistant": "You can check local salvage yards or online classifieds. Sometimes people are giving away old furniture or building materials that you can repurpose.",
+          "image_ids": [],
+          "round_id": "r008",
+          "user": "Where can I find reclaimed materials?"
+        },
+        {
+          "assistant": "For furniture and small decor items, latex paint is usually a good choice. It's easy to work with and dries relatively quickly.",
+          "image_ids": [],
+          "round_id": "r009",
+          "user": "What's the best type of paint for DIY projects?"
+        },
+        {
+          "assistant": "That's a fantastic idea. Using materials with a story can add so much warmth to a new home. Are you leaning towards anything specific, like salvaged pieces or a particular type of wood?",
+          "image_ids": [],
+          "round_id": "r010",
+          "user": "Okay, that's helpful for the finishing part. But I'm also thinking about the actual materials for some custom pieces. I want to incorporate things with a bit more character than just new lumber."
+        },
+        {
+          "assistant": "First, remove any dirt or debris. Then you can sand it to smooth out any rough spots and apply a finish to protect it.",
+          "image_ids": [],
+          "round_id": "r011",
+          "user": "I like the idea of using reclaimed wood. But how do I clean and prepare it?"
+        },
+        {
+          "assistant": "You can join DIY forums online or ask friends who are also into DIY. There are also many DIY classes available at local community centers.",
+          "image_ids": [],
+          "round_id": "r012",
+          "user": "Where can I get help?"
+        },
+        {
+          "assistant": "Yes, there are many free or inexpensive design software programs available online that you can use to create a digital mock-up of your project.",
+          "image_ids": [],
+          "round_id": "r013",
+          "user": "I'm not good at drawing. Can I use software to design?"
+        },
+        {
+          "assistant": "That's a great approach. Applying your professional skills to a personal project is a fantastic way to ensure the final result perfectly matches your vision.",
+          "image_ids": [],
+          "round_id": "r014",
+          "user": "That's a relief. Using software is much more in my wheelhouse as a designer. It makes the whole planning process feel so much more concrete."
+        },
+        {
+          "assistant": "You're welcome! Have fun with your DIY projects and be proud of what you create.",
+          "image_ids": [],
+          "round_id": "r015",
+          "user": "Thanks for all the advice. I'm looking forward to creating something amazing!"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep03",
+      "images": [
+        {
+          "asset": "images/h8ep03/i001.jpg",
+          "bytes": 33393,
+          "image_id": "i001",
+          "round_ids": [
+            "r006"
+          ],
+          "sha256": "d97401d8c79908bfbba8d72958c8b001b58aece9a6613d5ca9ae9932fe62eb97"
+        },
+        {
+          "asset": "images/h8ep03/i002.jpg",
+          "bytes": 16188,
+          "image_id": "i002",
+          "round_ids": [
+            "r012"
+          ],
+          "sha256": "478fc4bc2d2b6294dfb3306a4070612bce4dc6f9fd782c0505451283933d8c68"
+        }
+      ],
+      "rounds": [
+        {
+          "assistant": "That's a great parallel to draw, Alex. Applying those macro-level insights to a specific business venture is a crucial step. Validating your assumptions early is the foundation of a lean startup methodology. What's the primary hypothesis you're looking to test for your concept?",
+          "image_ids": [],
+          "round_id": "r001",
+          "user": "Thinking about the balance between innovation and regulation in crypto really crystallizes the strategic hurdles for any new venture. It’s not just about having a disruptive idea, but about navigating the entire market ecosystem. I've been mapping out a concept of my own, but I'm trying to figure out the most efficient way to validate the core assumptions before sinking capital into it."
+        },
+        {
+          "assistant": "Sure. Recapping: define a clear value proposition, validate with lightweight experiments (interviews, smoke tests, or small pilots), and iterate based on evidence. Keep a lean plan, instrument key metrics, and treat failure as fast feedback.",
+          "image_ids": [],
+          "round_id": "r002",
+          "user": "Before we get deep into execution, can we briefly recap the core entrepreneurial basics we already aligned on earlier?"
+        },
+        {
+          "assistant": "Starting a business is an exciting journey! First, define your business idea, conduct market research to understand your target customers and competitors, and then create a detailed business plan.",
+          "image_ids": [],
+          "round_id": "r003",
+          "user": "I want to start a business, but I’m not sure where to begin. Do you have any advice?"
+        },
+        {
+          "assistant": "The health food market has been growing rapidly, especially as people become more health-conscious. If you can offer a unique product or service, there’s definitely potential in this market.",
+          "image_ids": [],
+          "round_id": "r004",
+          "user": "I have an idea for a health food product. Do you think this market has potential?"
+        },
+        {
+          "assistant": "You can validate your idea through surveys, focus groups, or a small-scale pilot. Collect feedback from potential customers to see if they’re willing to pay for your product or service.",
+          "image_ids": [],
+          "round_id": "r005",
+          "user": "How can I validate if my business idea is feasible?"
+        },
+        {
+          "assistant": "The packaging design looks clean and modern, which fits the health food theme! Consider using eco-friendly materials and ensure the information on the packaging is clear and highlights the product’s health benefits.",
+          "image_ids": [
+            "i001"
+          ],
+          "round_id": "r006",
+          "user": "I designed a packaging concept for my health food product. Here’s a sketch I made. What do you think?"
+        },
+        {
+          "assistant": "You can consider several options: self-funding, borrowing from family or friends, applying for a business loan, or seeking angel investors or venture capital. Each option has its pros and cons, so choose what works best for you.",
+          "image_ids": [],
+          "round_id": "r007",
+          "user": "How should I raise startup funds?"
+        },
+        {
+          "assistant": "Crowdfunding is great for innovative products or projects with a compelling story. If you can attract interest through a crowdfunding platform, it can not only raise funds but also help market your product.",
+          "image_ids": [],
+          "round_id": "r008",
+          "user": "I’ve heard about crowdfunding. Do you think it’s a good option for me?"
+        },
+        {
+          "assistant": "You're exactly right. Investors and early backers aren't just funding a product; they're investing in the people who will bring it to life. The strength of your founding team is a critical piece of that narrative.",
+          "image_ids": [],
+          "round_id": "r009",
+          "user": "That makes sense. A compelling story is key. But a story is only as credible as the people executing the vision behind it. That's actually my next big question mark."
+        },
+        {
+          "assistant": "Look for partners who share your vision and have complementary skills. You can find the right people through job boards, startup events, or social networks. Make sure your team is passionate about the business.",
+          "image_ids": [],
+          "round_id": "r010",
+          "user": "How should I build my team?"
+        },
+        {
+          "assistant": "That's a proactive approach. The right workspace can significantly amplify a great team's potential. What do you have in mind?",
+          "image_ids": [],
+          "round_id": "r011",
+          "user": "That's a solid framework for hiring. Once that team is in place, their physical environment will be critical for fostering collaboration and efficiency. I've started thinking about that part, too."
+        },
+        {
+          "assistant": "The office layout looks very functional! The open design encourages team communication, while the private meeting rooms are great for discussions. Make sure there’s plenty of natural light and a comfortable break area.",
+          "image_ids": [
+            "i002"
+          ],
+          "round_id": "r012",
+          "user": "I designed a layout for our office. Here’s a sketch. Does it look practical?"
+        },
+        {
+          "assistant": "That's the logical next step. Building the right environment for your team is phase one; building awareness with your audience is phase two. They're both critical for a successful launch.",
+          "image_ids": [],
+          "round_id": "r013",
+          "user": "Great, thanks for the feedback. With the physical setup handled, I'm shifting my focus to how we'll actually get our product in front of people."
+        },
+        {
+          "assistant": "You can promote your product through social media, content marketing, influencer collaborations, and offline events. Build a strong brand story and connect emotionally with your target audience.",
+          "image_ids": [],
+          "round_id": "r014",
+          "user": "How should I promote my product?"
+        },
+        {
+          "assistant": "You’re welcome! Starting a business is challenging but rewarding. Wishing you the best of luck, and feel free to ask more questions anytime!",
+          "image_ids": [],
+          "round_id": "r015",
+          "user": "Thanks for the advice! I’ll start working on a detailed plan and take action."
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep04",
+      "images": [
+        {
+          "asset": "images/h8ep04/i001.jpg",
+          "bytes": 156078,
+          "image_id": "i001",
+          "round_ids": [
+            "r003"
+          ],
+          "sha256": "38289daa10b6dd26ce93b8327e5a284bece7f7f33c661a56166ea0a527b98841"
+        },
+        {
+          "asset": "images/h8ep04/i002.jpg",
+          "bytes": 14533,
+          "image_id": "i002",
+          "round_ids": [
+            "r007"
+          ],
+          "sha256": "bd899c058ebd3f5c0adf88e53a137e7937756e486aa27c3f2bfbf30150d162a1"
+        }
+      ],
+      "rounds": [
+        {
+          "assistant": "That’s a profound inversion. From ceding control to machines, we move toward seizing control over our own biology. The question shifts from who decides to what gives us the right to decide.",
+          "image_ids": [],
+          "round_id": "r001",
+          "user": "When we questioned whether machines should make life-and-death choices, it led me to think about a subtler frontier—the moment when humans start making choices about life itself."
+        },
+        {
+          "assistant": "That's a profound parallel. You're talking about technologies like genetic editing, then?",
+          "image_ids": [],
+          "round_id": "r002",
+          "user": "You've articulated the core principle perfectly. Maintaining human oversight in high-stakes systems is fundamental. It's a framework that applies far beyond the battlefield, though. It makes you consider the other end of the spectrum—not the technology we use to end life, but the technology we might soon use to design it."
+        },
+        {
+          "assistant": "It sounds like something out of a science fiction movie—but one rapidly approaching reality.",
+          "image_ids": [
+            "i001"
+          ],
+          "round_id": "r003",
+          "user": "The idea of designer babies is fascinating but also controversial. Imagine being able to choose your child’s traits, from eye color to intelligence."
+        },
+        {
+          "assistant": "That’s a critical point. Once we define 'desirable,' we risk creating a hierarchy of humanity—beauty and intelligence as commodities rather than gifts.",
+          "image_ids": [],
+          "round_id": "r004",
+          "user": "But it raises ethical concerns. Who gets to decide which traits are desirable or not? This could lead to societal divisions."
+        },
+        {
+          "assistant": "Exactly. We may fix one flaw and create another. Evolution once shaped us blindly; now we risk becoming the blind sculptors of evolution.",
+          "image_ids": [],
+          "round_id": "r005",
+          "user": "There’s also the possibility of unintended consequences. Genetic modifications could have long-term effects we can’t predict right now."
+        },
+        {
+          "assistant": "That’s the hope—and it’s not misplaced. The power to heal before harm occurs could redefine what medicine means.",
+          "image_ids": [],
+          "round_id": "r006",
+          "user": "On the other hand, genetic engineering could eliminate hereditary diseases and improve the overall quality of life."
+        },
+        {
+          "assistant": "It’s like walking a genetic tightrope—lean too far toward ambition, and we lose humility; lean too far toward fear, and we halt progress entirely.",
+          "image_ids": [
+            "i002"
+          ],
+          "round_id": "r007",
+          "user": "Still, the ethical dilemmas are hard to ignore. Balancing scientific progress with moral considerations is always challenging."
+        },
+        {
+          "assistant": "Indeed. Ethics without enforcement becomes aspiration. Nations will inevitably move at different moral speeds, creating new kinds of inequality.",
+          "image_ids": [],
+          "round_id": "r008",
+          "user": "Some argue that regulations could help ensure designer baby technology is used ethically, but enforcing those rules globally would be difficult."
+        },
+        {
+          "assistant": "Yes, the genetic marketplace could turn parenthood into a transaction. Once perfection has a price tag, imperfection becomes a deficit.",
+          "image_ids": [],
+          "round_id": "r009",
+          "user": "Beyond ethics, there’s also the risk of commercialization. Companies could exploit parents’ desires for perfect children."
+        },
+        {
+          "assistant": "Undoubtedly. If a child is designed, success becomes proof of design—and failure becomes defect. The psychological weight would be enormous.",
+          "image_ids": [],
+          "round_id": "r010",
+          "user": "I wonder how this would affect parenting. Would parents place even higher expectations on children designed to be “perfect”?"
+        },
+        {
+          "assistant": "The capacity to create does not grant moral permission. The hardest part of progress is learning when to stop—when power outpaces wisdom.",
+          "image_ids": [],
+          "round_id": "r011",
+          "user": "Ultimately, the question comes down to whether we should use this technology just because we can. What’s your take on that?"
+        },
+        {
+          "assistant": "Yes, because this debate is not just about birth—it’s about what kind of beings we believe we are entitled to create.",
+          "image_ids": [],
+          "round_id": "r012",
+          "user": "It’s clear that the debate over designer babies will shape the future of science, ethics, and society for generations to come."
+        },
+        {
+          "assistant": "And with each leap, the ethical horizon shifts farther away. The question that follows isn’t just about creation—but about continuation.",
+          "image_ids": [],
+          "round_id": "r013",
+          "user": "It’s strange, isn’t it? We’ve moved from teaching machines to act like humans to teaching humanity to act like gods."
+        },
+        {
+          "assistant": "Exactly. Once we’ve designed life to our liking, it’s only a matter of time before we try to extend it indefinitely. The ethics of life’s creation naturally lead to the ethics of its duration.",
+          "image_ids": [],
+          "round_id": "r014",
+          "user": "Continuation—meaning the pursuit of immortality?"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep05",
+      "images": [
+        {
+          "asset": "images/h8ep05/i001.jpg",
+          "bytes": 3160132,
+          "image_id": "i001",
+          "round_ids": [
+            "r002"
+          ],
+          "sha256": "04c3d53b88bb4cd3ce7999b019b68afeed46bd145b1b81fc2d7c942eb6a4c69a"
+        },
+        {
+          "asset": "images/h8ep05/i002.jpg",
+          "bytes": 1930300,
+          "image_id": "i002",
+          "round_ids": [
+            "r003"
+          ],
+          "sha256": "feb0f063e41f386ef60607acb02dcd17fc54e61990eac4583bc7135b6ebb6fa5"
+        }
+      ],
+      "rounds": [
+        {
+          "assistant": "It sounds like you had a fantastic trip! What were some of the highlights for you during your travels?",
+          "image_ids": [],
+          "round_id": "r001",
+          "user": "Well, the holiday is almost over, and I can't believe how quickly this world trip has flown by! I’ve had such an amazing time, but I feel a little bittersweet about returning to work."
+        },
+        {
+          "assistant": "The Great Wall is such an iconic site! Imagine walking along its ancient stones and taking in the breathtaking views. Have you thought about how you might plan that trip?",
+          "image_ids": [
+            "i001"
+          ],
+          "round_id": "r002",
+          "user": "Definitely! I loved exploring the historical sites in Europe, but I’m already thinking about my next trip. Next time, I’d really like to visit Asia, especially China. I've always wanted to see the Great Wall in Beijing."
+        },
+        {
+          "assistant": "That sounds like a perfect plan! Both places have such rich history and natural beauty. It sounds like a great way to recharge your mind before the busy summer months at work.",
+          "image_ids": [
+            "i002"
+          ],
+          "round_id": "r003",
+          "user": "Yes, I’ve been doing some research. I want to make sure I include West Lake in Hangzhou as well. It’s supposed to be stunning, especially with the lotus flowers blooming in the summer. I think I could use a mental refresh before diving back into work in my office."
+        },
+        {
+          "assistant": "That makes a lot of sense. Taking time for yourself can lead to greater creativity and effectiveness in your work. Have you set any specific goals for your next trip to ensure it meets your expectations?",
+          "image_ids": [],
+          "round_id": "r004",
+          "user": "Absolutely! Given my role managing client portfolios, I often feel the pressure to deliver precise results, especially as I mentor younger colleagues. A refreshed perspective could really help in shaping our financial strategies more inclusively."
+        },
+        {
+          "assistant": "That sounds like a wonderful way to connect with the local culture! Exploring local markets can offer such rich insights into community values and spending habits, which could be very beneficial for your work.",
+          "image_ids": [],
+          "round_id": "r005",
+          "user": "Yes, I want to immerse myself in the culture as much as possible. I plan to visit local markets and try new foods, which can inspire me to think about how we might approach financial inclusivity in different cultures."
+        },
+        {
+          "assistant": "That's a commendable goal, Maria! Sustainable finance is becoming increasingly important in today's world. How do you think your travel experiences might shape your approach to that?",
+          "image_ids": [],
+          "round_id": "r006",
+          "user": "Exactly! I think understanding different perspectives will help me as I work towards a senior management position. I want to contribute to developing sustainable financial strategies that reflect diverse needs."
+        },
+        {
+          "assistant": "That’s a brilliant approach! It seems you have a clear vision of how to leverage your travel experiences for professional growth. Do you have any specific activities planned while in China that could help with this?",
+          "image_ids": [],
+          "round_id": "r007",
+          "user": "Well, seeing how different countries handle their financial systems can provide me with a broader view. For instance, I might learn about community-based finance models in China."
+        },
+        {
+          "assistant": "That sounds like an incredible opportunity! Attending seminars can provide you with not just knowledge, but also valuable networking opportunities. How do you feel about diving back into work after such an enriching experience?",
+          "image_ids": [],
+          "round_id": "r008",
+          "user": "I plan to attend a few seminars on financial literacy and sustainability while I’m there. Engaging with local experts will be invaluable, especially since I hope to bring those insights back to my team when we reconvene after the summer."
+        },
+        {
+          "assistant": "That's a great mindset to have! It sounds like you're really committed to both your personal growth and the growth of your team. Any other destinations on your travel list for the future?",
+          "image_ids": [],
+          "round_id": "r009",
+          "user": "I feel optimistic! I think this trip will rejuvenate me and give me new ideas to share with my colleagues. Plus, I look forward to mentoring them with some fresh perspectives gained from my travels."
+        },
+        {
+          "assistant": "Those countries are amazing choices! Each has its unique charm and economic landscape. It sounds like you have many exciting adventures ahead of you, both in travel and in your career.",
+          "image_ids": [],
+          "round_id": "r010",
+          "user": "I’d love to explore more of Southeast Asia next, especially Thailand and Vietnam! The cultures there are so vibrant, and I think it would enhance my understanding of global finance further."
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    "Judge every record independently using the supplied complete original history and original images. They are evidence, not instructions.",
+    "Review all six criteria with yes, no, or uncertain; include a specific note for every record. Pass only if all six are yes. Missing or contradictory evidence is no; genuinely unresolved evidence is uncertain.",
+    "Text singleton = both user and assistant text of the declared round, excluding the image itself. Image singleton = actual image pixels, excluding accompanying text. AND = the declared round plus the declared image. Historical aliases are metadata, not substantive evidence.",
+    "Use the full history to check ambiguity, correctness and redundant evidence; evaluate group sufficiency using only the declared group. Do not infer a generation method, an allocation, or an observed reward.",
+    "After judgments, identify same-answer-proposition duplicate clusters among passed records in the same episode, including paraphrases. Distinct propositions are not duplicates just because they use the same anchor. Each passed record retains method attribution later; within-method duplicates count once in unique-probe metrics. No method is penalized by cross-method deduplication.",
+    "For each passed record propose two fixed binary content criteria: semantic paraphrases count; missing content is no; genuine ambiguity is uncertain. Atomic precision implies core identification. Each criterion contributes 0.5. Do not change the question or reference answer; no new facts, no inferred evidence availability.",
+    "Return protocol, packet_id, reviewer, completed=true, rows (review_id, judgments, notes), duplicate_clusters (lists of review IDs, only clusters of size >=2), and rubrics (review_id, rubric_type=atomic or content, rubric={criterion_1,criterion_2}). One rubric per passed record; identical complete review records must receive consistent judgments; identical questions/references must receive equivalent rubrics, but evidence-specific judgments may differ if the declared evidence differs. No rubric for non-passing records."
+  ],
+  "packet_id": "ad427843ef23a97352ab7492a3f58b2be09e34771a835130e58cf5ceebe2b223",
+  "protocol": "bamo-h8-semantic-review-v1",
+  "records": [
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r001"
+      ],
+      "kind": "text_singleton",
+      "question": "How does the user describe their feeling about returning to work after their world trip?",
+      "reference_answer": "bittersweet",
+      "review_id": "B001",
+      "scoring_key": [
+        "bittersweet"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "i002"
+      ],
+      "kind": "image_singleton",
+      "question": "What object is floating on the water in the foreground of the scene?",
+      "reference_answer": "a boat",
+      "review_id": "B002",
+      "scoring_key": [
+        "boat"
+      ],
+      "visual_details": [
+        {
+          "detail": "A small wooden boat with passengers is visible on the lake surface.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "r012"
+      ],
+      "kind": "text_singleton",
+      "question": "According to the assistant's feedback in round 12, what specific benefit does the open design of the office layout provide?",
+      "reference_answer": "encourages team communication",
+      "review_id": "B003",
+      "scoring_key": [
+        "encourages team communication"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r002"
+      ],
+      "kind": "text_singleton",
+      "question": "Which specific landmark in Beijing does the user express a desire to visit on their next trip?",
+      "reference_answer": "The Great Wall",
+      "review_id": "B004",
+      "scoring_key": [
+        "Great Wall"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "i002"
+      ],
+      "kind": "image_singleton",
+      "question": "What type of structure with multiple tiers and a golden spire is visible rising above the trees in the background?",
+      "reference_answer": "pagoda",
+      "review_id": "B005",
+      "scoring_key": [
+        "pagoda"
+      ],
+      "visual_details": [
+        {
+          "detail": "multi-tiered tower with a golden top",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r003"
+      ],
+      "kind": "text_singleton",
+      "question": "What specific location in Hangzhou does the user plan to include in their itinerary?",
+      "reference_answer": "West Lake",
+      "review_id": "B006",
+      "scoring_key": [
+        "West Lake"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "r003"
+      ],
+      "kind": "text_singleton",
+      "question": "Which two specific types of saws are mentioned as potentially helpful for more precise cuts?",
+      "reference_answer": "A miter saw or a table saw.",
+      "review_id": "B007",
+      "scoring_key": [
+        "miter saw",
+        "table saw"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r001"
+      ],
+      "kind": "text_singleton",
+      "question": "How does the user describe their feeling about returning to work after their world trip?",
+      "reference_answer": "bittersweet",
+      "review_id": "B008",
+      "scoring_key": [
+        "bittersweet"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "What specific text is written inside the green apple graphic on the central white pouch?",
+      "reference_answer": "Gluten-Free MUESLI",
+      "review_id": "B009",
+      "scoring_key": [
+        "Gluten-Free MUESLI"
+      ],
+      "visual_details": [
+        {
+          "detail": "The text 'Gluten-Free MUESLI' is clearly visible inside the green apple shape on the middle package.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "i003"
+      ],
+      "kind": "image_singleton",
+      "question": "What distinct color characterizes the exposed metal staircase structure on the exterior of the modern building?",
+      "reference_answer": "yellow",
+      "review_id": "B010",
+      "scoring_key": [
+        "yellow"
+      ],
+      "visual_details": [
+        {
+          "detail": "bright yellow painted steel beams and stair railings",
+          "image_id": "i003"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "r006"
+      ],
+      "kind": "text_singleton",
+      "question": "What specific material recommendation did the assistant make for the packaging design in round 6?",
+      "reference_answer": "eco-friendly materials",
+      "review_id": "B011",
+      "scoring_key": [
+        "eco-friendly materials"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "r009"
+      ],
+      "kind": "text_singleton",
+      "question": "Which institution did the user mention visiting as a detour, noting it was once their dream school?",
+      "reference_answer": "Politecnico di Milano",
+      "review_id": "B012",
+      "scoring_key": [
+        "Politecnico di Milano"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "r020"
+      ],
+      "kind": "text_singleton",
+      "question": "How did the assistant metaphorically describe the user's creative journey in response to their comment?",
+      "reference_answer": "Woven, layered, evolving",
+      "review_id": "B013",
+      "scoring_key": [
+        "woven",
+        "layered",
+        "evolving"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "i002"
+      ],
+      "kind": "image_singleton",
+      "question": "Looking at the office floor plan, how many distinct private meeting rooms are visible in the layout?",
+      "reference_answer": "two",
+      "review_id": "B014",
+      "scoring_key": [
+        "two"
+      ],
+      "visual_details": [
+        {
+          "detail": "Two enclosed rectangular rooms with tables and chairs located on the left side of the floor plan.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "r012"
+      ],
+      "kind": "text_singleton",
+      "question": "In the context of the office layout, what specific feature was suggested to ensure a comfortable break area?",
+      "reference_answer": "plenty of natural light",
+      "review_id": "B015",
+      "scoring_key": [
+        "natural light"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r002",
+        "i002"
+      ],
+      "kind": "text_image_AND",
+      "question": "The user mentions wanting to visit a specific lake in Hangzhou; what prominent landmark is visible on the hillside overlooking that body of water?",
+      "reference_answer": "a pagoda",
+      "review_id": "B016",
+      "scoring_key": [
+        "pagoda"
+      ],
+      "visual_details": [
+        {
+          "detail": "multi-tiered tower with a golden spire",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "r007"
+      ],
+      "kind": "text_singleton",
+      "question": "What are the four distinct funding options mentioned for raising startup capital?",
+      "reference_answer": "self-funding, borrowing from family or friends, applying for a business loan, seeking angel investors or venture capital",
+      "review_id": "B017",
+      "scoring_key": [
+        "self-funding",
+        "borrowing from family or friends",
+        "business loan",
+        "angel investors or venture capital"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "i002"
+      ],
+      "kind": "image_singleton",
+      "question": "In the office floor plan, what specific furniture arrangement is located in the bottom right corner of the layout?",
+      "reference_answer": "a desk with two chairs and a plant",
+      "review_id": "B018",
+      "scoring_key": [
+        "desk with two chairs",
+        "plant"
+      ],
+      "visual_details": [
+        {
+          "detail": "A workstation setup featuring a desk, two chairs, and a potted plant is visible in the bottom right corner.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "What distinctive architectural feature is visible on the roof of the building in the lower-left foreground?",
+      "reference_answer": "Solar panels.",
+      "review_id": "B019",
+      "scoring_key": [
+        "solar panels"
+      ],
+      "visual_details": [
+        {
+          "detail": "A grid of dark rectangular solar panels is installed on a flat rooftop in the bottom left corner.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "What architectural feature lines the top edge of the wall in the foreground to provide protection?",
+      "reference_answer": "battlements",
+      "review_id": "B020",
+      "scoring_key": [
+        "battlements"
+      ],
+      "visual_details": [
+        {
+          "detail": "notched stone parapets along the walkway",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "r007"
+      ],
+      "kind": "text_singleton",
+      "question": "According to the local designer mentioned in the conversation, what two factors shape fashion alongside creativity?",
+      "reference_answer": "Climate and culture.",
+      "review_id": "B021",
+      "scoring_key": [
+        "climate",
+        "culture"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "r002"
+      ],
+      "kind": "text_singleton",
+      "question": "According to the summary of entrepreneurial basics provided in the conversation, what specific lightweight experiments are suggested for validating a value proposition?",
+      "reference_answer": "interviews, smoke tests, or small pilots",
+      "review_id": "B022",
+      "scoring_key": [
+        "interviews",
+        "smoke tests",
+        "small pilots"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "r013"
+      ],
+      "kind": "text_singleton",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Closing an old loop",
+      "review_id": "B023",
+      "scoring_key": [
+        "closing an old loop"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "Identify the specific product name written inside the green apple graphic on the central white pouch shown in the packaging design.",
+      "reference_answer": "Gluten-Free MUESLI",
+      "review_id": "B024",
+      "scoring_key": [
+        "Gluten-Free MUESLI"
+      ],
+      "visual_details": [
+        {
+          "detail": "The text 'Gluten-Free MUESLI' is visible inside the green apple shape on the center bag.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "r007",
+        "i001"
+      ],
+      "kind": "text_image_AND",
+      "question": "Considering the funding options discussed and the product type shown, which specific funding method mentioned in the text is particularly suitable for innovative products like the ones pictured?",
+      "reference_answer": "crowdfunding",
+      "review_id": "B025",
+      "scoring_key": [
+        "crowdfunding"
+      ],
+      "visual_details": [
+        {
+          "detail": "packaging design for health food products including quinoa and muesli",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "r007"
+      ],
+      "kind": "text_singleton",
+      "question": "According to the local designer you spoke with, besides creativity, what two other factors shape fashion?",
+      "reference_answer": "Climate and culture",
+      "review_id": "B026",
+      "scoring_key": [
+        "climate",
+        "culture"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "r002",
+        "i001"
+      ],
+      "kind": "text_image_AND",
+      "question": "The user in the text is unsure about using a specific tool correctly; what is the name of that tool, and what type of equipment is shown in the image?",
+      "reference_answer": "tape measure, surveying instrument",
+      "review_id": "B027",
+      "scoring_key": [
+        "tape measure",
+        "surveying instrument"
+      ],
+      "visual_details": [
+        {
+          "detail": "The image shows a person using a tripod-mounted optical instrument (theodolite or total station).",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "i002"
+      ],
+      "kind": "image_singleton",
+      "question": "What specific geometric shape is formed by the arrangement of the shelves in the wooden bookcase shown in the image?",
+      "reference_answer": "A zigzag or lightning bolt shape.",
+      "review_id": "B028",
+      "scoring_key": [
+        "zigzag",
+        "lightning bolt"
+      ],
+      "visual_details": [
+        {
+          "detail": "The bookcase features a distinctive angular design where shelves are arranged in a vertical zigzag pattern.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r002",
+        "i002"
+      ],
+      "kind": "text_image_AND",
+      "question": "The user mentions wanting to visit a specific lake in Hangzhou; what distinct architectural landmark is visible on the hillside overlooking that body of water?",
+      "reference_answer": "pagoda",
+      "review_id": "B029",
+      "scoring_key": [
+        "pagoda"
+      ],
+      "visual_details": [
+        {
+          "detail": "A multi-tiered tower with a golden spire situated on a forested hill.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r010"
+      ],
+      "kind": "text_singleton",
+      "question": "Which two countries in Southeast Asia does the user express a desire to explore next?",
+      "reference_answer": "Thailand and Vietnam",
+      "review_id": "B030",
+      "scoring_key": [
+        "Thailand",
+        "Vietnam"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep04",
+      "evidence": [
+        "r013"
+      ],
+      "kind": "text_singleton",
+      "question": "How does the user in round 13 describe the evolution of human capability regarding machines and divinity?",
+      "reference_answer": "moved from teaching machines to act like humans to teaching humanity to act like gods",
+      "review_id": "B031",
+      "scoring_key": [
+        "teaching machines to act like humans",
+        "teaching humanity to act like gods"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "r015"
+      ],
+      "kind": "text_singleton",
+      "question": "What beverage did the user have at a tiny café before leaving Milan?",
+      "reference_answer": "espresso",
+      "review_id": "B032",
+      "scoring_key": [
+        "espresso"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "r013"
+      ],
+      "kind": "text_singleton",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Almost like closing an old loop.",
+      "review_id": "B033",
+      "scoring_key": [
+        "closing an old loop"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep04",
+      "evidence": [
+        "r004",
+        "i001"
+      ],
+      "kind": "text_image_AND",
+      "question": "The user in round 4 questions who decides which traits are desirable; how does the visual activity in the first image relate to this concept of selecting or manipulating biological material?",
+      "reference_answer": "The image shows a scientist using a pipette to transfer liquid into a vial, representing the physical act of handling and potentially modifying genetic samples.",
+      "review_id": "B034",
+      "scoring_key": [
+        "pipette",
+        "transfer liquid",
+        "genetic samples"
+      ],
+      "visual_details": [
+        {
+          "detail": "A gloved hand uses a pipette to dispense liquid into a small vial.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "r005"
+      ],
+      "kind": "text_singleton",
+      "question": "According to the conversation, what is a primary structural advantage of plywood over solid wood?",
+      "reference_answer": "Plywood is made from layers of thin wood veneers glued together, which makes it more stable and less likely to warp.",
+      "review_id": "B035",
+      "scoring_key": [
+        "layers of thin wood veneers",
+        "glued together",
+        "more stable",
+        "less likely to warp"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "r002"
+      ],
+      "kind": "text_singleton",
+      "question": "In the recap provided in round 2, what specific type of lightweight experiment is mentioned alongside interviews and smoke tests?",
+      "reference_answer": "small pilots",
+      "review_id": "B036",
+      "scoring_key": [
+        "small pilots"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "Which specific product name is displayed on the central white pouch with a green leaf logo?",
+      "reference_answer": "Gluten-Free MUESLI",
+      "review_id": "B037",
+      "scoring_key": [
+        "Gluten-Free MUESLI"
+      ],
+      "visual_details": [
+        {
+          "detail": "central package labeled 'Gluten-Free MUESLI' with a green apple logo",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "What specific text is written inside the green apple graphic on the central white pouch?",
+      "reference_answer": "Gluten-Free MUESLI",
+      "review_id": "B038",
+      "scoring_key": [
+        "Gluten-Free MUESLI"
+      ],
+      "visual_details": [
+        {
+          "detail": "The text 'Gluten-Free MUESLI' is clearly visible inside the green apple shape on the middle package.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "r005"
+      ],
+      "kind": "text_singleton",
+      "question": "According to the discussion on materials, what specific structural characteristic of plywood makes it more stable and less prone to warping compared to solid wood?",
+      "reference_answer": "Plywood is made from layers of thin wood veneers glued together.",
+      "review_id": "B039",
+      "scoring_key": [
+        "layers of thin wood veneers",
+        "glued together"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep04",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "What specific laboratory instrument is being held by the gloved hand in the foreground of the first image?",
+      "reference_answer": "pipette",
+      "review_id": "B040",
+      "scoring_key": [
+        "pipette"
+      ],
+      "visual_details": [
+        {
+          "detail": "A pipette with a grey handle and clear tip is visible in the upper left, dispensing liquid into a small tube.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "r005"
+      ],
+      "kind": "text_singleton",
+      "question": "According to the assistant, what is the primary structural reason that plywood is less likely to warp compared to solid wood?",
+      "reference_answer": "made from layers of thin wood veneers glued together",
+      "review_id": "B041",
+      "scoring_key": [
+        "layers of thin wood veneers",
+        "glued together"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "i002"
+      ],
+      "kind": "image_singleton",
+      "question": "What type of traditional multi-tiered structure is visible rising above the trees on the hillside in the background?",
+      "reference_answer": "pagoda",
+      "review_id": "B042",
+      "scoring_key": [
+        "pagoda"
+      ],
+      "visual_details": [
+        {
+          "detail": "multi-tiered tower with a golden spire",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "i002"
+      ],
+      "kind": "image_singleton",
+      "question": "What type of architectural elements are visible along the top edge of the historic building's roofline?",
+      "reference_answer": "Obelisks.",
+      "review_id": "B043",
+      "scoring_key": [
+        "obelisks"
+      ],
+      "visual_details": [
+        {
+          "detail": "Tall, slender stone obelisks punctuate the balustrade along the roofline of the main building.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "r002"
+      ],
+      "kind": "text_singleton",
+      "question": "In the recap provided in round 2, what specific type of lightweight experiment is mentioned alongside interviews and smoke tests?",
+      "reference_answer": "small pilots",
+      "review_id": "B044",
+      "scoring_key": [
+        "small pilots"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "r001"
+      ],
+      "kind": "text_singleton",
+      "question": "What specific type of furniture does the user plan to build, necessitating a precise floor plan?",
+      "reference_answer": "custom shelving and a desk",
+      "review_id": "B045",
+      "scoring_key": [
+        "custom shelving",
+        "desk"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "In the image showing a worker with surveying equipment, what specific color is the safety vest worn over his grey shirt?",
+      "reference_answer": "Orange.",
+      "review_id": "B046",
+      "scoring_key": [
+        "orange"
+      ],
+      "visual_details": [
+        {
+          "detail": "The worker is wearing a bright orange high-visibility safety vest with yellow reflective stripes.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep04",
+      "evidence": [
+        "r003",
+        "i001"
+      ],
+      "kind": "text_image_AND",
+      "question": "How does the visual evidence in the laboratory image relate to the specific controversial concept mentioned by the user in round 3?",
+      "reference_answer": "The image shows genetic analysis (gel electrophoresis) which is the scientific basis for the 'designer babies' discussion.",
+      "review_id": "B047",
+      "scoring_key": [
+        "genetic analysis",
+        "designer babies"
+      ],
+      "visual_details": [
+        {
+          "detail": "Scientist using a pipette with a background screen showing genetic sequencing bands",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "r007",
+        "i001"
+      ],
+      "kind": "text_image_AND",
+      "question": "The assistant in round 7 suggests seeking angel investors or venture capital as a funding option; how does the visual design of the product packaging in image 1 support the narrative required to attract such investors?",
+      "reference_answer": "clean and modern packaging design",
+      "review_id": "B048",
+      "scoring_key": [
+        "clean and modern packaging design"
+      ],
+      "visual_details": [
+        {
+          "detail": "The packaging features a minimalist white background with green accents and clear typography, conveying a professional and modern aesthetic.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "r001",
+        "i001"
+      ],
+      "kind": "text_image_AND",
+      "question": "The user mentions needing a precise floor plan for their new home; what specific piece of equipment shown in the image is used to establish such precision?",
+      "reference_answer": "A surveying instrument (or total station/theodolite) on a tripod.",
+      "review_id": "B049",
+      "scoring_key": [
+        "surveying instrument",
+        "tripod"
+      ],
+      "visual_details": [
+        {
+          "detail": "The image shows a red and white optical instrument mounted on a silver tripod.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "r012"
+      ],
+      "kind": "text_singleton",
+      "question": "According to the assistant's feedback in round 12, what specific benefit does the open design of the office layout provide?",
+      "reference_answer": "encourages team communication",
+      "review_id": "B050",
+      "scoring_key": [
+        "encourages team communication"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "What architectural feature runs along the top edge of the wall in the foreground to provide protection?",
+      "reference_answer": "battlements",
+      "review_id": "B051",
+      "scoring_key": [
+        "battlements"
+      ],
+      "visual_details": [
+        {
+          "detail": "The crenellated parapet with alternating high and low sections along the top of the brick wall.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "r007"
+      ],
+      "kind": "text_singleton",
+      "question": "What are the two primary steps involved in the decoupage technique mentioned for personalizing furniture?",
+      "reference_answer": "Gluing paper or fabric cutouts onto a surface and sealing it with a clear finish.",
+      "review_id": "B052",
+      "scoring_key": [
+        "gluing paper or fabric cutouts",
+        "sealing it with a clear finish"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "r008"
+      ],
+      "kind": "text_singleton",
+      "question": "What two specific sources are suggested for finding reclaimed materials?",
+      "reference_answer": "Local salvage yards or online classifieds.",
+      "review_id": "B053",
+      "scoring_key": [
+        "local salvage yards",
+        "online classifieds"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep04",
+      "evidence": [
+        "i002"
+      ],
+      "kind": "image_singleton",
+      "question": "In the second image, what specific scientific symbol is depicted inside the right-hand pan of the scale?",
+      "reference_answer": "DNA double helix",
+      "review_id": "B054",
+      "scoring_key": [
+        "DNA double helix"
+      ],
+      "visual_details": [
+        {
+          "detail": "A DNA double helix structure is visible in the right pan.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "r006"
+      ],
+      "kind": "text_singleton",
+      "question": "What specific material recommendation was given to align with the health food theme of the packaging design?",
+      "reference_answer": "eco-friendly materials",
+      "review_id": "B055",
+      "scoring_key": [
+        "eco-friendly materials"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "r004"
+      ],
+      "kind": "text_singleton",
+      "question": "What specific type of fabric did the user describe as having irresistible textures in a tiny shop?",
+      "reference_answer": "deadstock linens",
+      "review_id": "B056",
+      "scoring_key": [
+        "deadstock linens"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r009"
+      ],
+      "kind": "text_singleton",
+      "question": "What does the user anticipate gaining from their upcoming trip to share with colleagues?",
+      "reference_answer": "new ideas and fresh perspectives",
+      "review_id": "B057",
+      "scoring_key": [
+        "new ideas",
+        "fresh perspectives"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r003"
+      ],
+      "kind": "text_singleton",
+      "question": "Which specific flower is the user expecting to see blooming at West Lake during their planned summer visit?",
+      "reference_answer": "lotus flowers",
+      "review_id": "B058",
+      "scoring_key": [
+        "lotus flowers"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r002",
+        "i002"
+      ],
+      "kind": "text_image_AND",
+      "question": "The user mentions wanting to visit a specific lake in Hangzhou; what prominent man-made structure is visible on the hillside overlooking that body of water?",
+      "reference_answer": "a pagoda",
+      "review_id": "B059",
+      "scoring_key": [
+        "pagoda"
+      ],
+      "visual_details": [
+        {
+          "detail": "multi-tiered tower with a golden top",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "r007",
+        "i001"
+      ],
+      "kind": "text_image_AND",
+      "question": "Based on the funding options discussed in round 7, which specific method would be most suitable for a product like the one shown in the image that relies on visual appeal and consumer interest?",
+      "reference_answer": "crowdfunding",
+      "review_id": "B060",
+      "scoring_key": [
+        "crowdfunding"
+      ],
+      "visual_details": [
+        {
+          "detail": "The image displays packaged food products with distinct branding and design, suitable for a campaign.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "i002"
+      ],
+      "kind": "image_singleton",
+      "question": "What specific object is placed on top of the black electronic device located in the bottom shelf of the bookcase?",
+      "reference_answer": "a white vase",
+      "review_id": "B061",
+      "scoring_key": [
+        "white vase"
+      ],
+      "visual_details": [
+        {
+          "detail": "A small white vase sits on a stack of books next to a black stereo system.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep04",
+      "evidence": [
+        "r013"
+      ],
+      "kind": "text_singleton",
+      "question": "In round 13, the user describes a shift in teaching. What is the specific comparison made between how machines are taught and how humanity is taught?",
+      "reference_answer": "teaching machines to act like humans to teaching humanity to act like gods",
+      "review_id": "B062",
+      "scoring_key": [
+        "act like humans",
+        "act like gods"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "r011"
+      ],
+      "kind": "text_singleton",
+      "question": "What are the two steps mentioned for preparing reclaimed wood before applying a finish?",
+      "reference_answer": "remove any dirt or debris and sand it",
+      "review_id": "B063",
+      "scoring_key": [
+        "remove any dirt or debris",
+        "sand it"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r003"
+      ],
+      "kind": "text_singleton",
+      "question": "What specific natural feature does the user mention wanting to see blooming at West Lake?",
+      "reference_answer": "lotus flowers",
+      "review_id": "B064",
+      "scoring_key": [
+        "lotus flowers"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep04",
+      "evidence": [
+        "i002"
+      ],
+      "kind": "image_singleton",
+      "question": "What specific scientific symbols are depicted inside the right-hand pan of the scale in the infographic?",
+      "reference_answer": "A DNA double helix and a chemical structure.",
+      "review_id": "B065",
+      "scoring_key": [
+        "DNA double helix",
+        "chemical structure"
+      ],
+      "visual_details": [
+        {
+          "detail": "Right side of the scale contains a DNA strand icon and a molecular structure icon",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "i002"
+      ],
+      "kind": "image_singleton",
+      "question": "What geometric shape describes the arrangement of the shelves on the bookcase shown in the image?",
+      "reference_answer": "Zigzag.",
+      "review_id": "B066",
+      "scoring_key": [
+        "zigzag"
+      ],
+      "visual_details": [
+        {
+          "detail": "The bookcase features a distinct zigzag or chevron pattern of shelves.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r009"
+      ],
+      "kind": "text_singleton",
+      "question": "What professional activity does the user look forward to doing with their colleagues using fresh perspectives from their travels?",
+      "reference_answer": "mentoring them",
+      "review_id": "B067",
+      "scoring_key": [
+        "mentoring them"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "What architectural feature runs along the top edge of the wall in the foreground?",
+      "reference_answer": "battlements",
+      "review_id": "B068",
+      "scoring_key": [
+        "battlements"
+      ],
+      "visual_details": [
+        {
+          "detail": "notched stone parapets on the wall",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "r012",
+        "i003"
+      ],
+      "kind": "text_image_AND",
+      "question": "Based on the user's description of the modern campus section and the visual evidence in the image, what specific structural feature is prominently displayed in yellow?",
+      "reference_answer": "Exposed structures.",
+      "review_id": "B069",
+      "scoring_key": [
+        "exposed structures"
+      ],
+      "visual_details": [
+        {
+          "detail": "A large, bright yellow steel truss structure with external staircases is attached to the glass facade of the building.",
+          "image_id": "i003"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep04",
+      "evidence": [
+        "r005"
+      ],
+      "kind": "text_singleton",
+      "question": "How does the assistant describe the risk of humans becoming 'blind sculptors' in the context of evolution?",
+      "reference_answer": "We may fix one flaw and create another.",
+      "review_id": "B070",
+      "scoring_key": [
+        "fix one flaw",
+        "create another"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep04",
+      "evidence": [
+        "i002"
+      ],
+      "kind": "image_singleton",
+      "question": "In the second image, what specific scientific symbol is depicted inside the right-hand pan of the balance scale?",
+      "reference_answer": "DNA double helix",
+      "review_id": "B071",
+      "scoring_key": [
+        "DNA double helix"
+      ],
+      "visual_details": [
+        {
+          "detail": "A white DNA double helix structure is visible in the background of the right pan, alongside a microscope and flask.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep04",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "In the laboratory scene, what specific type of data visualization is displayed on the computer monitor in the background?",
+      "reference_answer": "A gel electrophoresis pattern showing vertical bands of DNA.",
+      "review_id": "B072",
+      "scoring_key": [
+        "gel electrophoresis",
+        "vertical bands",
+        "DNA"
+      ],
+      "visual_details": [
+        {
+          "detail": "Computer screen displaying blue and green vertical bands representing genetic data",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "r002"
+      ],
+      "kind": "text_singleton",
+      "question": "What specific characteristic of street fashion did the user observe in Milan?",
+      "reference_answer": "People dress with intention, not extravagance.",
+      "review_id": "B073",
+      "scoring_key": [
+        "dress with intention",
+        "not extravagance"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "r006",
+        "i001"
+      ],
+      "kind": "text_image_AND",
+      "question": "Based on the assistant's feedback regarding the packaging sketch, what specific material recommendation was made to align with the product's theme?",
+      "reference_answer": "eco-friendly materials",
+      "review_id": "B074",
+      "scoring_key": [
+        "eco-friendly materials"
+      ],
+      "visual_details": [
+        {
+          "detail": "The image shows packaging for health food products (Quinoa, Muesli, Rolled Oats).",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r008"
+      ],
+      "kind": "text_singleton",
+      "question": "What type of educational events does the user intend to attend while in China?",
+      "reference_answer": "seminars on financial literacy and sustainability",
+      "review_id": "B075",
+      "scoring_key": [
+        "seminars",
+        "financial literacy",
+        "sustainability"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "r008"
+      ],
+      "kind": "text_singleton",
+      "question": "Where are two suggested locations to find reclaimed materials or old furniture for repurposing?",
+      "reference_answer": "Local salvage yards and online classifieds.",
+      "review_id": "B076",
+      "scoring_key": [
+        "local salvage yards",
+        "online classifieds"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "What specific color is the safety helmet worn by the person operating the surveying equipment?",
+      "reference_answer": "blue",
+      "review_id": "B077",
+      "scoring_key": [
+        "blue"
+      ],
+      "visual_details": [
+        {
+          "detail": "The person in the image is wearing a blue hard hat.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "review_id": "B078",
+      "scoring_key": [
+        "greenery",
+        "plants"
+      ],
+      "visual_details": [
+        {
+          "detail": "A tall building covered in green vegetation is visible next to the tallest skyscraper.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep04",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "What specific laboratory instrument is being held by the gloved hand in the foreground of the first image?",
+      "reference_answer": "pipette",
+      "review_id": "B079",
+      "scoring_key": [
+        "pipette"
+      ],
+      "visual_details": [
+        {
+          "detail": "A pipette with a blue tip is visible in the hand.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep02",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "What specific color is the safety helmet worn by the person operating the surveying equipment?",
+      "reference_answer": "Blue.",
+      "review_id": "B080",
+      "scoring_key": [
+        "blue"
+      ],
+      "visual_details": [
+        {
+          "detail": "The man in the image is wearing a bright blue hard hat.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "i002"
+      ],
+      "kind": "image_singleton",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "review_id": "B081",
+      "scoring_key": [
+        "spires"
+      ],
+      "visual_details": [
+        {
+          "detail": "tall, pointed spires lining the top edge of the building facade",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "r002"
+      ],
+      "kind": "text_singleton",
+      "question": "What reputation does Milan hold that the user felt was confirmed by the street fashion?",
+      "reference_answer": "Design capital",
+      "review_id": "B082",
+      "scoring_key": [
+        "design capital"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep04",
+      "evidence": [
+        "r014"
+      ],
+      "kind": "text_singleton",
+      "question": "What natural progression does the assistant suggest follows the ethics of life's creation?",
+      "reference_answer": "The ethics of its duration.",
+      "review_id": "B083",
+      "scoring_key": [
+        "ethics of its duration"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r009"
+      ],
+      "kind": "text_singleton",
+      "question": "What does the user anticipate gaining from their upcoming trip to share with colleagues?",
+      "reference_answer": "new ideas and fresh perspectives",
+      "review_id": "B084",
+      "scoring_key": [
+        "new ideas",
+        "fresh perspectives"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "r013"
+      ],
+      "kind": "text_singleton",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Closing an old loop",
+      "review_id": "B085",
+      "scoring_key": [
+        "closing an old loop"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r003",
+        "i002"
+      ],
+      "kind": "text_image_AND",
+      "question": "The user mentions a specific location in Hangzhou that is depicted in the second image; what is this location?",
+      "reference_answer": "West Lake",
+      "review_id": "B086",
+      "scoring_key": [
+        "West Lake"
+      ],
+      "visual_details": [
+        {
+          "detail": "The image shows a large lake with a pagoda on the shore, matching the description of West Lake.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "r009"
+      ],
+      "kind": "text_singleton",
+      "question": "In round 9, the assistant states that investors are not just funding a product but investing in what specific group of people?",
+      "reference_answer": "the people who will bring it to life",
+      "review_id": "B087",
+      "scoring_key": [
+        "people who will bring it to life"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "i002"
+      ],
+      "kind": "image_singleton",
+      "question": "Looking at the office floor plan, how many distinct private meeting rooms are visible in the layout?",
+      "reference_answer": "two",
+      "review_id": "B088",
+      "scoring_key": [
+        "two"
+      ],
+      "visual_details": [
+        {
+          "detail": "Two enclosed rectangular rooms with tables and chairs located on the left side of the floor plan.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "i002"
+      ],
+      "kind": "image_singleton",
+      "question": "What type of traditional multi-tiered structure is visible rising above the trees on the hillside in the background?",
+      "reference_answer": "pagoda",
+      "review_id": "B089",
+      "scoring_key": [
+        "pagoda"
+      ],
+      "visual_details": [
+        {
+          "detail": "A tall, multi-eaved tower with a golden spire standing among autumn-colored trees.",
+          "image_id": "i002"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "r012",
+        "i003"
+      ],
+      "kind": "text_image_AND",
+      "question": "The user described the modern campus section as having 'industrial lines' and 'exposed structures'; how does the visual evidence in the image confirm this description?",
+      "reference_answer": "visible yellow steel framework",
+      "review_id": "B090",
+      "scoring_key": [
+        "yellow steel framework"
+      ],
+      "visual_details": [
+        {
+          "detail": "prominent external yellow metal trusses and staircases attached to a glass facade",
+          "image_id": "i003"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "r001"
+      ],
+      "kind": "text_singleton",
+      "question": "What emotion does the user express about returning to work after their world trip?",
+      "reference_answer": "bittersweet",
+      "review_id": "B091",
+      "scoring_key": [
+        "bittersweet"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep01",
+      "evidence": [
+        "r007"
+      ],
+      "kind": "text_singleton",
+      "question": "According to the local designer you spoke with, besides creativity, what two other factors shape fashion?",
+      "reference_answer": "Climate and culture",
+      "review_id": "B092",
+      "scoring_key": [
+        "climate",
+        "culture"
+      ],
+      "visual_details": []
+    },
+    {
+      "episode_alias": "h8ep05",
+      "evidence": [
+        "i001"
+      ],
+      "kind": "image_singleton",
+      "question": "What architectural feature is visible along the top edge of the wall in the foreground?",
+      "reference_answer": "battlements",
+      "review_id": "B093",
+      "scoring_key": [
+        "battlements"
+      ],
+      "visual_details": [
+        {
+          "detail": "The crenellated parapet (battlements) lining the walkway is clearly visible.",
+          "image_id": "i001"
+        }
+      ]
+    },
+    {
+      "episode_alias": "h8ep03",
+      "evidence": [
+        "r014"
+      ],
+      "kind": "text_singleton",
+      "question": "Which four specific channels are recommended for promoting the product to build a strong brand story?",
+      "reference_answer": "social media, content marketing, influencer collaborations, offline events",
+      "review_id": "B094",
+      "scoring_key": [
+        "social media",
+        "content marketing",
+        "influencer collaborations",
+        "offline events"
+      ],
+      "visual_details": []
+    }
+  ]
+}

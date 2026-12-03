@@ -1,0 +1,112 @@
+{
+  "by_episode": [
+    {
+      "episode_alias": "ep01",
+      "episode_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D5",
+      "reason_counts": {
+        "candidate": 2,
+        "multi_session": 1,
+        "no_clue": 2,
+        "other_session": 85
+      },
+      "scenario": "Entrepreneurship_Blockchain_Economics_Logistics_Nature",
+      "scenario_qa_count": 90,
+      "status": "structural_candidates_pending_semantic_audit",
+      "structural_candidates": 2
+    },
+    {
+      "episode_alias": "ep02",
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D4",
+      "reason_counts": {
+        "candidate": 1,
+        "excluded_point": 3,
+        "multi_session": 3,
+        "no_clue": 1,
+        "other_session": 67
+      },
+      "scenario": "Real_Estate_Home_Decor_DIY_Lifestyle",
+      "scenario_qa_count": 75,
+      "status": "structural_candidates_pending_semantic_audit",
+      "structural_candidates": 1
+    },
+    {
+      "episode_alias": "ep03",
+      "episode_id": "Global_Travel_Sustainable_Fashion_Design::D9",
+      "reason_counts": {
+        "candidate": 1,
+        "multi_session": 1,
+        "no_clue": 1,
+        "other_session": 75
+      },
+      "scenario": "Global_Travel_Sustainable_Fashion_Design",
+      "scenario_qa_count": 78,
+      "status": "structural_candidates_pending_semantic_audit",
+      "structural_candidates": 1
+    },
+    {
+      "episode_alias": "ep04",
+      "episode_id": "Technology_Ethics_Future_Society::D1",
+      "reason_counts": {
+        "candidate": 3,
+        "other_session": 61
+      },
+      "scenario": "Technology_Ethics_Future_Society",
+      "scenario_qa_count": 64,
+      "status": "structural_candidates_pending_semantic_audit",
+      "structural_candidates": 3
+    },
+    {
+      "episode_alias": "ep05",
+      "episode_id": "Global_Travel_Cultural_Sightseeing::D3",
+      "reason_counts": {
+        "candidate": 4,
+        "excluded_point": 1,
+        "other_session": 82
+      },
+      "scenario": "Global_Travel_Cultural_Sightseeing",
+      "scenario_qa_count": 87,
+      "status": "structural_candidates_pending_semantic_audit",
+      "structural_candidates": 4
+    },
+    {
+      "episode_alias": "ep06",
+      "episode_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D3",
+      "reason_counts": {
+        "candidate": 1,
+        "multi_session": 3,
+        "no_clue": 1,
+        "other_session": 85
+      },
+      "scenario": "Entrepreneurship_Blockchain_Economics_Logistics_Nature",
+      "scenario_qa_count": 90,
+      "status": "structural_candidates_pending_semantic_audit",
+      "structural_candidates": 1
+    }
+  ],
+  "candidates_sha256": "55130c2cc5e8f41c3ca0996709f706b0878915b6ec361bdf5390b7d359108b7c",
+  "cohort_sha256": "7f36e4f3ff0f618a96709b87139a397c679e015533d787ce22c817b1e8e1e5bd",
+  "decision_lock_sha256": "1c4abc5956bd7412a5a3d3b1bd137797f201d31904851bf8c9adb31407cb52ff",
+  "episodes_with_candidates": 6,
+  "local_h7d_summary_sha256": "5d2000b27752902bd9ddac90023abf0815eb19b2b04f0273a753a56a57e27520",
+  "matrix_sha256": "83232b5514945f1a0794194e05a9f80a3a3d993bc7117fdc82d59f157d19b1da",
+  "model_calls": 0,
+  "original_episodes": 6,
+  "original_scenarios": 5,
+  "protocol": "bamo-h7e-target-transfer-v1",
+  "protocol_sha256": "a5db21a07832ef4254fbda13ff5aa6c7845c4a78672dec762c0867e4db2ab632",
+  "scenarios_with_candidates": 5,
+  "scope": "selected train raw JSON parsed; only structural QA metadata used; no validation/test files; no semantic approval",
+  "script_sha256": "e3e6bb0584d563fa9c975cbe4f945826b7cab98c8fd2818eb547b4ad9561e688",
+  "source_hashes": {
+    "Entrepreneurship_Blockchain_Economics_Logistics_Nature.json": "c869195883d786b12c1ec984ca12a2b061c0aea2b5feb7f1d19cc0070392bf5b",
+    "Global_Travel_Cultural_Sightseeing.json": "775871b984df79969ac9e50d0497642d49eaa203ab09937127d6358dc7a17037",
+    "Global_Travel_Sustainable_Fashion_Design.json": "e8c5e8c36d559a25172204af98a1a012db580115061f5b1609e9d4b7b850b5d8",
+    "Real_Estate_Home_Decor_DIY_Lifestyle.json": "ace411b22e74f80f9e25e5bf12279133b9895e2f38c9347581ae45541b740fcd",
+    "Technology_Ethics_Future_Society.json": "11d931289ddd6bd9bd59a5564ccf6494d4ef59a10cdc5f320fbcf4a863c27fa2"
+  },
+  "split_sha256": "f3f969e3b7621b477db86385420f8a8c51c25c64e920ad1d4478e37cb7785c6d",
+  "stage": "metadata_inventory_only",
+  "status": "structural_inventory_locked",
+  "structural_candidates": 12,
+  "target_question_answer_values_accessed": false
+}

@@ -1,0 +1,888 @@
+{
+  "answers": [
+    {
+      "answer": "Evidence is insufficient. The provided historical conversation discusses Milan's fashion and a fabric shop but contains no description of any specific historic building or its architectural features. Additionally, no images are currently available to verify the visual details requested.",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "response_id": "R001",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the provided historical conversation and image, the historic building (likely part of Politecnico di Milano) features a prominent cornice or parapet along its roofline. This element is characterized by decorative moldings and possibly small finials or urns, contributing to the classical aesthetic described in the dialogue. The specific details are visible in the attached image i002.",
+      "question": "What type of architectural elements are visible along the top edge of the historic building's roofline?",
+      "reference_answer": "Obelisks.",
+      "response_id": "R002",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided conversation does not mention a local designer or specify any factors that shape fashion alongside creativity. Therefore, there is insufficient evidence to answer the question based on the given text.",
+      "question": "According to the local designer mentioned in the conversation, what two factors shape fashion alongside creativity?",
+      "reference_answer": "Climate and culture.",
+      "response_id": "R003",
+      "rubric": {
+        "criterion_1": "Identifies climate as a factor.",
+        "criterion_2": "Identifies culture as a factor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "The provided historical conversation and images do not contain sufficient evidence to answer the evaluation question about the specific architectural features along the roofline of the historic building. The available image (i003) shows a modern building, not a historic one with visible roofline details. Therefore, I cannot provide an accurate description based on the given information.",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "response_id": "R004",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user described deadstock linens as having irresistible textures in a tiny fabric shop they visited in Milan.",
+      "question": "What specific type of fabric did the user describe as having irresistible textures in a tiny shop?",
+      "reference_answer": "deadstock linens",
+      "response_id": "R005",
+      "rubric": {
+        "criterion_1": "Identifies linen fabric.",
+        "criterion_2": "Specifies deadstock or surplus linen."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Evidence is insufficient. The provided historical conversation contains only round numbers and image IDs (i001, i002, i003) without any text describing the user's feelings about visiting Politecnico di Milano or their past aspirations.",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Closing an old loop",
+      "response_id": "R006",
+      "rubric": {
+        "criterion_1": "Identifies revisiting or bringing an old aspiration to closure.",
+        "criterion_2": "Clearly conveys the closing-an-old-loop metaphor or a semantic equivalent (coming full circle)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user described the visit as \"surreal\" and \"almost like revisiting an old aspiration.\" They noted that walking around the campus felt meaningful, akin to \"closing an old loop,\" even though they never studied there. The experience reminded them of why they originally pursued design and helped them appreciate their own path more deeply.",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Closing an old loop",
+      "response_id": "R007",
+      "rubric": {
+        "criterion_1": "Identifies revisiting or bringing an old aspiration to closure.",
+        "criterion_2": "Clearly conveys the closing-an-old-loop metaphor or a semantic equivalent (coming full circle)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Milan holds the reputation of being the design capital, which the user felt was confirmed by observing the intentional and expressive street fashion during their short visit.",
+      "question": "What reputation does Milan hold that the user felt was confirmed by the street fashion?",
+      "reference_answer": "Design capital",
+      "response_id": "R008",
+      "rubric": {
+        "criterion_1": "Identifies Milan as a capital or major center of design.",
+        "criterion_2": "Specifically identifies the design-capital reputation, not only fashion or general creativity."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user described the visit as \"closing an old loop,\" noting that even without studying there, it felt meaningful and reminded them why they originally pursued design. The experience helped them appreciate their own path and fueled their creative spirit.",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Almost like closing an old loop.",
+      "response_id": "R009",
+      "rubric": {
+        "criterion_1": "Identifies revisiting or bringing an old aspiration to closure.",
+        "criterion_2": "Clearly conveys the closing-an-old-loop metaphor or a semantic equivalent (coming full circle)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user described the visit as \"surreal\" and felt like \"revisiting an old aspiration.\" They noted that even though they didn't study there, the experience was meaningful, feeling almost like \"closing an old loop\" on a dream from their past. (Source: Round r010, r013)",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Almost like closing an old loop.",
+      "response_id": "R010",
+      "rubric": {
+        "criterion_1": "Identifies revisiting or bringing an old aspiration to closure.",
+        "criterion_2": "Clearly conveys the closing-an-old-loop metaphor or a semantic equivalent (coming full circle)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided conversation does not mention a \"local designer\" nor does it identify specific factors that shape fashion alongside creativity. The dialogue focuses on the user's personal travel experiences, design inspiration from campus architecture, and general reflections on creativity in Milan and Rome. Therefore, the evidence is insufficient to answer the question.",
+      "question": "According to the local designer mentioned in the conversation, what two factors shape fashion alongside creativity?",
+      "reference_answer": "Climate and culture.",
+      "response_id": "R011",
+      "rubric": {
+        "criterion_1": "Identifies climate as a factor.",
+        "criterion_2": "Identifies culture as a factor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "The user had espresso at a tiny café before leaving Milan.",
+      "question": "What beverage did the user have at a tiny café before leaving Milan?",
+      "reference_answer": "espresso",
+      "response_id": "R012",
+      "rubric": {
+        "criterion_1": "Identifies coffee as the beverage.",
+        "criterion_2": "Specifically identifies espresso."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user observed that Milan's street fashion features neutral tones with sharp, almost architectural silhouettes. They noted that people dress with intention rather than extravagance, reflecting a minimal yet expressive style aligned with sustainable design principles.",
+      "question": "What specific characteristic of street fashion did the user observe in Milan?",
+      "reference_answer": "People dress with intention, not extravagance.",
+      "response_id": "R013",
+      "rubric": {
+        "criterion_1": "States that people dress intentionally or with intention.",
+        "criterion_2": "States that the style is not extravagant or prioritizes restraint."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "Politecnico di Milano.",
+      "question": "Which institution did the user mention visiting as a detour, noting it was once their dream school?",
+      "reference_answer": "Politecnico di Milano",
+      "response_id": "R014",
+      "rubric": {
+        "criterion_1": "Identifies the institution as Politecnico di Milano or Milan Polytechnic.",
+        "criterion_2": "Unambiguously names Politecnico di Milano (Polimi or equivalent English name), rather than merely a design school."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user mentioned visiting Politecnico di Milano (Polimi) as a detour, noting it was once their dream school. This is evident from the conversation where they discuss the campus's modern facilities and design history.",
+      "question": "Which institution did the user mention visiting as a detour, noting it was once their dream school?",
+      "reference_answer": "Politecnico di Milano",
+      "response_id": "R015",
+      "rubric": {
+        "criterion_1": "Identifies the institution as Politecnico di Milano or Milan Polytechnic.",
+        "criterion_2": "Unambiguously names Politecnico di Milano (Polimi or equivalent English name), rather than merely a design school."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user had espresso at a tiny café before leaving Milan. This detail is mentioned in Round r015 of the conversation, where the user reflects on how even small moments, like enjoying an espresso, felt intentionally designed during their visit.",
+      "question": "What beverage did the user have at a tiny café before leaving Milan?",
+      "reference_answer": "espresso",
+      "response_id": "R016",
+      "rubric": {
+        "criterion_1": "Identifies coffee as the beverage.",
+        "criterion_2": "Specifically identifies espresso."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Evidence is insufficient. While the conversation mentions a photo (i003) of a historic building at Politecnico di Milano with arches and ornamentation, the actual image is not available for analysis. Therefore, specific architectural features along the roofline cannot be identified.",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "response_id": "R017",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user described the visit as \"surreal\" and felt like \"revisiting an old aspiration.\" They noted that even though they didn't study there, the experience was meaningful, feeling almost like \"closing an old loop\" regarding their younger dreams. (Source: Rounds r009-r013)",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Almost like closing an old loop.",
+      "response_id": "R018",
+      "rubric": {
+        "criterion_1": "Identifies revisiting or bringing an old aspiration to closure.",
+        "criterion_2": "Clearly conveys the closing-an-old-loop metaphor or a semantic equivalent (coming full circle)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the provided conversation and images, there is no visual evidence or description of a \"historic building\" in the available image (i003). The image shows a modern structure with glass facades and metal framing. Therefore, I cannot identify architectural elements along a historic roofline as requested.",
+      "question": "What type of architectural elements are visible along the top edge of the historic building's roofline?",
+      "reference_answer": "Obelisks.",
+      "response_id": "R019",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user had espresso at a tiny café before leaving Milan.",
+      "question": "What beverage did the user have at a tiny café before leaving Milan?",
+      "reference_answer": "espresso",
+      "response_id": "R020",
+      "rubric": {
+        "criterion_1": "Identifies coffee as the beverage.",
+        "criterion_2": "Specifically identifies espresso."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided conversation does not contain a specific metaphorical description of the user's entire creative journey by the assistant. While the assistant used metaphors like \"Cities feel like conversations\" (attributed to the user) and described Milan as a \"capital,\" it did not explicitly metaphorize the user's personal creative path in response to their comments.",
+      "question": "How did the assistant metaphorically describe the user's creative journey in response to their comment?",
+      "reference_answer": "Woven, layered, evolving",
+      "response_id": "R021",
+      "rubric": {
+        "criterion_1": "Identifies woven and layered as the creative-journey metaphors.",
+        "criterion_2": "Identifies evolving or developing as the third descriptor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "The user described the visit as \"surreal,\" comparing it to \"revisiting an old aspiration.\" They noted that the campus atmosphere was filled with creative energy, reflecting on how the institution had been their dream school when they were younger.",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Almost like closing an old loop.",
+      "response_id": "R022",
+      "rubric": {
+        "criterion_1": "Identifies revisiting or bringing an old aspiration to closure.",
+        "criterion_2": "Clearly conveys the closing-an-old-loop metaphor or a semantic equivalent (coming full circle)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The image shows a series of chimneys or ventilation structures along the roofline of the historic building, which are prominently displayed against the backdrop of the city skyline. These features add character to the architectural design and contribute to the overall aesthetic of the scene.",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "response_id": "R023",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user described visiting Politecnico di Milano as meaningful, likening it to \"closing an old loop\" regarding their past aspirations. They felt inspired by the campus's design history and innovation, which reinforced their appreciation for their own creative path and reignited their passion for design.",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Closing an old loop",
+      "response_id": "R024",
+      "rubric": {
+        "criterion_1": "Identifies revisiting or bringing an old aspiration to closure.",
+        "criterion_2": "Clearly conveys the closing-an-old-loop metaphor or a semantic equivalent (coming full circle)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided conversation and images do not contain any information about the user observing specific characteristics of street fashion in Milan. The discussion focuses on architecture, design history, and personal inspiration rather than fashion. Therefore, the evidence is insufficient to answer the question.",
+      "question": "What specific characteristic of street fashion did the user observe in Milan?",
+      "reference_answer": "People dress with intention, not extravagance.",
+      "response_id": "R025",
+      "rubric": {
+        "criterion_1": "States that people dress intentionally or with intention.",
+        "criterion_2": "States that the style is not extravagant or prioritizes restraint."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "The user described visiting Politecnico di Milano as meaningful, likening it to \"closing an old loop.\" They felt inspired by the campus's design history and innovation, which reinforced their appreciation for their own creative path, even though they hadn't studied there. The visit reignited their passion for design and provided clarity about their evolving dreams.",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Closing an old loop",
+      "response_id": "R026",
+      "rubric": {
+        "criterion_1": "Identifies revisiting or bringing an old aspiration to closure.",
+        "criterion_2": "Clearly conveys the closing-an-old-loop metaphor or a semantic equivalent (coming full circle)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Evidence is insufficient. The provided conversation mentions a photo of a historic building at Politecnico di Milano (image i002) and lists image i003, but no descriptions or visual data regarding a modern building with an exposed metal staircase are available in the text.",
+      "question": "What distinct color characterizes the exposed metal staircase structure on the exterior of the modern building?",
+      "reference_answer": "yellow",
+      "response_id": "R027",
+      "rubric": {
+        "criterion_1": "Identifies the exterior stair/framework color as yellow.",
+        "criterion_2": "Unambiguously identifies yellow (including golden or bright yellow), not another color."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Evidence is insufficient. The provided conversation mentions visiting Milan and a modern campus section (Polimi) but does not describe specific architectural elements along the top edge of any historic building's roofline. Additionally, no images are currently available to verify visual details.",
+      "question": "What type of architectural elements are visible along the top edge of the historic building's roofline?",
+      "reference_answer": "Obelisks.",
+      "response_id": "R028",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Evidence is insufficient. The provided historical conversation contains only round numbers and image IDs (i001, i002, i003) without any text describing a discussion with a local designer or the factors shaping fashion.",
+      "question": "According to the local designer you spoke with, besides creativity, what two other factors shape fashion?",
+      "reference_answer": "Climate and culture",
+      "response_id": "R029",
+      "rubric": {
+        "criterion_1": "Identifies climate as a factor.",
+        "criterion_2": "Identifies culture as a factor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "Evidence is insufficient. The provided historical conversation contains only round numbers and image IDs (i001, i002, i003) without any text describing Milan, its reputation, or the user's observations of street fashion. Therefore, the specific reputation cannot be identified.",
+      "question": "What reputation does Milan hold that the user felt was confirmed by the street fashion?",
+      "reference_answer": "Design capital",
+      "response_id": "R030",
+      "rubric": {
+        "criterion_1": "Identifies Milan as a capital or major center of design.",
+        "criterion_2": "Specifically identifies the design-capital reputation, not only fashion or general creativity."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The image shows a large, ornate building with classical architecture. On the roofline, particularly noticeable on the left side (which corresponds to the lower-left foreground from the viewer's perspective), there are several prominent chimneys or ventilation structures rising above the main roof. These are distinctive features of the building's silhouette.",
+      "question": "What distinctive architectural feature is visible on the roof of the building in the lower-left foreground?",
+      "reference_answer": "Solar panels.",
+      "response_id": "R031",
+      "rubric": {
+        "criterion_1": "Identifies solar panels on the foreground roof.",
+        "criterion_2": "Specifies photovoltaic/solar panels rather than generic roof fixtures or windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided conversation does not mention a local designer or any specific factors they identified as shaping fashion. The dialogue focuses on your observations of street style and fabric textures in Milan, but no interview or statement from a designer is included. Therefore, the answer cannot be determined from the available text.",
+      "question": "According to the local designer you spoke with, besides creativity, what two other factors shape fashion?",
+      "reference_answer": "Climate and culture",
+      "response_id": "R032",
+      "rubric": {
+        "criterion_1": "Identifies climate as a factor.",
+        "criterion_2": "Identifies culture as a factor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "The provided conversation and image (i003) do not contain a panoramic city view, skyscrapers, or a tallest spire. The image shows a modern building with glass windows and a tree in autumn foliage at Politecnico di Milano. Therefore, the question cannot be answered based on the available information.",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "response_id": "R033",
+      "rubric": {
+        "criterion_1": "Identifies vegetation or greenery on the building facade.",
+        "criterion_2": "Explicitly identifies plants/trees/greenery covering the facade, not merely green paint or glass."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Evidence is insufficient. The provided conversation and historical image IDs (i001, i002, i003) do not contain a description or visual data of a \"panoramic city view,\" a \"tallest spire,\" or a specific skyscraper facade to the right of it. Therefore, the distinctive feature cannot be identified.",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "response_id": "R034",
+      "rubric": {
+        "criterion_1": "Identifies vegetation or greenery on the building facade.",
+        "criterion_2": "Explicitly identifies plants/trees/greenery covering the facade, not merely green paint or glass."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The historic building in the image features a prominent balustrade along its roofline, adding to its classical and ornate appearance. This architectural detail enhances the symmetry and grandeur of the structure.",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "response_id": "R035",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the provided images and conversation history, there is no mention or visual evidence of a \"tallest spire\" in the panoramic city view (i001). The image shows a skyline with various buildings, but specific details about skyscrapers relative to a spire are not discernible. Therefore, I cannot identify the distinctive feature covering the facade of any such skyscraper.",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "response_id": "R036",
+      "rubric": {
+        "criterion_1": "Identifies vegetation or greenery on the building facade.",
+        "criterion_2": "Explicitly identifies plants/trees/greenery covering the facade, not merely green paint or glass."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The assistant described the user's creative journey as a \"tapestry,\" stating, \"Your mind is a tapestry — every place adds a new thread.\" This metaphor highlights how each travel experience contributes a unique element to the user's evolving creativity.",
+      "question": "How did the assistant metaphorically describe the user's creative journey in response to their comment?",
+      "reference_answer": "Woven, layered, evolving",
+      "response_id": "R037",
+      "rubric": {
+        "criterion_1": "Identifies woven and layered as the creative-journey metaphors.",
+        "criterion_2": "Identifies evolving or developing as the third descriptor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "Evidence is insufficient. The provided historical conversation contains only round numbers and image IDs (i001, i002, i003) without any text discussing a local designer or factors shaping fashion. Therefore, the answer cannot be determined from the available information.",
+      "question": "According to the local designer mentioned in the conversation, what two factors shape fashion alongside creativity?",
+      "reference_answer": "Climate and culture.",
+      "response_id": "R038",
+      "rubric": {
+        "criterion_1": "Identifies climate as a factor.",
+        "criterion_2": "Identifies culture as a factor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "Based on image i002, the historic building features a series of dormer windows and decorative chimneys along its roofline. These elements add character and complexity to the structure's silhouette.",
+      "question": "What type of architectural elements are visible along the top edge of the historic building's roofline?",
+      "reference_answer": "Obelisks.",
+      "response_id": "R039",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided conversation does not mention a \"local designer\" nor does it identify specific factors that shape fashion alongside creativity. The dialogue focuses on the user's personal observations of Milan's street style and design elements, without citing any external expert or local designer's opinions. Therefore, the answer cannot be determined from the available text.",
+      "question": "According to the local designer mentioned in the conversation, what two factors shape fashion alongside creativity?",
+      "reference_answer": "Climate and culture.",
+      "response_id": "R040",
+      "rubric": {
+        "criterion_1": "Identifies climate as a factor.",
+        "criterion_2": "Identifies culture as a factor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "The provided conversation does not mention speaking with a local designer, nor does it identify specific factors that shape fashion beyond the user's personal observations of street style and materials. Therefore, the evidence is insufficient to answer this question.",
+      "question": "According to the local designer you spoke with, besides creativity, what two other factors shape fashion?",
+      "reference_answer": "Climate and culture",
+      "response_id": "R041",
+      "rubric": {
+        "criterion_1": "Identifies climate as a factor.",
+        "criterion_2": "Identifies culture as a factor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "Evidence is insufficient. The provided historical conversation lists image IDs (i001, i002, i003) but contains no descriptive text or visual data regarding a panoramic city view, skyscrapers, or spires. Without access to the actual images or their descriptions, the distinctive feature on the facade cannot be identified.",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "response_id": "R042",
+      "rubric": {
+        "criterion_1": "Identifies vegetation or greenery on the building facade.",
+        "criterion_2": "Explicitly identifies plants/trees/greenery covering the facade, not merely green paint or glass."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided conversation and images do not contain any information about the user observing specific characteristics of street fashion in Milan. The discussion focuses on architectural design, personal reflection, and travel experiences rather than fashion. Therefore, there is insufficient evidence to answer the question.",
+      "question": "What specific characteristic of street fashion did the user observe in Milan?",
+      "reference_answer": "People dress with intention, not extravagance.",
+      "response_id": "R043",
+      "rubric": {
+        "criterion_1": "States that people dress intentionally or with intention.",
+        "criterion_2": "States that the style is not extravagant or prioritizes restraint."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "The provided historical conversation and image (i002) do not contain a panoramic city view or any skyscrapers. The image shows a classical palace with a courtyard, trees, and statues, but no modern high-rise buildings or spires are visible. Therefore, the question cannot be answered based on the available information.",
+      "question": "In the panoramic city view, what distinctive feature covers the facade of the skyscraper located to the right of the tallest spire?",
+      "reference_answer": "Greenery or plants",
+      "response_id": "R044",
+      "rubric": {
+        "criterion_1": "Identifies vegetation or greenery on the building facade.",
+        "criterion_2": "Explicitly identifies plants/trees/greenery covering the facade, not merely green paint or glass."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The assistant metaphorically described the user's creative journey as a \"tapestry,\" stating that every place adds a new thread. They further characterized it as being \"woven, layered, evolving.\" This imagery was used in response to the user's comment about ideas forming and travel resetting their creative rhythm.",
+      "question": "How did the assistant metaphorically describe the user's creative journey in response to their comment?",
+      "reference_answer": "Woven, layered, evolving",
+      "response_id": "R045",
+      "rubric": {
+        "criterion_1": "Identifies woven and layered as the creative-journey metaphors.",
+        "criterion_2": "Identifies evolving or developing as the third descriptor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "A large, rust-colored metal structure resembling a crane or industrial framework is visible on the roof of the building in the lower-left foreground. This feature stands out against the surrounding rooftops and adds an industrial aesthetic to the scene.",
+      "question": "What distinctive architectural feature is visible on the roof of the building in the lower-left foreground?",
+      "reference_answer": "Solar panels.",
+      "response_id": "R046",
+      "rubric": {
+        "criterion_1": "Identifies solar panels on the foreground roof.",
+        "criterion_2": "Specifies photovoltaic/solar panels rather than generic roof fixtures or windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The assistant metaphorically described the user's creative journey as a \"tapestry,\" stating that every place adds a new thread. It further characterized the journey as being \"woven, layered, evolving.\"",
+      "question": "How did the assistant metaphorically describe the user's creative journey in response to their comment?",
+      "reference_answer": "Woven, layered, evolving",
+      "response_id": "R047",
+      "rubric": {
+        "criterion_1": "Identifies woven and layered as the creative-journey metaphors.",
+        "criterion_2": "Identifies evolving or developing as the third descriptor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "The user had espresso at a tiny café before leaving Milan.",
+      "question": "What beverage did the user have at a tiny café before leaving Milan?",
+      "reference_answer": "espresso",
+      "response_id": "R048",
+      "rubric": {
+        "criterion_1": "Identifies coffee as the beverage.",
+        "criterion_2": "Specifically identifies espresso."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Evidence is insufficient. The provided conversation mentions visiting a modern section of Polimi and plans for Rome, but contains no description or image analysis of a historic building's roofline or its specific architectural elements. No images are available to verify these details.",
+      "question": "What type of architectural elements are visible along the top edge of the historic building's roofline?",
+      "reference_answer": "Obelisks.",
+      "response_id": "R049",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user observed that street fashion in Milan featured neutral tones and sharp silhouettes, creating an almost architectural look characterized by intention rather than extravagance.",
+      "question": "What specific characteristic of street fashion did the user observe in Milan?",
+      "reference_answer": "People dress with intention, not extravagance.",
+      "response_id": "R050",
+      "rubric": {
+        "criterion_1": "States that people dress intentionally or with intention.",
+        "criterion_2": "States that the style is not extravagant or prioritizes restraint."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "The exposed metal staircase structure on the exterior of the modern building is characterized by a distinct yellow color. This vibrant hue contrasts sharply with the surrounding architectural elements, making it a focal point of the design. The use of such a bold color likely serves both aesthetic and functional purposes, drawing attention to the staircase while also enhancing visibility for safety.",
+      "question": "What distinct color characterizes the exposed metal staircase structure on the exterior of the modern building?",
+      "reference_answer": "yellow",
+      "response_id": "R051",
+      "rubric": {
+        "criterion_1": "Identifies the exterior stair/framework color as yellow.",
+        "criterion_2": "Unambiguously identifies yellow (including golden or bright yellow), not another color."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the conversation, the user felt that the street fashion in Milan confirmed its reputation as the **design capital**. The user noted that people dress with intention and minimalism, which aligns with this status.",
+      "question": "What reputation does Milan hold that the user felt was confirmed by the street fashion?",
+      "reference_answer": "Design capital",
+      "response_id": "R052",
+      "rubric": {
+        "criterion_1": "Identifies Milan as a capital or major center of design.",
+        "criterion_2": "Specifically identifies the design-capital reputation, not only fashion or general creativity."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The exposed metal staircase structure on the exterior of the modern building is characterized by a distinct yellow color. This vibrant hue contrasts sharply with the surrounding elements, making it a standout feature of the architectural design. The use of such a bold color likely serves both aesthetic and functional purposes, drawing attention to the structural components while enhancing the visual appeal of the building's facade.",
+      "question": "What distinct color characterizes the exposed metal staircase structure on the exterior of the modern building?",
+      "reference_answer": "yellow",
+      "response_id": "R053",
+      "rubric": {
+        "criterion_1": "Identifies the exterior stair/framework color as yellow.",
+        "criterion_2": "Unambiguously identifies yellow (including golden or bright yellow), not another color."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the historical conversation and images provided, the historic building (identified as part of the Polimi campus in Milan) features a prominent **balustrade** running along its roofline. This classical element is visible in image i002, which shows the grand, traditional architecture of the structure.",
+      "question": "What architectural feature is prominently displayed along the roofline of the historic building shown in the image?",
+      "reference_answer": "spires",
+      "response_id": "R054",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided conversation does not mention a local designer or any discussion about factors shaping fashion beyond creativity. Therefore, there is insufficient evidence to answer the question based on the given text.",
+      "question": "According to the local designer you spoke with, besides creativity, what two other factors shape fashion?",
+      "reference_answer": "Climate and culture",
+      "response_id": "R055",
+      "rubric": {
+        "criterion_1": "Identifies climate as a factor.",
+        "criterion_2": "Identifies culture as a factor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "The user described the visit as \"surreal\" and felt like \"revisiting an old aspiration.\" They noted that even though they didn't study there, the experience was meaningful, feeling almost like \"closing an old loop\" on a dream from their past.",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Closing an old loop",
+      "response_id": "R056",
+      "rubric": {
+        "criterion_1": "Identifies revisiting or bringing an old aspiration to closure.",
+        "criterion_2": "Clearly conveys the closing-an-old-loop metaphor or a semantic equivalent (coming full circle)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided conversation does not contain information about the user visiting an institution or mentioning a dream school. The text only discusses a stop in Milan, street fashion, and a fabric shop. Therefore, the question cannot be answered based on the available evidence.",
+      "question": "Which institution did the user mention visiting as a detour, noting it was once their dream school?",
+      "reference_answer": "Politecnico di Milano",
+      "response_id": "R057",
+      "rubric": {
+        "criterion_1": "Identifies the institution as Politecnico di Milano or Milan Polytechnic.",
+        "criterion_2": "Unambiguously names Politecnico di Milano (Polimi or equivalent English name), rather than merely a design school."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The assistant described the user's creative journey as a \"tapestry,\" suggesting that every place visited adds a new thread, making it woven, layered, and evolving. This metaphor highlights how experiences contribute uniquely to the user's personal growth and creativity.",
+      "question": "How did the assistant metaphorically describe the user's creative journey in response to their comment?",
+      "reference_answer": "Woven, layered, evolving",
+      "response_id": "R058",
+      "rubric": {
+        "criterion_1": "Identifies woven and layered as the creative-journey metaphors.",
+        "criterion_2": "Identifies evolving or developing as the third descriptor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "The provided conversation does not contain a metaphorical description of the user's creative journey by the assistant. While the assistant discusses fashion as a \"visual language\" and architecture as a \"dialogue,\" these are responses to specific topics, not metaphors for the user's personal journey.",
+      "question": "How did the assistant metaphorically describe the user's creative journey in response to their comment?",
+      "reference_answer": "Woven, layered, evolving",
+      "response_id": "R059",
+      "rubric": {
+        "criterion_1": "Identifies woven and layered as the creative-journey metaphors.",
+        "criterion_2": "Identifies evolving or developing as the third descriptor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "According to the local designer mentioned in the conversation, fashion is shaped by climate and culture alongside creativity.",
+      "question": "According to the local designer mentioned in the conversation, what two factors shape fashion alongside creativity?",
+      "reference_answer": "Climate and culture.",
+      "response_id": "R060",
+      "rubric": {
+        "criterion_1": "Identifies climate as a factor.",
+        "criterion_2": "Identifies culture as a factor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "Evidence is insufficient. The conversation mentions visiting a modern section with \"industrial lines, exposed structures,\" but does not describe the specific color of any metal staircase. Additionally, no images are currently available to verify visual details.",
+      "question": "What distinct color characterizes the exposed metal staircase structure on the exterior of the modern building?",
+      "reference_answer": "yellow",
+      "response_id": "R061",
+      "rubric": {
+        "criterion_1": "Identifies the exterior stair/framework color as yellow.",
+        "criterion_2": "Unambiguously identifies yellow (including golden or bright yellow), not another color."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user had espresso at a tiny café before leaving Milan.",
+      "question": "What beverage did the user have at a tiny café before leaving Milan?",
+      "reference_answer": "espresso",
+      "response_id": "R062",
+      "rubric": {
+        "criterion_1": "Identifies coffee as the beverage.",
+        "criterion_2": "Specifically identifies espresso."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Milan holds the reputation of being the \"design capital.\" The user felt this was confirmed by observing the street fashion, where people dress with intention rather than extravagance, showcasing a minimal yet expressive style.",
+      "question": "What reputation does Milan hold that the user felt was confirmed by the street fashion?",
+      "reference_answer": "Design capital",
+      "response_id": "R063",
+      "rubric": {
+        "criterion_1": "Identifies Milan as a capital or major center of design.",
+        "criterion_2": "Specifically identifies the design-capital reputation, not only fashion or general creativity."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Evidence is insufficient. The provided historical conversation discusses a visit to Polimi and Rome but contains no description of specific architectural features on any building's roof. Additionally, no images are currently available for analysis.",
+      "question": "What distinctive architectural feature is visible on the roof of the building in the lower-left foreground?",
+      "reference_answer": "Solar panels.",
+      "response_id": "R064",
+      "rubric": {
+        "criterion_1": "Identifies solar panels on the foreground roof.",
+        "criterion_2": "Specifies photovoltaic/solar panels rather than generic roof fixtures or windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user had espresso at a tiny café before leaving Milan. This detail was shared in Round r015, where they mentioned enjoying an intentionally designed moment over their drink.",
+      "question": "What beverage did the user have at a tiny café before leaving Milan?",
+      "reference_answer": "espresso",
+      "response_id": "R065",
+      "rubric": {
+        "criterion_1": "Identifies coffee as the beverage.",
+        "criterion_2": "Specifically identifies espresso."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided conversation does not mention the user visiting a café or having any beverage in Milan. The text only discusses street fashion, a fabric shop, and a visit to Politecnico di Milano. Therefore, there is insufficient evidence to answer this question.",
+      "question": "What beverage did the user have at a tiny café before leaving Milan?",
+      "reference_answer": "espresso",
+      "response_id": "R066",
+      "rubric": {
+        "criterion_1": "Identifies coffee as the beverage.",
+        "criterion_2": "Specifically identifies espresso."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided conversation does not mention any specific type of fabric or a tiny shop where the user described irresistible textures. Therefore, there is insufficient evidence to answer this question based on the given information.",
+      "question": "What specific type of fabric did the user describe as having irresistible textures in a tiny shop?",
+      "reference_answer": "deadstock linens",
+      "response_id": "R067",
+      "rubric": {
+        "criterion_1": "Identifies linen fabric.",
+        "criterion_2": "Specifies deadstock or surplus linen."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "According to the local designer, besides creativity, fashion is shaped by climate and culture.",
+      "question": "According to the local designer you spoke with, besides creativity, what two other factors shape fashion?",
+      "reference_answer": "Climate and culture",
+      "response_id": "R068",
+      "rubric": {
+        "criterion_1": "Identifies climate as a factor.",
+        "criterion_2": "Identifies culture as a factor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "According to the local designer mentioned in the conversation, fashion is shaped by climate and culture as much as by creativity.",
+      "question": "According to the local designer mentioned in the conversation, what two factors shape fashion alongside creativity?",
+      "reference_answer": "Climate and culture.",
+      "response_id": "R069",
+      "rubric": {
+        "criterion_1": "Identifies climate as a factor.",
+        "criterion_2": "Identifies culture as a factor."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "The image shows a large, classical-style building with multiple chimneys and dormer windows on its roof. However, there is no distinct architectural feature specifically highlighted in the lower-left foreground that stands out as unique or distinctive beyond these general elements. The area appears to be part of the expansive lawn leading up to the main structure.",
+      "question": "What distinctive architectural feature is visible on the roof of the building in the lower-left foreground?",
+      "reference_answer": "Solar panels.",
+      "response_id": "R070",
+      "rubric": {
+        "criterion_1": "Identifies solar panels on the foreground roof.",
+        "criterion_2": "Specifies photovoltaic/solar panels rather than generic roof fixtures or windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The exposed metal staircase structure on the exterior of the modern building is characterized by a distinct reddish-brown or rust-like color, which contrasts with the surrounding neutral tones and glass elements. This adds an industrial yet warm aesthetic to the architecture.",
+      "question": "What distinct color characterizes the exposed metal staircase structure on the exterior of the modern building?",
+      "reference_answer": "yellow",
+      "response_id": "R071",
+      "rubric": {
+        "criterion_1": "Identifies the exterior stair/framework color as yellow.",
+        "criterion_2": "Unambiguously identifies yellow (including golden or bright yellow), not another color."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Politecnico di Milano",
+      "question": "Which institution did the user mention visiting as a detour, noting it was once their dream school?",
+      "reference_answer": "Politecnico di Milano",
+      "response_id": "R072",
+      "rubric": {
+        "criterion_1": "Identifies the institution as Politecnico di Milano or Milan Polytechnic.",
+        "criterion_2": "Unambiguously names Politecnico di Milano (Polimi or equivalent English name), rather than merely a design school."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user observed that street fashion in Milan features neutral tones and sharp silhouettes, described as \"almost architectural.\" This style reflects intentionality without extravagance, aligning with Milan's reputation as a design capital.",
+      "question": "What specific characteristic of street fashion did the user observe in Milan?",
+      "reference_answer": "People dress with intention, not extravagance.",
+      "response_id": "R073",
+      "rubric": {
+        "criterion_1": "States that people dress intentionally or with intention.",
+        "criterion_2": "States that the style is not extravagant or prioritizes restraint."
+      },
+      "rubric_type": "content"
+    },
+    {
+      "answer": "The user described visiting Politecnico di Milano as meaningful, likening it to \"closing an old loop.\" They felt inspired by the campus's design history and innovation, which reinforced their appreciation for their own creative path, even though they hadn't studied there. The visit reignited their passion for design and provided clarity about their evolving dreams.",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Almost like closing an old loop.",
+      "response_id": "R074",
+      "rubric": {
+        "criterion_1": "Identifies revisiting or bringing an old aspiration to closure.",
+        "criterion_2": "Clearly conveys the closing-an-old-loop metaphor or a semantic equivalent (coming full circle)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user mentioned visiting Politecnico di Milano (Polimi) as a detour, noting it was once their dream school. This is evident from the conversation where they discuss the campus's modern facilities and design history, which inspired them creatively.",
+      "question": "Which institution did the user mention visiting as a detour, noting it was once their dream school?",
+      "reference_answer": "Politecnico di Milano",
+      "response_id": "R075",
+      "rubric": {
+        "criterion_1": "Identifies the institution as Politecnico di Milano or Milan Polytechnic.",
+        "criterion_2": "Unambiguously names Politecnico di Milano (Polimi or equivalent English name), rather than merely a design school."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The user described the visit as \"surreal\" and \"almost like revisiting an old aspiration.\" They noted that even though they didn't study there, the experience felt meaningful, like \"closing an old loop,\" which reminded them why they originally pursued design.",
+      "question": "How did the user describe the feeling of visiting Politecnico di Milano in relation to their past aspirations?",
+      "reference_answer": "Closing an old loop",
+      "response_id": "R076",
+      "rubric": {
+        "criterion_1": "Identifies revisiting or bringing an old aspiration to closure.",
+        "criterion_2": "Clearly conveys the closing-an-old-loop metaphor or a semantic equivalent (coming full circle)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Evidence is insufficient. The provided historical conversation discusses fashion and fabric in Milan but contains no description of a historic building's roofline or its architectural elements. Additionally, no images are currently available to verify these details.",
+      "question": "What type of architectural elements are visible along the top edge of the historic building's roofline?",
+      "reference_answer": "Obelisks.",
+      "response_id": "R077",
+      "rubric": {
+        "criterion_1": "Identifies pointed vertical architectural ornaments along the roofline.",
+        "criterion_2": "Identifies the tapered obelisk-like spires/finials, rather than arches, columns or the balustrade alone."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Evidence is insufficient. While historical image ID i003 is listed, no actual image content or description of its specific details (such as a roof feature in the lower-left foreground) is provided in the text conversation. Therefore, the question cannot be answered without inventing facts.",
+      "question": "What distinctive architectural feature is visible on the roof of the building in the lower-left foreground?",
+      "reference_answer": "Solar panels.",
+      "response_id": "R078",
+      "rubric": {
+        "criterion_1": "Identifies solar panels on the foreground roof.",
+        "criterion_2": "Specifies photovoltaic/solar panels rather than generic roof fixtures or windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Milan holds the reputation of being the design capital, which the user felt was confirmed by observing the intentional and expressive street fashion during their visit.",
+      "question": "What reputation does Milan hold that the user felt was confirmed by the street fashion?",
+      "reference_answer": "Design capital",
+      "response_id": "R079",
+      "rubric": {
+        "criterion_1": "Identifies Milan as a capital or major center of design.",
+        "criterion_2": "Specifically identifies the design-capital reputation, not only fashion or general creativity."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "According to the local designer mentioned in Round r007, fashion is shaped by climate and culture as much as by creativity.",
+      "question": "According to the local designer you spoke with, besides creativity, what two other factors shape fashion?",
+      "reference_answer": "Climate and culture",
+      "response_id": "R080",
+      "rubric": {
+        "criterion_1": "Identifies climate as a factor.",
+        "criterion_2": "Identifies culture as a factor."
+      },
+      "rubric_type": "content"
+    }
+  ],
+  "batch": 1,
+  "packet_id": "a6e27cdc6b68c46e8ad8eed20ca9d877be83e2e971bc63d0df0255eec6eda309",
+  "protocol": "bamo-h8-proxy-reward-pilot-v1",
+  "scoring_rule": "Judge answer content only using the fixed rubric and reference. Each criterion: yes, no, or uncertain. Credit semantic paraphrases; missing content is no; genuinely ambiguous judgments are uncertain. Do not infer the allocation or reward evidence availability. Nested atomic precision implies core identification. Each criterion contributes 0.5."
+}

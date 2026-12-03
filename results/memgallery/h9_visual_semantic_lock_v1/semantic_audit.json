@@ -1,0 +1,402 @@
+[
+  {
+    "episode_alias": "h9ep01",
+    "image_id": "i002",
+    "judgments": {
+      "answer_correct": "yes",
+      "distinct_proposition": "yes",
+      "image_sufficient": "yes",
+      "other_images_plus_text_sufficient": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes",
+      "text_alone_sufficient": "no"
+    },
+    "notes": "The original shows a transparent glazed roof with a beam grid over the atrium. Neither text nor the food image gives this feature.",
+    "passed": true,
+    "question": "What type of architectural feature covers the open space between the upper floors to allow natural light into the atrium?",
+    "reference_answer": "glass skylight",
+    "review_id": "B001",
+    "rubric": {
+      "criterion_1": "Identifies a skylight or glazed overhead roof over the atrium.",
+      "criterion_2": "Specifies a glass or transparent glazed skylight/roof rather than an opaque roof or ordinary side windows."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "glass skylight"
+    ],
+    "visual_detail": "The ceiling of the central void is composed of a grid of metal beams holding large panes of transparent glass, revealing the sky above."
+  },
+  {
+    "episode_alias": "h9ep03",
+    "image_id": "i001",
+    "judgments": {
+      "answer_correct": "yes",
+      "distinct_proposition": "yes",
+      "image_sufficient": "yes",
+      "other_images_plus_text_sufficient": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes",
+      "text_alone_sufficient": "no"
+    },
+    "notes": "The tower lattice appears gold/orange-gold in the illuminated scene. Sunset is a clue, not a statement of its observed color. Score apparent color, not the actual paint.",
+    "passed": true,
+    "question": "What is the color of the metal structure of the large tower?",
+    "reference_answer": "gold",
+    "review_id": "B002",
+    "rubric": {
+      "criterion_1": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold).",
+      "criterion_2": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold)."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "gold"
+    ],
+    "visual_detail": "The entire lattice framework of the central tower, from its base to its spire, is bathed in a bright golden light."
+  },
+  {
+    "episode_alias": "h9ep05",
+    "image_id": "i001",
+    "judgments": {
+      "answer_correct": "yes",
+      "distinct_proposition": "yes",
+      "image_sufficient": "yes",
+      "other_images_plus_text_sufficient": "uncertain",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes",
+      "text_alone_sufficient": "uncertain"
+    },
+    "notes": "The white bitten-apple shape is visually correct, but the text explicitly gives the Apple launch context (r003). Text-only sufficiency is uncertain, including with the other image; exclude conservatively.",
+    "passed": false,
+    "question": "What is the shape of the large white graphic displayed on the screen behind the person?",
+    "reference_answer": "apple",
+    "review_id": "B003",
+    "rubric": null,
+    "rubric_type": null,
+    "scoring_key": [
+      "apple"
+    ],
+    "visual_detail": "A large white silhouette resembling a fruit with a bite taken out of the right side is visible in the background."
+  },
+  {
+    "episode_alias": "h9ep01",
+    "image_id": "i001",
+    "judgments": {
+      "answer_correct": "yes",
+      "distinct_proposition": "yes",
+      "image_sufficient": "yes",
+      "other_images_plus_text_sufficient": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes",
+      "text_alone_sufficient": "no"
+    },
+    "notes": "The held spoon at the upper left is pale pink. No matching information in the other image or historical text.",
+    "passed": true,
+    "question": "What color is the spoon being held by the person on the left side of the image?",
+    "reference_answer": "pink",
+    "review_id": "B004",
+    "rubric": {
+      "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+      "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "pink"
+    ],
+    "visual_detail": "The spoon is clearly visible in the upper left portion of the image, held by fingers, and its color is distinctly pink."
+  },
+  {
+    "episode_alias": "h9ep01",
+    "image_id": "i002",
+    "judgments": {
+      "answer_correct": "yes",
+      "distinct_proposition": "yes",
+      "image_sufficient": "yes",
+      "other_images_plus_text_sufficient": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes",
+      "text_alone_sufficient": "no"
+    },
+    "notes": "Original-resolution crop confirms CONCOURSE above the central entrance; ramp/stair terminology is imprecise but the sign location is unambiguous. No text leakage.",
+    "passed": true,
+    "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+    "reference_answer": "CONCOURSE",
+    "review_id": "B005",
+    "rubric": {
+      "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+      "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "CONCOURSE"
+    ],
+    "visual_detail": "The text is visible in small black capital letters on the white wall panel immediately above the glass doors at the base of the wooden ramp structure."
+  },
+  {
+    "episode_alias": "h9ep05",
+    "image_id": "i002",
+    "judgments": {
+      "answer_correct": "yes",
+      "distinct_proposition": "yes",
+      "image_sufficient": "yes",
+      "other_images_plus_text_sufficient": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes",
+      "text_alone_sufficient": "no"
+    },
+    "notes": "A raised rear hatch/trunk lid is visible on the white vehicle in the foreground; the open side door is not the upward-raised part.",
+    "passed": true,
+    "question": "Which part of the car is open and raised upwards?",
+    "reference_answer": "trunk lid",
+    "review_id": "B006",
+    "rubric": {
+      "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+      "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "trunk lid"
+    ],
+    "visual_detail": "The rear hatch or trunk lid of the white car is in an elevated, open position."
+  },
+  {
+    "episode_alias": "h9ep02",
+    "image_id": "i003",
+    "judgments": {
+      "answer_correct": "yes",
+      "distinct_proposition": "yes",
+      "image_sufficient": "yes",
+      "other_images_plus_text_sufficient": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes",
+      "text_alone_sufficient": "no"
+    },
+    "notes": "Dark blue edging is visible on the crocheted throw, distinct from the other sofa image and rug. History discusses throws generally but not this trim.",
+    "passed": true,
+    "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+    "reference_answer": "blue",
+    "review_id": "B007",
+    "rubric": {
+      "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+      "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "blue"
+    ],
+    "visual_detail": "The blue trim is visible along the bottom edge and side edges of the white crocheted blanket."
+  },
+  {
+    "episode_alias": "h9ep05",
+    "image_id": "i002",
+    "judgments": {
+      "answer_correct": "yes",
+      "distinct_proposition": "yes",
+      "image_sufficient": "yes",
+      "other_images_plus_text_sufficient": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes",
+      "text_alone_sufficient": "no"
+    },
+    "notes": "The foreground assembly-line car is white. Factory context does not specify its color.",
+    "passed": true,
+    "question": "What color is the car positioned on the assembly line?",
+    "reference_answer": "white",
+    "review_id": "B008",
+    "rubric": {
+      "criterion_1": "Identifies the assembly-line car as white.",
+      "criterion_2": "Identifies the assembly-line car as white."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "white"
+    ],
+    "visual_detail": "The main vehicle in the foreground has a white exterior paint finish."
+  },
+  {
+    "episode_alias": "h9ep03",
+    "image_id": "i002",
+    "judgments": {
+      "answer_correct": "yes",
+      "distinct_proposition": "yes",
+      "image_sufficient": "yes",
+      "other_images_plus_text_sufficient": "uncertain",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes",
+      "text_alone_sufficient": "no"
+    },
+    "notes": "The target park contains green foliage, but the tower image also contains green foreground trees in a landscaped area. The generic question does not uniquely distinguish the park; other-image sufficiency is uncertain.",
+    "passed": false,
+    "question": "What color are the trees in the large park area shown in the foreground?",
+    "reference_answer": "The trees are green.",
+    "review_id": "B009",
+    "rubric": null,
+    "rubric_type": null,
+    "scoring_key": [
+      "green"
+    ],
+    "visual_detail": "The lower half of the image shows a dense canopy of trees with varying shades of green."
+  },
+  {
+    "episode_alias": "h9ep05",
+    "image_id": "i001",
+    "judgments": {
+      "answer_correct": "yes",
+      "distinct_proposition": "yes",
+      "image_sufficient": "yes",
+      "other_images_plus_text_sufficient": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes",
+      "text_alone_sufficient": "no"
+    },
+    "notes": "The person at the left wears a black or very dark black shirt. Historical text mentions personal style but gives no shirt color.",
+    "passed": true,
+    "question": "What color is the shirt worn by the person standing on the left side of the image?",
+    "reference_answer": "black",
+    "review_id": "B010",
+    "rubric": {
+      "criterion_1": "Identifies the shirt color as black.",
+      "criterion_2": "Identifies the shirt color as black."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "black"
+    ],
+    "visual_detail": "The person's torso and arms are visible, showing a solid dark-colored long-sleeved shirt."
+  },
+  {
+    "episode_alias": "h9ep03",
+    "image_id": "i001",
+    "judgments": {
+      "answer_correct": "yes",
+      "distinct_proposition": "yes",
+      "image_sufficient": "yes",
+      "other_images_plus_text_sufficient": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes",
+      "text_alone_sufficient": "no"
+    },
+    "notes": "Clouds above and behind the tower have a visible pink hue. The sunset clue does not specify the actual hue.",
+    "passed": true,
+    "question": "What color are the clouds in the sky above the tower?",
+    "reference_answer": "pink",
+    "review_id": "B011",
+    "rubric": {
+      "criterion_1": "Identifies the clouds above the tower as pink, including rose pink.",
+      "criterion_2": "Identifies the clouds above the tower as pink, including rose pink."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "pink"
+    ],
+    "visual_detail": "The clouds filling the upper portion of the image, particularly behind and around the top of the tower, are illuminated with a distinct pink hue."
+  },
+  {
+    "episode_alias": "h9ep02",
+    "image_id": "i003",
+    "judgments": {
+      "answer_correct": "yes",
+      "distinct_proposition": "yes",
+      "image_sufficient": "yes",
+      "other_images_plus_text_sufficient": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes",
+      "text_alone_sufficient": "no"
+    },
+    "notes": "Three separate seat cushions are visible on the brown sofa. The other sofa image does not establish this count.",
+    "passed": true,
+    "question": "How many seat cushions are visible on the brown leather sofa?",
+    "reference_answer": "three",
+    "review_id": "B012",
+    "rubric": {
+      "criterion_1": "Identifies the visible seat cushion count as three (3).",
+      "criterion_2": "Identifies the visible seat cushion count as three (3)."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "three"
+    ],
+    "visual_detail": "There are three distinct rectangular seat cushions arranged horizontally across the seating area of the sofa."
+  },
+  {
+    "episode_alias": "h9ep03",
+    "image_id": "i002",
+    "judgments": {
+      "answer_correct": "yes",
+      "distinct_proposition": "yes",
+      "image_sufficient": "yes",
+      "other_images_plus_text_sufficient": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes",
+      "text_alone_sufficient": "no"
+    },
+    "notes": "A bridge with towers and suspended cables crosses the water in the background. Historical text does not identify the structure.",
+    "passed": true,
+    "question": "What structure spans across the body of water in the background?",
+    "reference_answer": "A suspension bridge.",
+    "review_id": "B013",
+    "rubric": {
+      "criterion_1": "Identifies a bridge spanning the water.",
+      "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "suspension bridge"
+    ],
+    "visual_detail": "In the upper left quadrant, a long bridge with tall towers and cables is visible crossing the river."
+  },
+  {
+    "episode_alias": "h9ep01",
+    "image_id": "i001",
+    "judgments": {
+      "answer_correct": "yes",
+      "distinct_proposition": "yes",
+      "image_sufficient": "yes",
+      "other_images_plus_text_sufficient": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes",
+      "text_alone_sufficient": "no"
+    },
+    "notes": "A pair of chopsticks is visibly being used on the noodles; the spoon is a separate utensil. Text does not specify either utensil.",
+    "passed": true,
+    "question": "Which utensil is being used to lift noodles from the yellow plate?",
+    "reference_answer": "chopsticks",
+    "review_id": "B014",
+    "rubric": {
+      "criterion_1": "Identifies chopsticks as the utensil used on the noodles.",
+      "criterion_2": "Identifies chopsticks as the utensil used on the noodles."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "chopsticks"
+    ],
+    "visual_detail": "In the center-right area of the image, two light-colored sticks are inserted into the noodles on the yellow plate, indicating they are chopsticks."
+  },
+  {
+    "episode_alias": "h9ep04",
+    "image_id": "i001",
+    "judgments": {
+      "answer_correct": "yes",
+      "distinct_proposition": "yes",
+      "image_sufficient": "yes",
+      "other_images_plus_text_sufficient": "no",
+      "question_valid": "yes",
+      "scoring_key_valid": "yes",
+      "text_alone_sufficient": "no"
+    },
+    "notes": "Both individuals wear camouflage-patterned helmets. The two scoring keys form a nested core/precision pair rather than independent facts; no identity or equipment model is needed.",
+    "passed": true,
+    "question": "What type of headgear is worn by both individuals in the image?",
+    "reference_answer": "Both individuals are wearing camouflage helmets.",
+    "review_id": "B015",
+    "rubric": {
+      "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+      "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "camouflage helmets",
+      "helmets"
+    ],
+    "visual_detail": "The soldier on the left and the soldier on the right are both wearing protective headgear with a patterned camouflage design."
+  }
+]\n

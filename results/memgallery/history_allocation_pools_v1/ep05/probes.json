@@ -1,0 +1,309 @@
+[
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 59,
+        "source_id": "r002:user",
+        "start": 0,
+        "support": "I brought along a novel about cross-cultural communication.",
+        "unit_id": "r002:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r002:user"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q01",
+    "question": "What specific subject matter is the novel the user brought along about?",
+    "reference_answer": "Cross-cultural communication",
+    "rubric": {
+      "criterion_1": "Identifies cross-cultural communication as the subject.",
+      "criterion_2": "Specifically identifies communication across cultures, rather than only travel, culture, or global perspectives generally."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "cross-cultural communication"
+    ],
+    "source_probe_id": "ep05:direct_generation:05",
+    "source_review_id": "P008"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "The sign above the window reads 'GALIGNANI' in white capital letters.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "method": "structured_evidence",
+    "probe_id": "Q02",
+    "question": "What is the name displayed on the sign above the bookstore window?",
+    "reference_answer": "GALIGNANI",
+    "rubric": {
+      "criterion_1": "Identifies Galignani as the bookstore name, accepting capitalization differences.",
+      "criterion_2": "Unambiguously identifies Galignani, without naming another shop as an alternative answer."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "galignani"
+    ],
+    "source_probe_id": "ep05:structured_evidence:02",
+    "source_review_id": "P013"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "A stone plaque on the right reads 'THE FIRST ENGLISH BOOKSHOP ESTABLISHED ON THE CONTINENT'.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q03",
+    "question": "According to the plaque on the wall, what distinction does this bookstore hold?",
+    "reference_answer": "It is the first English bookshop established on the continent.",
+    "rubric": {
+      "criterion_1": "States that the shop was the first English bookshop.",
+      "criterion_2": "States that this distinction concerns establishment on the continent (continental Europe)."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "first english bookshop",
+      "established on the continent"
+    ],
+    "source_probe_id": "ep05:direct_generation:03",
+    "source_review_id": "P015"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 125,
+        "source_id": "r003:user",
+        "start": 74,
+        "support": " Their sense of pace feels intentional, not rushed.",
+        "unit_id": "r003:user:02"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r003:user"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q04",
+    "question": "What observation did the user make about how Parisians manage their daily routines?",
+    "reference_answer": "Their sense of pace feels intentional, not rushed.",
+    "rubric": {
+      "criterion_1": "Describes the pace as intentional or deliberate.",
+      "criterion_2": "Describes the pace as not rushed or unhurried."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "intentional",
+      "not rushed"
+    ],
+    "source_probe_id": "ep05:direct_generation:06",
+    "source_review_id": "P017"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 27,
+        "source_id": "r013:assistant",
+        "start": 0,
+        "support": "Always here for you, Maria.",
+        "unit_id": "r013:assistant:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r013:assistant"
+      ]
+    ],
+    "method": "structure_first_evidence",
+    "probe_id": "Q05",
+    "question": "What name does the assistant use to address the user in the final message of the conversation?",
+    "reference_answer": "Maria",
+    "rubric": {
+      "criterion_1": "Identifies Maria as the name used in the final assistant message.",
+      "criterion_2": "Unambiguously identifies Maria, without giving a different name as an alternative."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "Maria"
+    ],
+    "source_probe_id": "ep05:structure_first_evidence:01",
+    "source_review_id": "P026"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i001",
+        "support": "The page features a grid of small squares.",
+        "unit_id": "i001"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i001"
+      ]
+    ],
+    "method": "structure_first_evidence",
+    "probe_id": "Q06",
+    "question": "What specific type of grid pattern is visible on the paper in the first image?",
+    "reference_answer": "Graph paper",
+    "rubric": {
+      "criterion_1": "Identifies graph/grid paper.",
+      "criterion_2": "Specifies a square grid or clearly identifies squared graph paper rather than ruled or blank paper."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "graph paper"
+    ],
+    "source_probe_id": "ep05:structure_first_evidence:02",
+    "source_review_id": "P029"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 105,
+        "source_id": "r012:user",
+        "start": 24,
+        "support": " It’s a good reminder that travel isn’t just about places—it’s about perspective.",
+        "unit_id": "r012:user:02"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r012:user"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q07",
+    "question": "What does the user feel travel is about, beyond just places?",
+    "reference_answer": "Perspective",
+    "rubric": {
+      "criterion_1": "Identifies perspective or a change in perspective.",
+      "criterion_2": "Unambiguously identifies perspective as the point beyond places, rather than an unrelated travel benefit."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "perspective"
+    ],
+    "source_probe_id": "ep05:uniform_evidence:06",
+    "source_review_id": "P053"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 117,
+        "source_id": "r008:user",
+        "start": 79,
+        "support": " Sometimes it just requires awareness.",
+        "unit_id": "r008:user:02"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r008:user"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q08",
+    "question": "What does the user believe progress sometimes requires instead of movement?",
+    "reference_answer": "Awareness",
+    "rubric": {
+      "criterion_1": "Identifies awareness as what progress sometimes requires.",
+      "criterion_2": "Unambiguously identifies awareness rather than movement or a different proposed requirement."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "awareness"
+    ],
+    "source_probe_id": "ep05:uniform_evidence:04",
+    "source_review_id": "P075"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 111,
+        "source_id": "r006:user",
+        "start": 0,
+        "support": "While reading earlier, I paused to sketch a little bit of the city skyline from my window with my old notebook.",
+        "unit_id": "r006:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r006:user"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q09",
+    "question": "What activity did the user mention doing with their old notebook earlier in the evening?",
+    "reference_answer": "Sketching the city skyline",
+    "rubric": {
+      "criterion_1": "Identifies sketching or drawing with the notebook.",
+      "criterion_2": "Identifies the city skyline as what was sketched."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "sketch",
+      "skyline"
+    ],
+    "source_probe_id": "ep05:direct_generation:04",
+    "source_review_id": "P108"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 35,
+        "source_id": "r010:user",
+        "start": 0,
+        "support": "Maybe I’ll buy something in French.",
+        "unit_id": "r010:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r010:user"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q10",
+    "question": "What language does the user consider buying a book in?",
+    "reference_answer": "French",
+    "rubric": {
+      "criterion_1": "Identifies French as the contemplated language.",
+      "criterion_2": "Unambiguously identifies French, without substituting another language."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "french"
+    ],
+    "source_probe_id": "ep05:uniform_evidence:05",
+    "source_review_id": "P120"
+  }
+]

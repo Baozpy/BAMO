@@ -1,0 +1,187 @@
+[
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i003",
+        "support": "Two black-framed pictures hanging on the wall above the headboard.",
+        "unit_id": "i003"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i003"
+      ]
+    ],
+    "method": "structure_first_evidence",
+    "probe_id": "Q01",
+    "question": "What specific wall decor is visible above the bed in the bedroom image?",
+    "reference_answer": "two framed pictures",
+    "rubric": {
+      "criterion_1": "Identifies framed pictures or framed artwork above the bed.",
+      "criterion_2": "Specifies that there are two framed pictures."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "two framed pictures"
+    ],
+    "source_probe_id": "ep02:structure_first_evidence:02",
+    "source_review_id": "P004"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "end": 116,
+        "source_id": "r004:user",
+        "start": 0,
+        "support": "I really like the vintage glam style, but my budget is limited, and I’m not sure if it suits my current living room.",
+        "unit_id": "r004:user:01"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "r004:user"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q02",
+    "question": "Which specific design style did the user initially express interest in before considering their bedroom?",
+    "reference_answer": "Vintage glam",
+    "rubric": {
+      "criterion_1": "Identifies vintage glam as the style.",
+      "criterion_2": "Specifies vintage glam, rather than generic vintage or minimalist style."
+    },
+    "rubric_type": "atomic",
+    "scoring_key": [
+      "vintage glam",
+      "vintage"
+    ],
+    "source_probe_id": "ep02:direct_generation:02",
+    "source_review_id": "P044"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i005",
+        "support": "The image displays a large L-shaped white sofa against a wall with a grey art piece.",
+        "unit_id": "i005"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i005"
+      ]
+    ],
+    "method": "direct_generation",
+    "probe_id": "Q03",
+    "question": "What type of sofa is shown in the fifth image?",
+    "reference_answer": "A large, white sectional sofa",
+    "rubric": {
+      "criterion_1": "Identifies a sectional or L-shaped sofa.",
+      "criterion_2": "Describes it as large and white/light cream."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "sectional",
+      "white",
+      "sofa"
+    ],
+    "source_probe_id": "ep02:direct_generation:05",
+    "source_review_id": "P067"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i006",
+        "support": "A set of nesting coffee tables with marble-like tops and metallic frames.",
+        "unit_id": "i006"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i006"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q04",
+    "question": "What design features does the coffee table in the sixth image have?",
+    "reference_answer": "It has a round shape, a dark top, and gold legs.",
+    "rubric": {
+      "criterion_1": "Identifies the round shape of the table(s).",
+      "criterion_2": "Identifies both the dark top and gold-colored legs/frames."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "round",
+      "dark top",
+      "gold legs"
+    ],
+    "source_probe_id": "ep02:uniform_evidence:05",
+    "source_review_id": "P088"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i002",
+        "support": "A dining/living area with ornate lighting fixtures and textured walls.",
+        "unit_id": "i002"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i002"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q05",
+    "question": "What specific design elements are visible in the vintage glam living room reference photo?",
+    "reference_answer": "The room features a large chandelier, patterned wallpaper, and heavy drapes.",
+    "rubric": {
+      "criterion_1": "Identifies the large chandelier or ornate chandeliers.",
+      "criterion_2": "Identifies both patterned wallpaper/walls and heavy/draped curtains."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "chandelier",
+      "wallpaper",
+      "drapes"
+    ],
+    "source_probe_id": "ep02:uniform_evidence:02",
+    "source_review_id": "P103"
+  },
+  {
+    "dependency": "SINGLETON",
+    "evidence": [
+      {
+        "source_id": "i003",
+        "support": "A bedroom with a plain bed frame, simple wall art, and minimal decor.",
+        "unit_id": "i003"
+      }
+    ],
+    "evidence_groups": [
+      [
+        "i003"
+      ]
+    ],
+    "method": "uniform_evidence",
+    "probe_id": "Q06",
+    "question": "How does the bedroom in the third image reflect a minimalist style?",
+    "reference_answer": "It features simple lines, neutral colors, and uncluttered surfaces.",
+    "rubric": {
+      "criterion_1": "Identifies simple lines and neutral colors (both).",
+      "criterion_2": "Identifies uncluttered surfaces or minimal decor."
+    },
+    "rubric_type": "content",
+    "scoring_key": [
+      "simple",
+      "neutral",
+      "uncluttered"
+    ],
+    "source_probe_id": "ep02:uniform_evidence:03",
+    "source_review_id": "P112"
+  }
+]

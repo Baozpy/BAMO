@@ -1,0 +1,164 @@
+{
+  "eligible_per_scenario": {
+    "Entrepreneurship_Blockchain_Economics_Logistics_Nature": 3,
+    "Global_Travel_Cultural_Sightseeing": 1,
+    "Global_Travel_Sustainable_Fashion_Design": 2,
+    "Real_Estate_Home_Decor_DIY_Lifestyle": 4,
+    "Technology_Ethics_Future_Society": 6
+  },
+  "eligible_remaining": 16,
+  "excluded_earlier_scenarios": [
+    "Architecture_Art_Culture_Exhibition_Technology",
+    "Baking_Dessert_Daily_Life_Skill",
+    "Education_Career_Research_Lifestyle",
+    "Nature_Economics_Programming_Student_Life",
+    "Python_Botany_AI_Student_Life"
+  ],
+  "excluded_h7_episodes": [
+    "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D3",
+    "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D5",
+    "Global_Travel_Cultural_Sightseeing::D3",
+    "Global_Travel_Sustainable_Fashion_Design::D9",
+    "Real_Estate_Home_Decor_DIY_Lifestyle::D4",
+    "Technology_Ethics_Future_Society::D1"
+  ],
+  "excluded_h8_episodes": [
+    "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D6",
+    "Global_Travel_Cultural_Sightseeing::D8",
+    "Global_Travel_Sustainable_Fashion_Design::D5",
+    "Real_Estate_Home_Decor_DIY_Lifestyle::D2",
+    "Technology_Ethics_Future_Society::D6"
+  ],
+  "limits": {
+    "episodes": [
+      {
+        "allocations": 9,
+        "episode_alias": "h9ep01",
+        "images": 2,
+        "max_common_calibration_cells": 12,
+        "max_reward_cells": 36,
+        "requested_visual_probes": 4
+      },
+      {
+        "allocations": 27,
+        "episode_alias": "h9ep02",
+        "images": 3,
+        "max_common_calibration_cells": 18,
+        "max_reward_cells": 162,
+        "requested_visual_probes": 6
+      },
+      {
+        "allocations": 9,
+        "episode_alias": "h9ep03",
+        "images": 2,
+        "max_common_calibration_cells": 12,
+        "max_reward_cells": 36,
+        "requested_visual_probes": 4
+      },
+      {
+        "allocations": 9,
+        "episode_alias": "h9ep04",
+        "images": 2,
+        "max_common_calibration_cells": 12,
+        "max_reward_cells": 36,
+        "requested_visual_probes": 4
+      },
+      {
+        "allocations": 9,
+        "episode_alias": "h9ep05",
+        "images": 2,
+        "max_common_calibration_cells": 12,
+        "max_reward_cells": 36,
+        "requested_visual_probes": 4
+      }
+    ],
+    "max_common_calibration_cells": 66,
+    "max_requested_probes": 22,
+    "max_reward_calls": 306,
+    "note": "upper bounds assuming every requested probe passes; full oracle acquisition is not authorized by this metadata lock",
+    "total_allocations": 63
+  },
+  "model_calls": 0,
+  "output_hashes": {
+    "design_protocol.json": "6746928109cf3312b3a6a12ec3f1f7232d543fcc2f7c3aa0b73b60ca810d0bf5",
+    "inventory.json": "c06a7cd4eb5d7f4b32c9895c594793256130c0872fe196d1dcef3436618bf022",
+    "selected_episodes.json": "476e2324fc3e3ff08a8a81a93b3f3b1e2e2751446a79bbfe2be1d08690985f02"
+  },
+  "protocol": "bamo-h9-development-cohort-v1",
+  "raw_dialogue_files_opened": 0,
+  "requested_episodes": 5,
+  "scope": "new original-train sessions in the same five scenarios; exploratory session-disjoint development; no validation/test or unknown target QA access",
+  "script_sha256": "4ce15c3bba7c55432bc9f7bc2ceb5f3b433065ea4d88e58376937c8241a351d9",
+  "selected_episodes": [
+    {
+      "eligible": true,
+      "episode_alias": "h9ep01",
+      "episode_id": "Global_Travel_Sustainable_Fashion_Design::D1",
+      "images": 2,
+      "reasons": [],
+      "rounds": 17,
+      "scenario": "Global_Travel_Sustainable_Fashion_Design",
+      "selection_rank": "5a1064d96c838206bb3d0589ccc59ec0ff04308ae64a37ff9bbe977bfd2e17a7",
+      "session_id": "D1"
+    },
+    {
+      "eligible": true,
+      "episode_alias": "h9ep02",
+      "episode_id": "Real_Estate_Home_Decor_DIY_Lifestyle::D5",
+      "images": 3,
+      "reasons": [],
+      "rounds": 11,
+      "scenario": "Real_Estate_Home_Decor_DIY_Lifestyle",
+      "selection_rank": "390e55b0fb8103e6ed79d80f7311f3c62d0313fab84bc9e7373114a43cf824ae",
+      "session_id": "D5"
+    },
+    {
+      "eligible": true,
+      "episode_alias": "h9ep03",
+      "episode_id": "Global_Travel_Cultural_Sightseeing::D1",
+      "images": 2,
+      "reasons": [],
+      "rounds": 13,
+      "scenario": "Global_Travel_Cultural_Sightseeing",
+      "selection_rank": "9a83388433499c6787f1caae9f835df1917f0ab8c334b145c1f91d9e1ca00341",
+      "session_id": "D1"
+    },
+    {
+      "eligible": true,
+      "episode_alias": "h9ep04",
+      "episode_id": "Technology_Ethics_Future_Society::D5",
+      "images": 2,
+      "reasons": [],
+      "rounds": 13,
+      "scenario": "Technology_Ethics_Future_Society",
+      "selection_rank": "1b850ea8bf9f2ad17037249c411e0f00dc7bc045945f846069eafba39dda21b8",
+      "session_id": "D5"
+    },
+    {
+      "eligible": true,
+      "episode_alias": "h9ep05",
+      "episode_id": "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D1",
+      "images": 2,
+      "reasons": [],
+      "rounds": 10,
+      "scenario": "Entrepreneurship_Blockchain_Economics_Logistics_Nature",
+      "selection_rank": "2c576fa884adf8e6434b966aad738ba0b9e0187b6e3514c6a1a7c316e0f75245",
+      "session_id": "D1"
+    }
+  ],
+  "selection_seed": "BAMO-H9-2026-12-02-v1",
+  "source_locks": {
+    "h7_inventory": "a6ab8f89181ea9e27bf9eae0ac1aec1f33446df1f4b9feffee47c743d21f6ff5",
+    "h7_summary": "7f36e4f3ff0f618a96709b87139a397c679e015533d787ce22c817b1e8e1e5bd",
+    "h8_diagnostics": "189fb3e666204ff8fc371a715661c0e48b4a23bb085cd51e99031e323f58dbf0",
+    "h8_inventory": "68275a853dd60bf7cbe8407c709fbf9c9f97d6c44cf746aaaec39dfde312e7d2",
+    "h8_joint_analysis": "fa8c9bf98a8582e451838d2cd8fc8d2f0e3982e529aeb18414a1356a264f75ce",
+    "h8_joint_summary": "2615e6ae343462c2df6cab3663d0a8e2fbbcdab67145b69259973cdc8dfcd7dd",
+    "h8_selected": "e351655825b5f19224005df96042fedca4da5864adffe1eb14461f97fad567c0",
+    "h8_summary": "1163d1564a6c9510dece992c611d8de8a2f392eeb88777acabdca04158e4f63f",
+    "split": "f3f969e3b7621b477db86385420f8a8c51c25c64e920ad1d4478e37cb7785c6d"
+  },
+  "status": "h9_development_sessions_locked",
+  "target_qa_files_opened": 0,
+  "validation_test_dialogue_files_opened": 0
+}
