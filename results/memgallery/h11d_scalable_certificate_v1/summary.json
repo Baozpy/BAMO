@@ -1,0 +1,39 @@
+{
+  "protocol": "bamo-h11d-scalable-certificate-v1",
+  "status": "exact_kernel_benchmark_complete",
+  "script_sha256": "881fc37c235eb52042ec0a70b2eef7150a57be1837750bb99d4d4c9dbe41cc31",
+  "pins": {
+    "a": "49f3cf23391cf2353d1f266df3b6e8c8b9305f55710ef94386f02b47d74c7d27",
+    "b": "6297257d9398c7df94beb8171a8d53cb4b397d88dfbb34b168edddd347b47ff7",
+    "am": "cca7d8691eba74f5a4ef53a64bfa6c3165136d75fcfa725c1f1438be7e9d6c2b",
+    "cm": "ec738163aa1ea9916c9bcf2f65081b8ff0600b2614026a66c0e090bc8199bcf1",
+    "cs": "725bafd91ca853ce58503ef9646843af83cb059006807122dd26493fd12bed0d",
+    "c": "33308b94408e5318d4e23749ad7f9a8cc09353227b27c4663086546b2ef2d203"
+  },
+  "block": 64,
+  "max_unique_m": 6,
+  "actual": {
+    "checkpoint_states": 700,
+    "budget_rows": 8820,
+    "unique_budget_states": 2397,
+    "max_abs_error": 0.0,
+    "max_h11c_error": 1.1102230246251565e-16,
+    "decision_mismatches": 0
+  },
+  "synthetic_cases": 26,
+  "synthetic_dense_comparisons": 16,
+  "model_calls": 0,
+  "target_qa_fields_used": 0,
+  "validation_test_dialogue_files_opened": 0,
+  "context_certified": false,
+  "limitations": [
+    "Exact real-arithmetic kernel; floating-point tolerance, not formal numerical verification.",
+    "Only single-budget kernel scaling; no new acquisition schedule, no cross-budget amortization, no end-to-end scalability claim.",
+    "Synthetic boxes have no real-task rewards; sparse rows are a deliberately separate regime, not assumed representative.",
+    "Full original action values retained; quotient depends only on currently observed bounds, never hidden reward or future target.",
+    "Memory values are sizes of one specified array, not measured process peak memory.",
+    "Dense timing on same machine only for m<=5; timings minimum of two, not a statistical latency benchmark.",
+    "H9 real-data comparisons are five fixed checkpoints per method/rho/episode, random seed 0 only, not independent episodes.",
+    "Worst-case runtime remains quadratic in retained actions; 3^m candidate enumeration remains."
+  ]
+}

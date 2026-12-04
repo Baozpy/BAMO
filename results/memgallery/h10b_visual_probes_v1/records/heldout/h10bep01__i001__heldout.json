@@ -1,0 +1,83 @@
+{
+  "cost": {
+    "eval_count": 211,
+    "eval_duration": 35263683000,
+    "load_duration": 6206583,
+    "prompt_eval_count": 308,
+    "prompt_eval_duration": 511868000,
+    "total_duration": 35812021500,
+    "wall_seconds": 35.82362333300989
+  },
+  "finished_at": "2026-12-03T10:36:29.147601+00:00",
+  "job": {
+    "asset": "h10bep01/original_images/i001.jpg",
+    "episode_alias": "h10bep01",
+    "image_id": "i001",
+    "job_id": "h10bep01__i001__heldout",
+    "original_bytes": 22288,
+    "original_sha256": "63775547938595e6ed52eb2fa179975c5edbdfca2370f9fc7441f109e77f6b81",
+    "request_body_sha256": "fa714bf91f23a61e53ab55b0ffdac2875b411e7c2ab4d8d5efce47312aafbae2",
+    "requested_slots": 2,
+    "role": "heldout",
+    "seed": 745372785,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:35:53.322061+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:36:29.138392Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 211,
+    "eval_duration": 35263683000,
+    "load_duration": 6206583,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What color are the curtains hanging on the window?\",\n    \"reference_answer\": \"The curtains are cream-colored with gold patterns.\",\n    \"scoring_key\": [\n      \"cream-colored\",\n      \"gold patterns\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The large drapes covering the central window area display a light beige or cream background fabric decorated with ornate golden floral motifs.\"\n  },\n  \"p02\": {\n    \"question\": \"How many drawers are visible on the wooden cabinet?\",\n    \"reference_answer\": \"There are three drawers visible on the cabinet.\",\n    \"scoring_key\": [\n      \"three drawers\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The dark wood furniture piece located against the right wall features a vertical stack of three distinct drawer fronts, each with a small knob.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 304,
+    "prompt_eval_count": 308,
+    "prompt_eval_duration": 511868000,
+    "total_duration": 35812021500
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What color are the curtains hanging on the window?",
+        "reference_answer": "The curtains are cream-colored with gold patterns.",
+        "scoring_key": [
+          "cream-colored",
+          "gold patterns"
+        ],
+        "status": "OK",
+        "visual_detail": "The large drapes covering the central window area display a light beige or cream background fabric decorated with ornate golden floral motifs."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "How many drawers are visible on the wooden cabinet?",
+        "reference_answer": "There are three drawers visible on the cabinet.",
+        "scoring_key": [
+          "three drawers"
+        ],
+        "status": "OK",
+        "visual_detail": "The dark wood furniture piece located against the right wall features a vertical stack of three distinct drawer fronts, each with a small knob."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

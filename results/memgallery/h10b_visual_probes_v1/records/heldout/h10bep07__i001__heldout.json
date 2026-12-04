@@ -1,0 +1,82 @@
+{
+  "cost": {
+    "eval_count": 202,
+    "eval_duration": 34443909000,
+    "load_duration": 7332042,
+    "prompt_eval_count": 558,
+    "prompt_eval_duration": 293307000,
+    "total_duration": 34776758875,
+    "wall_seconds": 34.784919833997265
+  },
+  "finished_at": "2026-12-03T10:57:16.266745+00:00",
+  "job": {
+    "asset": "h10bep07/original_images/i001.jpg",
+    "episode_alias": "h10bep07",
+    "image_id": "i001",
+    "job_id": "h10bep07__i001__heldout",
+    "original_bytes": 65235,
+    "original_sha256": "776bac97f69e293eba68613790f38df86ced6ddf18ba75d3315819868e36c6a8",
+    "request_body_sha256": "48f6d63a1fc1c195ecaefb9f81bf3b2e3941d27ba63c7730036fbfb6d2f19d76",
+    "requested_slots": 2,
+    "role": "heldout",
+    "seed": 1899012252,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:56:41.480374+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:57:16.261465Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 202,
+    "eval_duration": 34443909000,
+    "load_duration": 7332042,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What color dominates the overall lighting and tint of the image?\",\n    \"reference_answer\": \"green\",\n    \"scoring_key\": [\n      \"green\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The entire scene, including the city buildings and the face overlay, is bathed in a monochromatic green hue.\"\n  },\n  \"p02\": {\n    \"question\": \"Which part of the human anatomy is primarily featured in the double-exposure effect on the right side?\",\n    \"reference_answer\": \"face\",\n    \"scoring_key\": [\n      \"face\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The right half of the image clearly shows the profile silhouette and texture of a human head, specifically the nose, eyes, and mouth area.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 554,
+    "prompt_eval_count": 558,
+    "prompt_eval_duration": 293307000,
+    "total_duration": 34776758875
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What color dominates the overall lighting and tint of the image?",
+        "reference_answer": "green",
+        "scoring_key": [
+          "green"
+        ],
+        "status": "OK",
+        "visual_detail": "The entire scene, including the city buildings and the face overlay, is bathed in a monochromatic green hue."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "Which part of the human anatomy is primarily featured in the double-exposure effect on the right side?",
+        "reference_answer": "face",
+        "scoring_key": [
+          "face"
+        ],
+        "status": "OK",
+        "visual_detail": "The right half of the image clearly shows the profile silhouette and texture of a human head, specifically the nose, eyes, and mouth area."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

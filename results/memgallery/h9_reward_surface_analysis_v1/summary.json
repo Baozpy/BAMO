@@ -1,0 +1,89 @@
+{
+  "protocol": "bamo-h9-reward-surface-analysis-v1",
+  "status": "analysis_complete",
+  "scope": "offline integrity audit and descriptive analysis of original-train session-disjoint development; no target QA, validation/test data, target transfer, or model inference",
+  "context_certified": false,
+  "cohort": {
+    "cells": 153,
+    "probes": 13,
+    "two_image_probes": 11,
+    "three_image_probes": 2
+  },
+  "target_state_means": {
+    "D": 0.0,
+    "L": 0.5526315789473685,
+    "M": 0.868421052631579
+  },
+  "target_vs_non_target_main_effect_range": {
+    "target": {
+      "role": "target",
+      "image_positions": 13,
+      "mean_state_reward_range": 0.8589743589743589,
+      "median_state_reward_range": 1.0,
+      "min_state_reward_range": 0.0,
+      "max_state_reward_range": 1.0
+    },
+    "non_target": {
+      "role": "non_target",
+      "image_positions": 15,
+      "mean_state_reward_range": 0.10555555555555556,
+      "median_state_reward_range": 0.0,
+      "min_state_reward_range": 0.0,
+      "max_state_reward_range": 0.6666666666666666
+    }
+  },
+  "interaction": {
+    "probes_with_non_target_dependence": 4,
+    "probes_with_nonzero_pairwise_interaction": 4,
+    "probes_with_nonzero_three_way_interaction": 1,
+    "probe_ids_with_non_target_dependence": [
+      "h9ep01__i001__p02",
+      "h9ep02__i003__p02",
+      "h9ep03__i002__p02",
+      "h9ep05__i002__p02"
+    ]
+  },
+  "budget_efficiency": {
+    "probes_with_best_reward_1": 11,
+    "probes_with_minimum_best_reward_cost_le_25pct_of_all_M": 9,
+    "median_minimum_best_reward_cost_fraction_of_all_M": 0.09989858012170386,
+    "minimum_fraction": 0.03887467709191017,
+    "maximum_fraction": 0.6516246890547264
+  },
+  "limitations": [
+    "The 153 cells are repeated allocation conditions nested within 13 probes, not 153 independent samples.",
+    "The analysis is descriptive and does not establish statistical generalization to unseen episodes.",
+    "Reward scoring used a single model-assisted semantic reviewer.",
+    "context_certified remains false; no context-certification or target-transfer claim is supported.",
+    "The target-image position is inferred from the unique allocation position matching quality_state in every row of each probe."
+  ],
+  "model_calls": 0,
+  "target_qa_fields_used": 0,
+  "validation_test_dialogue_files_opened": 0,
+  "input_manifest_verified": true,
+  "input_manifest_hashes": {
+    "REPORT.md": "94063adee48a3961348e0319abfecf82ee2ae8864337539b6aca007dc5643968",
+    "all_cells.csv": "48e2d383194207293c618c79afa76c9c6bdef4cf619cbd91102ef40b3b8aedc3",
+    "allocation_summary.csv": "94815c0d8e69a9138f184055666b73fbf5bd8a562d80b1df4a5e3c27058f935b",
+    "audit_summary.json": "12f95dfd12f6d8dc34f6ff6c57b32ba7ae1fa64879f2947b9166bf22c5906491",
+    "calibration_effects.csv": "cf9d06d372dbb92bebced22f767e87c61feaf28bc301eb9da715869ba7b17da1",
+    "episode_summary.csv": "da17bf87274d228df26c7550256f5720c8732a49c7fd2c21c0b136ce807f8ada",
+    "interaction_summary.csv": "75beb31cee473d4a3b4724e71c12d6e032d07f1c12fff1bddeb5f8f227fc3f81",
+    "main_effects.csv": "29cd05a0b89d553fa6a28b70738e6e3a63e18e46912b528611d41f81b8580bcb",
+    "pareto_frontiers.csv": "75f4422fe3499794dca991677a50aa40a1ef39d04fc391ab28daefc155264c70",
+    "probe_summary.csv": "085353ae199243675478bbeadc361221bfe908dedcbd2a44a41ab8f882cd26dc",
+    "target_quality_summary.csv": "fa41e52d6ad60744990183843256e78a650ba3577bd50eee97f7ca6f01667772"
+  },
+  "artifacts": [
+    "probe_reward_surface.csv",
+    "target_state_by_stage.csv",
+    "target_vs_non_target_effects.csv",
+    "effect_role_summary.csv",
+    "two_image_conditional_rewards.csv",
+    "three_image_conditional_rewards.csv",
+    "stage_reward_distribution.csv",
+    "summary.json",
+    "REPORT.md",
+    "manifest.json"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "cost": {
+    "eval_count": 199,
+    "eval_duration": 34996061000,
+    "load_duration": 82892875,
+    "prompt_eval_count": 4258,
+    "prompt_eval_duration": 65670181000,
+    "total_duration": 101699009541,
+    "wall_seconds": 101.79198962508235
+  },
+  "finished_at": "2026-12-03T10:41:46.948619+00:00",
+  "job": {
+    "asset": "h10bep02/original_images/i002.jpg",
+    "episode_alias": "h10bep02",
+    "image_id": "i002",
+    "job_id": "h10bep02__i002__support",
+    "original_bytes": 5358207,
+    "original_sha256": "0284dd2f9b0f29554fb75831c9136c81d55a091fed98bf0a514e896232c28172",
+    "request_body_sha256": "03dac123c569cdc0d49c0c985296b118b58b25b9a4edd49c86d0d8d9a64d6aec",
+    "requested_slots": 2,
+    "role": "support",
+    "seed": 961027837,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:40:05.154596+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:41:46.884619Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 199,
+    "eval_duration": 34996061000,
+    "load_duration": 82892875,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What color are the patches of vegetation on the lower slopes?\",\n    \"reference_answer\": \"The patches of vegetation on the lower slopes are green.\",\n    \"scoring_key\": [\n      \"green\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"Visible in the foreground and mid-ground areas, particularly along stream beds and valleys.\"\n  },\n  \"p02\": {\n    \"question\": \"What type of weather condition is depicted in the sky above the mountains?\",\n    \"reference_answer\": \"The weather condition depicted is cloudy or overcast.\",\n    \"scoring_key\": [\n      \"cloudy\",\n      \"overcast\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The entire sky area visible above the mountain peaks is filled with gray clouds.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 4258,
+    "prompt_eval_duration": 65670181000,
+    "total_duration": 101699009541
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What color are the patches of vegetation on the lower slopes?",
+        "reference_answer": "The patches of vegetation on the lower slopes are green.",
+        "scoring_key": [
+          "green"
+        ],
+        "status": "OK",
+        "visual_detail": "Visible in the foreground and mid-ground areas, particularly along stream beds and valleys."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "What type of weather condition is depicted in the sky above the mountains?",
+        "reference_answer": "The weather condition depicted is cloudy or overcast.",
+        "scoring_key": [
+          "cloudy",
+          "overcast"
+        ],
+        "status": "OK",
+        "visual_detail": "The entire sky area visible above the mountain peaks is filled with gray clouds."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

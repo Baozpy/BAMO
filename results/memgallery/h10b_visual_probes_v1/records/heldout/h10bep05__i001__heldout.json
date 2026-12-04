@@ -1,0 +1,75 @@
+{
+  "cost": {
+    "eval_count": 228,
+    "eval_duration": 38607703000,
+    "load_duration": 55508709,
+    "prompt_eval_count": 3949,
+    "prompt_eval_duration": 244067000,
+    "total_duration": 39179726167,
+    "wall_seconds": 39.2093986250693
+  },
+  "finished_at": "2026-12-03T10:50:42.610502+00:00",
+  "job": {
+    "asset": "h10bep05/original_images/i001.png",
+    "episode_alias": "h10bep05",
+    "image_id": "i001",
+    "job_id": "h10bep05__i001__heldout",
+    "original_bytes": 3134340,
+    "original_sha256": "4858ea539c4acff49bda432014ffdc49221e8a54ceddcadbaf11e25f13f5580c",
+    "request_body_sha256": "49dedee43b885ac57ee3af306615b918c31c3cbc9a7d94c97c59dc847440b3c8",
+    "requested_slots": 2,
+    "role": "heldout",
+    "seed": 1729697089,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:50:03.399235+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:50:42.604611Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 228,
+    "eval_duration": 38607703000,
+    "load_duration": 55508709,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What color are the horizontal light strips visible on the large mechanical structure located in the upper right portion of the image?\",\n    \"reference_answer\": \"The horizontal light strips are red.\",\n    \"scoring_key\": [\"red\", \"horizontal light strips\"],\n    \"status\": \"OK\",\n    \"visual_detail\": \"On the dark silhouette of the large machinery in the top right quadrant, there is a distinct vertical arrangement of three glowing red bars.\"\n  },\n  \"p02\": {\n    \"question\": \"What shape does the celestial body or object appear to be at the very top center of the image?\",\n    \"reference_answer\": \"The object appears to be a large sphere or planet.\",\n    \"scoring_key\": [\"sphere\", \"planet\", \"round\"],\n    \"status\": \"OK\",\n    \"visual_detail\": \"At the top center, partially cut off by the frame, there is a massive curved surface illuminated on its edge, indicating a spherical shape.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 3945,
+    "prompt_eval_count": 3949,
+    "prompt_eval_duration": 244067000,
+    "total_duration": 39179726167
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What color are the horizontal light strips visible on the large mechanical structure located in the upper right portion of the image?",
+        "reference_answer": "The horizontal light strips are red.",
+        "scoring_key": [
+          "red",
+          "horizontal light strips"
+        ],
+        "status": "OK",
+        "visual_detail": "On the dark silhouette of the large machinery in the top right quadrant, there is a distinct vertical arrangement of three glowing red bars."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "reason": "empty_field_or_invalid_verbatim_scoring_key",
+      "slot": "p02",
+      "status": "structural_reject"
+    }
+  ],
+  "status": "completed"
+}

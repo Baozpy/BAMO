@@ -1,0 +1,83 @@
+{
+  "cost": {
+    "eval_count": 192,
+    "eval_duration": 32289474000,
+    "load_duration": 3613792,
+    "prompt_eval_count": 358,
+    "prompt_eval_duration": 4495417000,
+    "total_duration": 36885882292,
+    "wall_seconds": 36.89708883303683
+  },
+  "finished_at": "2026-12-03T10:43:02.023882+00:00",
+  "job": {
+    "asset": "h10bep03/original_images/i001.jpg",
+    "episode_alias": "h10bep03",
+    "image_id": "i001",
+    "job_id": "h10bep03__i001__support",
+    "original_bytes": 41400,
+    "original_sha256": "227cca52522245d8ad648ed70a0c03ae6d50dc387d7e3c356719824270c07383",
+    "request_body_sha256": "8775aad66c15d074fb446408093ce39dcf49fb7d275356903557a1caaf4aaec9",
+    "requested_slots": 2,
+    "role": "support",
+    "seed": 1984539838,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:42:25.124969+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:43:02.016015Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 192,
+    "eval_duration": 32289474000,
+    "load_duration": 3613792,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What color are the glowing cubes that form the network structure in the image?\",\n    \"reference_answer\": \"The cubes are cyan with white text.\",\n    \"scoring_key\": [\"cyan\", \"white text\"],\n    \"status\": \"OK\",\n    \"visual_detail\": \"Visible across all floating cube elements throughout the image.\"\n  },\n  \"p02\": {\n    \"question\": \"How many hands are visibly interacting with or holding cards in the foreground and background?\",\n    \"reference_answer\": \"There are four hands visible.\",\n    \"scoring_key\": [\"four hands\"],\n    \"status\": \"OK\",\n    \"visual_detail\": \"Two hands on the left side placing cards into cubes, one large hand on the right inserting a card, and another partial hand at the top center.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 358,
+    "prompt_eval_duration": 4495417000,
+    "total_duration": 36885882292
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What color are the glowing cubes that form the network structure in the image?",
+        "reference_answer": "The cubes are cyan with white text.",
+        "scoring_key": [
+          "cyan",
+          "white text"
+        ],
+        "status": "OK",
+        "visual_detail": "Visible across all floating cube elements throughout the image."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "How many hands are visibly interacting with or holding cards in the foreground and background?",
+        "reference_answer": "There are four hands visible.",
+        "scoring_key": [
+          "four hands"
+        ],
+        "status": "OK",
+        "visual_detail": "Two hands on the left side placing cards into cubes, one large hand on the right inserting a card, and another partial hand at the top center."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

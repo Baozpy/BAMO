@@ -1,0 +1,82 @@
+{
+  "cost": {
+    "eval_count": 206,
+    "eval_duration": 151144964000,
+    "load_duration": 9541834,
+    "prompt_eval_count": 283,
+    "prompt_eval_duration": 3992613000,
+    "total_duration": 79672226875,
+    "wall_seconds": 79.6885762080783
+  },
+  "finished_at": "2026-12-03T10:59:51.737682+00:00",
+  "job": {
+    "asset": "h10bep07/original_images/i002.jpg",
+    "episode_alias": "h10bep07",
+    "image_id": "i002",
+    "job_id": "h10bep07__i002__support",
+    "original_bytes": 7164,
+    "original_sha256": "dbfb0cdfe81fd646875e8346a4ba592313307a3315e55b4ced12a3f7474fa4cb",
+    "request_body_sha256": "449abcbf9825bb011db5fb0a60c9c4fba10d1beca5a1388e63973aeffa509e23",
+    "requested_slots": 2,
+    "role": "support",
+    "seed": 384655908,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:57:16.380136+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:59:51.72555Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 206,
+    "eval_duration": 151144964000,
+    "load_duration": 9541834,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What text label appears directly above the orange rectangle inside the gray area?\",\n    \"reference_answer\": \"Virtual Memory\",\n    \"scoring_key\": [\n      \"Virtual Memory\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The words 'Virtual Memory' are written in white text centered within the orange box, which is located inside the larger gray rectangle labeled 'Hard Drive'.\"\n  },\n  \"p02\": {\n    \"question\": \"Which component has an arrow pointing toward it from the yellow box?\",\n    \"reference_answer\": \"Virtual Memory\",\n    \"scoring_key\": [\n      \"Virtual Memory\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"A black arrow originates from the yellow box labeled 'RAM' and points leftward into the orange box labeled 'Virtual Memory'.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 283,
+    "prompt_eval_duration": 3992613000,
+    "total_duration": 79672226875
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What text label appears directly above the orange rectangle inside the gray area?",
+        "reference_answer": "Virtual Memory",
+        "scoring_key": [
+          "Virtual Memory"
+        ],
+        "status": "OK",
+        "visual_detail": "The words 'Virtual Memory' are written in white text centered within the orange box, which is located inside the larger gray rectangle labeled 'Hard Drive'."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "Which component has an arrow pointing toward it from the yellow box?",
+        "reference_answer": "Virtual Memory",
+        "scoring_key": [
+          "Virtual Memory"
+        ],
+        "status": "OK",
+        "visual_detail": "A black arrow originates from the yellow box labeled 'RAM' and points leftward into the orange box labeled 'Virtual Memory'."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

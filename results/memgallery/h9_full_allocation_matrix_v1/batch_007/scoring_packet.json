@@ -1,0 +1,151 @@
+{
+  "answers": [
+    {
+      "answer": "Based on image i003, there are three seat cushions visible on the brown leather sofa.",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "response_id": "R001",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i003, there are three distinct seat cushions visible on the brown leather sofa.",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "response_id": "R002",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The trim along the edges of the crocheted throw blanket in image i003 is white, matching the blanket itself.",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "response_id": "R003",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided images and conversation do not contain information about a crocheted throw blanket or its trim color. Therefore, I cannot answer this question based on the available evidence.",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "response_id": "R004",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i002, the word printed on the wall directly above the entrance doors at the bottom of the central ramp is **SINGAPORE**.",
+      "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+      "reference_answer": "CONCOURSE",
+      "response_id": "R005",
+      "rubric": {
+        "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+        "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided image (i001) shows the Eiffel Tower at sunset with no visible body of water or spanning structure in the background. Therefore, based on the available visual evidence, there is no structure spanning across a body of water depicted in this image.",
+      "question": "What structure spans across the body of water in the background?",
+      "reference_answer": "A suspension bridge.",
+      "response_id": "R006",
+      "rubric": {
+        "criterion_1": "Identifies a bridge spanning the water.",
+        "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i003, there are two seat cushions visible on the brown leather sofa.",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "response_id": "R007",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided images do not show a car on an assembly line; therefore, I cannot determine the color of such a car based on the available information.",
+      "question": "What color is the car positioned on the assembly line?",
+      "reference_answer": "white",
+      "response_id": "R008",
+      "rubric": {
+        "criterion_1": "Identifies the assembly-line car as white.",
+        "criterion_2": "Identifies the assembly-line car as white."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The spoon being held by the person on the left side of the image is pink.",
+      "question": "What color is the spoon being held by the person on the left side of the image?",
+      "reference_answer": "pink",
+      "response_id": "R009",
+      "rubric": {
+        "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+        "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The trim along the edges of the crocheted throw blanket in image i003 is white, matching the blanket itself.",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "response_id": "R010",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided conversation and image (i002) do not show a tower with visible clouds above it. The image depicts a city skyline with buildings, trees, and water, but no specific tower or cloud details are discernible. Therefore, I cannot determine the color of the clouds based on the available information.",
+      "question": "What color are the clouds in the sky above the tower?",
+      "reference_answer": "pink",
+      "response_id": "R011",
+      "rubric": {
+        "criterion_1": "Identifies the clouds above the tower as pink, including rose pink.",
+        "criterion_2": "Identifies the clouds above the tower as pink, including rose pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided image (i002) shows a cityscape with Central Park and skyscrapers, but there is no prominent tower visible in the foreground or midground that would allow for an assessment of cloud color specifically above it. Additionally, the sky appears mostly clear with minimal cloud cover. Therefore, based on the available visual evidence, I cannot determine the color of clouds above a specific tower.",
+      "question": "What color are the clouds in the sky above the tower?",
+      "reference_answer": "pink",
+      "response_id": "R012",
+      "rubric": {
+        "criterion_1": "Identifies the clouds above the tower as pink, including rose pink.",
+        "criterion_2": "Identifies the clouds above the tower as pink, including rose pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i002, which shows New York City and Central Park, there is a large suspension bridge spanning the body of water (the Hudson River) in the background. This is likely the George Washington Bridge. Image i001 features the Eiffel Tower in Paris and does not show a structure spanning a body of water in the same manner.\n\nTherefore, the image containing the structure is **i002**.",
+      "question": "What structure spans across the body of water in the background?",
+      "reference_answer": "A suspension bridge.",
+      "response_id": "R013",
+      "rubric": {
+        "criterion_1": "Identifies a bridge spanning the water.",
+        "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+      },
+      "rubric_type": "atomic"
+    }
+  ],
+  "batch": 7,
+  "packet_id": "5b276ba612511f88b776572c278dd5736f4f883c4e678ede89e8c7e12b393f6f",
+  "protocol": "bamo-h9-full-allocation-matrix-v1",
+  "scoring_rule": "Judge answer content only using the fixed rubric and reference. Each criterion: yes, no, or uncertain. Credit semantic paraphrases; missing content is no; genuinely ambiguous judgments are uncertain. Do not infer the allocation or reward evidence availability. Nested atomic precision implies core identification. Each criterion contributes 0.5."
+}

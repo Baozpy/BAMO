@@ -1,0 +1,82 @@
+{
+  "cost": {
+    "eval_count": 197,
+    "eval_duration": 32390021000,
+    "load_duration": 18879292,
+    "prompt_eval_count": 328,
+    "prompt_eval_duration": 525381000,
+    "total_duration": 32963121417,
+    "wall_seconds": 32.97170450002886
+  },
+  "finished_at": "2026-12-03T10:54:15.102938+00:00",
+  "job": {
+    "asset": "h10bep06/original_images/i001.jpg",
+    "episode_alias": "h10bep06",
+    "image_id": "i001",
+    "job_id": "h10bep06__i001__heldout",
+    "original_bytes": 25230,
+    "original_sha256": "c414a04c52101f993d121ff7a2c3abeb4ab30626cf4c385f05aad164ecd7dd2a",
+    "request_body_sha256": "842cf2c3f78ac77200d6c9a3ce5f6e86cf8a910d4c2ee130133e80f2faa3d6f3",
+    "requested_slots": 2,
+    "role": "heldout",
+    "seed": 1424992267,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:53:42.090896+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:54:15.101216Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 197,
+    "eval_duration": 32390021000,
+    "load_duration": 18879292,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What color is the highlighted region on the brain scan that the robotic hand is pointing to?\",\n    \"reference_answer\": \"yellow\",\n    \"scoring_key\": [\n      \"yellow\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The second brain scan from the left in the top row shows a bright yellow glow where the robotic finger touches.\"\n  },\n  \"p02\": {\n    \"question\": \"Which specific part of the robotic hand is making contact with the screen?\",\n    \"reference_answer\": \"index finger\",\n    \"scoring_key\": [\n      \"index finger\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The longest digit of the metallic hand, positioned between the thumb and middle finger, is extended and touching the surface.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 324,
+    "prompt_eval_count": 328,
+    "prompt_eval_duration": 525381000,
+    "total_duration": 32963121417
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What color is the highlighted region on the brain scan that the robotic hand is pointing to?",
+        "reference_answer": "yellow",
+        "scoring_key": [
+          "yellow"
+        ],
+        "status": "OK",
+        "visual_detail": "The second brain scan from the left in the top row shows a bright yellow glow where the robotic finger touches."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "Which specific part of the robotic hand is making contact with the screen?",
+        "reference_answer": "index finger",
+        "scoring_key": [
+          "index finger"
+        ],
+        "status": "OK",
+        "visual_detail": "The longest digit of the metallic hand, positioned between the thumb and middle finger, is extended and touching the surface."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

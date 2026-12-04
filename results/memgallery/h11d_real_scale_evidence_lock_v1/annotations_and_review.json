@@ -1,0 +1,825 @@
+{
+  "annotation_review_labor_seconds": null,
+  "annotations": [
+    {
+      "annotation_id": "h11dep03__i001",
+      "evidence_location": "Upper middle of the image: the airborne object is left of the person in the right half.",
+      "question": "On which side of the standing person is the flying drone, as viewed in the image?",
+      "reference_answer": "Left.",
+      "scoring_key": [
+        "Left"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The flying drone is to the left of the standing person."
+    },
+    {
+      "annotation_id": "h11dep03__i001",
+      "evidence_location": "Right half: back of helmet, backpack and back of legs are visible.",
+      "question": "Which view of the standing person is visible to the camera?",
+      "reference_answer": "Back.",
+      "scoring_key": [
+        "Back"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The standing person is seen from behind."
+    },
+    {
+      "annotation_id": "h11dep03__i002",
+      "evidence_location": "Unobstructed upper background surrounding the apparatus.",
+      "question": "What color is the sky behind the mounted apparatus?",
+      "reference_answer": "Blue.",
+      "scoring_key": [
+        "Blue"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The sky behind the mounted apparatus is blue."
+    },
+    {
+      "annotation_id": "h11dep03__i002",
+      "evidence_location": "Central metal plate immediately above the rotating base; a row of dark round openings.",
+      "question": "What shape are the dark openings in the horizontal row on the front metal plate?",
+      "reference_answer": "Circular.",
+      "scoring_key": [
+        "Circular"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The horizontal row of openings on the front metal plate is circular."
+    },
+    {
+      "annotation_id": "h11dep03__i003",
+      "evidence_location": "Upper third, on the face immediately beneath the curved helmet plate.",
+      "question": "What color is the illuminated strip on the face of the robot-like figure?",
+      "reference_answer": "Blue.",
+      "scoring_key": [
+        "Blue"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The narrow illuminated strip at the robot-like figure's face is blue."
+    },
+    {
+      "annotation_id": "h11dep03__i003",
+      "evidence_location": "Upper left of the head, hanging loops extending from the helmet.",
+      "question": "What hangs in loops behind the head of the robot-like figure?",
+      "reference_answer": "Cables.",
+      "scoring_key": [
+        "Cables"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "Several dark cables loop behind the head."
+    },
+    {
+      "annotation_id": "h11dep05__i001",
+      "evidence_location": "Lower center: patterned floor covering under desk and chair.",
+      "question": "What floor covering is underneath the central desk?",
+      "reference_answer": "A rug.",
+      "scoring_key": [
+        "rug"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "A patterned rug lies beneath the desk."
+    },
+    {
+      "annotation_id": "h11dep05__i001",
+      "evidence_location": "Left side near the wall, green foliage in a light planter.",
+      "question": "On which side of the central desk is the tall potted plant, as viewed in the image?",
+      "reference_answer": "Left.",
+      "scoring_key": [
+        "Left"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "A potted plant stands to the left of the desk."
+    },
+    {
+      "annotation_id": "h11dep05__i002",
+      "evidence_location": "Lower right of the chair, padded panel extended outward at an angle.",
+      "question": "What is the position of the chair footrest relative to the seat?",
+      "reference_answer": "Extended outward.",
+      "scoring_key": [
+        "Extended"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The footrest projects forward from the seat."
+    },
+    {
+      "annotation_id": "h11dep05__i002",
+      "evidence_location": "Upper right, slender upright pole and angled lamp shade.",
+      "question": "What type of lighting fixture stands behind the chair?",
+      "reference_answer": "A floor lamp.",
+      "scoring_key": [
+        "floor lamp"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "A floor lamp stands behind the chair."
+    },
+    {
+      "annotation_id": "h11dep05__i003",
+      "evidence_location": "Foreground center, two separate dark chair backs and metal bases.",
+      "question": "How many guest chairs are positioned in front of the large desk?",
+      "reference_answer": "Two.",
+      "scoring_key": [
+        "Two"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "Two guest chairs sit in front of the large desk."
+    },
+    {
+      "annotation_id": "h11dep05__i003",
+      "evidence_location": "Lower center beneath both guest chairs, reflective tubular supports.",
+      "question": "What color are the exposed metal frames of the guest chairs?",
+      "reference_answer": "Silver.",
+      "scoring_key": [
+        "Silver"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The guest chairs have shiny silver-colored frames."
+    },
+    {
+      "annotation_id": "h11dep05__i004",
+      "evidence_location": "Lower central light-colored planter contrasted with dark green leaves above.",
+      "question": "How does the brightness of the planter compare with that of the foliage?",
+      "reference_answer": "Lighter.",
+      "scoring_key": [
+        "Lighter"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The planter is much lighter than the foliage."
+    },
+    {
+      "annotation_id": "h11dep05__i004",
+      "evidence_location": "Upper and middle foliage, dark green leaves with visible highlights.",
+      "question": "What is the dominant color of the plant leaves?",
+      "reference_answer": "Dark green.",
+      "scoring_key": [
+        "green"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The plant has glossy dark green leaves."
+    },
+    {
+      "annotation_id": "h11dep05__i005",
+      "evidence_location": "Upper center, several white structures projecting above green leaves.",
+      "question": "What color are the flower-like structures above the leaves?",
+      "reference_answer": "White.",
+      "scoring_key": [
+        "White"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The flower-like structures above the foliage are white."
+    },
+    {
+      "annotation_id": "h11dep05__i005",
+      "evidence_location": "Lower center, textured band beneath smooth white rim.",
+      "question": "In which direction do the ridges on the lower section of the planter run?",
+      "reference_answer": "Horizontally.",
+      "scoring_key": [
+        "Horizontal"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The lower section of the planter has horizontal ridges."
+    },
+    {
+      "annotation_id": "h11dep07__i001",
+      "evidence_location": "Right third, steep brown exposed rock overlooking buildings.",
+      "question": "On which side of the image is the large exposed rock face?",
+      "reference_answer": "Right.",
+      "scoring_key": [
+        "Right"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "A large exposed rock face occupies the right side."
+    },
+    {
+      "annotation_id": "h11dep07__i001",
+      "evidence_location": "Lower right to lower center, pale winding strip beside the rock.",
+      "question": "What runs along the grassy slope immediately below the rock face?",
+      "reference_answer": "A path.",
+      "scoring_key": [
+        "path"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "A narrow path runs along the grassy slope below the rock face."
+    },
+    {
+      "annotation_id": "h11dep07__i002",
+      "evidence_location": "Lower central area, small dark body of water surrounded by grassy slopes.",
+      "question": "What is visible in the depression between the grassy slopes in the foreground?",
+      "reference_answer": "A body of water.",
+      "scoring_key": [
+        "water"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "A small body of water is visible in the depression among the foreground slopes."
+    },
+    {
+      "annotation_id": "h11dep07__i002",
+      "evidence_location": "Lower center-left: pale path curves along the grassy slope on the left of the pond.",
+      "question": "On which side of the foreground pond does the winding path pass, as viewed in the image?",
+      "reference_answer": "Left.",
+      "scoring_key": [
+        "Left"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "A winding path passes to the left of the foreground pond."
+    },
+    {
+      "annotation_id": "h11dep07__i003",
+      "evidence_location": "Upper middle-right, round clock dial on ornate tower.",
+      "question": "What circular feature is visible on the front of the prominent tower slightly right of center?",
+      "reference_answer": "A clock face.",
+      "scoring_key": [
+        "clock"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "A circular clock face is visible on the prominent tower slightly right of center."
+    },
+    {
+      "annotation_id": "h11dep07__i003",
+      "evidence_location": "Middle left, bright white column above dark rooftops.",
+      "question": "What color is the plume rising from the rooftops left of center?",
+      "reference_answer": "White.",
+      "scoring_key": [
+        "White"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "A white plume rises from the buildings left of center."
+    },
+    {
+      "annotation_id": "h11dep07__i004",
+      "evidence_location": "Upper center, narrow pole projecting above roof with small flag.",
+      "question": "What is attached to the top of the tall pole above the building?",
+      "reference_answer": "A flag.",
+      "scoring_key": [
+        "flag"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "A flag flies from a tall pole above the building."
+    },
+    {
+      "annotation_id": "h11dep07__i004",
+      "evidence_location": "Right middle, rounded projecting masonry wall.",
+      "question": "What is the overall shape of the projecting stone wall on the right?",
+      "reference_answer": "Curved.",
+      "scoring_key": [
+        "Curved"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The projecting stone wall at right has a curved profile."
+    },
+    {
+      "annotation_id": "h11dep07__i005",
+      "evidence_location": "Upper center-left, structure above steep exposed rock and vegetation.",
+      "question": "What type of terrain is directly beneath the elevated stone building?",
+      "reference_answer": "A rocky hill.",
+      "scoring_key": [
+        "rocky"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The stone building stands on a rocky hill above the trees."
+    },
+    {
+      "annotation_id": "h11dep07__i005",
+      "evidence_location": "Lower center-right, broad gray pedestrian surface.",
+      "question": "What kind of surface does the pedestrian path in the foreground have?",
+      "reference_answer": "Paved.",
+      "scoring_key": [
+        "Paved"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "A paved path enters from the lower right and leads toward the trees."
+    },
+    {
+      "annotation_id": "h11dep07__i006",
+      "evidence_location": "Lower half, rectangular green lawn inside the surrounding building.",
+      "question": "What covers most of the open ground in the courtyard?",
+      "reference_answer": "Grass.",
+      "scoring_key": [
+        "Grass"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The courtyard floor is largely covered in green grass."
+    },
+    {
+      "annotation_id": "h11dep07__i006",
+      "evidence_location": "Middle lower facade, series of semicircular openings.",
+      "question": "What shape are the tops of the ground-floor openings around the courtyard?",
+      "reference_answer": "Arched.",
+      "scoring_key": [
+        "Arched"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The ground floor has a row of rounded archways."
+    },
+    {
+      "annotation_id": "h11dep07__i007",
+      "evidence_location": "Lower middle, one statue on either side of the staircase.",
+      "question": "How many large standing statues flank the lower part of the central staircase?",
+      "reference_answer": "Two.",
+      "scoring_key": [
+        "Two"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "Two large standing statues flank the lower part of the central staircase."
+    },
+    {
+      "annotation_id": "h11dep07__i007",
+      "evidence_location": "Upper left and right, repeated vertical grooves on shafts.",
+      "question": "In which direction do the grooves on the tall columns run?",
+      "reference_answer": "Vertically.",
+      "scoring_key": [
+        "Vertical"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The tall columns have vertical fluting."
+    }
+  ],
+  "annotator": "ChatGPT GPT-6.2 (model-assisted)",
+  "independent_review": false,
+  "labor_note": "30 annotations and 30 self-review decisions; wall-clock labor not instrumented; no independent human review claimed.",
+  "packet_sha256": "a85d47c7ef840ab64978959e68350eb20195b781074db7fcea3b045e43de77c5",
+  "pilot_summary_sha256": "7e0f299e24c83f3d54e30d6eeba977aaed60547331e86db11093d89405c7bb36",
+  "protocol": "bamo-h11d-evidence-annotation-v1",
+  "reviewer": "ChatGPT GPT-6.2 (same model-assisted annotator, self-review)",
+  "reviews": [
+    {
+      "annotation_id": "h11dep03__i001",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 1,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep03__i001",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 2,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep03__i002",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 1,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep03__i002",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 2,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep03__i003",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 1,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep03__i003",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 2,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep05__i001",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 1,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep05__i001",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 2,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep05__i002",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 1,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep05__i002",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 2,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep05__i003",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 1,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep05__i003",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 2,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep05__i004",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 1,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep05__i004",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 2,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep05__i005",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 1,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep05__i005",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 2,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep07__i001",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 1,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep07__i001",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 2,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep07__i002",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 1,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep07__i002",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 2,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep07__i003",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 1,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep07__i003",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 2,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep07__i004",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 1,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep07__i004",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 2,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep07__i005",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 1,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep07__i005",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 2,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep07__i006",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 1,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep07__i006",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 2,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep07__i007",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 1,
+      "verdict": "pass"
+    },
+    {
+      "annotation_id": "h11dep07__i007",
+      "checks": {
+        "distinct_within_image": true,
+        "no_answer_leakage": true,
+        "reference_correct": true,
+        "scoring_complete": true,
+        "standalone": true,
+        "unambiguous": true,
+        "visible_grounding": true
+      },
+      "reason": "Directly visible evidence at the recorded location; single factual target. Keys cover the requested fact.",
+      "slot": 2,
+      "verdict": "pass"
+    }
+  ],
+  "scope": "Original packet images only; no history, target QA, heldout tasks or rewards. Candidate construction and self-review are exploratory."
+}

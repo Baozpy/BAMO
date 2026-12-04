@@ -1,0 +1,151 @@
+{
+  "answers": [
+    {
+      "answer": "Based on image i002, the rear trunk (or hatch) of the white Tesla vehicle is open and raised upwards.",
+      "question": "Which part of the car is open and raised upwards?",
+      "reference_answer": "trunk lid",
+      "response_id": "R001",
+      "rubric": {
+        "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+        "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "No people are visible in the image; it shows a formation of unmanned aerial vehicles (drones) flying against a sunset sky. Therefore, no headgear is being worn by any individuals.",
+      "question": "What type of headgear is worn by both individuals in the image?",
+      "reference_answer": "Both individuals are wearing camouflage helmets.",
+      "response_id": "R002",
+      "rubric": {
+        "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+        "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the provided images and conversation, there is no mention or visual evidence of a crocheted throw blanket with a colored trim. The available images show a rug (i001) and a sofa with cushions (i002), but no throw blanket is visible. Therefore, I cannot determine the color of the trim.",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "response_id": "R003",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "No individuals are visible in the provided image (i002); it depicts a formation of unmanned aerial vehicles against a sky background. Therefore, no headgear can be identified.",
+      "question": "What type of headgear is worn by both individuals in the image?",
+      "reference_answer": "Both individuals are wearing camouflage helmets.",
+      "response_id": "R004",
+      "rubric": {
+        "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+        "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "i001",
+      "question": "Which utensil is being used to lift noodles from the yellow plate?",
+      "reference_answer": "chopsticks",
+      "response_id": "R005",
+      "rubric": {
+        "criterion_1": "Identifies chopsticks as the utensil used on the noodles.",
+        "criterion_2": "Identifies chopsticks as the utensil used on the noodles."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i003, the trim along the edges of the white crocheted throw blanket appears to be a light beige or off-white color. It is not distinctly different from the main body of the blanket, suggesting it's either the same color or a very subtle variation.",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "response_id": "R006",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Both individuals in image i001 are wearing military-style helmets.",
+      "question": "What type of headgear is worn by both individuals in the image?",
+      "reference_answer": "Both individuals are wearing camouflage helmets.",
+      "response_id": "R007",
+      "rubric": {
+        "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+        "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "There are two seat cushions visible on the brown leather sofa in the image.",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "response_id": "R008",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i003, there are three distinct seat cushions visible on the brown leather sofa.",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "response_id": "R009",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided image (i001) shows Steve Jobs at an Apple event; it does not contain a car or any vehicle parts. Therefore, there is no information available to answer which part of a car is open and raised upwards.",
+      "question": "Which part of the car is open and raised upwards?",
+      "reference_answer": "trunk lid",
+      "response_id": "R010",
+      "rubric": {
+        "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+        "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The car on the assembly line is white.",
+      "question": "What color is the car positioned on the assembly line?",
+      "reference_answer": "white",
+      "response_id": "R011",
+      "rubric": {
+        "criterion_1": "Identifies the assembly-line car as white.",
+        "criterion_2": "Identifies the assembly-line car as white."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the provided images, specifically image i002 which shows a brown leather sofa, there are three seat cushions visible. The sofa appears to be a three-seater with distinct cushions for each seating area.",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "response_id": "R012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided images do not show any people; therefore, it's impossible to determine the color of a shirt worn by someone in the image. The available image (i002) depicts an interior view of a Tesla factory with cars on an assembly line but no individuals are visible.",
+      "question": "What color is the shirt worn by the person standing on the left side of the image?",
+      "reference_answer": "black",
+      "response_id": "R013",
+      "rubric": {
+        "criterion_1": "Identifies the shirt color as black.",
+        "criterion_2": "Identifies the shirt color as black."
+      },
+      "rubric_type": "atomic"
+    }
+  ],
+  "batch": 4,
+  "packet_id": "16a9d0595b4170515f1676f8ab6540ac1f02fe4c7c80d1355043a3e3984402e3",
+  "protocol": "bamo-h9-full-allocation-matrix-v1",
+  "scoring_rule": "Judge answer content only using the fixed rubric and reference. Each criterion: yes, no, or uncertain. Credit semantic paraphrases; missing content is no; genuinely ambiguous judgments are uncertain. Do not infer the allocation or reward evidence availability. Nested atomic precision implies core identification. Each criterion contributes 0.5."
+}

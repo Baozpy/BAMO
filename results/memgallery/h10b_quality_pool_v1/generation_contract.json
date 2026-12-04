@@ -1,0 +1,121 @@
+{
+  "attempts_per_job": 1,
+  "heldout_isolation": "Generator and custodian may see both roles; allocation policy may read only accepted support records and acquired support rewards. Heldout questions, references, scores and oracle cells remain in evaluator-only files until policy selections are locked.",
+  "image_input": "One original image only; no dialogue, reference QA, generated peer outputs, image quality allocations, or role labels.",
+  "model": "qwen3.5:27b",
+  "model_calls_authorized": 0,
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "per_request_seed": "Use exactly the integer seed from B2.1 job_id; role not supplied to generator.",
+  "prompt": "You are creating two evaluation questions about the single attached original image. Use only visible image content. Each question must identify a different factual proposition that a careful viewer can answer from this image alone, without external knowledge, dialogue text, or another image. Do not ask for the same fact using different wording. Prefer precise but unambiguous visible attributes or spatial relations; specify the referent clearly. Do not mention the answer or its synonyms in the question. Return a short reference_answer, a list of one to four essential scoring_key phrases appearing verbatim in the reference_answer, and a short visual_detail describing where the evidence is visible. Do not use a named person, location, or brand unless the answer is readable directly in the image. If a slot cannot meet these conditions, set status to ABSTAIN and leave all other fields empty (scoring_key is []). Do not substitute a different image. Return exactly p01 and p02 in the required JSON object.",
+  "protocol": "bamo-h10b-quality-pool-v1",
+  "replacement": 0,
+  "review": "Blind to role in individual review; separate custodian deduplicates within and across roles with support-first precedence, then locks coverage before any reward call.",
+  "reward_calls_authorized": 0,
+  "reward_instruction": "Answer the evaluation question using the provided historical conversation and available images. Treat historical image IDs as fixed identifiers, not as proof that an image is available. Use historical text when sufficient. If evidence is insufficient, say so. Do not invent facts. Answer directly in at most 80 words. For a question asking which image, return the exact historical image ID or IDs only.",
+  "reward_options": {
+    "num_ctx": 8192,
+    "num_predict": 512,
+    "seed": 2026,
+    "temperature": 0
+  },
+  "roles": [
+    "support",
+    "heldout"
+  ],
+  "sampling": {
+    "num_ctx": 16384,
+    "num_predict": 4096,
+    "temperature": 0.6,
+    "top_k": 40,
+    "top_p": 0.9
+  },
+  "schema": {
+    "additionalProperties": false,
+    "properties": {
+      "p01": {
+        "additionalProperties": false,
+        "properties": {
+          "question": {
+            "type": "string"
+          },
+          "reference_answer": {
+            "type": "string"
+          },
+          "scoring_key": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 4,
+            "type": "array"
+          },
+          "status": {
+            "enum": [
+              "OK",
+              "ABSTAIN"
+            ],
+            "type": "string"
+          },
+          "visual_detail": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "question",
+          "reference_answer",
+          "scoring_key",
+          "visual_detail"
+        ],
+        "type": "object"
+      },
+      "p02": {
+        "additionalProperties": false,
+        "properties": {
+          "question": {
+            "type": "string"
+          },
+          "reference_answer": {
+            "type": "string"
+          },
+          "scoring_key": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 4,
+            "type": "array"
+          },
+          "status": {
+            "enum": [
+              "OK",
+              "ABSTAIN"
+            ],
+            "type": "string"
+          },
+          "visual_detail": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "question",
+          "reference_answer",
+          "scoring_key",
+          "visual_detail"
+        ],
+        "type": "object"
+      }
+    },
+    "required": [
+      "p01",
+      "p02"
+    ],
+    "type": "object"
+  },
+  "scope": "Request preparation only. Model digest and runtime to be checked by the later inference runner; not a claim of independent future task draws.",
+  "semantic_retries": 0,
+  "slots": [
+    "p01",
+    "p02"
+  ],
+  "transport_failure_policy": "Log transport failures; no retry authorization at B2.2."
+}

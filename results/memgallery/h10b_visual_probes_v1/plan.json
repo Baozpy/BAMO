@@ -1,0 +1,15 @@
+{
+  "attempt_policy": "one reservation per job; no retry or replacement",
+  "authorized_generation_attempts": 28,
+  "authorized_reward_calls": 0,
+  "context_certified": false,
+  "inputs": {
+    "contract_sha256": "334db713c341d0848e48b5e3b4fd7ff799fee5ef68d6d35ecb9523ff56f45745",
+    "pool_manifest_sha256": "1d956f6d4662bf29c234060f0f039cf0a6c593ce64097f431ec62bc5e9f124ba",
+    "pool_summary_sha256": "fce5ec3ad16ba3dce2611df60cb55fb2ad75e5776708bbc4c5e0b7c581e59740",
+    "requests_sha256": "94d881ee96991d86777540f6ef809d2f8dacc468457a2b53f23b9b31942bc073",
+    "script_sha256": "f5d19187aea099a47947a2dffa82b914b8e4e06012468f56f54557fa9d67fbcc"
+  },
+  "protocol": "bamo-h10b-visual-probe-generation-v1",
+  "role_isolation": "generator/custodian only; never use this directory as policy input"
+}

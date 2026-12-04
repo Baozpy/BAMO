@@ -1,0 +1,118 @@
+{
+  "answers": [
+    {
+      "answer": "Based on image i003, there are three distinct seat cushions visible on the brown leather sofa.",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "response_id": "R001",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided images and conversation do not include any visual or textual evidence of a brown leather sofa or its seat cushions. Therefore, it is not possible to determine how many seat cushions are visible.",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "response_id": "R002",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The person standing on the left side of the image (i001) is wearing a black shirt.",
+      "question": "What color is the shirt worn by the person standing on the left side of the image?",
+      "reference_answer": "black",
+      "response_id": "R003",
+      "rubric": {
+        "criterion_1": "Identifies the shirt color as black.",
+        "criterion_2": "Identifies the shirt color as black."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i003, there are three distinct seat cushions visible on the brown leather sofa.",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "response_id": "R004",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided images and conversation do not include any visual or textual evidence of a brown leather sofa or its seat cushions. Therefore, it is not possible to determine how many seat cushions are visible.",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "response_id": "R005",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The trim along the edges of the crocheted throw blanket draped over the back of the sofa in image i003 is white.",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "response_id": "R006",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The trim along the edges of the crocheted throw blanket in image i003 is blue.",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "response_id": "R007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided images and conversation do not contain any information about a yellow plate or utensils being used to lift noodles. Therefore, I cannot answer this question based on the available content.",
+      "question": "Which utensil is being used to lift noodles from the yellow plate?",
+      "reference_answer": "chopsticks",
+      "response_id": "R008",
+      "rubric": {
+        "criterion_1": "Identifies chopsticks as the utensil used on the noodles.",
+        "criterion_2": "Identifies chopsticks as the utensil used on the noodles."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i002, there are two visible seat cushions on the brown leather sofa.",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "response_id": "R009",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i003, there are three distinct seat cushions visible on the brown leather sofa.",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "response_id": "R010",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    }
+  ],
+  "batch": 9,
+  "packet_id": "9474015d26767960efd9c56e77aa8455c17ac41e110464df71d5612f93a1d5cf",
+  "protocol": "bamo-h9-full-allocation-matrix-v1",
+  "scoring_rule": "Judge answer content only using the fixed rubric and reference. Each criterion: yes, no, or uncertain. Credit semantic paraphrases; missing content is no; genuinely ambiguous judgments are uncertain. Do not infer the allocation or reward evidence availability. Nested atomic precision implies core identification. Each criterion contributes 0.5."
+}

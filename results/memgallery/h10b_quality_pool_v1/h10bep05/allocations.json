@@ -1,0 +1,261 @@
+[
+  {
+    "allocation": "DD",
+    "answer_bytes": 5410,
+    "image_bytes": 0,
+    "image_ids": [],
+    "images": [],
+    "memory_bytes": 8460,
+    "prefix": "prefixes/DD.txt",
+    "prefix_sha256": "f40b08718a453c622c63ab5b03be16abd8a9f314964fecc8365e287c5c3a8b4e",
+    "user_bytes": 3050
+  },
+  {
+    "allocation": "DL",
+    "answer_bytes": 5410,
+    "image_bytes": 7051,
+    "image_ids": [
+      "i002"
+    ],
+    "images": [
+      {
+        "asset": "images/a334343f13aa8144102d6b84316ec5f3873d4b311dd2fadd9ca09af84dc98942.jpg",
+        "bytes": 7051,
+        "dimensions": [
+          128,
+          85
+        ],
+        "image_id": "i002",
+        "sha256": "a334343f13aa8144102d6b84316ec5f3873d4b311dd2fadd9ca09af84dc98942",
+        "state": "L"
+      }
+    ],
+    "memory_bytes": 15511,
+    "prefix": "prefixes/DL.txt",
+    "prefix_sha256": "a0decdced65b18e3290c50518726623fefcfa0ff359f67b267aa2b3e24b809b5",
+    "user_bytes": 3050
+  },
+  {
+    "allocation": "DM",
+    "answer_bytes": 5410,
+    "image_bytes": 61750,
+    "image_ids": [
+      "i002"
+    ],
+    "images": [
+      {
+        "asset": "images/62c042d7acaf9629a0f0b831b72577343d2e02f4be81143f8a5cf7d07518c0f1.jpg",
+        "bytes": 61750,
+        "dimensions": [
+          512,
+          341
+        ],
+        "image_id": "i002",
+        "sha256": "62c042d7acaf9629a0f0b831b72577343d2e02f4be81143f8a5cf7d07518c0f1",
+        "state": "M"
+      }
+    ],
+    "memory_bytes": 70210,
+    "prefix": "prefixes/DM.txt",
+    "prefix_sha256": "a0decdced65b18e3290c50518726623fefcfa0ff359f67b267aa2b3e24b809b5",
+    "user_bytes": 3050
+  },
+  {
+    "allocation": "LD",
+    "answer_bytes": 5410,
+    "image_bytes": 3896,
+    "image_ids": [
+      "i001"
+    ],
+    "images": [
+      {
+        "asset": "images/9ce1bd794b1c5ae714b14db670a075752da194d86b4f24ca1d9f4a20e7568c3a.jpg",
+        "bytes": 3896,
+        "dimensions": [
+          128,
+          64
+        ],
+        "image_id": "i001",
+        "sha256": "9ce1bd794b1c5ae714b14db670a075752da194d86b4f24ca1d9f4a20e7568c3a",
+        "state": "L"
+      }
+    ],
+    "memory_bytes": 12356,
+    "prefix": "prefixes/LD.txt",
+    "prefix_sha256": "efb646c7454402d60c984c73404e9c908506411784957449f0fdb34644e7d4f7",
+    "user_bytes": 3050
+  },
+  {
+    "allocation": "LL",
+    "answer_bytes": 5410,
+    "image_bytes": 10947,
+    "image_ids": [
+      "i001",
+      "i002"
+    ],
+    "images": [
+      {
+        "asset": "images/9ce1bd794b1c5ae714b14db670a075752da194d86b4f24ca1d9f4a20e7568c3a.jpg",
+        "bytes": 3896,
+        "dimensions": [
+          128,
+          64
+        ],
+        "image_id": "i001",
+        "sha256": "9ce1bd794b1c5ae714b14db670a075752da194d86b4f24ca1d9f4a20e7568c3a",
+        "state": "L"
+      },
+      {
+        "asset": "images/a334343f13aa8144102d6b84316ec5f3873d4b311dd2fadd9ca09af84dc98942.jpg",
+        "bytes": 7051,
+        "dimensions": [
+          128,
+          85
+        ],
+        "image_id": "i002",
+        "sha256": "a334343f13aa8144102d6b84316ec5f3873d4b311dd2fadd9ca09af84dc98942",
+        "state": "L"
+      }
+    ],
+    "memory_bytes": 19407,
+    "prefix": "prefixes/LL.txt",
+    "prefix_sha256": "5d3e6ab0186784982a92ef0dd5e52eb1c03a1bd93f708c93cc0197e0e669b13b",
+    "user_bytes": 3050
+  },
+  {
+    "allocation": "LM",
+    "answer_bytes": 5410,
+    "image_bytes": 65646,
+    "image_ids": [
+      "i001",
+      "i002"
+    ],
+    "images": [
+      {
+        "asset": "images/9ce1bd794b1c5ae714b14db670a075752da194d86b4f24ca1d9f4a20e7568c3a.jpg",
+        "bytes": 3896,
+        "dimensions": [
+          128,
+          64
+        ],
+        "image_id": "i001",
+        "sha256": "9ce1bd794b1c5ae714b14db670a075752da194d86b4f24ca1d9f4a20e7568c3a",
+        "state": "L"
+      },
+      {
+        "asset": "images/62c042d7acaf9629a0f0b831b72577343d2e02f4be81143f8a5cf7d07518c0f1.jpg",
+        "bytes": 61750,
+        "dimensions": [
+          512,
+          341
+        ],
+        "image_id": "i002",
+        "sha256": "62c042d7acaf9629a0f0b831b72577343d2e02f4be81143f8a5cf7d07518c0f1",
+        "state": "M"
+      }
+    ],
+    "memory_bytes": 74106,
+    "prefix": "prefixes/LM.txt",
+    "prefix_sha256": "5d3e6ab0186784982a92ef0dd5e52eb1c03a1bd93f708c93cc0197e0e669b13b",
+    "user_bytes": 3050
+  },
+  {
+    "allocation": "MD",
+    "answer_bytes": 5410,
+    "image_bytes": 28193,
+    "image_ids": [
+      "i001"
+    ],
+    "images": [
+      {
+        "asset": "images/60005957ba03df727df28de65a8ff2a5fbc6e952b67757c1716f5541f1659696.jpg",
+        "bytes": 28193,
+        "dimensions": [
+          512,
+          255
+        ],
+        "image_id": "i001",
+        "sha256": "60005957ba03df727df28de65a8ff2a5fbc6e952b67757c1716f5541f1659696",
+        "state": "M"
+      }
+    ],
+    "memory_bytes": 36653,
+    "prefix": "prefixes/MD.txt",
+    "prefix_sha256": "efb646c7454402d60c984c73404e9c908506411784957449f0fdb34644e7d4f7",
+    "user_bytes": 3050
+  },
+  {
+    "allocation": "ML",
+    "answer_bytes": 5410,
+    "image_bytes": 35244,
+    "image_ids": [
+      "i001",
+      "i002"
+    ],
+    "images": [
+      {
+        "asset": "images/60005957ba03df727df28de65a8ff2a5fbc6e952b67757c1716f5541f1659696.jpg",
+        "bytes": 28193,
+        "dimensions": [
+          512,
+          255
+        ],
+        "image_id": "i001",
+        "sha256": "60005957ba03df727df28de65a8ff2a5fbc6e952b67757c1716f5541f1659696",
+        "state": "M"
+      },
+      {
+        "asset": "images/a334343f13aa8144102d6b84316ec5f3873d4b311dd2fadd9ca09af84dc98942.jpg",
+        "bytes": 7051,
+        "dimensions": [
+          128,
+          85
+        ],
+        "image_id": "i002",
+        "sha256": "a334343f13aa8144102d6b84316ec5f3873d4b311dd2fadd9ca09af84dc98942",
+        "state": "L"
+      }
+    ],
+    "memory_bytes": 43704,
+    "prefix": "prefixes/ML.txt",
+    "prefix_sha256": "5d3e6ab0186784982a92ef0dd5e52eb1c03a1bd93f708c93cc0197e0e669b13b",
+    "user_bytes": 3050
+  },
+  {
+    "allocation": "MM",
+    "answer_bytes": 5410,
+    "image_bytes": 89943,
+    "image_ids": [
+      "i001",
+      "i002"
+    ],
+    "images": [
+      {
+        "asset": "images/60005957ba03df727df28de65a8ff2a5fbc6e952b67757c1716f5541f1659696.jpg",
+        "bytes": 28193,
+        "dimensions": [
+          512,
+          255
+        ],
+        "image_id": "i001",
+        "sha256": "60005957ba03df727df28de65a8ff2a5fbc6e952b67757c1716f5541f1659696",
+        "state": "M"
+      },
+      {
+        "asset": "images/62c042d7acaf9629a0f0b831b72577343d2e02f4be81143f8a5cf7d07518c0f1.jpg",
+        "bytes": 61750,
+        "dimensions": [
+          512,
+          341
+        ],
+        "image_id": "i002",
+        "sha256": "62c042d7acaf9629a0f0b831b72577343d2e02f4be81143f8a5cf7d07518c0f1",
+        "state": "M"
+      }
+    ],
+    "memory_bytes": 98403,
+    "prefix": "prefixes/MM.txt",
+    "prefix_sha256": "5d3e6ab0186784982a92ef0dd5e52eb1c03a1bd93f708c93cc0197e0e669b13b",
+    "user_bytes": 3050
+  }
+]

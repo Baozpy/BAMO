@@ -1,0 +1,137 @@
+{
+  "protocol": "bamo-h9-full-allocation-matrix-audit-v1",
+  "status": "audit_passed",
+  "scope": "offline integrity audit and descriptive analysis of original-train session-disjoint development; no target QA, validation/test data, target transfer, or model inference",
+  "context_certified": false,
+  "cohort": {
+    "full_grid_cells": 153,
+    "calibration_cells": 39,
+    "new_full_matrix_cells": 114,
+    "probes": 13,
+    "episodes": 5,
+    "calibration_batches": 3,
+    "full_matrix_batches": 9
+  },
+  "reward_summary": {
+    "combined": {
+      "n": 153,
+      "mean_lower": 0.4869281045751634,
+      "mean_midpoint": 0.48856209150326796,
+      "mean_upper": 0.49019607843137253,
+      "exact": 152,
+      "partial": 1
+    },
+    "calibration": {
+      "n": 39,
+      "mean_lower": 0.5256410256410257,
+      "mean_midpoint": 0.532051282051282,
+      "mean_upper": 0.5384615384615384,
+      "exact": 38,
+      "partial": 1
+    },
+    "new_full_matrix": {
+      "n": 114,
+      "mean_lower": 0.47368421052631576,
+      "mean_midpoint": 0.47368421052631576,
+      "mean_upper": 0.47368421052631576,
+      "exact": 114,
+      "partial": 0
+    }
+  },
+  "calibration_paired_contrasts": {
+    "L_minus_D": {
+      "n_probes": 13,
+      "mean_lower": 0.6923076923076923,
+      "mean_upper": 0.7307692307692307,
+      "robust_positive_probes": 10,
+      "robust_negative_probes": 0,
+      "overlaps_zero_probes": 3
+    },
+    "M_minus_L": {
+      "n_probes": 13,
+      "mean_lower": 0.15384615384615385,
+      "mean_upper": 0.19230769230769232,
+      "robust_positive_probes": 2,
+      "robust_negative_probes": 0,
+      "overlaps_zero_probes": 11
+    },
+    "M_minus_D": {
+      "n_probes": 13,
+      "mean_lower": 0.8846153846153846,
+      "mean_upper": 0.8846153846153846,
+      "robust_positive_probes": 12,
+      "robust_negative_probes": 0,
+      "overlaps_zero_probes": 1
+    }
+  },
+  "cost_total": {
+    "prompt_tokens": {
+      "calibration": 52099,
+      "full_matrix": 148123,
+      "combined": 200222
+    },
+    "generated_tokens": {
+      "calibration": 1699,
+      "full_matrix": 4071,
+      "combined": 5770
+    },
+    "seconds": {
+      "calibration": 761.800651,
+      "full_matrix": 2057.4243619999993,
+      "combined": 2819.2250129999993
+    }
+  },
+  "interaction_summary": {
+    "probes": 13,
+    "mean_pairwise_interaction_rms": 0.058908536618506334,
+    "mean_three_way_interaction_rms": 0.008058196936598832
+  },
+  "checks": {
+    "calibration_39_of_39_scored": true,
+    "full_matrix_114_of_114_scored": true,
+    "combined_153_unique_cells": true,
+    "all_13_probe_grids_complete": true,
+    "all_9_full_matrix_batches_closed": true,
+    "all_3_calibration_batches_closed": true,
+    "raw_response_hashes_verified": true,
+    "score_decision_hashes_verified": true,
+    "judgments_match_reward_intervals": true,
+    "target_quality_state_matches_allocation": true,
+    "h9d2_reuses_exact_h9d1_calibration_hashes": true,
+    "probe_definitions_identical_across_stages": true,
+    "target_qa_fields_used": 0,
+    "validation_test_dialogue_files_opened": 0,
+    "model_calls_during_audit": 0
+  },
+  "source_hashes": {
+    "calibration": {
+      "summary.json": "a5c0db30f5e585d2b131ec6ea01f1bae6a5c038cb5a76f5596dfd4372d1120ec",
+      "plan_private.json": "56404c533c06873d6bc30f68a50ff5a31d380195f279145cd044eba9a80a57b7",
+      "state.json": "3a65bcf3dd283f25be097914804531ebb86127f77cfdb1ec3bb7c2215b516cd2",
+      "calibration_cells.json": "599f885c4a68e17255bedd11115c8f56468e08f20125ed5cde53f5d47808506a"
+    },
+    "full_matrix": {
+      "summary.json": "09cc7905877c5732fc551101a977bb4985a521f66bb8824bab24863ceeb8ab2e",
+      "plan_private.json": "f5672b5fb42145c9f8c0cbefe5cbf67a073149850d67848102c67bb519cf4f0a",
+      "state.json": "d6cf66ef2093becc3a854a48c977598129e5cbce933cde9beceaad9e68ed0167",
+      "oracle_cells.json": "de85667c82f862cd7eba080a45ed87d45554189e38fdd004945de7ca62736af3"
+    }
+  },
+  "artifacts": [
+    "all_cells.csv",
+    "episode_summary.csv",
+    "probe_summary.csv",
+    "allocation_summary.csv",
+    "target_quality_summary.csv",
+    "calibration_effects.csv",
+    "interaction_summary.csv",
+    "main_effects.csv",
+    "pareto_frontiers.csv"
+  ],
+  "interpretation_limits": [
+    "The 153 cells are repeated allocation conditions nested within 13 probes; do not treat all cells as independent samples.",
+    "There is one interval-valued calibration reward; report lower/upper bounds as well as midpoint summaries.",
+    "The scoring used a single model-assisted semantic reviewer; this is not an inter-rater reliability study.",
+    "context_certified remains false; these results do not establish context certification or target transfer."
+  ]
+}

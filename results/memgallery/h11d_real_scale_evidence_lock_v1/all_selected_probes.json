@@ -1,0 +1,257 @@
+[
+  {
+    "annotation_id": "h11dep03__i001",
+    "episode_alias": "h11dep03",
+    "evidence_location": "Upper middle of the image: the airborne object is left of the person in the right half.",
+    "image_id": "i001",
+    "original_sha256": "cc39cfd9b1e9e1b286899cc9c3fb2ab2aed9b7becbbecaccfc91618a204ab2a4",
+    "probe_id": "h11dep03__i001__p01",
+    "question": "For historical image i001, on which side of the standing person is the flying drone, as viewed in the image?",
+    "reference_answer": "Left.",
+    "role": "support",
+    "scoring_key": [
+      "Left"
+    ],
+    "slot": 1,
+    "standalone_question": "On which side of the standing person is the flying drone, as viewed in the image?",
+    "visible_fact": "The flying drone is to the left of the standing person."
+  },
+  {
+    "annotation_id": "h11dep03__i002",
+    "episode_alias": "h11dep03",
+    "evidence_location": "Unobstructed upper background surrounding the apparatus.",
+    "image_id": "i002",
+    "original_sha256": "bc3e3dde1cbf80842b90024f2b02e3d41bf479a69cadfbbf967df73f263a3e12",
+    "probe_id": "h11dep03__i002__p01",
+    "question": "For historical image i002, what color is the sky behind the mounted apparatus?",
+    "reference_answer": "Blue.",
+    "role": "support",
+    "scoring_key": [
+      "Blue"
+    ],
+    "slot": 1,
+    "standalone_question": "What color is the sky behind the mounted apparatus?",
+    "visible_fact": "The sky behind the mounted apparatus is blue."
+  },
+  {
+    "annotation_id": "h11dep03__i003",
+    "episode_alias": "h11dep03",
+    "evidence_location": "Upper third, on the face immediately beneath the curved helmet plate.",
+    "image_id": "i003",
+    "original_sha256": "d3199e4d10d8af65d23c9331fc4c09870cd0b5970a56e26204c78d5f0010c98f",
+    "probe_id": "h11dep03__i003__p01",
+    "question": "For historical image i003, what color is the illuminated strip on the face of the robot-like figure?",
+    "reference_answer": "Blue.",
+    "role": "support",
+    "scoring_key": [
+      "Blue"
+    ],
+    "slot": 1,
+    "standalone_question": "What color is the illuminated strip on the face of the robot-like figure?",
+    "visible_fact": "The narrow illuminated strip at the robot-like figure's face is blue."
+  },
+  {
+    "annotation_id": "h11dep05__i001",
+    "episode_alias": "h11dep05",
+    "evidence_location": "Lower center: patterned floor covering under desk and chair.",
+    "image_id": "i001",
+    "original_sha256": "a46a6777c9fdae3ce4bda8a818906358012588a1633f089dcdff0f85a3155b51",
+    "probe_id": "h11dep05__i001__p01",
+    "question": "For historical image i001, what floor covering is underneath the central desk?",
+    "reference_answer": "A rug.",
+    "role": "support",
+    "scoring_key": [
+      "rug"
+    ],
+    "slot": 1,
+    "standalone_question": "What floor covering is underneath the central desk?",
+    "visible_fact": "A patterned rug lies beneath the desk."
+  },
+  {
+    "annotation_id": "h11dep05__i002",
+    "episode_alias": "h11dep05",
+    "evidence_location": "Lower right of the chair, padded panel extended outward at an angle.",
+    "image_id": "i002",
+    "original_sha256": "ccb90f51ef8a2f74e45bc13761676810647049e8f909b2ad08faa18abf03bcd0",
+    "probe_id": "h11dep05__i002__p01",
+    "question": "For historical image i002, what is the position of the chair footrest relative to the seat?",
+    "reference_answer": "Extended outward.",
+    "role": "support",
+    "scoring_key": [
+      "Extended"
+    ],
+    "slot": 1,
+    "standalone_question": "What is the position of the chair footrest relative to the seat?",
+    "visible_fact": "The footrest projects forward from the seat."
+  },
+  {
+    "annotation_id": "h11dep05__i003",
+    "episode_alias": "h11dep05",
+    "evidence_location": "Foreground center, two separate dark chair backs and metal bases.",
+    "image_id": "i003",
+    "original_sha256": "1bffe2113bf832ad6804676a3a1b98dfc3756b96889c911481f4ec7bcdfbdb32",
+    "probe_id": "h11dep05__i003__p01",
+    "question": "For historical image i003, how many guest chairs are positioned in front of the large desk?",
+    "reference_answer": "Two.",
+    "role": "support",
+    "scoring_key": [
+      "Two"
+    ],
+    "slot": 1,
+    "standalone_question": "How many guest chairs are positioned in front of the large desk?",
+    "visible_fact": "Two guest chairs sit in front of the large desk."
+  },
+  {
+    "annotation_id": "h11dep05__i004",
+    "episode_alias": "h11dep05",
+    "evidence_location": "Lower central light-colored planter contrasted with dark green leaves above.",
+    "image_id": "i004",
+    "original_sha256": "d31d08b3aa712afbab3e5fca6ad0fe7efc42ebd6c71d01666b15fa3bb24a1984",
+    "probe_id": "h11dep05__i004__p01",
+    "question": "For historical image i004, how does the brightness of the planter compare with that of the foliage?",
+    "reference_answer": "Lighter.",
+    "role": "support",
+    "scoring_key": [
+      "Lighter"
+    ],
+    "slot": 1,
+    "standalone_question": "How does the brightness of the planter compare with that of the foliage?",
+    "visible_fact": "The planter is much lighter than the foliage."
+  },
+  {
+    "annotation_id": "h11dep05__i005",
+    "episode_alias": "h11dep05",
+    "evidence_location": "Upper center, several white structures projecting above green leaves.",
+    "image_id": "i005",
+    "original_sha256": "17456bd06232d67657a59a8cc1a4de6d2f35ceb29ac0a7a4169b088bdb405e0d",
+    "probe_id": "h11dep05__i005__p01",
+    "question": "For historical image i005, what color are the flower-like structures above the leaves?",
+    "reference_answer": "White.",
+    "role": "support",
+    "scoring_key": [
+      "White"
+    ],
+    "slot": 1,
+    "standalone_question": "What color are the flower-like structures above the leaves?",
+    "visible_fact": "The flower-like structures above the foliage are white."
+  },
+  {
+    "annotation_id": "h11dep07__i001",
+    "episode_alias": "h11dep07",
+    "evidence_location": "Right third, steep brown exposed rock overlooking buildings.",
+    "image_id": "i001",
+    "original_sha256": "b7dfa9c93616616bd3a6a6f2dfcd80576c6d64d3e48cabaf8f8abe4cf6b59648",
+    "probe_id": "h11dep07__i001__p01",
+    "question": "For historical image i001, on which side of the image is the large exposed rock face?",
+    "reference_answer": "Right.",
+    "role": "support",
+    "scoring_key": [
+      "Right"
+    ],
+    "slot": 1,
+    "standalone_question": "On which side of the image is the large exposed rock face?",
+    "visible_fact": "A large exposed rock face occupies the right side."
+  },
+  {
+    "annotation_id": "h11dep07__i002",
+    "episode_alias": "h11dep07",
+    "evidence_location": "Lower central area, small dark body of water surrounded by grassy slopes.",
+    "image_id": "i002",
+    "original_sha256": "3edcf273caf09b28652a0ac71bbd3b288044475e2418ea403712ef918f7d4310",
+    "probe_id": "h11dep07__i002__p01",
+    "question": "For historical image i002, what is visible in the depression between the grassy slopes in the foreground?",
+    "reference_answer": "A body of water.",
+    "role": "support",
+    "scoring_key": [
+      "water"
+    ],
+    "slot": 1,
+    "standalone_question": "What is visible in the depression between the grassy slopes in the foreground?",
+    "visible_fact": "A small body of water is visible in the depression among the foreground slopes."
+  },
+  {
+    "annotation_id": "h11dep07__i003",
+    "episode_alias": "h11dep07",
+    "evidence_location": "Upper middle-right, round clock dial on ornate tower.",
+    "image_id": "i003",
+    "original_sha256": "71fb34c3528f9cbab66b7ba29feaa0765c2970a751ed4fccaa371275548f0914",
+    "probe_id": "h11dep07__i003__p01",
+    "question": "For historical image i003, what circular feature is visible on the front of the prominent tower slightly right of center?",
+    "reference_answer": "A clock face.",
+    "role": "support",
+    "scoring_key": [
+      "clock"
+    ],
+    "slot": 1,
+    "standalone_question": "What circular feature is visible on the front of the prominent tower slightly right of center?",
+    "visible_fact": "A circular clock face is visible on the prominent tower slightly right of center."
+  },
+  {
+    "annotation_id": "h11dep07__i004",
+    "episode_alias": "h11dep07",
+    "evidence_location": "Upper center, narrow pole projecting above roof with small flag.",
+    "image_id": "i004",
+    "original_sha256": "a4c05bcf5369a72f79bccbb2acac6ca80ec8ff611aa773f30c534502727fb0e4",
+    "probe_id": "h11dep07__i004__p01",
+    "question": "For historical image i004, what is attached to the top of the tall pole above the building?",
+    "reference_answer": "A flag.",
+    "role": "support",
+    "scoring_key": [
+      "flag"
+    ],
+    "slot": 1,
+    "standalone_question": "What is attached to the top of the tall pole above the building?",
+    "visible_fact": "A flag flies from a tall pole above the building."
+  },
+  {
+    "annotation_id": "h11dep07__i005",
+    "episode_alias": "h11dep07",
+    "evidence_location": "Upper center-left, structure above steep exposed rock and vegetation.",
+    "image_id": "i005",
+    "original_sha256": "cc3e643fa8f2f7ba87138a500e3c36f28f486f07d84f40e6796b723b4a71ae05",
+    "probe_id": "h11dep07__i005__p01",
+    "question": "For historical image i005, what type of terrain is directly beneath the elevated stone building?",
+    "reference_answer": "A rocky hill.",
+    "role": "support",
+    "scoring_key": [
+      "rocky"
+    ],
+    "slot": 1,
+    "standalone_question": "What type of terrain is directly beneath the elevated stone building?",
+    "visible_fact": "The stone building stands on a rocky hill above the trees."
+  },
+  {
+    "annotation_id": "h11dep07__i006",
+    "episode_alias": "h11dep07",
+    "evidence_location": "Lower half, rectangular green lawn inside the surrounding building.",
+    "image_id": "i006",
+    "original_sha256": "64fb08336fe9b0d31d21fbd6858310e87918858cdd4160642a19459e7fef5005",
+    "probe_id": "h11dep07__i006__p01",
+    "question": "For historical image i006, what covers most of the open ground in the courtyard?",
+    "reference_answer": "Grass.",
+    "role": "support",
+    "scoring_key": [
+      "Grass"
+    ],
+    "slot": 1,
+    "standalone_question": "What covers most of the open ground in the courtyard?",
+    "visible_fact": "The courtyard floor is largely covered in green grass."
+  },
+  {
+    "annotation_id": "h11dep07__i007",
+    "episode_alias": "h11dep07",
+    "evidence_location": "Lower middle, one statue on either side of the staircase.",
+    "image_id": "i007",
+    "original_sha256": "3afc5a9f42f5c14fff11aa05fb3c12a6bbf15b0eb752eda646952c5bc2cf4b8f",
+    "probe_id": "h11dep07__i007__p01",
+    "question": "For historical image i007, how many large standing statues flank the lower part of the central staircase?",
+    "reference_answer": "Two.",
+    "role": "support",
+    "scoring_key": [
+      "Two"
+    ],
+    "slot": 1,
+    "standalone_question": "How many large standing statues flank the lower part of the central staircase?",
+    "visible_fact": "Two large standing statues flank the lower part of the central staircase."
+  }
+]

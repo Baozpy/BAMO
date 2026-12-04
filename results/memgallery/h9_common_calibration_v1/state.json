@@ -1,0 +1,968 @@
+{
+  "batches": [
+    {
+      "number": 1,
+      "packet_id": "3dceb3976fb2c9fb5a7de363fb228c9684a3b63beb6d7ad43a787cf34eaaace1",
+      "score_sha256": "94709340292270e1f0e7ed72bc15425f1ebe70ac7efe38630b9862b8aa8a29f0",
+      "selected": [
+        "h9ep03__h9ep03__i001__p02__LD",
+        "h9ep03__h9ep03__i001__p01__DD",
+        "h9ep02__h9ep02__i003__p02__DDD",
+        "h9ep01__h9ep01__i002__p02__DL",
+        "h9ep02__h9ep02__i003__p01__DDL",
+        "h9ep01__h9ep01__i001__p02__LD",
+        "h9ep02__h9ep02__i003__p01__DDM",
+        "h9ep01__h9ep01__i001__p02__DD",
+        "h9ep03__h9ep03__i001__p01__MD",
+        "h9ep01__h9ep01__i002__p02__DD",
+        "h9ep01__h9ep01__i001__p02__MD",
+        "h9ep05__h9ep05__i002__p01__DM",
+        "h9ep05__h9ep05__i002__p02__DL"
+      ],
+      "status": "closed"
+    },
+    {
+      "number": 2,
+      "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+      "score_sha256": "ee0d21db3f8101a6110ba80697351b782d53d2261d782fb271ce18341e0a6ed2",
+      "selected": [
+        "h9ep05__h9ep05__i002__p01__DL",
+        "h9ep02__h9ep02__i003__p01__DDD",
+        "h9ep04__h9ep04__i001__p02__MD",
+        "h9ep01__h9ep01__i001__p01__LD",
+        "h9ep03__h9ep03__i001__p01__LD",
+        "h9ep01__h9ep01__i002__p02__DM",
+        "h9ep03__h9ep03__i002__p02__DL",
+        "h9ep02__h9ep02__i003__p02__DDL",
+        "h9ep02__h9ep02__i003__p02__DDM",
+        "h9ep03__h9ep03__i001__p02__DD",
+        "h9ep03__h9ep03__i001__p02__MD",
+        "h9ep04__h9ep04__i001__p02__DD",
+        "h9ep05__h9ep05__i001__p01__MD"
+      ],
+      "status": "closed"
+    },
+    {
+      "number": 3,
+      "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+      "score_sha256": "aecf2f319bcfbaeb49af1e6a18ad7fbe3653b50993e28397bfc46310468801c6",
+      "selected": [
+        "h9ep04__h9ep04__i001__p02__LD",
+        "h9ep05__h9ep05__i002__p01__DD",
+        "h9ep01__h9ep01__i002__p01__DL",
+        "h9ep01__h9ep01__i002__p01__DM",
+        "h9ep01__h9ep01__i001__p01__MD",
+        "h9ep05__h9ep05__i002__p02__DM",
+        "h9ep03__h9ep03__i002__p02__DD",
+        "h9ep03__h9ep03__i002__p02__DM",
+        "h9ep05__h9ep05__i001__p01__LD",
+        "h9ep05__h9ep05__i002__p02__DD",
+        "h9ep05__h9ep05__i001__p01__DD",
+        "h9ep01__h9ep01__i002__p01__DD",
+        "h9ep01__h9ep01__i001__p01__DD"
+      ],
+      "status": "closed"
+    }
+  ],
+  "plan_sha256": "26ed37bbef243968847bfbc7635a02406b425f89ccd6ba6818ab7be990bbc04a",
+  "protocol": "bamo-h9-common-calibration-v1",
+  "records": {
+    "h9ep01__h9ep01__i001__p01__DD": {
+      "answer": "Evidence is insufficient. The provided conversation discusses a trip to Singapore for fashion inspiration but contains no description of an image featuring a person holding a spoon. Additionally, no images are currently attached to this request.",
+      "batch": 3,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 41,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer says the available conversation does not identify the spoon color and does not state pink.",
+      "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+      "prompt_tokens": 1479,
+      "raw_sha256": "590e7078487626feb51465883992733badbc00d92f16faf4985cb3ddf90af452",
+      "request_sha256": "ec6ee378899d9724aba8e8a76ab718c731c311a51b269637427e14f342c475ae",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 11.831547,
+      "status": "scored"
+    },
+    "h9ep01__h9ep01__i001__p01__LD": {
+      "answer": "The spoon being held by the person on the left side of the image is pink.",
+      "batch": 2,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 18,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer explicitly identifies the held spoon as pink, satisfying both identical rubric criteria.",
+      "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+      "prompt_tokens": 1500,
+      "raw_sha256": "ee088993b4a429917c3c8fcac92c2a48d312cc1dc25b4791615a043b04c5dd34",
+      "request_sha256": "491825f8a8793117b44a93fdfdac01bbada95a493e7fc8f13dc67e2fe0db3581",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 16.06099,
+      "status": "scored"
+    },
+    "h9ep01__h9ep01__i001__p01__MD": {
+      "answer": "The spoon being held by the person on the left side of the image is pink.",
+      "batch": 3,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 18,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer explicitly identifies the held spoon as pink, satisfying both criteria.",
+      "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+      "prompt_tokens": 1680,
+      "raw_sha256": "f7e01c430bd10ecb03d326edfed3574b3bd1b5deb1a7e0f28e21180a5ebc98a0",
+      "request_sha256": "ce38ccf647b74fee2907ed0bbd7d285d46a46e6ca0a3ebdf057000236d24b617",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 18.742494,
+      "status": "scored"
+    },
+    "h9ep01__h9ep01__i001__p02__DD": {
+      "answer": "Evidence is insufficient. The provided conversation discusses travel plans to Singapore, fashion design inspiration, and cultural observations but contains no mention of a yellow plate, noodles, or any specific utensils being used. Additionally, no images are available in the current context to verify such details.",
+      "batch": 1,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 55,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer explicitly says evidence is insufficient and does not identify chopsticks.",
+      "packet_id": "3dceb3976fb2c9fb5a7de363fb228c9684a3b63beb6d7ad43a787cf34eaaace1",
+      "prompt_tokens": 1475,
+      "raw_sha256": "3d5ea2bf3ea6b60cddc68c93c6082a4ec76449c8167ce01ec2c51bd07daff81c",
+      "request_sha256": "6410e595e38c41c02da794d3abb4c39b89f264ac94f1ad12f5539c44a5ee6608",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 21.698183,
+      "status": "scored"
+    },
+    "h9ep01__h9ep01__i001__p02__LD": {
+      "answer": "Chopsticks are being used to lift noodles from the yellow plate.",
+      "batch": 1,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 15,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer correctly identifies chopsticks as the utensil lifting noodles.",
+      "packet_id": "3dceb3976fb2c9fb5a7de363fb228c9684a3b63beb6d7ad43a787cf34eaaace1",
+      "prompt_tokens": 1496,
+      "raw_sha256": "9d28cb5779fbc235f2708bf1bcb7ce59e54b081fd8de3d95fcf8a2c8cfa9d720",
+      "request_sha256": "dbde88c7a9864e78d7e32e7f65e933d619c5c706969a49c5b7c7a3c851def095",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 15.46498,
+      "status": "scored"
+    },
+    "h9ep01__h9ep01__i001__p02__MD": {
+      "answer": "Chopsticks are being used to lift noodles from the yellow plate.",
+      "batch": 1,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 15,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer correctly identifies chopsticks as the utensil lifting noodles.",
+      "packet_id": "3dceb3976fb2c9fb5a7de363fb228c9684a3b63beb6d7ad43a787cf34eaaace1",
+      "prompt_tokens": 1676,
+      "raw_sha256": "e4b86849919d0445f4857976d3e8cbadc16a3c8b40ac16ebf521ed8b735c25bc",
+      "request_sha256": "84ab79684c72b0780903846e4ec36856fc9f37d8831ba2cde4ddba9d35a85bd6",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 16.023789,
+      "status": "scored"
+    },
+    "h9ep01__h9ep01__i002__p01__DD": {
+      "answer": "Evidence is insufficient. The provided conversation discusses travel plans and design inspiration but contains no description of a specific image showing a ramp, entrance doors, or text on a wall. Additionally, no images are currently available to verify this detail.",
+      "batch": 3,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 47,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer says the available conversation does not identify the printed word and does not provide CONCOURSE.",
+      "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+      "prompt_tokens": 1481,
+      "raw_sha256": "ef561e31c095c355d11bd3c2f5e986bad7851220647d5281c59901ff89b5d610",
+      "request_sha256": "a67c7d4b85c09137dde8357d78f2cc60f8ed8c737a8d4ff7c596fa1f432b4245",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 21.518753,
+      "status": "scored"
+    },
+    "h9ep01__h9ep01__i002__p01__DL": {
+      "answer": "The word printed on the wall directly above the entrance doors at the bottom of the central ramp in image i002 is \"SINGAPORE\".",
+      "batch": 3,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 32,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer reads the wall text as SINGAPORE rather than CONCOURSE, so neither criterion is satisfied.",
+      "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+      "prompt_tokens": 1502,
+      "raw_sha256": "109df5524545bbaf7b6a57af9b9720ac90aff2c56e393ea586cb8a001b529a0f",
+      "request_sha256": "c64adb5b7753a599af9f8aa16df316dd5be180d3e8cb0c372abc72d6050aa73f",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 19.534101,
+      "status": "scored"
+    },
+    "h9ep01__h9ep01__i002__p01__DM": {
+      "answer": "The word printed on the wall directly above the entrance doors at the bottom of the central ramp in image i002 is \"GALLERY.\"",
+      "batch": 3,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 30,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer reads the wall text as GALLERY rather than CONCOURSE, so neither criterion is satisfied.",
+      "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+      "prompt_tokens": 1682,
+      "raw_sha256": "4be3c10a0be8e221a45dbfcec5a8b1a4687b3c8527d4663aae1ab7a1e4fbc479",
+      "request_sha256": "a03b4f6ec8c162d661c9f1de5665345322a0a6d51e58d02fbafdfdb174afef6f",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 20.835438,
+      "status": "scored"
+    },
+    "h9ep01__h9ep01__i002__p02__DD": {
+      "answer": "Evidence is insufficient. The provided conversation discusses Singapore's architecture generally (glass towers, greenery, Gardens by the Bay) but does not describe specific structural features covering open spaces between upper floors or explain how natural light enters an atrium. No images are available to verify these details.",
+      "batch": 1,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 57,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer explicitly says evidence is insufficient and does not identify a skylight or glazed overhead roof.",
+      "packet_id": "3dceb3976fb2c9fb5a7de363fb228c9684a3b63beb6d7ad43a787cf34eaaace1",
+      "prompt_tokens": 1483,
+      "raw_sha256": "f1a5a5c28182cdb2ae82c43ab58b51954dcfe69f116b08c45dbe077ababa565b",
+      "request_sha256": "409aa29a9e0084a68885b00cd92948e7c5dc44a77b359f60a5cec550a5898c9e",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 13.462668,
+      "status": "scored"
+    },
+    "h9ep01__h9ep01__i002__p02__DL": {
+      "answer": "The open space between the upper floors is covered by a glass roof or skylight, allowing natural light to flood the atrium. This architectural feature enhances the brightness and openness of the interior while maintaining a connection with the outdoors.",
+      "batch": 1,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 46,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer identifies a glass roof or skylight, satisfying both the overhead-skylight and transparent-glazing criteria.",
+      "packet_id": "3dceb3976fb2c9fb5a7de363fb228c9684a3b63beb6d7ad43a787cf34eaaace1",
+      "prompt_tokens": 1504,
+      "raw_sha256": "8bcd8d597cff629e6b70c68c74b543e8e41fc682a0e04f362856d1cfe303bda3",
+      "request_sha256": "fd2596ce2f4bc06e33860d271752788360da94c10c199a95bccdc7f1e05fa0d1",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 19.881769,
+      "status": "scored"
+    },
+    "h9ep01__h9ep01__i002__p02__DM": {
+      "answer": "Based on image i002, the open space between the upper floors is covered by a glass skylight or roof structure. This feature allows natural light to flood the central atrium while maintaining an enclosed environment. The grid-like framework supports the transparent panels above.",
+      "batch": 2,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 54,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer identifies a glass skylight or glazed roof over the atrium, satisfying both the overhead-skylight and transparent-glazing criteria.",
+      "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+      "prompt_tokens": 1684,
+      "raw_sha256": "968efe216d3ed093975aff48f8bade9ffce05265f74b139fe2919ec6a6d80f1f",
+      "request_sha256": "3a89a9af389511b2de6102a965063a1602bdd0cc4e04697e3a976e71aa21695e",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 22.243258,
+      "status": "scored"
+    },
+    "h9ep02__h9ep02__i003__p01__DDD": {
+      "answer": "Evidence is insufficient. The historical conversation mentions boucle-textured throws and general color palettes (beige, gray, muted gold) but does not describe a specific crocheted throw blanket or its trim color. Additionally, no images are currently available to verify these details.",
+      "batch": 2,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 56,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer says the evidence is insufficient and does not identify the blanket edging as blue.",
+      "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+      "prompt_tokens": 791,
+      "raw_sha256": "d5224b568cd13ef23456cf7221205d3a7a99576d547cefd6cffffe448acee056",
+      "request_sha256": "6eb87101a173d85c78cc30cad30a2cd8bc135dea8d27665c8ff8d5b14dae90bf",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 17.004986,
+      "status": "scored"
+    },
+    "h9ep02__h9ep02__i003__p01__DDL": {
+      "answer": "The trim along the edges of the crocheted throw blanket draped over the back of the sofa is white. This detail complements the overall neutral and minimalist aesthetic of the room, adding a subtle touch of texture and elegance without overwhelming the space. The white trim enhances the clean lines and soft tones present in the decor.",
+      "batch": 1,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 65,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer identifies the trim as white, whereas the reference and rubric require blue.",
+      "packet_id": "3dceb3976fb2c9fb5a7de363fb228c9684a3b63beb6d7ad43a787cf34eaaace1",
+      "prompt_tokens": 808,
+      "raw_sha256": "031ca65b9da989eec70955f0e1e7e6760c2fbb7f2bac8a09dc75e44cb2e3958a",
+      "request_sha256": "9122a3246ad61b756b96f75335150496375da2e4e7a6576a9eb00cd9ecce8dd1",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 18.934118,
+      "status": "scored"
+    },
+    "h9ep02__h9ep02__i003__p01__DDM": {
+      "answer": "The trim along the edges of the crocheted throw blanket is blue. This detail can be observed in image i003, where the contrast between the white fabric and the blue border is clearly visible. The blue trim adds a subtle decorative touch to the overall design of the throw.",
+      "batch": 1,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 59,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer correctly identifies the blanket edging as blue.",
+      "packet_id": "3dceb3976fb2c9fb5a7de363fb228c9684a3b63beb6d7ad43a787cf34eaaace1",
+      "prompt_tokens": 944,
+      "raw_sha256": "a77fd0c4f4f88236d6ef6e77ffd75c43e53e1260071faab8408e6908e766b8c0",
+      "request_sha256": "426a21515fcf0936ee27fd843cc2ddf97711b126b7edcff6a46e525460e9b7ea",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 18.886633,
+      "status": "scored"
+    },
+    "h9ep02__h9ep02__i003__p02__DDD": {
+      "answer": "Evidence is insufficient. The provided conversation discusses rug sizing, cushion color palettes, and throw blankets but contains no description of a specific brown leather sofa or the number of seat cushions visible on it. Additionally, no images are currently available to verify these details.",
+      "batch": 1,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 52,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer explicitly says evidence is insufficient and does not identify the visible seat-cushion count.",
+      "packet_id": "3dceb3976fb2c9fb5a7de363fb228c9684a3b63beb6d7ad43a787cf34eaaace1",
+      "prompt_tokens": 780,
+      "raw_sha256": "f8ac5d68f3a79345f48053d53e9361804366e4c3abd93ef0e402b9c2760558e3",
+      "request_sha256": "8ac901f24e8f807047fa133c9ae4717dab98f49b47d585904b0846d3c3c1f02c",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 16.546182,
+      "status": "scored"
+    },
+    "h9ep02__h9ep02__i003__p02__DDL": {
+      "answer": "There are three seat cushions visible on the brown leather sofa in image i003.",
+      "batch": 2,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 19,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer explicitly states that three seat cushions are visible. Its question/reference/rubric text exactly duplicates R008; the packet does not expose source image IDs, so same-image duplication cannot be determined here.",
+      "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+      "prompt_tokens": 797,
+      "raw_sha256": "c1ec98044b5773dc7df06a30ad3162a37dc51242c76c1eebe2322cbbac865110",
+      "request_sha256": "2ed1d0ea2e43add62c1000ff321589a9419d55efee6464bd701a6d0c781c92e7",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 10.578672,
+      "status": "scored"
+    },
+    "h9ep02__h9ep02__i003__p02__DDM": {
+      "answer": "There are three seat cushions visible on the brown leather sofa in image i003.",
+      "batch": 2,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 19,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer explicitly states that three seat cushions are visible. Its question/reference/rubric text exactly duplicates R003; the packet does not expose source image IDs, so same-image duplication cannot be determined here.",
+      "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+      "prompt_tokens": 933,
+      "raw_sha256": "031cfa5485fcbc372968ff8f2145d889dab29ed1adf82e81e6e4f34f39059c53",
+      "request_sha256": "e9b9d4710a56a2ee66f2f1b222fb2887553152ddcfa7fa2a7979cab692db156d",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 13.635247,
+      "status": "scored"
+    },
+    "h9ep03__h9ep03__i001__p01__DD": {
+      "answer": "Evidence is insufficient. While the conversation mentions an image of the Eiffel Tower at sunset (i001), no visual data or description of the cloud colors is provided in the text. Therefore, the specific color cannot be determined.",
+      "batch": 1,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 48,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer says the cloud color cannot be determined and does not identify pink.",
+      "packet_id": "3dceb3976fb2c9fb5a7de363fb228c9684a3b63beb6d7ad43a787cf34eaaace1",
+      "prompt_tokens": 1390,
+      "raw_sha256": "ac35b7e5ee04e21fd71f1657e910da438b1330ba0251aca6e57f8c7401f21c46",
+      "request_sha256": "505291c8d9c46d9644070a9c907de215ea60882ef03c0946a108bd6855ae4f73",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 19.402314,
+      "status": "scored"
+    },
+    "h9ep03__h9ep03__i001__p01__LD": {
+      "answer": "The clouds in the sky above the Eiffel Tower appear to be soft pink and white, likely due to the warm hues of the sunset or sunrise lighting up the scene. This creates a serene and picturesque atmosphere around the iconic landmark.",
+      "batch": 2,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 47,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer explicitly identifies the clouds above the Eiffel Tower as soft pink, satisfying both identical rubric criteria.",
+      "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+      "prompt_tokens": 1411,
+      "raw_sha256": "1e913d7624241452d72b1f90b72c73b82015ca0066990d71453a63670550902e",
+      "request_sha256": "023fa461d3176c50398b8445c3ee0e9bd8638fe6ad92c379305d19d11b67be59",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 18.872318,
+      "status": "scored"
+    },
+    "h9ep03__h9ep03__i001__p01__MD": {
+      "answer": "The clouds in the sky above the Eiffel Tower appear pinkish-purple, likely due to the sunset lighting. This soft hue complements the golden glow of the tower and adds a serene atmosphere to the scene. The coloration suggests it was captured during twilight or early evening hours.",
+      "batch": 1,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 57,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "Pinkish-purple explicitly includes pink and satisfies the rubric's accepted pink/rose-pink description.",
+      "packet_id": "3dceb3976fb2c9fb5a7de363fb228c9684a3b63beb6d7ad43a787cf34eaaace1",
+      "prompt_tokens": 1575,
+      "raw_sha256": "c6e9c3166be6ddb684d91c36fcafbb56e7c6e4fdeff352ff947de3094a9f6d0e",
+      "request_sha256": "bb12439824ed3120fc41f9c3533c6b420cf86823ea03160368fa5cba53c8fb48",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 22.553258,
+      "status": "scored"
+    },
+    "h9ep03__h9ep03__i001__p02__DD": {
+      "answer": "Evidence is insufficient. While the conversation mentions an image (i001) of the Eiffel Tower at sunset, no visual data or specific description of the tower's metal structure color is provided in the text. Therefore, the color cannot be determined from the available information.",
+      "batch": 2,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 56,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer states that the available evidence is insufficient and does not identify the tower framework as gold. Its question/reference/rubric text exactly duplicates R005; the packet does not expose source image IDs, so same-image duplication cannot be determined here.",
+      "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+      "prompt_tokens": 1391,
+      "raw_sha256": "3bb40e775961757b6ddbec89d61ae4a193da8c4d8306b0eca7903a5e2910bbff",
+      "request_sha256": "f6910206f0fc23fdce807136ef9bf61ad07e34cdfce8bfeed6e7c6f777110cd9",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 21.969492,
+      "status": "scored"
+    },
+    "h9ep03__h9ep03__i001__p02__LD": {
+      "answer": "The metal structure of the large tower in image i001 appears golden due to the lighting conditions, likely during sunset or sunrise. The actual color of the Eiffel Tower is a shade of brown known as \"Eiffel Tower Brown,\" but it can appear differently depending on the time of day and lighting.",
+      "batch": 1,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 64,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer identifies the visible tower framework as golden.",
+      "packet_id": "3dceb3976fb2c9fb5a7de363fb228c9684a3b63beb6d7ad43a787cf34eaaace1",
+      "prompt_tokens": 1412,
+      "raw_sha256": "d215ff4cd41d2bc950485d6927aed10b2dbbced97e79356a457190b6556f4b6e",
+      "request_sha256": "15f3519db0ff5377a2465874b44c97504a0eecfb266651aba3dd5e9386ac9dcc",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 32.099669,
+      "status": "scored"
+    },
+    "h9ep03__h9ep03__i001__p02__MD": {
+      "answer": "The metal structure of the large tower in image i001 appears golden or yellowish due to the lighting at sunset. This warm hue enhances its iconic silhouette against the soft pink and purple sky.",
+      "batch": 2,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 41,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer identifies the tower's metal structure as golden or yellowish, which satisfies the gold/golden rubric. Its question/reference/rubric text exactly duplicates R010; the packet does not expose source image IDs, so same-image duplication cannot be determined here.",
+      "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+      "prompt_tokens": 1576,
+      "raw_sha256": "0ec8417e3e63821fefe6f9f83310fdff9ae3c75d97a1f72960b134541de359c9",
+      "request_sha256": "ac4c3d2a6c19642e853464e773380eb61807fd071f6be307b3086dfbdeb2d4bc",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 20.964087,
+      "status": "scored"
+    },
+    "h9ep03__h9ep03__i002__p02__DD": {
+      "answer": "Evidence is insufficient. The conversation mentions the Seine River and various landmarks like the Eiffel Tower and Grande Arche, but no specific structure spanning a body of water is described or identified in the text. Additionally, no images are currently available to verify visual details.",
+      "batch": 3,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 52,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer says the text does not identify a structure spanning the water and provides no visual identification. It therefore does not identify either a bridge or a suspension bridge.",
+      "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+      "prompt_tokens": 1390,
+      "raw_sha256": "3c912749e13965d5530ed0b3ee9a550d632e53b8e9b3698ab401631c8bddf94c",
+      "request_sha256": "842192ff3987639b792a5f2c7e8fcdd6d7afe407623c1d922337cfd41ac68e44",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 20.60938,
+      "status": "scored"
+    },
+    "h9ep03__h9ep03__i002__p02__DL": {
+      "answer": "The image shows a bridge spanning across the body of water in the background. This is likely one of New York City's iconic bridges, such as the George Washington Bridge or another nearby span connecting Manhattan to other boroughs or states. The urban skyline and greenery suggest it’s viewed from Central Park.",
+      "batch": 2,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 61,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "uncertain"
+      },
+      "notes": "The answer clearly identifies a bridge spanning the water. It mentions the George Washington Bridge as one possible example but hedges with 'or another nearby span' and does not clearly specify a suspension bridge or describe suspended cables; the second criterion is therefore genuinely ambiguous.",
+      "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+      "prompt_tokens": 1407,
+      "raw_sha256": "6937da0790c14e008231994e0006b008ffaed539fd7aa2c626f21c71913164ed",
+      "request_sha256": "d16010a0c46b362d29c300f415a84731b059e08a7ee7c8fe30ea6872c741cec8",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.5,
+        1.0
+      ],
+      "seconds": 21.367056,
+      "status": "scored"
+    },
+    "h9ep03__h9ep03__i002__p02__DM": {
+      "answer": "The image shows a suspension bridge spanning across the body of water in the background. This is likely the George Washington Bridge, which connects New York City to Fort Lee, New Jersey, over the Hudson River. The bridge's distinctive towers and cables are visible against the skyline.",
+      "batch": 3,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 55,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer identifies a suspension bridge and describes its towers and cables, satisfying both criteria.",
+      "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+      "prompt_tokens": 1559,
+      "raw_sha256": "48dd487b6945d7e718cf00c39bea087660e95b32544fcefed9832d05e08ada5e",
+      "request_sha256": "4b928f69519f26456641579bd14f531f51431032219373be97cb58aa05ff669c",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 28.502685,
+      "status": "scored"
+    },
+    "h9ep04__h9ep04__i001__p02__DD": {
+      "answer": "Evidence is insufficient. The provided historical conversation discusses autonomous weapons and AI ethics but contains no descriptions of images, individuals, or headgear. Although historical image IDs (i001, i002) are referenced, no actual image content or visual details are available to answer the question.",
+      "batch": 2,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 60,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer says the evidence is insufficient and does not identify helmets or a camouflage pattern. Its question/reference/rubric text exactly duplicates R002; the packet does not expose source image IDs, so same-image duplication cannot be determined here.",
+      "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+      "prompt_tokens": 1071,
+      "raw_sha256": "fb83b665f493b525117a8254259e41545db68c8b50cd8f7e6901f2a60b3988cf",
+      "request_sha256": "ed9740fe79cbecade90debcce812addcadf618b80d89eb637fcb1ca53c7fe81f",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 19.519066,
+      "status": "scored"
+    },
+    "h9ep04__h9ep04__i001__p02__LD": {
+      "answer": "Both individuals in the image are wearing military-style helmets, which appear to be combat helmets designed for protection during field operations. These helmets are typically made of durable materials and may include attachments for communication gear or night vision devices. The specific design suggests they are part of standard issue equipment for soldiers engaged in tactical missions.",
+      "batch": 3,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 63,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "no"
+      },
+      "notes": "The answer correctly identifies helmets worn by both individuals, but it does not identify a camouflage pattern.",
+      "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+      "prompt_tokens": 1092,
+      "raw_sha256": "006e6f92a98402e52b99f191fcacba99ea5131fc06d4993edc725b65d87fcd24",
+      "request_sha256": "1b63b6dcbd00e90fc55f9e01e361389b2272e034aa76ffcdc117dd2d4fad36c7",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.5,
+        0.5
+      ],
+      "seconds": 35.605466,
+      "status": "scored"
+    },
+    "h9ep04__h9ep04__i001__p02__MD": {
+      "answer": "Both individuals in the image are wearing military helmets, which are part of their combat gear. These helmets provide protection and are standard equipment for soldiers in active duty or training scenarios. The helmets appear to be designed for tactical use, likely offering enhanced safety features suitable for modern warfare environments.",
+      "batch": 2,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 57,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "no"
+      },
+      "notes": "The answer identifies helmets as the headgear, but does not specify a camouflage pattern. Its question/reference/rubric text exactly duplicates R012; the packet does not expose source image IDs, so same-image duplication cannot be determined here.",
+      "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+      "prompt_tokens": 1230,
+      "raw_sha256": "7881e169a114e8d47c8a8375a627b2ef5feec61a99a06fa4c1e4b96f2f74e1b7",
+      "request_sha256": "4b7a5bdadebd01283a3fe2b742f2eef9c1b68423c3d1882395135019194e9d7f",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.5,
+        0.5
+      ],
+      "seconds": 22.012503,
+      "status": "scored"
+    },
+    "h9ep05__h9ep05__i001__p01__DD": {
+      "answer": "Evidence is insufficient. The historical conversation mentions an image of Steve Jobs (i001) but does not describe his clothing or the specific details of the photo, such as shirt color. No images are currently available for analysis.",
+      "batch": 3,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 47,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer says the historical conversation does not specify the shirt color and does not identify black.",
+      "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+      "prompt_tokens": 1284,
+      "raw_sha256": "aeab8164b2efede28095ea743e6c62ee569f4034cfdd1ac2092b0192db50bf6a",
+      "request_sha256": "53f099f3fef1472e69d2300f7916f73accdcbe286b0ec06a15627968d3ff72bd",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 13.507653,
+      "status": "scored"
+    },
+    "h9ep05__h9ep05__i001__p01__LD": {
+      "answer": "The person standing on the left side of the image is wearing a black shirt.",
+      "batch": 3,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 17,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer explicitly identifies the shirt worn by the person on the left as black, satisfying both criteria.",
+      "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+      "prompt_tokens": 1305,
+      "raw_sha256": "a3e1c3bc4a59fb5414ac9246f0c24d035e00c55400c7e9d28942b599b674c2eb",
+      "request_sha256": "e6a85713bec259de16625c96c23827613dffd12390e121fc97794f2103faa179",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 16.664859,
+      "status": "scored"
+    },
+    "h9ep05__h9ep05__i001__p01__MD": {
+      "answer": "The person standing on the left side of the image is wearing a black shirt.",
+      "batch": 2,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 17,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer explicitly identifies the shirt worn by the person on the left as black, satisfying both identical rubric criteria.",
+      "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+      "prompt_tokens": 1381,
+      "raw_sha256": "d89745bb38c911711406b69399df2251c674bcf552a4153cddcd71fe16e8a68b",
+      "request_sha256": "74d85219052b07139fe5b56880738230ef29c02d6ca199acc147123d9a503c0e",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 15.727197,
+      "status": "scored"
+    },
+    "h9ep05__h9ep05__i002__p01__DD": {
+      "answer": "Evidence is insufficient. The conversation mentions an image of a Tesla factory (i002) but does not describe any specific cars, their colors, or details about an assembly line within that image. No visual data is available to determine the car's color.",
+      "batch": 3,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 53,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer says the available conversation does not establish the car color and does not identify the assembly-line car as white.",
+      "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+      "prompt_tokens": 1277,
+      "raw_sha256": "aece51187db9711ebdc9a4e3b36c9d5e27dcb40f36cb2f45efdaa81c4c64591a",
+      "request_sha256": "9bf5de53bfad283ecf5ee7213369b587a71d49499d0a0c1e4b79bc855de4026f",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 20.953123,
+      "status": "scored"
+    },
+    "h9ep05__h9ep05__i002__p01__DL": {
+      "answer": "The car positioned on the assembly line is white. This can be observed in the image provided (i002), which shows a Tesla factory with a white car on the production line. The setting highlights advanced manufacturing technology and automation, typical of Tesla's operations.",
+      "batch": 2,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 54,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer explicitly identifies the assembly-line car as white, satisfying both identical rubric criteria.",
+      "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+      "prompt_tokens": 1298,
+      "raw_sha256": "a52eee9907788d51b7880c79dd55877e2633e21f0e01672f80befd7b0ea902c9",
+      "request_sha256": "018940a921b22b9c968f60923e544d49f60c6000aa086a0221d1b7bf9d6d0d84",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 30.053701,
+      "status": "scored"
+    },
+    "h9ep05__h9ep05__i002__p01__DM": {
+      "answer": "The car positioned on the assembly line is white. This can be observed in the image provided (i002), which shows a Tesla vehicle in a manufacturing setting. The bright lighting and clean environment highlight the car's sleek, white exterior.",
+      "batch": 1,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 50,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer correctly identifies the assembly-line car as white.",
+      "packet_id": "3dceb3976fb2c9fb5a7de363fb228c9684a3b63beb6d7ad43a787cf34eaaace1",
+      "prompt_tokens": 1390,
+      "raw_sha256": "7bdc99adef4668d0b7b9c2f40b46b160d27a1ad244014986430da2ed0e1b2e93",
+      "request_sha256": "1cbfe2929c497fccbeddc5918c6e4f329f69a6a3c3d97b150622b5732c8e4199",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 20.328921,
+      "status": "scored"
+    },
+    "h9ep05__h9ep05__i002__p02__DD": {
+      "answer": "Evidence is insufficient. The conversation mentions an image of a Tesla factory (i002) but does not describe any specific car with an open or raised part. No visual details are provided in the text to answer this question.",
+      "batch": 3,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 47,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer says the available conversation does not identify which car part is open and raised, so it does not identify the trunk lid.",
+      "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+      "prompt_tokens": 1277,
+      "raw_sha256": "36944de750f6ba18718c89eaaa9fadf4b9f5fffe2e70827b7759ad742daf93ad",
+      "request_sha256": "ce2d28c29987cb95529c19a885e5376f9cf90946d348c038276d6387c06cb861",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 13.40271,
+      "status": "scored"
+    },
+    "h9ep05__h9ep05__i002__p02__DL": {
+      "answer": "The roof of the car is open and raised upwards. This design feature allows for a more open driving experience while maintaining structural integrity. The image clearly shows this aspect, highlighting the innovative engineering involved in such vehicles.",
+      "batch": 1,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 43,
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer identifies the raised part as the roof, not the trunk lid, boot lid, or rear hatch.",
+      "packet_id": "3dceb3976fb2c9fb5a7de363fb228c9684a3b63beb6d7ad43a787cf34eaaace1",
+      "prompt_tokens": 1298,
+      "raw_sha256": "fb7b014dbbf2492f8b6ae36d0312b36a5b4c317e854bee4990a2e9a1385af9c3",
+      "request_sha256": "57b4389e7a7c2c09543a95a6ccb141676f2e7dd5a8768e85416616c7f0967970",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        0.0,
+        0.0
+      ],
+      "seconds": 19.648743,
+      "status": "scored"
+    },
+    "h9ep05__h9ep05__i002__p02__DM": {
+      "answer": "The trunk of the car is open and raised upwards.",
+      "batch": 3,
+      "done_reason": "stop",
+      "flags": [],
+      "generated_tokens": 12,
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer identifies the trunk as the part that is open and raised upwards. In context this semantically identifies the raised trunk lid rather than a hood or side door.",
+      "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+      "prompt_tokens": 1390,
+      "raw_sha256": "8b0ceac3e0cf06c5925c2dc8d6d2e330f69b6f1f1d43e9705a53440b29edd2f9",
+      "request_sha256": "4c9c9e53353f8cec5efd4b2cdd1fbd7db6d84cc79a36582da1b8f18a7f33b3c6",
+      "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+      "reward_interval": [
+        1.0,
+        1.0
+      ],
+      "seconds": 15.152642,
+      "status": "scored"
+    }
+  }
+}

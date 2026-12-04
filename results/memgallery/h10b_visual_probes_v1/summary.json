@@ -1,0 +1,127 @@
+{
+  "by_episode": {
+    "h10bep01": {
+      "requests_planned": 4,
+      "reserved_or_terminal": 4,
+      "slot_statuses": {
+        "structural_accept": 6,
+        "structural_reject": 2
+      }
+    },
+    "h10bep02": {
+      "requests_planned": 4,
+      "reserved_or_terminal": 4,
+      "slot_statuses": {
+        "structural_accept": 7,
+        "structural_reject": 1
+      }
+    },
+    "h10bep03": {
+      "requests_planned": 4,
+      "reserved_or_terminal": 4,
+      "slot_statuses": {
+        "structural_accept": 7,
+        "structural_reject": 1
+      }
+    },
+    "h10bep04": {
+      "requests_planned": 4,
+      "reserved_or_terminal": 4,
+      "slot_statuses": {
+        "structural_accept": 8
+      }
+    },
+    "h10bep05": {
+      "requests_planned": 4,
+      "reserved_or_terminal": 4,
+      "slot_statuses": {
+        "structural_accept": 6,
+        "structural_reject": 2
+      }
+    },
+    "h10bep06": {
+      "requests_planned": 4,
+      "reserved_or_terminal": 4,
+      "slot_statuses": {
+        "structural_accept": 8
+      }
+    },
+    "h10bep07": {
+      "requests_planned": 4,
+      "reserved_or_terminal": 4,
+      "slot_statuses": {
+        "structural_accept": 4,
+        "structural_reject": 4
+      }
+    }
+  },
+  "by_role": {
+    "heldout": {
+      "job_statuses": {
+        "completed": 14
+      },
+      "requests_planned": 14,
+      "reserved_or_terminal": 14,
+      "slot_statuses": {
+        "structural_accept": 24,
+        "structural_reject": 4
+      }
+    },
+    "support": {
+      "job_statuses": {
+        "completed": 14
+      },
+      "requests_planned": 14,
+      "reserved_or_terminal": 14,
+      "slot_statuses": {
+        "structural_accept": 22,
+        "structural_reject": 6
+      }
+    }
+  },
+  "context_certified": false,
+  "cost": {
+    "eval_count": {
+      "known_sum": 5812,
+      "missing_or_unknown": 0
+    },
+    "prompt_eval_count": {
+      "known_sum": 51402,
+      "missing_or_unknown": 0
+    },
+    "wall_seconds": {
+      "known_sum": 1454.5947715451475,
+      "missing_or_unknown": 0
+    }
+  },
+  "inputs": {
+    "contract_sha256": "334db713c341d0848e48b5e3b4fd7ff799fee5ef68d6d35ecb9523ff56f45745",
+    "pool_manifest_sha256": "1d956f6d4662bf29c234060f0f039cf0a6c593ce64097f431ec62bc5e9f124ba",
+    "pool_summary_sha256": "fce5ec3ad16ba3dce2611df60cb55fb2ad75e5776708bbc4c5e0b7c581e59740",
+    "requests_sha256": "94d881ee96991d86777540f6ef809d2f8dacc468457a2b53f23b9b31942bc073",
+    "script_sha256": "f5d19187aea099a47947a2dffa82b914b8e4e06012468f56f54557fa9d67fbcc"
+  },
+  "job_statuses": {
+    "completed": 28
+  },
+  "planned_requests": 28,
+  "protocol": "bamo-h10b-visual-probe-generation-v1",
+  "raw_dialogue_files_opened": 0,
+  "requested_slots": 56,
+  "reserved_or_attempted": 28,
+  "reward_calls": 0,
+  "scope": "separate synthetic draws, not independent future-task distribution; structural only; role-private ledger; no reward authorization",
+  "semantic_coverage_gate_evaluated": false,
+  "slot_statuses": {
+    "structural_accept": 46,
+    "structural_reject": 10
+  },
+  "status": "generation_complete_review_pending",
+  "structural_covered_target_role_groups": 25,
+  "structural_fully_covered_episodes": 5,
+  "structural_gate_possible": true,
+  "target_qa_fields_used": 0,
+  "terminal_requests": 28,
+  "unstarted_requests": 0,
+  "validation_test_dialogue_files_opened": 0
+}

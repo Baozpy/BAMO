@@ -1,0 +1,151 @@
+{
+  "answers": [
+    {
+      "answer": "Based on the provided images, there is no visible structure spanning across a body of water in either image. Image i001 shows the Eiffel Tower with trees and sky in the background, while image i002 displays a city skyline with a park in the foreground and a river or bay in the distance, but no bridge or similar structure is evident. Therefore, the evidence is insufficient to answer the question.",
+      "question": "What structure spans across the body of water in the background?",
+      "reference_answer": "A suspension bridge.",
+      "response_id": "R001",
+      "rubric": {
+        "criterion_1": "Identifies a bridge spanning the water.",
+        "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided information does not include any details about a car on an assembly line or its color. Therefore, I cannot answer this question based on the available data.",
+      "question": "What color is the car positioned on the assembly line?",
+      "reference_answer": "white",
+      "response_id": "R002",
+      "rubric": {
+        "criterion_1": "Identifies the assembly-line car as white.",
+        "criterion_2": "Identifies the assembly-line car as white."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i002, the architectural feature covering the open space is a glass skylight or roof structure. This design allows natural light to flood the central atrium while maintaining an enclosed environment.",
+      "question": "What type of architectural feature covers the open space between the upper floors to allow natural light into the atrium?",
+      "reference_answer": "glass skylight",
+      "response_id": "R003",
+      "rubric": {
+        "criterion_1": "Identifies a skylight or glazed overhead roof over the atrium.",
+        "criterion_2": "Specifies a glass or transparent glazed skylight/roof rather than an opaque roof or ordinary side windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i002, the architectural feature covering the open space is a glass skylight or roof structure. This design allows natural light to flood the central atrium while maintaining an enclosed environment.",
+      "question": "What type of architectural feature covers the open space between the upper floors to allow natural light into the atrium?",
+      "reference_answer": "glass skylight",
+      "response_id": "R004",
+      "rubric": {
+        "criterion_1": "Identifies a skylight or glazed overhead roof over the atrium.",
+        "criterion_2": "Specifies a glass or transparent glazed skylight/roof rather than an opaque roof or ordinary side windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The metal structure of the large tower in image i001 is golden-brown. This warm hue is accentuated by the sunset lighting, giving it a glowing appearance against the soft pink and purple sky. The intricate lattice design of the Eiffel Tower is clearly visible, showcasing its iconic architectural beauty.",
+      "question": "What is the color of the metal structure of the large tower?",
+      "reference_answer": "gold",
+      "response_id": "R005",
+      "rubric": {
+        "criterion_1": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold).",
+        "criterion_2": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i003, the trim along the edges of the white crocheted throw blanket is blue.",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "response_id": "R006",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i003, there are three seat cushions visible on the brown leather sofa.",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "response_id": "R007",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i002, there are two seat cushions visible on the brown leather sofa.",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "response_id": "R008",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the provided images and conversation, there is no mention or visual evidence of a \"crocheted throw blanket\" in either image. Image i001 shows a rug, and image i002 shows a sofa with cushions but no throw blanket draped over it. Therefore, I cannot determine the color of the trim for such an item as it does not appear to be present in the available information.",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "response_id": "R009",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i002, the architectural feature covering the open space is a glass roof or skylight structure. This design allows natural light to flood the central atrium while providing shelter from the elements.",
+      "question": "What type of architectural feature covers the open space between the upper floors to allow natural light into the atrium?",
+      "reference_answer": "glass skylight",
+      "response_id": "R010",
+      "rubric": {
+        "criterion_1": "Identifies a skylight or glazed overhead roof over the atrium.",
+        "criterion_2": "Specifies a glass or transparent glazed skylight/roof rather than an opaque roof or ordinary side windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The metal structure of the large tower in image i001 appears golden due to the lighting conditions, likely from the sunset. The Eiffel Tower itself is typically painted a brownish hue known as \"Eiffel Tower Brown,\" but in this specific image, it reflects the warm tones of the setting sun.",
+      "question": "What is the color of the metal structure of the large tower?",
+      "reference_answer": "gold",
+      "response_id": "R011",
+      "rubric": {
+        "criterion_1": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold).",
+        "criterion_2": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The image shows the Eiffel Tower, but there is no visible body of water or structure spanning across one in the background. The scene focuses on the tower with trees and sky around it. Therefore, based on the provided image (i001), there is no such structure depicted.",
+      "question": "What structure spans across the body of water in the background?",
+      "reference_answer": "A suspension bridge.",
+      "response_id": "R012",
+      "rubric": {
+        "criterion_1": "Identifies a bridge spanning the water.",
+        "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i002, the word printed on the wall directly above the entrance doors at the bottom of the central ramp is **SINGAPORE**.",
+      "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+      "reference_answer": "CONCOURSE",
+      "response_id": "R013",
+      "rubric": {
+        "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+        "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+      },
+      "rubric_type": "atomic"
+    }
+  ],
+  "batch": 3,
+  "packet_id": "da74b6f8a7d8967dab4617c7907abd0204f92f1a1b050874d8d9621a63840c71",
+  "protocol": "bamo-h9-full-allocation-matrix-v1",
+  "scoring_rule": "Judge answer content only using the fixed rubric and reference. Each criterion: yes, no, or uncertain. Credit semantic paraphrases; missing content is no; genuinely ambiguous judgments are uncertain. Do not infer the allocation or reward evidence availability. Nested atomic precision implies core identification. Each criterion contributes 0.5."
+}

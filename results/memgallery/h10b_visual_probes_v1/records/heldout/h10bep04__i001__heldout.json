@@ -1,0 +1,82 @@
+{
+  "cost": {
+    "eval_count": 184,
+    "eval_duration": 30340208000,
+    "load_duration": 3518125,
+    "prompt_eval_count": 633,
+    "prompt_eval_duration": 268802000,
+    "total_duration": 30646348333,
+    "wall_seconds": 30.657982292003
+  },
+  "finished_at": "2026-12-03T10:46:24.171574+00:00",
+  "job": {
+    "asset": "h10bep04/original_images/i001.jpg",
+    "episode_alias": "h10bep04",
+    "image_id": "i001",
+    "job_id": "h10bep04__i001__heldout",
+    "original_bytes": 62370,
+    "original_sha256": "fb28996b7652cf9406ea284d8b24f903e11dfd414ff591ec5e5c925728095597",
+    "request_body_sha256": "5c0fc75a712a9ae3fac457c721ccd1b1b154bba2a5da1078edf0e1a00fac635c",
+    "requested_slots": 2,
+    "role": "heldout",
+    "seed": 1156127147,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:45:53.511338+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:46:24.162624Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 184,
+    "eval_duration": 30340208000,
+    "load_duration": 3518125,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What color are the leaves on the large tree branches framing the top left corner of the scene?\",\n    \"reference_answer\": \"red\",\n    \"scoring_key\": [\n      \"red\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The foliage in the upper-left quadrant shows distinct autumnal red and orange coloring.\"\n  },\n  \"p02\": {\n    \"question\": \"How many birds are flying in the sky above the mountains?\",\n    \"reference_answer\": \"seven\",\n    \"scoring_key\": [\n      \"seven\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"Counting the silhouettes against the sky in the upper right area reveals seven distinct birds.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 629,
+    "prompt_eval_count": 633,
+    "prompt_eval_duration": 268802000,
+    "total_duration": 30646348333
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What color are the leaves on the large tree branches framing the top left corner of the scene?",
+        "reference_answer": "red",
+        "scoring_key": [
+          "red"
+        ],
+        "status": "OK",
+        "visual_detail": "The foliage in the upper-left quadrant shows distinct autumnal red and orange coloring."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "How many birds are flying in the sky above the mountains?",
+        "reference_answer": "seven",
+        "scoring_key": [
+          "seven"
+        ],
+        "status": "OK",
+        "visual_detail": "Counting the silhouettes against the sky in the upper right area reveals seven distinct birds."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

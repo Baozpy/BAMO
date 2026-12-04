@@ -1,0 +1,42 @@
+{
+  "protocol": "bamo-h11d-cross-budget-acquisition-v1",
+  "status": "exact_acquisition_benchmark_complete",
+  "script_sha256": "f69f4248bdd7a8e6ea283c9a9d8a54cd04e33b2013b23cef2b696915ac4fc1dc",
+  "pins": {
+    "a": "49f3cf23391cf2353d1f266df3b6e8c8b9305f55710ef94386f02b47d74c7d27",
+    "c": "33308b94408e5318d4e23749ad7f9a8cc09353227b27c4663086546b2ef2d203",
+    "d": "881fc37c235eb52042ec0a70b2eef7150a57be1837750bb99d4d4c9dbe41cc31",
+    "cm": "ec738163aa1ea9916c9bcf2f65081b8ff0600b2614026a66c0e090bc8199bcf1",
+    "cs": "725bafd91ca853ce58503ef9646843af83cb059006807122dd26493fd12bed0d",
+    "dm": "cff23c67a01cd59c631b1e3be45c4b67f4425028d7a690837af43adc2acce584",
+    "ds": "a9ab91e8b2fb67dfc34cb63cca5237be65af277d319ef84f581863a85120f7d4"
+  },
+  "actual": {
+    "trace_runs": 40,
+    "acquisition_steps": 912,
+    "fresh_dense_checks": 40,
+    "decision_mismatches": 0,
+    "max_abs_objective_error": 2.220446049250313e-16,
+    "naive_kernel_evaluations": 603504,
+    "kernel_calls": 28262,
+    "candidates": 14712,
+    "pruned": 1543,
+    "selection_seconds": 9.63972621934954
+  },
+  "synthetic_cases": 13,
+  "synthetic_dense_checks": 6,
+  "model_calls": 0,
+  "target_qa_fields_used": 0,
+  "validation_test_dialogue_files_opened": 0,
+  "context_certified": false,
+  "limitations": [
+    "Exact one-step objective under original H11c discrete heuristic prior; not optimal multi-step acquisition.",
+    "Full original action universe and tie order retained; interval classes are symmetry of bounds, not of hidden rewards.",
+    "Four-count budget segments permit an exact one-cell row-class transition; cache eviction only adds recomputation.",
+    "Safe pruning is for acquisition actions, not permanent allocation deletion; numerical margin 1e-8, not formal interval arithmetic.",
+    "H9 trace replay is retrospective, not independent task evaluation; first-step dense timings are same-machine but not repeated latency benchmarks.",
+    "Synthetic tests evaluate one acquisition step; all-unknown to m=8, sparse discrete to m=5, heterogeneous to m=3; not real large-episode scalability.",
+    "Naive kernel evaluation count is logical candidate x four outcomes x positive-weight budgets, not actual dense batch invocations or FLOPs.",
+    "Worst case all rows and transitions differ; no polynomial-in-image-count guarantee. Bounded caches limit entries, not total process RSS."
+  ]
+}

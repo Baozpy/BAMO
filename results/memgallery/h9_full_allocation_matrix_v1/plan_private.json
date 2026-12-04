@@ -1,0 +1,2649 @@
+{
+  "allocation_rule": "For every validated probe, evaluate every D/L/M allocation state over all images in its episode; preserve the locked historical text and original image ordering.",
+  "batch_size": 13,
+  "calibration_rule": "For each validated probe: D...D, then target image alone at L=128 and M=512; all other images dropped.",
+  "cells": [
+    {
+      "allocation": "MM",
+      "cell_id": "h9ep01__h9ep01__i002__p01__MM",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 124236,
+      "probe_id": "h9ep01__i002__p01",
+      "prompt_bytes": 7196,
+      "quality_state": "M",
+      "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+      "reference_answer": "CONCOURSE",
+      "request_sha256": "6ade7e6996bac594a9cc9fc59dd0badf76873edb3e81566a954491ba3f310136",
+      "review_id": "B005",
+      "rubric": {
+        "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+        "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DL",
+      "cell_id": "h9ep01__h9ep01__i001__p02__DL",
+      "episode_alias": "h9ep01",
+      "image_count": 1,
+      "image_id": "i001",
+      "memory_bytes": 12411,
+      "probe_id": "h9ep01__i001__p02",
+      "prompt_bytes": 7140,
+      "quality_state": "D",
+      "question": "Which utensil is being used to lift noodles from the yellow plate?",
+      "reference_answer": "chopsticks",
+      "request_sha256": "4097db0a59149d6e01ec71e548a46c37d95b261f3630c9c9c6adcf960d6e51c1",
+      "review_id": "B014",
+      "rubric": {
+        "criterion_1": "Identifies chopsticks as the utensil used on the noodles.",
+        "criterion_2": "Identifies chopsticks as the utensil used on the noodles."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MDD",
+      "cell_id": "h9ep02__h9ep02__i003__p01__MDD",
+      "episode_alias": "h9ep02",
+      "image_count": 1,
+      "image_id": "i003",
+      "memory_bytes": 81444,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3396,
+      "quality_state": "D",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "28f0925c63bf10bdcebb6a2a958e791414f33a37d51bd346d63e8abe8efd41e9",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LL",
+      "cell_id": "h9ep03__h9ep03__i001__p01__LL",
+      "episode_alias": "h9ep03",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 14329,
+      "probe_id": "h9ep03__i001__p01",
+      "prompt_bytes": 6519,
+      "quality_state": "L",
+      "question": "What color are the clouds in the sky above the tower?",
+      "reference_answer": "pink",
+      "request_sha256": "78d3abe997bd303610aec214a76daed85b71c57745d804e92fdec6799b81a436",
+      "review_id": "B011",
+      "rubric": {
+        "criterion_1": "Identifies the clouds above the tower as pink, including rose pink.",
+        "criterion_2": "Identifies the clouds above the tower as pink, including rose pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LLM",
+      "cell_id": "h9ep02__h9ep02__i003__p02__LLM",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 53898,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3396,
+      "quality_state": "M",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "1d6807fccea57c0398df7aac20b12bc5e6e9f7b7b06d303c61f5a145f0a10820",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MM",
+      "cell_id": "h9ep03__h9ep03__i001__p01__MM",
+      "episode_alias": "h9ep03",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 102912,
+      "probe_id": "h9ep03__i001__p01",
+      "prompt_bytes": 6519,
+      "quality_state": "M",
+      "question": "What color are the clouds in the sky above the tower?",
+      "reference_answer": "pink",
+      "request_sha256": "3a49f2806e2a6277de0b2f251ab1fcaa6feade6439964d168e1f35e3702e0d46",
+      "review_id": "B011",
+      "rubric": {
+        "criterion_1": "Identifies the clouds above the tower as pink, including rose pink.",
+        "criterion_2": "Identifies the clouds above the tower as pink, including rose pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MM",
+      "cell_id": "h9ep05__h9ep05__i002__p02__MM",
+      "episode_alias": "h9ep05",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 61353,
+      "probe_id": "h9ep05__i002__p02",
+      "prompt_bytes": 6795,
+      "quality_state": "M",
+      "question": "Which part of the car is open and raised upwards?",
+      "reference_answer": "trunk lid",
+      "request_sha256": "ef97846666289f3befd435d7daf86ed5721ef2f2cec572025181e3d8a4970414",
+      "review_id": "B006",
+      "rubric": {
+        "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+        "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LM",
+      "cell_id": "h9ep01__h9ep01__i001__p02__LM",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 80690,
+      "probe_id": "h9ep01__i001__p02",
+      "prompt_bytes": 7161,
+      "quality_state": "L",
+      "question": "Which utensil is being used to lift noodles from the yellow plate?",
+      "reference_answer": "chopsticks",
+      "request_sha256": "570bebb57d4c383c32fc1c45412658d36b7cff211ad7d07c5bbaedfa07e7ce69",
+      "review_id": "B014",
+      "rubric": {
+        "criterion_1": "Identifies chopsticks as the utensil used on the noodles.",
+        "criterion_2": "Identifies chopsticks as the utensil used on the noodles."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "ML",
+      "cell_id": "h9ep03__h9ep03__i001__p02__ML",
+      "episode_alias": "h9ep03",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 46370,
+      "probe_id": "h9ep03__i001__p02",
+      "prompt_bytes": 6526,
+      "quality_state": "M",
+      "question": "What is the color of the metal structure of the large tower?",
+      "reference_answer": "gold",
+      "request_sha256": "1f96738d90679f29655855bbe056b760ef0c6608bf2b41df37fbd742517f1eff",
+      "review_id": "B002",
+      "rubric": {
+        "criterion_1": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold).",
+        "criterion_2": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LM",
+      "cell_id": "h9ep03__h9ep03__i002__p02__LM",
+      "episode_alias": "h9ep03",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 70871,
+      "probe_id": "h9ep03__i002__p02",
+      "prompt_bytes": 6530,
+      "quality_state": "M",
+      "question": "What structure spans across the body of water in the background?",
+      "reference_answer": "A suspension bridge.",
+      "request_sha256": "01cae88984937e18b0c9c8a0de06508a0e09ea2b2a0a985fbc4fd309e21845d5",
+      "review_id": "B013",
+      "rubric": {
+        "criterion_1": "Identifies a bridge spanning the water.",
+        "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LMM",
+      "cell_id": "h9ep02__h9ep02__i003__p01__LMM",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 86248,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3438,
+      "quality_state": "M",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "c4d67a6175eb7f40668374af74168205fece486d7a37f59666088d1843da291a",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LMD",
+      "cell_id": "h9ep02__h9ep02__i003__p02__LMD",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 45454,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3375,
+      "quality_state": "D",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "4a595b017e723bcb48edad4ad693287afe4554ed232774d4d1deb8d8739668d1",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MD",
+      "cell_id": "h9ep05__h9ep05__i002__p02__MD",
+      "episode_alias": "h9ep05",
+      "image_count": 1,
+      "image_id": "i002",
+      "memory_bytes": 18237,
+      "probe_id": "h9ep05__i002__p02",
+      "prompt_bytes": 6774,
+      "quality_state": "D",
+      "question": "Which part of the car is open and raised upwards?",
+      "reference_answer": "trunk lid",
+      "request_sha256": "84273d9c57b81f343ec85d4093bff0d21cbd9e8b74cb48bca7d8b06a0a1cec8a",
+      "review_id": "B006",
+      "rubric": {
+        "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+        "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DL",
+      "cell_id": "h9ep01__h9ep01__i001__p01__DL",
+      "episode_alias": "h9ep01",
+      "image_count": 1,
+      "image_id": "i001",
+      "memory_bytes": 12411,
+      "probe_id": "h9ep01__i001__p01",
+      "prompt_bytes": 7153,
+      "quality_state": "D",
+      "question": "What color is the spoon being held by the person on the left side of the image?",
+      "reference_answer": "pink",
+      "request_sha256": "e2237b84f4cb99f03fbe106113968907bae1f056fac333123f02dbff7f977eef",
+      "review_id": "B004",
+      "rubric": {
+        "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+        "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DLM",
+      "cell_id": "h9ep02__h9ep02__i003__p02__DLM",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 47647,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3375,
+      "quality_state": "M",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "9712b9ea681091163dee637fb00074a6b9b5d9a1bff6beebd0f2d97e8e7a3ac1",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LD",
+      "cell_id": "h9ep01__h9ep01__i002__p02__LD",
+      "episode_alias": "h9ep01",
+      "image_count": 1,
+      "image_id": "i002",
+      "memory_bytes": 12187,
+      "probe_id": "h9ep01__i002__p02",
+      "prompt_bytes": 7195,
+      "quality_state": "D",
+      "question": "What type of architectural feature covers the open space between the upper floors to allow natural light into the atrium?",
+      "reference_answer": "glass skylight",
+      "request_sha256": "3ef843556c24b3edd597eae2e2bf22b78322b08f73d79431b87a14a7c24b03ee",
+      "review_id": "B001",
+      "rubric": {
+        "criterion_1": "Identifies a skylight or glazed overhead roof over the atrium.",
+        "criterion_2": "Specifies a glass or transparent glazed skylight/roof rather than an opaque roof or ordinary side windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LL",
+      "cell_id": "h9ep05__h9ep05__i002__p02__LL",
+      "episode_alias": "h9ep05",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 15334,
+      "probe_id": "h9ep05__i002__p02",
+      "prompt_bytes": 6795,
+      "quality_state": "L",
+      "question": "Which part of the car is open and raised upwards?",
+      "reference_answer": "trunk lid",
+      "request_sha256": "6d4d398bb088b8a385cb64f1d42ee694ce63a9affffb047546190ea987f71008",
+      "review_id": "B006",
+      "rubric": {
+        "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+        "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LD",
+      "cell_id": "h9ep01__h9ep01__i002__p01__LD",
+      "episode_alias": "h9ep01",
+      "image_count": 1,
+      "image_id": "i002",
+      "memory_bytes": 12187,
+      "probe_id": "h9ep01__i002__p01",
+      "prompt_bytes": 7175,
+      "quality_state": "D",
+      "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+      "reference_answer": "CONCOURSE",
+      "request_sha256": "e70fcf50d2e513b6bcbc07026628ce379b03180cb2add95613e33c0606347c68",
+      "review_id": "B005",
+      "rubric": {
+        "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+        "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DMM",
+      "cell_id": "h9ep02__h9ep02__i003__p02__DMM",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 79997,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3375,
+      "quality_state": "M",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "f950511aafb58254ed44bd2deec4cd272768ac85de839b12dc15b0497ac4a4b1",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LL",
+      "cell_id": "h9ep01__h9ep01__i002__p02__LL",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 18641,
+      "probe_id": "h9ep01__i002__p02",
+      "prompt_bytes": 7216,
+      "quality_state": "L",
+      "question": "What type of architectural feature covers the open space between the upper floors to allow natural light into the atrium?",
+      "reference_answer": "glass skylight",
+      "request_sha256": "40bd2cc8d62711803a3368544c505f06381af329247d65e41e878927ebe347d7",
+      "review_id": "B001",
+      "rubric": {
+        "criterion_1": "Identifies a skylight or glazed overhead roof over the atrium.",
+        "criterion_2": "Specifies a glass or transparent glazed skylight/roof rather than an opaque roof or ordinary side windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LLL",
+      "cell_id": "h9ep02__h9ep02__i003__p02__LLL",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 16949,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3396,
+      "quality_state": "L",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "e6ecdf7ed611874c787e279ccce7a8419db03b105711e74cbc53a1441b5ff719",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "ML",
+      "cell_id": "h9ep01__h9ep01__i001__p02__ML",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 62187,
+      "probe_id": "h9ep01__i001__p02",
+      "prompt_bytes": 7161,
+      "quality_state": "M",
+      "question": "Which utensil is being used to lift noodles from the yellow plate?",
+      "reference_answer": "chopsticks",
+      "request_sha256": "4da3ec583faa41bb1eaf17f14709d86df7d6d6f30e6d6c95c1ad5d9506021d05",
+      "review_id": "B014",
+      "rubric": {
+        "criterion_1": "Identifies chopsticks as the utensil used on the noodles.",
+        "criterion_2": "Identifies chopsticks as the utensil used on the noodles."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LM",
+      "cell_id": "h9ep05__h9ep05__i002__p01__LM",
+      "episode_alias": "h9ep05",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 52588,
+      "probe_id": "h9ep05__i002__p01",
+      "prompt_bytes": 6800,
+      "quality_state": "M",
+      "question": "What color is the car positioned on the assembly line?",
+      "reference_answer": "white",
+      "request_sha256": "f636aa757aa7785cd67686b12e7bd8842a76cd5496e0491bd30d0143c7cb7b94",
+      "review_id": "B008",
+      "rubric": {
+        "criterion_1": "Identifies the assembly-line car as white.",
+        "criterion_2": "Identifies the assembly-line car as white."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DMD",
+      "cell_id": "h9ep02__h9ep02__i003__p01__DMD",
+      "episode_alias": "h9ep02",
+      "image_count": 1,
+      "image_id": "i003",
+      "memory_bytes": 39203,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3396,
+      "quality_state": "D",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "ce0552b3f0a2133127079222960f951edbe2ad4708ed0727ffc657ea500e80c0",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LLD",
+      "cell_id": "h9ep02__h9ep02__i003__p01__LLD",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 13104,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3417,
+      "quality_state": "D",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "f33f6d9935f7ae3095c208e695132cc67413b995168c7bc7fa79b02f0b99c376",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LM",
+      "cell_id": "h9ep05__h9ep05__i001__p01__LM",
+      "episode_alias": "h9ep05",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 52588,
+      "probe_id": "h9ep05__i001__p01",
+      "prompt_bytes": 6828,
+      "quality_state": "L",
+      "question": "What color is the shirt worn by the person standing on the left side of the image?",
+      "reference_answer": "black",
+      "request_sha256": "73e230f0a1135ea26718ea4e7439c1d30cdded637a4345a15d530f26ff47a946",
+      "review_id": "B010",
+      "rubric": {
+        "criterion_1": "Identifies the shirt color as black.",
+        "criterion_2": "Identifies the shirt color as black."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LM",
+      "cell_id": "h9ep01__h9ep01__i002__p02__LM",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 80690,
+      "probe_id": "h9ep01__i002__p02",
+      "prompt_bytes": 7216,
+      "quality_state": "M",
+      "question": "What type of architectural feature covers the open space between the upper floors to allow natural light into the atrium?",
+      "reference_answer": "glass skylight",
+      "request_sha256": "a79e4bb95ebf0a292b81db5d8492c5575cd9df4ba1cfa063e5b9d6236382a92e",
+      "review_id": "B001",
+      "rubric": {
+        "criterion_1": "Identifies a skylight or glazed overhead roof over the atrium.",
+        "criterion_2": "Specifies a glass or transparent glazed skylight/roof rather than an opaque roof or ordinary side windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LD",
+      "cell_id": "h9ep03__h9ep03__i002__p02__LD",
+      "episode_alias": "h9ep03",
+      "image_count": 1,
+      "image_id": "i002",
+      "memory_bytes": 9267,
+      "probe_id": "h9ep03__i002__p02",
+      "prompt_bytes": 6509,
+      "quality_state": "D",
+      "question": "What structure spans across the body of water in the background?",
+      "reference_answer": "A suspension bridge.",
+      "request_sha256": "d5269d29a0ca07653c0e9f4452890cde58835f6cda4e7ad5076176eeb5ae5cc5",
+      "review_id": "B013",
+      "rubric": {
+        "criterion_1": "Identifies a bridge spanning the water.",
+        "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LD",
+      "cell_id": "h9ep05__h9ep05__i002__p01__LD",
+      "episode_alias": "h9ep05",
+      "image_count": 1,
+      "image_id": "i002",
+      "memory_bytes": 9472,
+      "probe_id": "h9ep05__i002__p01",
+      "prompt_bytes": 6779,
+      "quality_state": "D",
+      "question": "What color is the car positioned on the assembly line?",
+      "reference_answer": "white",
+      "request_sha256": "01f860b2e4a5d5a05e3d8a2332b4f00bee128725ca2c8c0c36407b6d7b62a982",
+      "review_id": "B008",
+      "rubric": {
+        "criterion_1": "Identifies the assembly-line car as white.",
+        "criterion_2": "Identifies the assembly-line car as white."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MML",
+      "cell_id": "h9ep02__h9ep02__i003__p02__MML",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 122152,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3396,
+      "quality_state": "L",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "52e376e5c34b232360f6676bb4af1e6d2508dff0ca245a87e293119c2a57b45c",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LL",
+      "cell_id": "h9ep03__h9ep03__i001__p02__LL",
+      "episode_alias": "h9ep03",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 14329,
+      "probe_id": "h9ep03__i001__p02",
+      "prompt_bytes": 6526,
+      "quality_state": "L",
+      "question": "What is the color of the metal structure of the large tower?",
+      "reference_answer": "gold",
+      "request_sha256": "119b4979586d5236b0e8f91868ddc174978b59a3e888c1ae8c962dea88d2a464",
+      "review_id": "B002",
+      "rubric": {
+        "criterion_1": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold).",
+        "criterion_2": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "ML",
+      "cell_id": "h9ep01__h9ep01__i002__p02__ML",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 62187,
+      "probe_id": "h9ep01__i002__p02",
+      "prompt_bytes": 7216,
+      "quality_state": "L",
+      "question": "What type of architectural feature covers the open space between the upper floors to allow natural light into the atrium?",
+      "reference_answer": "glass skylight",
+      "request_sha256": "f1ea8daf9b082a0bd2f2a1aa2f5640a0df92171af90cf60f9075dd1cad73aaff",
+      "review_id": "B001",
+      "rubric": {
+        "criterion_1": "Identifies a skylight or glazed overhead roof over the atrium.",
+        "criterion_2": "Specifies a glass or transparent glazed skylight/roof rather than an opaque roof or ordinary side windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LL",
+      "cell_id": "h9ep03__h9ep03__i002__p02__LL",
+      "episode_alias": "h9ep03",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 14329,
+      "probe_id": "h9ep03__i002__p02",
+      "prompt_bytes": 6530,
+      "quality_state": "L",
+      "question": "What structure spans across the body of water in the background?",
+      "reference_answer": "A suspension bridge.",
+      "request_sha256": "715bc6296648a10b91e08b51d75afb23eca14105dc26f83d97e9fa11cfb83486",
+      "review_id": "B013",
+      "rubric": {
+        "criterion_1": "Identifies a bridge spanning the water.",
+        "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MMM",
+      "cell_id": "h9ep02__h9ep02__i003__p01__MMM",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 159101,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3438,
+      "quality_state": "M",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "86e61d999eb7b43546fd272820a37d38e8e5090f37bad236bb17d56c1a095dc8",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MLD",
+      "cell_id": "h9ep02__h9ep02__i003__p01__MLD",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 85957,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3417,
+      "quality_state": "D",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "2cd6653551a537dbc8a8956fbd75e80312567018fd0bfb1fb60eea13d31d99f3",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "ML",
+      "cell_id": "h9ep01__h9ep01__i002__p01__ML",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 62187,
+      "probe_id": "h9ep01__i002__p01",
+      "prompt_bytes": 7196,
+      "quality_state": "L",
+      "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+      "reference_answer": "CONCOURSE",
+      "request_sha256": "682778b5f977f873f789621d83361d1ed1534f0de41734d5537d102016118e3b",
+      "review_id": "B005",
+      "rubric": {
+        "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+        "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MM",
+      "cell_id": "h9ep01__h9ep01__i002__p02__MM",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 124236,
+      "probe_id": "h9ep01__i002__p02",
+      "prompt_bytes": 7216,
+      "quality_state": "M",
+      "question": "What type of architectural feature covers the open space between the upper floors to allow natural light into the atrium?",
+      "reference_answer": "glass skylight",
+      "request_sha256": "f67cf8b36f51c7ec28730d369314d95e5a5845af79112ac433cbe601863eaa15",
+      "review_id": "B001",
+      "rubric": {
+        "criterion_1": "Identifies a skylight or glazed overhead roof over the atrium.",
+        "criterion_2": "Specifies a glass or transparent glazed skylight/roof rather than an opaque roof or ordinary side windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MM",
+      "cell_id": "h9ep03__h9ep03__i001__p02__MM",
+      "episode_alias": "h9ep03",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 102912,
+      "probe_id": "h9ep03__i001__p02",
+      "prompt_bytes": 6526,
+      "quality_state": "M",
+      "question": "What is the color of the metal structure of the large tower?",
+      "reference_answer": "gold",
+      "request_sha256": "56680eeb069aadb793112b3cdcd5854591ca3a4f4501342e7c1ee4cb27c1cd8d",
+      "review_id": "B002",
+      "rubric": {
+        "criterion_1": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold).",
+        "criterion_2": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LLD",
+      "cell_id": "h9ep02__h9ep02__i003__p02__LLD",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 13104,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3375,
+      "quality_state": "D",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "4e58b009136bb51470a953ab82f8351a0dd4205013af6318de3fdf8156d976f2",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LDL",
+      "cell_id": "h9ep02__h9ep02__i003__p01__LDL",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 12436,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3417,
+      "quality_state": "L",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "7b156c69a2be77465262f36b97fa568bc8231ffadb980a5c5dd7715c4fff9417",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DML",
+      "cell_id": "h9ep02__h9ep02__i003__p02__DML",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 43048,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3375,
+      "quality_state": "L",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "a0036492700b52adf10c1b6e37bd15e995461d17e5f2ba6dd4ac05efe0cd2fcb",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DL",
+      "cell_id": "h9ep05__h9ep05__i001__p01__DL",
+      "episode_alias": "h9ep05",
+      "image_count": 1,
+      "image_id": "i001",
+      "memory_bytes": 11694,
+      "probe_id": "h9ep05__i001__p01",
+      "prompt_bytes": 6807,
+      "quality_state": "D",
+      "question": "What color is the shirt worn by the person standing on the left side of the image?",
+      "reference_answer": "black",
+      "request_sha256": "1047fe344323ecf59a7b278b8520ef35d31abc473c83d963fc568498c5b90166",
+      "review_id": "B010",
+      "rubric": {
+        "criterion_1": "Identifies the shirt color as black.",
+        "criterion_2": "Identifies the shirt color as black."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LM",
+      "cell_id": "h9ep05__h9ep05__i002__p02__LM",
+      "episode_alias": "h9ep05",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 52588,
+      "probe_id": "h9ep05__i002__p02",
+      "prompt_bytes": 6795,
+      "quality_state": "M",
+      "question": "Which part of the car is open and raised upwards?",
+      "reference_answer": "trunk lid",
+      "request_sha256": "c5eb9084c2a8e0817cdd309eef2b5dbfdb881796857613734d82840603686344",
+      "review_id": "B006",
+      "rubric": {
+        "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+        "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DMD",
+      "cell_id": "h9ep02__h9ep02__i003__p02__DMD",
+      "episode_alias": "h9ep02",
+      "image_count": 1,
+      "image_id": "i003",
+      "memory_bytes": 39203,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3354,
+      "quality_state": "D",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "f132a8bcea0cd1580be53ef88e92aecd4105bd3c77b66b7240740d793af13d1e",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MDM",
+      "cell_id": "h9ep02__h9ep02__i003__p02__MDM",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 122238,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3375,
+      "quality_state": "M",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "0081ffe78c7d1c6153b889a74794e1c5169ce0b506af07b83ed149a58851ee96",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LMD",
+      "cell_id": "h9ep02__h9ep02__i003__p01__LMD",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 45454,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3417,
+      "quality_state": "D",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "5de6a0b6063d062f8bab4b09295ca088bdd245dbd5a777e5fb355c7cc89cdb53",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DM",
+      "cell_id": "h9ep04__h9ep04__i001__p02__DM",
+      "episode_alias": "h9ep04",
+      "image_count": 1,
+      "image_id": "i001",
+      "memory_bytes": 19799,
+      "probe_id": "h9ep04__i001__p02",
+      "prompt_bytes": 5264,
+      "quality_state": "D",
+      "question": "What type of headgear is worn by both individuals in the image?",
+      "reference_answer": "Both individuals are wearing camouflage helmets.",
+      "request_sha256": "11614cfc4848718805c1944e6b16720e48e8ea8309c4eb1dd7ff4f4a968a858a",
+      "review_id": "B015",
+      "rubric": {
+        "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+        "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LL",
+      "cell_id": "h9ep01__h9ep01__i001__p02__LL",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 18641,
+      "probe_id": "h9ep01__i001__p02",
+      "prompt_bytes": 7161,
+      "quality_state": "L",
+      "question": "Which utensil is being used to lift noodles from the yellow plate?",
+      "reference_answer": "chopsticks",
+      "request_sha256": "17d2b3244b19416b1d8336d69c3f60e0b088d16efc6dea233ff9a4f73894eb22",
+      "review_id": "B014",
+      "rubric": {
+        "criterion_1": "Identifies chopsticks as the utensil used on the noodles.",
+        "criterion_2": "Identifies chopsticks as the utensil used on the noodles."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LM",
+      "cell_id": "h9ep04__h9ep04__i001__p02__LM",
+      "episode_alias": "h9ep04",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 26049,
+      "probe_id": "h9ep04__i001__p02",
+      "prompt_bytes": 5285,
+      "quality_state": "L",
+      "question": "What type of headgear is worn by both individuals in the image?",
+      "reference_answer": "Both individuals are wearing camouflage helmets.",
+      "request_sha256": "d2fa9f16074fa094a33076ab92e27f3bda4197dee9a47e528c144eaec0acfe5f",
+      "review_id": "B015",
+      "rubric": {
+        "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+        "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LD",
+      "cell_id": "h9ep05__h9ep05__i002__p02__LD",
+      "episode_alias": "h9ep05",
+      "image_count": 1,
+      "image_id": "i002",
+      "memory_bytes": 9472,
+      "probe_id": "h9ep05__i002__p02",
+      "prompt_bytes": 6774,
+      "quality_state": "D",
+      "question": "Which part of the car is open and raised upwards?",
+      "reference_answer": "trunk lid",
+      "request_sha256": "f813423e54de85d5dd1f61e1fc98fdca836a5be9ad2a1354863f31d5ea85425c",
+      "review_id": "B006",
+      "rubric": {
+        "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+        "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DL",
+      "cell_id": "h9ep04__h9ep04__i001__p02__DL",
+      "episode_alias": "h9ep04",
+      "image_count": 1,
+      "image_id": "i001",
+      "memory_bytes": 7515,
+      "probe_id": "h9ep04__i001__p02",
+      "prompt_bytes": 5264,
+      "quality_state": "D",
+      "question": "What type of headgear is worn by both individuals in the image?",
+      "reference_answer": "Both individuals are wearing camouflage helmets.",
+      "request_sha256": "286b1d6cd1860926b96678ccc5e85c1708eb9541710ee2306415693cdbb7dadb",
+      "review_id": "B015",
+      "rubric": {
+        "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+        "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "ML",
+      "cell_id": "h9ep05__h9ep05__i002__p01__ML",
+      "episode_alias": "h9ep05",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 24099,
+      "probe_id": "h9ep05__i002__p01",
+      "prompt_bytes": 6800,
+      "quality_state": "L",
+      "question": "What color is the car positioned on the assembly line?",
+      "reference_answer": "white",
+      "request_sha256": "e3afd84fea9789044e7220401338cd7b44d8ca8fc642c9aac37e2dda662fae1d",
+      "review_id": "B008",
+      "rubric": {
+        "criterion_1": "Identifies the assembly-line car as white.",
+        "criterion_2": "Identifies the assembly-line car as white."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LL",
+      "cell_id": "h9ep01__h9ep01__i001__p01__LL",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 18641,
+      "probe_id": "h9ep01__i001__p01",
+      "prompt_bytes": 7174,
+      "quality_state": "L",
+      "question": "What color is the spoon being held by the person on the left side of the image?",
+      "reference_answer": "pink",
+      "request_sha256": "9b6dd3cb139080c570ff0c063525a95ea08fde60eb23e5ea13ae4a58cc86dc35",
+      "review_id": "B004",
+      "rubric": {
+        "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+        "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DLM",
+      "cell_id": "h9ep02__h9ep02__i003__p01__DLM",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 47647,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3417,
+      "quality_state": "M",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "cbc6372e22ca360ffd34df69a8d61160b99e063827413c45a992fb8304426c37",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LM",
+      "cell_id": "h9ep01__h9ep01__i002__p01__LM",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 80690,
+      "probe_id": "h9ep01__i002__p01",
+      "prompt_bytes": 7196,
+      "quality_state": "M",
+      "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+      "reference_answer": "CONCOURSE",
+      "request_sha256": "555175d9d03b514c632f8378d0ebd53aad9c990d354ea063058656f7e25fd6c9",
+      "review_id": "B005",
+      "rubric": {
+        "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+        "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LML",
+      "cell_id": "h9ep02__h9ep02__i003__p02__LML",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 49299,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3396,
+      "quality_state": "L",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "60c27261d07b8788f1f6fc3c68d72e57dc0144d35699a14ef7c4d165fdc59d89",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DLD",
+      "cell_id": "h9ep02__h9ep02__i003__p01__DLD",
+      "episode_alias": "h9ep02",
+      "image_count": 1,
+      "image_id": "i003",
+      "memory_bytes": 6853,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3396,
+      "quality_state": "D",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "e9212d4f84b2ad771d9f0dccddd0b2f2dfcc3ab5f36863c4498bb42b33c24e0d",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LML",
+      "cell_id": "h9ep02__h9ep02__i003__p01__LML",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 49299,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3438,
+      "quality_state": "L",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "224dbc43ddf30fc5d093c838c321cc30e8cedecbdd47c1da2f97cfa2366949ee",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MD",
+      "cell_id": "h9ep01__h9ep01__i002__p01__MD",
+      "episode_alias": "h9ep01",
+      "image_count": 1,
+      "image_id": "i002",
+      "memory_bytes": 55733,
+      "probe_id": "h9ep01__i002__p01",
+      "prompt_bytes": 7175,
+      "quality_state": "D",
+      "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+      "reference_answer": "CONCOURSE",
+      "request_sha256": "6d473fb3d346bf47e6415925100212a88f528543a998cff9249a0cabaf3b1d85",
+      "review_id": "B005",
+      "rubric": {
+        "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+        "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DM",
+      "cell_id": "h9ep01__h9ep01__i001__p01__DM",
+      "episode_alias": "h9ep01",
+      "image_count": 1,
+      "image_id": "i001",
+      "memory_bytes": 74460,
+      "probe_id": "h9ep01__i001__p01",
+      "prompt_bytes": 7153,
+      "quality_state": "D",
+      "question": "What color is the spoon being held by the person on the left side of the image?",
+      "reference_answer": "pink",
+      "request_sha256": "6c8f8f9d2aefa42277bba7f1dadbc472ff43eb3f9c26db9951410aec0c00eca7",
+      "review_id": "B004",
+      "rubric": {
+        "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+        "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "ML",
+      "cell_id": "h9ep05__h9ep05__i002__p02__ML",
+      "episode_alias": "h9ep05",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 24099,
+      "probe_id": "h9ep05__i002__p02",
+      "prompt_bytes": 6795,
+      "quality_state": "L",
+      "question": "Which part of the car is open and raised upwards?",
+      "reference_answer": "trunk lid",
+      "request_sha256": "850c96bf0247b3ff184750cb760171f467877093742be7c2217cedc2e0bb0bf5",
+      "review_id": "B006",
+      "rubric": {
+        "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+        "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "ML",
+      "cell_id": "h9ep03__h9ep03__i002__p02__ML",
+      "episode_alias": "h9ep03",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 46370,
+      "probe_id": "h9ep03__i002__p02",
+      "prompt_bytes": 6530,
+      "quality_state": "L",
+      "question": "What structure spans across the body of water in the background?",
+      "reference_answer": "A suspension bridge.",
+      "request_sha256": "1cc07155435148a6f551203c96638a1629faa031b2df7e0aa439bed23142ad8e",
+      "review_id": "B013",
+      "rubric": {
+        "criterion_1": "Identifies a bridge spanning the water.",
+        "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LM",
+      "cell_id": "h9ep01__h9ep01__i001__p01__LM",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 80690,
+      "probe_id": "h9ep01__i001__p01",
+      "prompt_bytes": 7174,
+      "quality_state": "L",
+      "question": "What color is the spoon being held by the person on the left side of the image?",
+      "reference_answer": "pink",
+      "request_sha256": "d9c23d33829829f1c0d78f20f6b30a3c731862dc553899a2169bf948f63dcb1d",
+      "review_id": "B004",
+      "rubric": {
+        "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+        "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MM",
+      "cell_id": "h9ep04__h9ep04__i001__p02__MM",
+      "episode_alias": "h9ep04",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 66347,
+      "probe_id": "h9ep04__i001__p02",
+      "prompt_bytes": 5285,
+      "quality_state": "M",
+      "question": "What type of headgear is worn by both individuals in the image?",
+      "reference_answer": "Both individuals are wearing camouflage helmets.",
+      "request_sha256": "094efeb5f30252a3ac0c6b60af385f896af16d5138acec2821ca8e54c1bd8738",
+      "review_id": "B015",
+      "rubric": {
+        "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+        "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LLM",
+      "cell_id": "h9ep02__h9ep02__i003__p01__LLM",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 53898,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3438,
+      "quality_state": "M",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "48e7ff6800aacb850d5743c0371900afb7687a3105ee6bc436858c07e885ab48",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DML",
+      "cell_id": "h9ep02__h9ep02__i003__p01__DML",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 43048,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3417,
+      "quality_state": "L",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "6772774a89e16e6227b3d39b00105dc820dcd0d0d8692a0dcfbd12ca8a272897",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LDM",
+      "cell_id": "h9ep02__h9ep02__i003__p01__LDM",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 49385,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3417,
+      "quality_state": "M",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "9893717450d86c2ee6837effcc9f67e9ddf5b49a8da1d160a69edc956d9af7e7",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "ML",
+      "cell_id": "h9ep01__h9ep01__i001__p01__ML",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 62187,
+      "probe_id": "h9ep01__i001__p01",
+      "prompt_bytes": 7174,
+      "quality_state": "M",
+      "question": "What color is the spoon being held by the person on the left side of the image?",
+      "reference_answer": "pink",
+      "request_sha256": "e6c5f2535e05357bece7673fc1e665146c3e79ef6b8a56d48199bd5fe129a66c",
+      "review_id": "B004",
+      "rubric": {
+        "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+        "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MDL",
+      "cell_id": "h9ep02__h9ep02__i003__p01__MDL",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 85289,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3417,
+      "quality_state": "L",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "92d35cefd5fb5f13812044c917d8a8261e297991950fd7a7f1d89118a6f7463a",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MDL",
+      "cell_id": "h9ep02__h9ep02__i003__p02__MDL",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 85289,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3375,
+      "quality_state": "L",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "accd77644449613914e7f71523406e46aa844aca1938a2d1686762ff04ac2229",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DM",
+      "cell_id": "h9ep05__h9ep05__i001__p01__DM",
+      "episode_alias": "h9ep05",
+      "image_count": 1,
+      "image_id": "i001",
+      "memory_bytes": 48948,
+      "probe_id": "h9ep05__i001__p01",
+      "prompt_bytes": 6807,
+      "quality_state": "D",
+      "question": "What color is the shirt worn by the person standing on the left side of the image?",
+      "reference_answer": "black",
+      "request_sha256": "8da434d8c398bbb937c6d7effafd1096b3cd179e679b6fe8cef3aae73888d83a",
+      "review_id": "B010",
+      "rubric": {
+        "criterion_1": "Identifies the shirt color as black.",
+        "criterion_2": "Identifies the shirt color as black."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LL",
+      "cell_id": "h9ep05__h9ep05__i002__p01__LL",
+      "episode_alias": "h9ep05",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 15334,
+      "probe_id": "h9ep05__i002__p01",
+      "prompt_bytes": 6800,
+      "quality_state": "L",
+      "question": "What color is the car positioned on the assembly line?",
+      "reference_answer": "white",
+      "request_sha256": "82924ffa78fcaab748d91c9371b76bcfae50f4ff94bf759d317fc4d09d0db9c9",
+      "review_id": "B008",
+      "rubric": {
+        "criterion_1": "Identifies the assembly-line car as white.",
+        "criterion_2": "Identifies the assembly-line car as white."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DM",
+      "cell_id": "h9ep03__h9ep03__i001__p02__DM",
+      "episode_alias": "h9ep03",
+      "image_count": 1,
+      "image_id": "i001",
+      "memory_bytes": 67060,
+      "probe_id": "h9ep03__i001__p02",
+      "prompt_bytes": 6505,
+      "quality_state": "D",
+      "question": "What is the color of the metal structure of the large tower?",
+      "reference_answer": "gold",
+      "request_sha256": "5e6ba698d5c2f5d5729f2c3f0ccdbefdca9236c915af31e3c4fdcee7b90ee911",
+      "review_id": "B002",
+      "rubric": {
+        "criterion_1": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold).",
+        "criterion_2": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LM",
+      "cell_id": "h9ep03__h9ep03__i001__p01__LM",
+      "episode_alias": "h9ep03",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 70871,
+      "probe_id": "h9ep03__i001__p01",
+      "prompt_bytes": 6519,
+      "quality_state": "L",
+      "question": "What color are the clouds in the sky above the tower?",
+      "reference_answer": "pink",
+      "request_sha256": "68f009209b243939f865ead635ddb687a811ce5163e7a1d3d9ad4fee1902179e",
+      "review_id": "B011",
+      "rubric": {
+        "criterion_1": "Identifies the clouds above the tower as pink, including rose pink.",
+        "criterion_2": "Identifies the clouds above the tower as pink, including rose pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "ML",
+      "cell_id": "h9ep05__h9ep05__i001__p01__ML",
+      "episode_alias": "h9ep05",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 24099,
+      "probe_id": "h9ep05__i001__p01",
+      "prompt_bytes": 6828,
+      "quality_state": "M",
+      "question": "What color is the shirt worn by the person standing on the left side of the image?",
+      "reference_answer": "black",
+      "request_sha256": "088d2a08e9e2dfcbc274b8beee1ddbdf02a2c998dcca2f85299e199e33c78e1d",
+      "review_id": "B010",
+      "rubric": {
+        "criterion_1": "Identifies the shirt color as black.",
+        "criterion_2": "Identifies the shirt color as black."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "ML",
+      "cell_id": "h9ep04__h9ep04__i001__p02__ML",
+      "episode_alias": "h9ep04",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 54063,
+      "probe_id": "h9ep04__i001__p02",
+      "prompt_bytes": 5285,
+      "quality_state": "M",
+      "question": "What type of headgear is worn by both individuals in the image?",
+      "reference_answer": "Both individuals are wearing camouflage helmets.",
+      "request_sha256": "5b799a0db55bfe15dc6beff989aa8da41cd4b564efcdcb5302c731eb726879f4",
+      "review_id": "B015",
+      "rubric": {
+        "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+        "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "ML",
+      "cell_id": "h9ep03__h9ep03__i001__p01__ML",
+      "episode_alias": "h9ep03",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 46370,
+      "probe_id": "h9ep03__i001__p01",
+      "prompt_bytes": 6519,
+      "quality_state": "M",
+      "question": "What color are the clouds in the sky above the tower?",
+      "reference_answer": "pink",
+      "request_sha256": "ddabe77092dc8da4a470ee13f559bd6222b3e8119f88df1d8d5882a0dac22241",
+      "review_id": "B011",
+      "rubric": {
+        "criterion_1": "Identifies the clouds above the tower as pink, including rose pink.",
+        "criterion_2": "Identifies the clouds above the tower as pink, including rose pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LM",
+      "cell_id": "h9ep03__h9ep03__i001__p02__LM",
+      "episode_alias": "h9ep03",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 70871,
+      "probe_id": "h9ep03__i001__p02",
+      "prompt_bytes": 6526,
+      "quality_state": "L",
+      "question": "What is the color of the metal structure of the large tower?",
+      "reference_answer": "gold",
+      "request_sha256": "93e75388c7cec01118f908dda508d6cc5c26cfc7e39acd5a92e3b974a4cabc62",
+      "review_id": "B002",
+      "rubric": {
+        "criterion_1": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold).",
+        "criterion_2": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MMD",
+      "cell_id": "h9ep02__h9ep02__i003__p01__MMD",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 118307,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3417,
+      "quality_state": "D",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "40a11a84a4862cff7bf11defb329e262e675e05e39a50f585374bf3e6ee0a898",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MLL",
+      "cell_id": "h9ep02__h9ep02__i003__p01__MLL",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 89802,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3438,
+      "quality_state": "L",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "5a4fc32060975fbe4a5d080d4cc602eeefef7e45c7d73d0b20bdc89a16bb74a2",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MD",
+      "cell_id": "h9ep05__h9ep05__i002__p01__MD",
+      "episode_alias": "h9ep05",
+      "image_count": 1,
+      "image_id": "i002",
+      "memory_bytes": 18237,
+      "probe_id": "h9ep05__i002__p01",
+      "prompt_bytes": 6779,
+      "quality_state": "D",
+      "question": "What color is the car positioned on the assembly line?",
+      "reference_answer": "white",
+      "request_sha256": "fa98c35ce0fbc6261b7a9e7df10b91861362ec60192e0328061c325bcd1ec8c5",
+      "review_id": "B008",
+      "rubric": {
+        "criterion_1": "Identifies the assembly-line car as white.",
+        "criterion_2": "Identifies the assembly-line car as white."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MM",
+      "cell_id": "h9ep01__h9ep01__i001__p01__MM",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 124236,
+      "probe_id": "h9ep01__i001__p01",
+      "prompt_bytes": 7174,
+      "quality_state": "M",
+      "question": "What color is the spoon being held by the person on the left side of the image?",
+      "reference_answer": "pink",
+      "request_sha256": "8033bd767ed2fb94992d35af2db39ec5d53c89d5162770df1c5e356fc32ae6a0",
+      "review_id": "B004",
+      "rubric": {
+        "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+        "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DM",
+      "cell_id": "h9ep03__h9ep03__i001__p01__DM",
+      "episode_alias": "h9ep03",
+      "image_count": 1,
+      "image_id": "i001",
+      "memory_bytes": 67060,
+      "probe_id": "h9ep03__i001__p01",
+      "prompt_bytes": 6498,
+      "quality_state": "D",
+      "question": "What color are the clouds in the sky above the tower?",
+      "reference_answer": "pink",
+      "request_sha256": "012fc9c70df8f6838dd8cb2b248ed92abfea56271867d97fe9f1cf98ba4fa13e",
+      "review_id": "B011",
+      "rubric": {
+        "criterion_1": "Identifies the clouds above the tower as pink, including rose pink.",
+        "criterion_2": "Identifies the clouds above the tower as pink, including rose pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LL",
+      "cell_id": "h9ep01__h9ep01__i002__p01__LL",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 18641,
+      "probe_id": "h9ep01__i002__p01",
+      "prompt_bytes": 7196,
+      "quality_state": "L",
+      "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+      "reference_answer": "CONCOURSE",
+      "request_sha256": "dfaba188a7ee231822af6f6521e74bbfe80550162bc53249a7e407d3f833cc16",
+      "review_id": "B005",
+      "rubric": {
+        "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+        "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LMM",
+      "cell_id": "h9ep02__h9ep02__i003__p02__LMM",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 86248,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3396,
+      "quality_state": "M",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "81dc73d98c09de6aeda279313e189d67597dc5de0b3a5d121ce0b86fd6d03f5c",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DL",
+      "cell_id": "h9ep03__h9ep03__i001__p01__DL",
+      "episode_alias": "h9ep03",
+      "image_count": 1,
+      "image_id": "i001",
+      "memory_bytes": 10518,
+      "probe_id": "h9ep03__i001__p01",
+      "prompt_bytes": 6498,
+      "quality_state": "D",
+      "question": "What color are the clouds in the sky above the tower?",
+      "reference_answer": "pink",
+      "request_sha256": "79b873a3cf8db5661914af5728f347e5addb5caba36a4e43d06af1ba50e96602",
+      "review_id": "B011",
+      "rubric": {
+        "criterion_1": "Identifies the clouds above the tower as pink, including rose pink.",
+        "criterion_2": "Identifies the clouds above the tower as pink, including rose pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MM",
+      "cell_id": "h9ep03__h9ep03__i002__p02__MM",
+      "episode_alias": "h9ep03",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 102912,
+      "probe_id": "h9ep03__i002__p02",
+      "prompt_bytes": 6530,
+      "quality_state": "M",
+      "question": "What structure spans across the body of water in the background?",
+      "reference_answer": "A suspension bridge.",
+      "request_sha256": "b844b3449ec6b13a10fbdd77d6967212c6446b6d904a7173544d870658aacb3c",
+      "review_id": "B013",
+      "rubric": {
+        "criterion_1": "Identifies a bridge spanning the water.",
+        "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MD",
+      "cell_id": "h9ep03__h9ep03__i002__p02__MD",
+      "episode_alias": "h9ep03",
+      "image_count": 1,
+      "image_id": "i002",
+      "memory_bytes": 41308,
+      "probe_id": "h9ep03__i002__p02",
+      "prompt_bytes": 6509,
+      "quality_state": "D",
+      "question": "What structure spans across the body of water in the background?",
+      "reference_answer": "A suspension bridge.",
+      "request_sha256": "383fed19f99a1d7ac3f4da1f06712394a030956eee97ccdc958ed3a5d96538c9",
+      "review_id": "B013",
+      "rubric": {
+        "criterion_1": "Identifies a bridge spanning the water.",
+        "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MML",
+      "cell_id": "h9ep02__h9ep02__i003__p01__MML",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 122152,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3438,
+      "quality_state": "L",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "7270dbe05e12be88b3897c2f299207136118c50b33c4cb6961e8bd72e99f13ae",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LDL",
+      "cell_id": "h9ep02__h9ep02__i003__p02__LDL",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 12436,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3375,
+      "quality_state": "L",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "4b348cbd3805f38422eeaa7f5b6cda7b942c4acf05bd03adb078f0c4169f7b19",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MLL",
+      "cell_id": "h9ep02__h9ep02__i003__p02__MLL",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 89802,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3396,
+      "quality_state": "L",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "85bed306315095197ddf414ea1d6db4c3902968b4fc4e192be6b234638727f95",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DLL",
+      "cell_id": "h9ep02__h9ep02__i003__p02__DLL",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 10698,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3375,
+      "quality_state": "L",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "5125d56a957d5a4f085d82f1d3c6c7cf64846b7dc389c4a8be10273e5b1ce9c9",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MLD",
+      "cell_id": "h9ep02__h9ep02__i003__p02__MLD",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 85957,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3375,
+      "quality_state": "D",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "0f78d59414fc8eac54b211acc883d179f2dcf7956474ae670de8adc7edc84156",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MDM",
+      "cell_id": "h9ep02__h9ep02__i003__p01__MDM",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 122238,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3417,
+      "quality_state": "M",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "9cf628c61d77dc8e6a7da8c7bbeb5ac645bad5e6953734c753fdb242ef4d4298",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LDD",
+      "cell_id": "h9ep02__h9ep02__i003__p01__LDD",
+      "episode_alias": "h9ep02",
+      "image_count": 1,
+      "image_id": "i003",
+      "memory_bytes": 8591,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3396,
+      "quality_state": "D",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "3d3ef3dd3f84acbfc33f548d5c92ac0a907b1c23acfb084eb0c60451d18b56dd",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MLM",
+      "cell_id": "h9ep02__h9ep02__i003__p01__MLM",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 126751,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3438,
+      "quality_state": "M",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "664dd6fbaa8ee8472f9a4aa20486d3ad045d16f0ae15fe7df2b1ebe1e33dbe38",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DL",
+      "cell_id": "h9ep03__h9ep03__i001__p02__DL",
+      "episode_alias": "h9ep03",
+      "image_count": 1,
+      "image_id": "i001",
+      "memory_bytes": 10518,
+      "probe_id": "h9ep03__i001__p02",
+      "prompt_bytes": 6505,
+      "quality_state": "D",
+      "question": "What is the color of the metal structure of the large tower?",
+      "reference_answer": "gold",
+      "request_sha256": "93d51d11600aade73c5fbdfb39ed5e00aa269e1f1547e063a5030287771178b8",
+      "review_id": "B002",
+      "rubric": {
+        "criterion_1": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold).",
+        "criterion_2": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DLD",
+      "cell_id": "h9ep02__h9ep02__i003__p02__DLD",
+      "episode_alias": "h9ep02",
+      "image_count": 1,
+      "image_id": "i003",
+      "memory_bytes": 6853,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3354,
+      "quality_state": "D",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "d4baae9e8917ecf52ca10f7ef1713faa740865353cab17427dc30cdb4835582d",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LL",
+      "cell_id": "h9ep04__h9ep04__i001__p02__LL",
+      "episode_alias": "h9ep04",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 13765,
+      "probe_id": "h9ep04__i001__p02",
+      "prompt_bytes": 5285,
+      "quality_state": "L",
+      "question": "What type of headgear is worn by both individuals in the image?",
+      "reference_answer": "Both individuals are wearing camouflage helmets.",
+      "request_sha256": "05b9e36ef0686e664c6351a9bc53505e577dc6a5dd65b42f221e6654e928b1b9",
+      "review_id": "B015",
+      "rubric": {
+        "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+        "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LLL",
+      "cell_id": "h9ep02__h9ep02__i003__p01__LLL",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 16949,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3438,
+      "quality_state": "L",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "086218e8187ca017b13a389e5a82daac539b5fc9c099cc62d17265236154989e",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MM",
+      "cell_id": "h9ep01__h9ep01__i001__p02__MM",
+      "episode_alias": "h9ep01",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 124236,
+      "probe_id": "h9ep01__i001__p02",
+      "prompt_bytes": 7161,
+      "quality_state": "M",
+      "question": "Which utensil is being used to lift noodles from the yellow plate?",
+      "reference_answer": "chopsticks",
+      "request_sha256": "4330ae14d428e701844fef1920dc3f6995105e05573c58737fd99cbb0897a3c8",
+      "review_id": "B014",
+      "rubric": {
+        "criterion_1": "Identifies chopsticks as the utensil used on the noodles.",
+        "criterion_2": "Identifies chopsticks as the utensil used on the noodles."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MD",
+      "cell_id": "h9ep01__h9ep01__i002__p02__MD",
+      "episode_alias": "h9ep01",
+      "image_count": 1,
+      "image_id": "i002",
+      "memory_bytes": 55733,
+      "probe_id": "h9ep01__i002__p02",
+      "prompt_bytes": 7195,
+      "quality_state": "D",
+      "question": "What type of architectural feature covers the open space between the upper floors to allow natural light into the atrium?",
+      "reference_answer": "glass skylight",
+      "request_sha256": "ba52957431f3e40bd32471fecf6b55708bb0634cf7b996c77068ca615d101c58",
+      "review_id": "B001",
+      "rubric": {
+        "criterion_1": "Identifies a skylight or glazed overhead roof over the atrium.",
+        "criterion_2": "Specifies a glass or transparent glazed skylight/roof rather than an opaque roof or ordinary side windows."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MM",
+      "cell_id": "h9ep05__h9ep05__i002__p01__MM",
+      "episode_alias": "h9ep05",
+      "image_count": 2,
+      "image_id": "i002",
+      "memory_bytes": 61353,
+      "probe_id": "h9ep05__i002__p01",
+      "prompt_bytes": 6800,
+      "quality_state": "M",
+      "question": "What color is the car positioned on the assembly line?",
+      "reference_answer": "white",
+      "request_sha256": "5a1107913216e3b3d71d3b1cf93f81151d4ba8b07bc4f02841a4a5f615f874ce",
+      "review_id": "B008",
+      "rubric": {
+        "criterion_1": "Identifies the assembly-line car as white.",
+        "criterion_2": "Identifies the assembly-line car as white."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LL",
+      "cell_id": "h9ep05__h9ep05__i001__p01__LL",
+      "episode_alias": "h9ep05",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 15334,
+      "probe_id": "h9ep05__i001__p01",
+      "prompt_bytes": 6828,
+      "quality_state": "L",
+      "question": "What color is the shirt worn by the person standing on the left side of the image?",
+      "reference_answer": "black",
+      "request_sha256": "d33f5a06e203901788030f6a3de75269f43082adb471f3b749347a9c1b1ca994",
+      "review_id": "B010",
+      "rubric": {
+        "criterion_1": "Identifies the shirt color as black.",
+        "criterion_2": "Identifies the shirt color as black."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DMM",
+      "cell_id": "h9ep02__h9ep02__i003__p01__DMM",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 79997,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3417,
+      "quality_state": "M",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "25b3324417c7a113ab4a1f09ba4d7504059daaa41018bf7c53c7fe01cf1b269f",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DLL",
+      "cell_id": "h9ep02__h9ep02__i003__p01__DLL",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 10698,
+      "probe_id": "h9ep02__i003__p01",
+      "prompt_bytes": 3417,
+      "quality_state": "L",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "request_sha256": "db00e1fed093a86ec65d1b9dc633cb5b6d67673062cc311ca833c7e0d439868d",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LDD",
+      "cell_id": "h9ep02__h9ep02__i003__p02__LDD",
+      "episode_alias": "h9ep02",
+      "image_count": 1,
+      "image_id": "i003",
+      "memory_bytes": 8591,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3354,
+      "quality_state": "D",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "eb861847eff0cd9b608bc46f42f6172db26437ff5053861077b16c53df90db48",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MDD",
+      "cell_id": "h9ep02__h9ep02__i003__p02__MDD",
+      "episode_alias": "h9ep02",
+      "image_count": 1,
+      "image_id": "i003",
+      "memory_bytes": 81444,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3354,
+      "quality_state": "D",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "81cbbd087def805ec5f776bc1525f9432128d184606f32645f3a73bcc4db6cf5",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "LDM",
+      "cell_id": "h9ep02__h9ep02__i003__p02__LDM",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 49385,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3375,
+      "quality_state": "M",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "4b3682445bf5da7c68350c2646568a3c9fef229b452884c5b6f3c81a7fc4a8bd",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MLM",
+      "cell_id": "h9ep02__h9ep02__i003__p02__MLM",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 126751,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3396,
+      "quality_state": "M",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "430d34185a4abc568beaf16a257bcc25d0ad10977aa138c0a25fcdf5282b3b3a",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MMM",
+      "cell_id": "h9ep02__h9ep02__i003__p02__MMM",
+      "episode_alias": "h9ep02",
+      "image_count": 3,
+      "image_id": "i003",
+      "memory_bytes": 159101,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3396,
+      "quality_state": "M",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "0a96bd8dbd592d9a37b210ddbc87b1ceb5f4603b775ee922983fb0559b457bba",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MM",
+      "cell_id": "h9ep05__h9ep05__i001__p01__MM",
+      "episode_alias": "h9ep05",
+      "image_count": 2,
+      "image_id": "i001",
+      "memory_bytes": 61353,
+      "probe_id": "h9ep05__i001__p01",
+      "prompt_bytes": 6828,
+      "quality_state": "M",
+      "question": "What color is the shirt worn by the person standing on the left side of the image?",
+      "reference_answer": "black",
+      "request_sha256": "9247e41fac96e16882a99e29d36aac2a7071d24aa3250718637e073b6daf12a3",
+      "review_id": "B010",
+      "rubric": {
+        "criterion_1": "Identifies the shirt color as black.",
+        "criterion_2": "Identifies the shirt color as black."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "DM",
+      "cell_id": "h9ep01__h9ep01__i001__p02__DM",
+      "episode_alias": "h9ep01",
+      "image_count": 1,
+      "image_id": "i001",
+      "memory_bytes": 74460,
+      "probe_id": "h9ep01__i001__p02",
+      "prompt_bytes": 7140,
+      "quality_state": "D",
+      "question": "Which utensil is being used to lift noodles from the yellow plate?",
+      "reference_answer": "chopsticks",
+      "request_sha256": "8508c4ac4ffb4b1b7e7a4e625ad1e231f780737f7803695b8ad50afdeea7db64",
+      "review_id": "B014",
+      "rubric": {
+        "criterion_1": "Identifies chopsticks as the utensil used on the noodles.",
+        "criterion_2": "Identifies chopsticks as the utensil used on the noodles."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "allocation": "MMD",
+      "cell_id": "h9ep02__h9ep02__i003__p02__MMD",
+      "episode_alias": "h9ep02",
+      "image_count": 2,
+      "image_id": "i003",
+      "memory_bytes": 118307,
+      "probe_id": "h9ep02__i003__p02",
+      "prompt_bytes": 3375,
+      "quality_state": "D",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "request_sha256": "f1559fed3a05d254ebe371dbad43bf6f1d19cc518ff519923d5d848de1a10503",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    }
+  ],
+  "context_certified": false,
+  "full_grid_cells": 153,
+  "model": "qwen3.5:27b",
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "options": {
+    "num_ctx": 8192,
+    "num_predict": 512,
+    "seed": 2026,
+    "temperature": 0
+  },
+  "order": [
+    "h9ep01__h9ep01__i002__p01__MM",
+    "h9ep01__h9ep01__i001__p02__DL",
+    "h9ep02__h9ep02__i003__p01__MDD",
+    "h9ep03__h9ep03__i001__p01__LL",
+    "h9ep02__h9ep02__i003__p02__LLM",
+    "h9ep03__h9ep03__i001__p01__MM",
+    "h9ep05__h9ep05__i002__p02__MM",
+    "h9ep01__h9ep01__i001__p02__LM",
+    "h9ep03__h9ep03__i001__p02__ML",
+    "h9ep03__h9ep03__i002__p02__LM",
+    "h9ep02__h9ep02__i003__p01__LMM",
+    "h9ep02__h9ep02__i003__p02__LMD",
+    "h9ep05__h9ep05__i002__p02__MD",
+    "h9ep01__h9ep01__i001__p01__DL",
+    "h9ep02__h9ep02__i003__p02__DLM",
+    "h9ep01__h9ep01__i002__p02__LD",
+    "h9ep05__h9ep05__i002__p02__LL",
+    "h9ep01__h9ep01__i002__p01__LD",
+    "h9ep02__h9ep02__i003__p02__DMM",
+    "h9ep01__h9ep01__i002__p02__LL",
+    "h9ep02__h9ep02__i003__p02__LLL",
+    "h9ep01__h9ep01__i001__p02__ML",
+    "h9ep05__h9ep05__i002__p01__LM",
+    "h9ep02__h9ep02__i003__p01__DMD",
+    "h9ep02__h9ep02__i003__p01__LLD",
+    "h9ep05__h9ep05__i001__p01__LM",
+    "h9ep01__h9ep01__i002__p02__LM",
+    "h9ep03__h9ep03__i002__p02__LD",
+    "h9ep05__h9ep05__i002__p01__LD",
+    "h9ep02__h9ep02__i003__p02__MML",
+    "h9ep03__h9ep03__i001__p02__LL",
+    "h9ep01__h9ep01__i002__p02__ML",
+    "h9ep03__h9ep03__i002__p02__LL",
+    "h9ep02__h9ep02__i003__p01__MMM",
+    "h9ep02__h9ep02__i003__p01__MLD",
+    "h9ep01__h9ep01__i002__p01__ML",
+    "h9ep01__h9ep01__i002__p02__MM",
+    "h9ep03__h9ep03__i001__p02__MM",
+    "h9ep02__h9ep02__i003__p02__LLD",
+    "h9ep02__h9ep02__i003__p01__LDL",
+    "h9ep02__h9ep02__i003__p02__DML",
+    "h9ep05__h9ep05__i001__p01__DL",
+    "h9ep05__h9ep05__i002__p02__LM",
+    "h9ep02__h9ep02__i003__p02__DMD",
+    "h9ep02__h9ep02__i003__p02__MDM",
+    "h9ep02__h9ep02__i003__p01__LMD",
+    "h9ep04__h9ep04__i001__p02__DM",
+    "h9ep01__h9ep01__i001__p02__LL",
+    "h9ep04__h9ep04__i001__p02__LM",
+    "h9ep05__h9ep05__i002__p02__LD",
+    "h9ep04__h9ep04__i001__p02__DL",
+    "h9ep05__h9ep05__i002__p01__ML",
+    "h9ep01__h9ep01__i001__p01__LL",
+    "h9ep02__h9ep02__i003__p01__DLM",
+    "h9ep01__h9ep01__i002__p01__LM",
+    "h9ep02__h9ep02__i003__p02__LML",
+    "h9ep02__h9ep02__i003__p01__DLD",
+    "h9ep02__h9ep02__i003__p01__LML",
+    "h9ep01__h9ep01__i002__p01__MD",
+    "h9ep01__h9ep01__i001__p01__DM",
+    "h9ep05__h9ep05__i002__p02__ML",
+    "h9ep03__h9ep03__i002__p02__ML",
+    "h9ep01__h9ep01__i001__p01__LM",
+    "h9ep04__h9ep04__i001__p02__MM",
+    "h9ep02__h9ep02__i003__p01__LLM",
+    "h9ep02__h9ep02__i003__p01__DML",
+    "h9ep02__h9ep02__i003__p01__LDM",
+    "h9ep01__h9ep01__i001__p01__ML",
+    "h9ep02__h9ep02__i003__p01__MDL",
+    "h9ep02__h9ep02__i003__p02__MDL",
+    "h9ep05__h9ep05__i001__p01__DM",
+    "h9ep05__h9ep05__i002__p01__LL",
+    "h9ep03__h9ep03__i001__p02__DM",
+    "h9ep03__h9ep03__i001__p01__LM",
+    "h9ep05__h9ep05__i001__p01__ML",
+    "h9ep04__h9ep04__i001__p02__ML",
+    "h9ep03__h9ep03__i001__p01__ML",
+    "h9ep03__h9ep03__i001__p02__LM",
+    "h9ep02__h9ep02__i003__p01__MMD",
+    "h9ep02__h9ep02__i003__p01__MLL",
+    "h9ep05__h9ep05__i002__p01__MD",
+    "h9ep01__h9ep01__i001__p01__MM",
+    "h9ep03__h9ep03__i001__p01__DM",
+    "h9ep01__h9ep01__i002__p01__LL",
+    "h9ep02__h9ep02__i003__p02__LMM",
+    "h9ep03__h9ep03__i001__p01__DL",
+    "h9ep03__h9ep03__i002__p02__MM",
+    "h9ep03__h9ep03__i002__p02__MD",
+    "h9ep02__h9ep02__i003__p01__MML",
+    "h9ep02__h9ep02__i003__p02__LDL",
+    "h9ep02__h9ep02__i003__p02__MLL",
+    "h9ep02__h9ep02__i003__p02__DLL",
+    "h9ep02__h9ep02__i003__p02__MLD",
+    "h9ep02__h9ep02__i003__p01__MDM",
+    "h9ep02__h9ep02__i003__p01__LDD",
+    "h9ep02__h9ep02__i003__p01__MLM",
+    "h9ep03__h9ep03__i001__p02__DL",
+    "h9ep02__h9ep02__i003__p02__DLD",
+    "h9ep04__h9ep04__i001__p02__LL",
+    "h9ep02__h9ep02__i003__p01__LLL",
+    "h9ep01__h9ep01__i001__p02__MM",
+    "h9ep01__h9ep01__i002__p02__MD",
+    "h9ep05__h9ep05__i002__p01__MM",
+    "h9ep05__h9ep05__i001__p01__LL",
+    "h9ep02__h9ep02__i003__p01__DMM",
+    "h9ep02__h9ep02__i003__p01__DLL",
+    "h9ep02__h9ep02__i003__p02__LDD",
+    "h9ep02__h9ep02__i003__p02__MDD",
+    "h9ep02__h9ep02__i003__p02__LDM",
+    "h9ep02__h9ep02__i003__p02__MLM",
+    "h9ep02__h9ep02__i003__p02__MMM",
+    "h9ep05__h9ep05__i001__p01__MM",
+    "h9ep01__h9ep01__i001__p02__DM",
+    "h9ep02__h9ep02__i003__p02__MMD"
+  ],
+  "preexisting_calibration_cells": 39,
+  "probes": [
+    {
+      "episode_alias": "h9ep01",
+      "image_id": "i002",
+      "probe_id": "h9ep01__i002__p02",
+      "question": "What type of architectural feature covers the open space between the upper floors to allow natural light into the atrium?",
+      "reference_answer": "glass skylight",
+      "review_id": "B001",
+      "rubric": {
+        "criterion_1": "Identifies a skylight or glazed overhead roof over the atrium.",
+        "criterion_2": "Specifies a glass or transparent glazed skylight/roof rather than an opaque roof or ordinary side windows."
+      },
+      "rubric_type": "atomic",
+      "weight": {
+        "denominator": 4,
+        "numerator": 1
+      }
+    },
+    {
+      "episode_alias": "h9ep03",
+      "image_id": "i001",
+      "probe_id": "h9ep03__i001__p02",
+      "question": "What is the color of the metal structure of the large tower?",
+      "reference_answer": "gold",
+      "review_id": "B002",
+      "rubric": {
+        "criterion_1": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold).",
+        "criterion_2": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold)."
+      },
+      "rubric_type": "atomic",
+      "weight": {
+        "denominator": 3,
+        "numerator": 1
+      }
+    },
+    {
+      "episode_alias": "h9ep01",
+      "image_id": "i001",
+      "probe_id": "h9ep01__i001__p01",
+      "question": "What color is the spoon being held by the person on the left side of the image?",
+      "reference_answer": "pink",
+      "review_id": "B004",
+      "rubric": {
+        "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+        "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+      },
+      "rubric_type": "atomic",
+      "weight": {
+        "denominator": 4,
+        "numerator": 1
+      }
+    },
+    {
+      "episode_alias": "h9ep01",
+      "image_id": "i002",
+      "probe_id": "h9ep01__i002__p01",
+      "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+      "reference_answer": "CONCOURSE",
+      "review_id": "B005",
+      "rubric": {
+        "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+        "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+      },
+      "rubric_type": "atomic",
+      "weight": {
+        "denominator": 4,
+        "numerator": 1
+      }
+    },
+    {
+      "episode_alias": "h9ep05",
+      "image_id": "i002",
+      "probe_id": "h9ep05__i002__p02",
+      "question": "Which part of the car is open and raised upwards?",
+      "reference_answer": "trunk lid",
+      "review_id": "B006",
+      "rubric": {
+        "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+        "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+      },
+      "rubric_type": "atomic",
+      "weight": {
+        "denominator": 3,
+        "numerator": 1
+      }
+    },
+    {
+      "episode_alias": "h9ep02",
+      "image_id": "i003",
+      "probe_id": "h9ep02__i003__p01",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "review_id": "B007",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic",
+      "weight": {
+        "denominator": 2,
+        "numerator": 1
+      }
+    },
+    {
+      "episode_alias": "h9ep05",
+      "image_id": "i002",
+      "probe_id": "h9ep05__i002__p01",
+      "question": "What color is the car positioned on the assembly line?",
+      "reference_answer": "white",
+      "review_id": "B008",
+      "rubric": {
+        "criterion_1": "Identifies the assembly-line car as white.",
+        "criterion_2": "Identifies the assembly-line car as white."
+      },
+      "rubric_type": "atomic",
+      "weight": {
+        "denominator": 3,
+        "numerator": 1
+      }
+    },
+    {
+      "episode_alias": "h9ep05",
+      "image_id": "i001",
+      "probe_id": "h9ep05__i001__p01",
+      "question": "What color is the shirt worn by the person standing on the left side of the image?",
+      "reference_answer": "black",
+      "review_id": "B010",
+      "rubric": {
+        "criterion_1": "Identifies the shirt color as black.",
+        "criterion_2": "Identifies the shirt color as black."
+      },
+      "rubric_type": "atomic",
+      "weight": {
+        "denominator": 3,
+        "numerator": 1
+      }
+    },
+    {
+      "episode_alias": "h9ep03",
+      "image_id": "i001",
+      "probe_id": "h9ep03__i001__p01",
+      "question": "What color are the clouds in the sky above the tower?",
+      "reference_answer": "pink",
+      "review_id": "B011",
+      "rubric": {
+        "criterion_1": "Identifies the clouds above the tower as pink, including rose pink.",
+        "criterion_2": "Identifies the clouds above the tower as pink, including rose pink."
+      },
+      "rubric_type": "atomic",
+      "weight": {
+        "denominator": 3,
+        "numerator": 1
+      }
+    },
+    {
+      "episode_alias": "h9ep02",
+      "image_id": "i003",
+      "probe_id": "h9ep02__i003__p02",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "review_id": "B012",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic",
+      "weight": {
+        "denominator": 2,
+        "numerator": 1
+      }
+    },
+    {
+      "episode_alias": "h9ep03",
+      "image_id": "i002",
+      "probe_id": "h9ep03__i002__p02",
+      "question": "What structure spans across the body of water in the background?",
+      "reference_answer": "A suspension bridge.",
+      "review_id": "B013",
+      "rubric": {
+        "criterion_1": "Identifies a bridge spanning the water.",
+        "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+      },
+      "rubric_type": "atomic",
+      "weight": {
+        "denominator": 3,
+        "numerator": 1
+      }
+    },
+    {
+      "episode_alias": "h9ep01",
+      "image_id": "i001",
+      "probe_id": "h9ep01__i001__p02",
+      "question": "Which utensil is being used to lift noodles from the yellow plate?",
+      "reference_answer": "chopsticks",
+      "review_id": "B014",
+      "rubric": {
+        "criterion_1": "Identifies chopsticks as the utensil used on the noodles.",
+        "criterion_2": "Identifies chopsticks as the utensil used on the noodles."
+      },
+      "rubric_type": "atomic",
+      "weight": {
+        "denominator": 4,
+        "numerator": 1
+      }
+    },
+    {
+      "episode_alias": "h9ep04",
+      "image_id": "i001",
+      "probe_id": "h9ep04__i001__p02",
+      "question": "What type of headgear is worn by both individuals in the image?",
+      "reference_answer": "Both individuals are wearing camouflage helmets.",
+      "review_id": "B015",
+      "rubric": {
+        "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+        "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+      },
+      "rubric_type": "atomic",
+      "weight": {
+        "denominator": 1,
+        "numerator": 1
+      }
+    }
+  ],
+  "protocol": "bamo-h9-full-allocation-matrix-v1",
+  "reward_calls_authorized": 114,
+  "scope": "original-train session-disjoint development; full allocation reward matrix; no target QA, validation/test data, adaptive selection during acquisition, or target transfer; single model-assisted semantic reviewer; context certification not established",
+  "source_calibration_cells_sha256": "599f885c4a68e17255bedd11115c8f56468e08f20125ed5cde53f5d47808506a",
+  "source_calibration_plan_sha256": "26ed37bbef243968847bfbc7635a02406b425f89ccd6ba6818ab7be990bbc04a",
+  "source_calibration_state_sha256": "3a65bcf3dd283f25be097914804531ebb86127f77cfdb1ec3bb7c2215b516cd2",
+  "source_calibration_summary_sha256": "a5c0db30f5e585d2b131ec6ea01f1bae6a5c038cb5a76f5596dfd4372d1120ec",
+  "source_generation_state_sha256": "615d5713914384165bd7273cc63d7c11f1ea749b18a4f082fa522e87bfc084e1",
+  "source_lock_manifest_sha256": "ae1fa1c39ce619582f2fcf33a71972251eda6ac8eb22498abd25a63ae2efbf1b",
+  "source_lock_summary_sha256": "6f413de75f042486edd0655fd67c4ba277bc0dae0b3de84822fbaa9dd71f856a",
+  "source_pool_manifest_sha256": "684bff546b862e4c44c8886cb156f2263a3486868bb35acad3242ecaca494842",
+  "source_pool_summary_sha256": "bb95aa36981eb8150645cda55a20abf69abbc02c5c8bcd471bef2956d4ce6766"
+}

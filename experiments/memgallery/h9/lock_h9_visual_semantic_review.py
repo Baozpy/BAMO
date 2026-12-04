@@ -19,7 +19,7 @@ def sha(raw): return hashlib.sha256(raw).hexdigest()
 def digest(path): return sha(path.read_bytes())
 def canonical(obj): return json.dumps(obj,ensure_ascii=False,sort_keys=True,separators=(",",":"),allow_nan=False).encode()
 def load(path): return json.loads(path.read_bytes())
-def dump(path,obj): path.write_text(json.dumps(obj,ensure_ascii=False,sort_keys=True,indent=2,allow_nan=False)+"\\n",encoding="utf-8")
+def dump(path,obj): path.write_text(json.dumps(obj,ensure_ascii=False,sort_keys=True,indent=2,allow_nan=False)+"\n",encoding="utf-8")
 def validate_review(archive,decisions):
     require(digest(archive)==ARCHIVE_SHA,"Review archive hash mismatch")
     require(digest(decisions)==DEC_SHA,"Review decisions hash mismatch")

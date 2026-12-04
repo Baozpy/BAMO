@@ -1,0 +1,513 @@
+{
+  "attempted": 39,
+  "batches": [
+    {
+      "number": 1,
+      "packet_id": "3dceb3976fb2c9fb5a7de363fb228c9684a3b63beb6d7ad43a787cf34eaaace1",
+      "selected": [
+        "h9ep03__h9ep03__i001__p02__LD",
+        "h9ep03__h9ep03__i001__p01__DD",
+        "h9ep02__h9ep02__i003__p02__DDD",
+        "h9ep01__h9ep01__i002__p02__DL",
+        "h9ep02__h9ep02__i003__p01__DDL",
+        "h9ep01__h9ep01__i001__p02__LD",
+        "h9ep02__h9ep02__i003__p01__DDM",
+        "h9ep01__h9ep01__i001__p02__DD",
+        "h9ep03__h9ep03__i001__p01__MD",
+        "h9ep01__h9ep01__i002__p02__DD",
+        "h9ep01__h9ep01__i001__p02__MD",
+        "h9ep05__h9ep05__i002__p01__DM",
+        "h9ep05__h9ep05__i002__p02__DL"
+      ],
+      "status": "closed"
+    },
+    {
+      "number": 2,
+      "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+      "selected": [
+        "h9ep05__h9ep05__i002__p01__DL",
+        "h9ep02__h9ep02__i003__p01__DDD",
+        "h9ep04__h9ep04__i001__p02__MD",
+        "h9ep01__h9ep01__i001__p01__LD",
+        "h9ep03__h9ep03__i001__p01__LD",
+        "h9ep01__h9ep01__i002__p02__DM",
+        "h9ep03__h9ep03__i002__p02__DL",
+        "h9ep02__h9ep02__i003__p02__DDL",
+        "h9ep02__h9ep02__i003__p02__DDM",
+        "h9ep03__h9ep03__i001__p02__DD",
+        "h9ep03__h9ep03__i001__p02__MD",
+        "h9ep04__h9ep04__i001__p02__DD",
+        "h9ep05__h9ep05__i001__p01__MD"
+      ],
+      "status": "closed"
+    },
+    {
+      "number": 3,
+      "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+      "selected": [
+        "h9ep04__h9ep04__i001__p02__LD",
+        "h9ep05__h9ep05__i002__p01__DD",
+        "h9ep01__h9ep01__i002__p01__DL",
+        "h9ep01__h9ep01__i002__p01__DM",
+        "h9ep01__h9ep01__i001__p01__MD",
+        "h9ep05__h9ep05__i002__p02__DM",
+        "h9ep03__h9ep03__i002__p02__DD",
+        "h9ep03__h9ep03__i002__p02__DM",
+        "h9ep05__h9ep05__i001__p01__LD",
+        "h9ep05__h9ep05__i002__p02__DD",
+        "h9ep05__h9ep05__i001__p01__DD",
+        "h9ep01__h9ep01__i002__p01__DD",
+        "h9ep01__h9ep01__i001__p01__DD"
+      ],
+      "status": "closed"
+    }
+  ],
+  "by_episode": {
+    "h9ep01": {
+      "answered": 12,
+      "attempted": 12,
+      "cells": 12,
+      "failed": 0,
+      "scored": 12
+    },
+    "h9ep02": {
+      "answered": 6,
+      "attempted": 6,
+      "cells": 6,
+      "failed": 0,
+      "scored": 6
+    },
+    "h9ep03": {
+      "answered": 9,
+      "attempted": 9,
+      "cells": 9,
+      "failed": 0,
+      "scored": 9
+    },
+    "h9ep04": {
+      "answered": 3,
+      "attempted": 3,
+      "cells": 3,
+      "failed": 0,
+      "scored": 3
+    },
+    "h9ep05": {
+      "answered": 9,
+      "attempted": 9,
+      "cells": 9,
+      "failed": 0,
+      "scored": 9
+    }
+  },
+  "by_probe": [
+    {
+      "deltas": {
+        "L_minus_D": [
+          1.0,
+          1.0
+        ],
+        "M_minus_L": [
+          0.0,
+          0.0
+        ]
+      },
+      "episode_alias": "h9ep01",
+      "image_id": "i002",
+      "probe_id": "h9ep01__i002__p02",
+      "rewards": {
+        "D": [
+          0.0,
+          0.0
+        ],
+        "L": [
+          1.0,
+          1.0
+        ],
+        "M": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "deltas": {
+        "L_minus_D": [
+          1.0,
+          1.0
+        ],
+        "M_minus_L": [
+          0.0,
+          0.0
+        ]
+      },
+      "episode_alias": "h9ep03",
+      "image_id": "i001",
+      "probe_id": "h9ep03__i001__p02",
+      "rewards": {
+        "D": [
+          0.0,
+          0.0
+        ],
+        "L": [
+          1.0,
+          1.0
+        ],
+        "M": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "deltas": {
+        "L_minus_D": [
+          1.0,
+          1.0
+        ],
+        "M_minus_L": [
+          0.0,
+          0.0
+        ]
+      },
+      "episode_alias": "h9ep01",
+      "image_id": "i001",
+      "probe_id": "h9ep01__i001__p01",
+      "rewards": {
+        "D": [
+          0.0,
+          0.0
+        ],
+        "L": [
+          1.0,
+          1.0
+        ],
+        "M": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "deltas": {
+        "L_minus_D": [
+          0.0,
+          0.0
+        ],
+        "M_minus_L": [
+          0.0,
+          0.0
+        ]
+      },
+      "episode_alias": "h9ep01",
+      "image_id": "i002",
+      "probe_id": "h9ep01__i002__p01",
+      "rewards": {
+        "D": [
+          0.0,
+          0.0
+        ],
+        "L": [
+          0.0,
+          0.0
+        ],
+        "M": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "deltas": {
+        "L_minus_D": [
+          0.0,
+          0.0
+        ],
+        "M_minus_L": [
+          1.0,
+          1.0
+        ]
+      },
+      "episode_alias": "h9ep05",
+      "image_id": "i002",
+      "probe_id": "h9ep05__i002__p02",
+      "rewards": {
+        "D": [
+          0.0,
+          0.0
+        ],
+        "L": [
+          0.0,
+          0.0
+        ],
+        "M": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "deltas": {
+        "L_minus_D": [
+          0.0,
+          0.0
+        ],
+        "M_minus_L": [
+          1.0,
+          1.0
+        ]
+      },
+      "episode_alias": "h9ep02",
+      "image_id": "i003",
+      "probe_id": "h9ep02__i003__p01",
+      "rewards": {
+        "D": [
+          0.0,
+          0.0
+        ],
+        "L": [
+          0.0,
+          0.0
+        ],
+        "M": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "deltas": {
+        "L_minus_D": [
+          1.0,
+          1.0
+        ],
+        "M_minus_L": [
+          0.0,
+          0.0
+        ]
+      },
+      "episode_alias": "h9ep05",
+      "image_id": "i002",
+      "probe_id": "h9ep05__i002__p01",
+      "rewards": {
+        "D": [
+          0.0,
+          0.0
+        ],
+        "L": [
+          1.0,
+          1.0
+        ],
+        "M": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "deltas": {
+        "L_minus_D": [
+          1.0,
+          1.0
+        ],
+        "M_minus_L": [
+          0.0,
+          0.0
+        ]
+      },
+      "episode_alias": "h9ep05",
+      "image_id": "i001",
+      "probe_id": "h9ep05__i001__p01",
+      "rewards": {
+        "D": [
+          0.0,
+          0.0
+        ],
+        "L": [
+          1.0,
+          1.0
+        ],
+        "M": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "deltas": {
+        "L_minus_D": [
+          1.0,
+          1.0
+        ],
+        "M_minus_L": [
+          0.0,
+          0.0
+        ]
+      },
+      "episode_alias": "h9ep03",
+      "image_id": "i001",
+      "probe_id": "h9ep03__i001__p01",
+      "rewards": {
+        "D": [
+          0.0,
+          0.0
+        ],
+        "L": [
+          1.0,
+          1.0
+        ],
+        "M": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "deltas": {
+        "L_minus_D": [
+          1.0,
+          1.0
+        ],
+        "M_minus_L": [
+          0.0,
+          0.0
+        ]
+      },
+      "episode_alias": "h9ep02",
+      "image_id": "i003",
+      "probe_id": "h9ep02__i003__p02",
+      "rewards": {
+        "D": [
+          0.0,
+          0.0
+        ],
+        "L": [
+          1.0,
+          1.0
+        ],
+        "M": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "deltas": {
+        "L_minus_D": [
+          0.5,
+          1.0
+        ],
+        "M_minus_L": [
+          0.0,
+          0.5
+        ]
+      },
+      "episode_alias": "h9ep03",
+      "image_id": "i002",
+      "probe_id": "h9ep03__i002__p02",
+      "rewards": {
+        "D": [
+          0.0,
+          0.0
+        ],
+        "L": [
+          0.5,
+          1.0
+        ],
+        "M": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "deltas": {
+        "L_minus_D": [
+          1.0,
+          1.0
+        ],
+        "M_minus_L": [
+          0.0,
+          0.0
+        ]
+      },
+      "episode_alias": "h9ep01",
+      "image_id": "i001",
+      "probe_id": "h9ep01__i001__p02",
+      "rewards": {
+        "D": [
+          0.0,
+          0.0
+        ],
+        "L": [
+          1.0,
+          1.0
+        ],
+        "M": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "deltas": {
+        "L_minus_D": [
+          0.5,
+          0.5
+        ],
+        "M_minus_L": [
+          0.0,
+          0.0
+        ]
+      },
+      "episode_alias": "h9ep04",
+      "image_id": "i001",
+      "probe_id": "h9ep04__i001__p02",
+      "rewards": {
+        "D": [
+          0.0,
+          0.0
+        ],
+        "L": [
+          0.5,
+          0.5
+        ],
+        "M": [
+          0.5,
+          0.5
+        ]
+      }
+    }
+  ],
+  "context_certified": false,
+  "cost": {
+    "generated_tokens": {
+      "known_sum": 1699,
+      "missing": 0
+    },
+    "prompt_tokens": {
+      "known_sum": 52099,
+      "missing": 0
+    },
+    "seconds": {
+      "known_sum": 761.800651,
+      "missing": 0
+    }
+  },
+  "exact_scored": 38,
+  "failed": 0,
+  "model_calls": 39,
+  "partial_scored": 1,
+  "plan_sha256": "26ed37bbef243968847bfbc7635a02406b425f89ccd6ba6818ab7be990bbc04a",
+  "planned_cells": 39,
+  "protocol": "bamo-h9-common-calibration-v1",
+  "reserved_cells": 39,
+  "reward_calls_authorized": 39,
+  "scope": "original-train session-disjoint development; fixed common calibration; no target QA, validation/test data, adaptive selection, or target transfer; single model-assisted semantic reviewer; context certification not established",
+  "scored": 39,
+  "status": "calibration_complete",
+  "statuses": {
+    "scored": 39
+  },
+  "target_qa_fields_used": 0,
+  "validation_test_dialogue_files_opened": 0
+}

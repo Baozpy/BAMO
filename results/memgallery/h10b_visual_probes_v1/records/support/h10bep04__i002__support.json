@@ -1,0 +1,82 @@
+{
+  "cost": {
+    "eval_count": 221,
+    "eval_duration": 41910372000,
+    "load_duration": 36956958,
+    "prompt_eval_count": 2812,
+    "prompt_eval_duration": 37453795000,
+    "total_duration": 79642867917,
+    "wall_seconds": 79.7741377078928
+  },
+  "finished_at": "2026-12-03T10:47:44.152356+00:00",
+  "job": {
+    "asset": "h10bep04/original_images/i002.jpg",
+    "episode_alias": "h10bep04",
+    "image_id": "i002",
+    "job_id": "h10bep04__i002__support",
+    "original_bytes": 1117913,
+    "original_sha256": "f46746d7c80b9d86f9cf5a6e4bb353ee13e8139be429e59477e6b999868b1436",
+    "request_body_sha256": "6c96fc970dc0c1970295fd128c674e18e969482f16ed184fec5ad6e1707e809c",
+    "requested_slots": 2,
+    "role": "support",
+    "seed": 1592885139,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:46:24.370210+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:47:44.120299Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 221,
+    "eval_duration": 41910372000,
+    "load_duration": 36956958,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What price is displayed on the purple sign located on the left side of the street?\",\n    \"reference_answer\": \"¥324\",\n    \"scoring_key\": [\n      \"¥324\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The number is visible on a purple rectangular sign attached to a white structure on the left side of the image, just above eye level.\"\n  },\n  \"p02\": {\n    \"question\": \"Which city name is written in English text on the white wall featuring black silhouettes on the left side of the street?\",\n    \"reference_answer\": \"Paris\",\n    \"scoring_key\": [\n      \"Paris\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The word 'Paris' is clearly legible in black serif font on a white surface on the left side, below a small airplane icon.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 2812,
+    "prompt_eval_duration": 37453795000,
+    "total_duration": 79642867917
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What price is displayed on the purple sign located on the left side of the street?",
+        "reference_answer": "¥324",
+        "scoring_key": [
+          "¥324"
+        ],
+        "status": "OK",
+        "visual_detail": "The number is visible on a purple rectangular sign attached to a white structure on the left side of the image, just above eye level."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "Which city name is written in English text on the white wall featuring black silhouettes on the left side of the street?",
+        "reference_answer": "Paris",
+        "scoring_key": [
+          "Paris"
+        ],
+        "status": "OK",
+        "visual_detail": "The word 'Paris' is clearly legible in black serif font on a white surface on the left side, below a small airplane icon."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

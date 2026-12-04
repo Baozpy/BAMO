@@ -1,0 +1,84 @@
+{
+  "cost": {
+    "eval_count": 234,
+    "eval_duration": 41667338000,
+    "load_duration": 4509666,
+    "prompt_eval_count": 262,
+    "prompt_eval_duration": 284500000,
+    "total_duration": 41973521125,
+    "wall_seconds": 41.98360008304007
+  },
+  "finished_at": "2026-12-03T10:37:40.156682+00:00",
+  "job": {
+    "asset": "h10bep01/original_images/i002.jpg",
+    "episode_alias": "h10bep01",
+    "image_id": "i002",
+    "job_id": "h10bep01__i002__heldout",
+    "original_bytes": 21026,
+    "original_sha256": "f45a1154fc3fec52e07eaeb1d13a5d2c0e0e3496301844b914987ae989a19015",
+    "request_body_sha256": "63e2b4068b2293d9f4d76a999343a6aba5cbd2c1628671aa2631edcd5fe1890b",
+    "requested_slots": 2,
+    "role": "heldout",
+    "seed": 1288934601,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:36:58.170866+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:37:40.149677Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 234,
+    "eval_duration": 41667338000,
+    "load_duration": 4509666,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What color are the tassels hanging from the golden chains in the upper section of the image?\",\n    \"reference_answer\": \"The tassels are gold-colored.\",\n    \"scoring_key\": [\n      \"gold-colored\",\n      \"tassels\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"Visible in the top half of the image, where golden chains dangle from a red scalloped border with tassel ends.\"\n  },\n  \"p02\": {\n    \"question\": \"How many distinct horizontal decorative bands are present between the two sets of hanging tassels?\",\n    \"reference_answer\": \"There is one distinct horizontal decorative band.\",\n    \"scoring_key\": [\n      \"one\",\n      \"horizontal decorative band\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"Located in the middle of the image, separating the upper and lower groups of hanging tassels; it features black background with gold floral patterns.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 258,
+    "prompt_eval_count": 262,
+    "prompt_eval_duration": 284500000,
+    "total_duration": 41973521125
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What color are the tassels hanging from the golden chains in the upper section of the image?",
+        "reference_answer": "The tassels are gold-colored.",
+        "scoring_key": [
+          "gold-colored",
+          "tassels"
+        ],
+        "status": "OK",
+        "visual_detail": "Visible in the top half of the image, where golden chains dangle from a red scalloped border with tassel ends."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "How many distinct horizontal decorative bands are present between the two sets of hanging tassels?",
+        "reference_answer": "There is one distinct horizontal decorative band.",
+        "scoring_key": [
+          "one",
+          "horizontal decorative band"
+        ],
+        "status": "OK",
+        "visual_detail": "Located in the middle of the image, separating the upper and lower groups of hanging tassels; it features black background with gold floral patterns."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

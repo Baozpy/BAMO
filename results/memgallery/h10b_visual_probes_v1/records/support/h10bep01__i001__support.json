@@ -1,0 +1,83 @@
+{
+  "cost": {
+    "eval_count": 200,
+    "eval_duration": 36420075000,
+    "load_duration": 18115657375,
+    "prompt_eval_count": 308,
+    "prompt_eval_duration": 4167881000,
+    "total_duration": 58802550750,
+    "wall_seconds": 58.84808995795902
+  },
+  "finished_at": "2026-12-03T10:35:53.253137+00:00",
+  "job": {
+    "asset": "h10bep01/original_images/i001.jpg",
+    "episode_alias": "h10bep01",
+    "image_id": "i001",
+    "job_id": "h10bep01__i001__support",
+    "original_bytes": 22288,
+    "original_sha256": "63775547938595e6ed52eb2fa179975c5edbdfca2370f9fc7441f109e77f6b81",
+    "request_body_sha256": "d4b1deb3cbf7b2307269cb3979f1c55f7b3fdfe0790759c85a6494cb665e433f",
+    "requested_slots": 2,
+    "role": "support",
+    "seed": 1762198793,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:34:54.402815+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:35:53.208395Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 200,
+    "eval_duration": 36420075000,
+    "load_duration": 18115657375,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What color are the floral patterns on the curtains?\",\n    \"reference_answer\": \"The floral patterns on the curtains are gold.\",\n    \"scoring_key\": [\n      \"gold\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"Visible as decorative bands across the cream-colored fabric of both curtain panels.\"\n  },\n  \"p02\": {\n    \"question\": \"What object is placed on top of the wooden dresser?\",\n    \"reference_answer\": \"A vase with flowers and a clock are placed on top of the wooden dresser.\",\n    \"scoring_key\": [\n      \"vase with flowers\",\n      \"clock\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"On the right side of the image, atop the brown wooden furniture piece against the wall.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 308,
+    "prompt_eval_duration": 4167881000,
+    "total_duration": 58802550750
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What color are the floral patterns on the curtains?",
+        "reference_answer": "The floral patterns on the curtains are gold.",
+        "scoring_key": [
+          "gold"
+        ],
+        "status": "OK",
+        "visual_detail": "Visible as decorative bands across the cream-colored fabric of both curtain panels."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "What object is placed on top of the wooden dresser?",
+        "reference_answer": "A vase with flowers and a clock are placed on top of the wooden dresser.",
+        "scoring_key": [
+          "vase with flowers",
+          "clock"
+        ],
+        "status": "OK",
+        "visual_detail": "On the right side of the image, atop the brown wooden furniture piece against the wall."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

@@ -1,0 +1,84 @@
+{
+  "cost": {
+    "eval_count": 220,
+    "eval_duration": 36105817000,
+    "load_duration": 145262750,
+    "prompt_eval_count": 4258,
+    "prompt_eval_duration": 256385000,
+    "total_duration": 37409442667,
+    "wall_seconds": 37.5398148749955
+  },
+  "finished_at": "2026-12-03T10:42:25.067636+00:00",
+  "job": {
+    "asset": "h10bep02/original_images/i002.jpg",
+    "episode_alias": "h10bep02",
+    "image_id": "i002",
+    "job_id": "h10bep02__i002__heldout",
+    "original_bytes": 5358207,
+    "original_sha256": "0284dd2f9b0f29554fb75831c9136c81d55a091fed98bf0a514e896232c28172",
+    "request_body_sha256": "a47d237b1ee0ccb7066959cfd5c312e018d75f3d23cea21b9b716bf7bec7b6e4",
+    "requested_slots": 2,
+    "role": "heldout",
+    "seed": 1705945715,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:41:47.523876+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:42:25.066124Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 220,
+    "eval_duration": 36105817000,
+    "load_duration": 145262750,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What color dominates the foreground slopes, apart from green vegetation?\",\n    \"reference_answer\": \"The foreground slopes are dominated by yellowish-brown grasses.\",\n    \"scoring_key\": [\n      \"yellowish-brown\",\n      \"grasses\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The lower half of the image shows extensive areas of yellowish-brown vegetation covering the hillsides.\"\n  },\n  \"p02\": {\n    \"question\": \"Describe the condition of the sky above the mountains.\",\n    \"reference_answer\": \"The sky is overcast with gray clouds partially obscuring the mountain peaks.\",\n    \"scoring_key\": [\n      \"overcast\",\n      \"gray clouds\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The upper portion of the image reveals a cloudy sky that blends into mist around the mountain summits.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 4254,
+    "prompt_eval_count": 4258,
+    "prompt_eval_duration": 256385000,
+    "total_duration": 37409442667
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What color dominates the foreground slopes, apart from green vegetation?",
+        "reference_answer": "The foreground slopes are dominated by yellowish-brown grasses.",
+        "scoring_key": [
+          "yellowish-brown",
+          "grasses"
+        ],
+        "status": "OK",
+        "visual_detail": "The lower half of the image shows extensive areas of yellowish-brown vegetation covering the hillsides."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "Describe the condition of the sky above the mountains.",
+        "reference_answer": "The sky is overcast with gray clouds partially obscuring the mountain peaks.",
+        "scoring_key": [
+          "overcast",
+          "gray clouds"
+        ],
+        "status": "OK",
+        "visual_detail": "The upper portion of the image reveals a cloudy sky that blends into mist around the mountain summits."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

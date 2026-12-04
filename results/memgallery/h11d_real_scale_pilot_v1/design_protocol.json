@@ -1,0 +1,62 @@
+{
+  "acquisition": {
+    "additional_steps": 8,
+    "certificate_timeout_seconds": 120,
+    "checkpoints": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "common_calibration": "For each support probe observe all-D, target-only L and target-only M. Preserve score intervals; all other cells [0,1]. Each method charged common calibration; no reward access beyond selected cells.",
+    "evaluation": "Weighted and maximum coupled certificate at matched call counts; per-step selection/certificate/inference/annotation/scoring cost and peak memory if measured; unknown true excess regret without complete oracle. Report missing/censored methods; no inference of population advantage from three episodes. Do not select rho, caps or tasks using outcome.",
+    "methods": [
+      "random",
+      "singleton_priority",
+      "active_witness",
+      "coupled_expected_shared"
+    ],
+    "nominal": "Uniform over one accepted probe per image",
+    "prior": "H11c fixed half uniform on {0,0.5,1}, half at target-singleton observed midpoint.",
+    "rho": 0.5,
+    "selection_timeout_seconds": 120,
+    "tie": "Pinned H11a/c/d2 rules; costs then original allocation order; fixed random seed 0. No method tuning.",
+    "timeout": "Wall-clock caps enforced in later runner, timeout counted and trajectory censored; no silent approximation or fallback. Freeze exact baseline definitions and executable runner before any reward call."
+  },
+  "allocation": {
+    "encoding": "H9 encode; max side 128/512, no upscale, JPEG quality 90. Full history text fixed; true retained UTF-8 plus JPEG bytes. Store all 3^m states sorted by (memory_bytes,allocation); budget nodes store prefix counts and integer widths, not expanded feasible lists. Render exact H7 prompt on demand.",
+    "states": [
+      "D",
+      "L",
+      "M"
+    ],
+    "weights": "Left-constant normalized byte-width AUC, plus all-budget maximum (terminal included)."
+  },
+  "isolation": "No target QA, validation/test, Step26D, or B2 heldout records; preserve B2 negative result. No H12 transfer claim.",
+  "limits": {
+    "additional_method_calls_max": 96,
+    "allocations": 2457,
+    "annotation_slots": 30,
+    "common_calibration_max": 45,
+    "episodes": 3,
+    "full_matrix_cells_not_authorized": 16605,
+    "images": 15,
+    "max_unique_reward_calls": 141,
+    "model_calls_authorized": 0,
+    "reward_calls_authorized": 0,
+    "support_probes_max": 15
+  },
+  "protocol": "bamo-h11d-real-scale-pilot-v1",
+  "scope": "Original-train, session-disjoint, three prespecified image counts. Engineering and finite support-certificate pilot only; not heldout evaluation or population scaling inference.",
+  "seed": "BAMO-H11D3-2026-12-04-v1",
+  "selection": "One SHA256-minimum eligible session per exact image count 3, 5, 7. Exclude all H7-H9 and all B2 sessions; no replacements or reward-based selection.",
+  "task_design": {
+    "question": "Identify historical image in evaluation query with its fixed image ID if needed; no future target/query supplied to allocation policy. Explicit image-ID query formulation may differ from H9. History text sufficiency measured, not filtered on observed reward.",
+    "review": "Separate reviewer checks original image, reference correctness, standalone and unambiguous answerability, scoring completeness and absence of answer leakage. Record reviewer type and uncertainty. If independent review unavailable, explicitly label single model-assisted review and exploratory scope. If any target has no accepted probe, do not acquire rewards for that episode; report all missing episodes and targets.",
+    "roles": [
+      "support"
+    ],
+    "source": "Original images only, evidence-first manual or model-assisted annotation. Record visible fact, location/region, question, reference and one to four verbatim scoring keys. Two candidate slots per image, exactly one accepted probe per image chosen by fixed slot order before reward access. No revision or replacement after review lock."
+  }
+}

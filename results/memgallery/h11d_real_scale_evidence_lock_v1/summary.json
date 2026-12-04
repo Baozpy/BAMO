@@ -1,0 +1,46 @@
+{
+  "annotation_review_labor_seconds": null,
+  "annotation_sha256": "dc2c163e65199599eedf2f217c50d55e3ecbb8ff217b316cb398073bff1f6623",
+  "annotation_slots": 30,
+  "annotation_statuses": {
+    "OK": 30
+  },
+  "annotator": "ChatGPT GPT-6.2 (model-assisted)",
+  "complete_episodes": [
+    "h11dep03",
+    "h11dep05",
+    "h11dep07"
+  ],
+  "context_certified": false,
+  "coverage_by_episode": {
+    "h11dep03": 3,
+    "h11dep05": 5,
+    "h11dep07": 7
+  },
+  "covered_images": 15,
+  "eligible_support_probes": 15,
+  "future_max_additional_method_calls": 96,
+  "future_max_common_calibration_cells": 45,
+  "future_max_unique_reward_calls": 141,
+  "independent_review": false,
+  "labor_note": "30 annotations and 30 self-review decisions; wall-clock labor not instrumented; no independent human review claimed.",
+  "missing_images": [],
+  "model_calls": 0,
+  "packet_sha256": "a85d47c7ef840ab64978959e68350eb20195b781074db7fcea3b045e43de77c5",
+  "pilot_summary_sha256": "7e0f299e24c83f3d54e30d6eeba977aaed60547331e86db11093d89405c7bb36",
+  "pool_manifest_sha256": "a36c3922cc4f244771e4b41005687e373ad1b2a99bfb3e4946e5649f5b82cd61",
+  "protocol": "bamo-h11d-real-scale-evidence-lock-v1",
+  "review_verdicts": {
+    "pass": 30
+  },
+  "reviewer": "ChatGPT GPT-6.2 (same model-assisted annotator, self-review)",
+  "reward_calls_authorized": 0,
+  "scope": "Evidence-first, original-train support-only pilot. Single-model self-review is exploratory, not independent human validation. No reward authorization, future-task or context certification.",
+  "script_sha256": "d916c34d28d1b7f20de500e7691d38a4817ae7553268a458d2787bcd9b03b313",
+  "selected_slots": {
+    "1": 15
+  },
+  "status": "support_probes_locked",
+  "target_qa_fields_used": 0,
+  "validation_test_dialogue_files_opened": 0
+}

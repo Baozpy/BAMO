@@ -1,0 +1,977 @@
+[
+  {
+    "allocation": "LD",
+    "cell_id": "h9ep03__h9ep03__i001__p02__LD",
+    "episode_alias": "h9ep03",
+    "image_count": 1,
+    "image_id": "i001",
+    "memory_bytes": 9267,
+    "probe_id": "h9ep03__i001__p02",
+    "prompt_bytes": 6505,
+    "quality_state": "L",
+    "question": "What is the color of the metal structure of the large tower?",
+    "reference_answer": "gold",
+    "request_sha256": "15f3519db0ff5377a2465874b44c97504a0eecfb266651aba3dd5e9386ac9dcc",
+    "review_id": "B002",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold).",
+      "criterion_2": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold)."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DD",
+    "cell_id": "h9ep03__h9ep03__i001__p01__DD",
+    "episode_alias": "h9ep03",
+    "image_count": 0,
+    "image_id": "i001",
+    "memory_bytes": 5456,
+    "probe_id": "h9ep03__i001__p01",
+    "prompt_bytes": 6483,
+    "quality_state": "D",
+    "question": "What color are the clouds in the sky above the tower?",
+    "reference_answer": "pink",
+    "request_sha256": "505291c8d9c46d9644070a9c907de215ea60882ef03c0946a108bd6855ae4f73",
+    "review_id": "B011",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the clouds above the tower as pink, including rose pink.",
+      "criterion_2": "Identifies the clouds above the tower as pink, including rose pink."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DDD",
+    "cell_id": "h9ep02__h9ep02__i003__p02__DDD",
+    "episode_alias": "h9ep02",
+    "image_count": 0,
+    "image_id": "i003",
+    "memory_bytes": 2340,
+    "probe_id": "h9ep02__i003__p02",
+    "prompt_bytes": 3339,
+    "quality_state": "D",
+    "question": "How many seat cushions are visible on the brown leather sofa?",
+    "reference_answer": "three",
+    "request_sha256": "8ac901f24e8f807047fa133c9ae4717dab98f49b47d585904b0846d3c3c1f02c",
+    "review_id": "B012",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the visible seat cushion count as three (3).",
+      "criterion_2": "Identifies the visible seat cushion count as three (3)."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DL",
+    "cell_id": "h9ep01__h9ep01__i002__p02__DL",
+    "episode_alias": "h9ep01",
+    "image_count": 1,
+    "image_id": "i002",
+    "memory_bytes": 12411,
+    "probe_id": "h9ep01__i002__p02",
+    "prompt_bytes": 7195,
+    "quality_state": "L",
+    "question": "What type of architectural feature covers the open space between the upper floors to allow natural light into the atrium?",
+    "reference_answer": "glass skylight",
+    "request_sha256": "fd2596ce2f4bc06e33860d271752788360da94c10c199a95bccdc7f1e05fa0d1",
+    "review_id": "B001",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies a skylight or glazed overhead roof over the atrium.",
+      "criterion_2": "Specifies a glass or transparent glazed skylight/roof rather than an opaque roof or ordinary side windows."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DDL",
+    "cell_id": "h9ep02__h9ep02__i003__p01__DDL",
+    "episode_alias": "h9ep02",
+    "image_count": 1,
+    "image_id": "i003",
+    "memory_bytes": 6185,
+    "probe_id": "h9ep02__i003__p01",
+    "prompt_bytes": 3396,
+    "quality_state": "L",
+    "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+    "reference_answer": "blue",
+    "request_sha256": "9122a3246ad61b756b96f75335150496375da2e4e7a6576a9eb00cd9ecce8dd1",
+    "review_id": "B007",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+      "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "LD",
+    "cell_id": "h9ep01__h9ep01__i001__p02__LD",
+    "episode_alias": "h9ep01",
+    "image_count": 1,
+    "image_id": "i001",
+    "memory_bytes": 12187,
+    "probe_id": "h9ep01__i001__p02",
+    "prompt_bytes": 7140,
+    "quality_state": "L",
+    "question": "Which utensil is being used to lift noodles from the yellow plate?",
+    "reference_answer": "chopsticks",
+    "request_sha256": "dbde88c7a9864e78d7e32e7f65e933d619c5c706969a49c5b7c7a3c851def095",
+    "review_id": "B014",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies chopsticks as the utensil used on the noodles.",
+      "criterion_2": "Identifies chopsticks as the utensil used on the noodles."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DDM",
+    "cell_id": "h9ep02__h9ep02__i003__p01__DDM",
+    "episode_alias": "h9ep02",
+    "image_count": 1,
+    "image_id": "i003",
+    "memory_bytes": 43134,
+    "probe_id": "h9ep02__i003__p01",
+    "prompt_bytes": 3396,
+    "quality_state": "M",
+    "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+    "reference_answer": "blue",
+    "request_sha256": "426a21515fcf0936ee27fd843cc2ddf97711b126b7edcff6a46e525460e9b7ea",
+    "review_id": "B007",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+      "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DD",
+    "cell_id": "h9ep01__h9ep01__i001__p02__DD",
+    "episode_alias": "h9ep01",
+    "image_count": 0,
+    "image_id": "i001",
+    "memory_bytes": 5957,
+    "probe_id": "h9ep01__i001__p02",
+    "prompt_bytes": 7125,
+    "quality_state": "D",
+    "question": "Which utensil is being used to lift noodles from the yellow plate?",
+    "reference_answer": "chopsticks",
+    "request_sha256": "6410e595e38c41c02da794d3abb4c39b89f264ac94f1ad12f5539c44a5ee6608",
+    "review_id": "B014",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies chopsticks as the utensil used on the noodles.",
+      "criterion_2": "Identifies chopsticks as the utensil used on the noodles."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "MD",
+    "cell_id": "h9ep03__h9ep03__i001__p01__MD",
+    "episode_alias": "h9ep03",
+    "image_count": 1,
+    "image_id": "i001",
+    "memory_bytes": 41308,
+    "probe_id": "h9ep03__i001__p01",
+    "prompt_bytes": 6498,
+    "quality_state": "M",
+    "question": "What color are the clouds in the sky above the tower?",
+    "reference_answer": "pink",
+    "request_sha256": "bb12439824ed3120fc41f9c3533c6b420cf86823ea03160368fa5cba53c8fb48",
+    "review_id": "B011",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the clouds above the tower as pink, including rose pink.",
+      "criterion_2": "Identifies the clouds above the tower as pink, including rose pink."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DD",
+    "cell_id": "h9ep01__h9ep01__i002__p02__DD",
+    "episode_alias": "h9ep01",
+    "image_count": 0,
+    "image_id": "i002",
+    "memory_bytes": 5957,
+    "probe_id": "h9ep01__i002__p02",
+    "prompt_bytes": 7180,
+    "quality_state": "D",
+    "question": "What type of architectural feature covers the open space between the upper floors to allow natural light into the atrium?",
+    "reference_answer": "glass skylight",
+    "request_sha256": "409aa29a9e0084a68885b00cd92948e7c5dc44a77b359f60a5cec550a5898c9e",
+    "review_id": "B001",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies a skylight or glazed overhead roof over the atrium.",
+      "criterion_2": "Specifies a glass or transparent glazed skylight/roof rather than an opaque roof or ordinary side windows."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "MD",
+    "cell_id": "h9ep01__h9ep01__i001__p02__MD",
+    "episode_alias": "h9ep01",
+    "image_count": 1,
+    "image_id": "i001",
+    "memory_bytes": 55733,
+    "probe_id": "h9ep01__i001__p02",
+    "prompt_bytes": 7140,
+    "quality_state": "M",
+    "question": "Which utensil is being used to lift noodles from the yellow plate?",
+    "reference_answer": "chopsticks",
+    "request_sha256": "84ab79684c72b0780903846e4ec36856fc9f37d8831ba2cde4ddba9d35a85bd6",
+    "review_id": "B014",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies chopsticks as the utensil used on the noodles.",
+      "criterion_2": "Identifies chopsticks as the utensil used on the noodles."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DM",
+    "cell_id": "h9ep05__h9ep05__i002__p01__DM",
+    "episode_alias": "h9ep05",
+    "image_count": 1,
+    "image_id": "i002",
+    "memory_bytes": 48948,
+    "probe_id": "h9ep05__i002__p01",
+    "prompt_bytes": 6779,
+    "quality_state": "M",
+    "question": "What color is the car positioned on the assembly line?",
+    "reference_answer": "white",
+    "request_sha256": "1cbfe2929c497fccbeddc5918c6e4f329f69a6a3c3d97b150622b5732c8e4199",
+    "review_id": "B008",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the assembly-line car as white.",
+      "criterion_2": "Identifies the assembly-line car as white."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DL",
+    "cell_id": "h9ep05__h9ep05__i002__p02__DL",
+    "episode_alias": "h9ep05",
+    "image_count": 1,
+    "image_id": "i002",
+    "memory_bytes": 11694,
+    "probe_id": "h9ep05__i002__p02",
+    "prompt_bytes": 6774,
+    "quality_state": "L",
+    "question": "Which part of the car is open and raised upwards?",
+    "reference_answer": "trunk lid",
+    "request_sha256": "57b4389e7a7c2c09543a95a6ccb141676f2e7dd5a8768e85416616c7f0967970",
+    "review_id": "B006",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+      "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DL",
+    "cell_id": "h9ep05__h9ep05__i002__p01__DL",
+    "episode_alias": "h9ep05",
+    "image_count": 1,
+    "image_id": "i002",
+    "memory_bytes": 11694,
+    "probe_id": "h9ep05__i002__p01",
+    "prompt_bytes": 6779,
+    "quality_state": "L",
+    "question": "What color is the car positioned on the assembly line?",
+    "reference_answer": "white",
+    "request_sha256": "018940a921b22b9c968f60923e544d49f60c6000aa086a0221d1b7bf9d6d0d84",
+    "review_id": "B008",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the assembly-line car as white.",
+      "criterion_2": "Identifies the assembly-line car as white."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DDD",
+    "cell_id": "h9ep02__h9ep02__i003__p01__DDD",
+    "episode_alias": "h9ep02",
+    "image_count": 0,
+    "image_id": "i003",
+    "memory_bytes": 2340,
+    "probe_id": "h9ep02__i003__p01",
+    "prompt_bytes": 3381,
+    "quality_state": "D",
+    "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+    "reference_answer": "blue",
+    "request_sha256": "6eb87101a173d85c78cc30cad30a2cd8bc135dea8d27665c8ff8d5b14dae90bf",
+    "review_id": "B007",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+      "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "MD",
+    "cell_id": "h9ep04__h9ep04__i001__p02__MD",
+    "episode_alias": "h9ep04",
+    "image_count": 1,
+    "image_id": "i001",
+    "memory_bytes": 50760,
+    "probe_id": "h9ep04__i001__p02",
+    "prompt_bytes": 5264,
+    "quality_state": "M",
+    "question": "What type of headgear is worn by both individuals in the image?",
+    "reference_answer": "Both individuals are wearing camouflage helmets.",
+    "request_sha256": "4b7a5bdadebd01283a3fe2b742f2eef9c1b68423c3d1882395135019194e9d7f",
+    "review_id": "B015",
+    "reward_interval": [
+      0.5,
+      0.5
+    ],
+    "rubric": {
+      "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+      "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "LD",
+    "cell_id": "h9ep01__h9ep01__i001__p01__LD",
+    "episode_alias": "h9ep01",
+    "image_count": 1,
+    "image_id": "i001",
+    "memory_bytes": 12187,
+    "probe_id": "h9ep01__i001__p01",
+    "prompt_bytes": 7153,
+    "quality_state": "L",
+    "question": "What color is the spoon being held by the person on the left side of the image?",
+    "reference_answer": "pink",
+    "request_sha256": "491825f8a8793117b44a93fdfdac01bbada95a493e7fc8f13dc67e2fe0db3581",
+    "review_id": "B004",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+      "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "LD",
+    "cell_id": "h9ep03__h9ep03__i001__p01__LD",
+    "episode_alias": "h9ep03",
+    "image_count": 1,
+    "image_id": "i001",
+    "memory_bytes": 9267,
+    "probe_id": "h9ep03__i001__p01",
+    "prompt_bytes": 6498,
+    "quality_state": "L",
+    "question": "What color are the clouds in the sky above the tower?",
+    "reference_answer": "pink",
+    "request_sha256": "023fa461d3176c50398b8445c3ee0e9bd8638fe6ad92c379305d19d11b67be59",
+    "review_id": "B011",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the clouds above the tower as pink, including rose pink.",
+      "criterion_2": "Identifies the clouds above the tower as pink, including rose pink."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DM",
+    "cell_id": "h9ep01__h9ep01__i002__p02__DM",
+    "episode_alias": "h9ep01",
+    "image_count": 1,
+    "image_id": "i002",
+    "memory_bytes": 74460,
+    "probe_id": "h9ep01__i002__p02",
+    "prompt_bytes": 7195,
+    "quality_state": "M",
+    "question": "What type of architectural feature covers the open space between the upper floors to allow natural light into the atrium?",
+    "reference_answer": "glass skylight",
+    "request_sha256": "3a89a9af389511b2de6102a965063a1602bdd0cc4e04697e3a976e71aa21695e",
+    "review_id": "B001",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies a skylight or glazed overhead roof over the atrium.",
+      "criterion_2": "Specifies a glass or transparent glazed skylight/roof rather than an opaque roof or ordinary side windows."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DL",
+    "cell_id": "h9ep03__h9ep03__i002__p02__DL",
+    "episode_alias": "h9ep03",
+    "image_count": 1,
+    "image_id": "i002",
+    "memory_bytes": 10518,
+    "probe_id": "h9ep03__i002__p02",
+    "prompt_bytes": 6509,
+    "quality_state": "L",
+    "question": "What structure spans across the body of water in the background?",
+    "reference_answer": "A suspension bridge.",
+    "request_sha256": "d16010a0c46b362d29c300f415a84731b059e08a7ee7c8fe30ea6872c741cec8",
+    "review_id": "B013",
+    "reward_interval": [
+      0.5,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies a bridge spanning the water.",
+      "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DDL",
+    "cell_id": "h9ep02__h9ep02__i003__p02__DDL",
+    "episode_alias": "h9ep02",
+    "image_count": 1,
+    "image_id": "i003",
+    "memory_bytes": 6185,
+    "probe_id": "h9ep02__i003__p02",
+    "prompt_bytes": 3354,
+    "quality_state": "L",
+    "question": "How many seat cushions are visible on the brown leather sofa?",
+    "reference_answer": "three",
+    "request_sha256": "2ed1d0ea2e43add62c1000ff321589a9419d55efee6464bd701a6d0c781c92e7",
+    "review_id": "B012",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the visible seat cushion count as three (3).",
+      "criterion_2": "Identifies the visible seat cushion count as three (3)."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DDM",
+    "cell_id": "h9ep02__h9ep02__i003__p02__DDM",
+    "episode_alias": "h9ep02",
+    "image_count": 1,
+    "image_id": "i003",
+    "memory_bytes": 43134,
+    "probe_id": "h9ep02__i003__p02",
+    "prompt_bytes": 3354,
+    "quality_state": "M",
+    "question": "How many seat cushions are visible on the brown leather sofa?",
+    "reference_answer": "three",
+    "request_sha256": "e9b9d4710a56a2ee66f2f1b222fb2887553152ddcfa7fa2a7979cab692db156d",
+    "review_id": "B012",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the visible seat cushion count as three (3).",
+      "criterion_2": "Identifies the visible seat cushion count as three (3)."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DD",
+    "cell_id": "h9ep03__h9ep03__i001__p02__DD",
+    "episode_alias": "h9ep03",
+    "image_count": 0,
+    "image_id": "i001",
+    "memory_bytes": 5456,
+    "probe_id": "h9ep03__i001__p02",
+    "prompt_bytes": 6490,
+    "quality_state": "D",
+    "question": "What is the color of the metal structure of the large tower?",
+    "reference_answer": "gold",
+    "request_sha256": "f6910206f0fc23fdce807136ef9bf61ad07e34cdfce8bfeed6e7c6f777110cd9",
+    "review_id": "B002",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold).",
+      "criterion_2": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold)."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "MD",
+    "cell_id": "h9ep03__h9ep03__i001__p02__MD",
+    "episode_alias": "h9ep03",
+    "image_count": 1,
+    "image_id": "i001",
+    "memory_bytes": 41308,
+    "probe_id": "h9ep03__i001__p02",
+    "prompt_bytes": 6505,
+    "quality_state": "M",
+    "question": "What is the color of the metal structure of the large tower?",
+    "reference_answer": "gold",
+    "request_sha256": "ac4c3d2a6c19642e853464e773380eb61807fd071f6be307b3086dfbdeb2d4bc",
+    "review_id": "B002",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold).",
+      "criterion_2": "Identifies the visible tower framework as gold or golden (including golden-yellow/orange-gold)."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DD",
+    "cell_id": "h9ep04__h9ep04__i001__p02__DD",
+    "episode_alias": "h9ep04",
+    "image_count": 0,
+    "image_id": "i001",
+    "memory_bytes": 4212,
+    "probe_id": "h9ep04__i001__p02",
+    "prompt_bytes": 5249,
+    "quality_state": "D",
+    "question": "What type of headgear is worn by both individuals in the image?",
+    "reference_answer": "Both individuals are wearing camouflage helmets.",
+    "request_sha256": "ed9740fe79cbecade90debcce812addcadf618b80d89eb637fcb1ca53c7fe81f",
+    "review_id": "B015",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+      "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "MD",
+    "cell_id": "h9ep05__h9ep05__i001__p01__MD",
+    "episode_alias": "h9ep05",
+    "image_count": 1,
+    "image_id": "i001",
+    "memory_bytes": 18237,
+    "probe_id": "h9ep05__i001__p01",
+    "prompt_bytes": 6807,
+    "quality_state": "M",
+    "question": "What color is the shirt worn by the person standing on the left side of the image?",
+    "reference_answer": "black",
+    "request_sha256": "74d85219052b07139fe5b56880738230ef29c02d6ca199acc147123d9a503c0e",
+    "review_id": "B010",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the shirt color as black.",
+      "criterion_2": "Identifies the shirt color as black."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "LD",
+    "cell_id": "h9ep04__h9ep04__i001__p02__LD",
+    "episode_alias": "h9ep04",
+    "image_count": 1,
+    "image_id": "i001",
+    "memory_bytes": 10462,
+    "probe_id": "h9ep04__i001__p02",
+    "prompt_bytes": 5264,
+    "quality_state": "L",
+    "question": "What type of headgear is worn by both individuals in the image?",
+    "reference_answer": "Both individuals are wearing camouflage helmets.",
+    "request_sha256": "1b63b6dcbd00e90fc55f9e01e361389b2272e034aa76ffcdc117dd2d4fad36c7",
+    "review_id": "B015",
+    "reward_interval": [
+      0.5,
+      0.5
+    ],
+    "rubric": {
+      "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+      "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DD",
+    "cell_id": "h9ep05__h9ep05__i002__p01__DD",
+    "episode_alias": "h9ep05",
+    "image_count": 0,
+    "image_id": "i002",
+    "memory_bytes": 5832,
+    "probe_id": "h9ep05__i002__p01",
+    "prompt_bytes": 6764,
+    "quality_state": "D",
+    "question": "What color is the car positioned on the assembly line?",
+    "reference_answer": "white",
+    "request_sha256": "9bf5de53bfad283ecf5ee7213369b587a71d49499d0a0c1e4b79bc855de4026f",
+    "review_id": "B008",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the assembly-line car as white.",
+      "criterion_2": "Identifies the assembly-line car as white."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DL",
+    "cell_id": "h9ep01__h9ep01__i002__p01__DL",
+    "episode_alias": "h9ep01",
+    "image_count": 1,
+    "image_id": "i002",
+    "memory_bytes": 12411,
+    "probe_id": "h9ep01__i002__p01",
+    "prompt_bytes": 7175,
+    "quality_state": "L",
+    "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+    "reference_answer": "CONCOURSE",
+    "request_sha256": "c64adb5b7753a599af9f8aa16df316dd5be180d3e8cb0c372abc72d6050aa73f",
+    "review_id": "B005",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+      "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DM",
+    "cell_id": "h9ep01__h9ep01__i002__p01__DM",
+    "episode_alias": "h9ep01",
+    "image_count": 1,
+    "image_id": "i002",
+    "memory_bytes": 74460,
+    "probe_id": "h9ep01__i002__p01",
+    "prompt_bytes": 7175,
+    "quality_state": "M",
+    "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+    "reference_answer": "CONCOURSE",
+    "request_sha256": "a03b4f6ec8c162d661c9f1de5665345322a0a6d51e58d02fbafdfdb174afef6f",
+    "review_id": "B005",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+      "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "MD",
+    "cell_id": "h9ep01__h9ep01__i001__p01__MD",
+    "episode_alias": "h9ep01",
+    "image_count": 1,
+    "image_id": "i001",
+    "memory_bytes": 55733,
+    "probe_id": "h9ep01__i001__p01",
+    "prompt_bytes": 7153,
+    "quality_state": "M",
+    "question": "What color is the spoon being held by the person on the left side of the image?",
+    "reference_answer": "pink",
+    "request_sha256": "ce38ccf647b74fee2907ed0bbd7d285d46a46e6ca0a3ebdf057000236d24b617",
+    "review_id": "B004",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+      "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DM",
+    "cell_id": "h9ep05__h9ep05__i002__p02__DM",
+    "episode_alias": "h9ep05",
+    "image_count": 1,
+    "image_id": "i002",
+    "memory_bytes": 48948,
+    "probe_id": "h9ep05__i002__p02",
+    "prompt_bytes": 6774,
+    "quality_state": "M",
+    "question": "Which part of the car is open and raised upwards?",
+    "reference_answer": "trunk lid",
+    "request_sha256": "4c9c9e53353f8cec5efd4b2cdd1fbd7db6d84cc79a36582da1b8f18a7f33b3c6",
+    "review_id": "B006",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+      "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DD",
+    "cell_id": "h9ep03__h9ep03__i002__p02__DD",
+    "episode_alias": "h9ep03",
+    "image_count": 0,
+    "image_id": "i002",
+    "memory_bytes": 5456,
+    "probe_id": "h9ep03__i002__p02",
+    "prompt_bytes": 6494,
+    "quality_state": "D",
+    "question": "What structure spans across the body of water in the background?",
+    "reference_answer": "A suspension bridge.",
+    "request_sha256": "842192ff3987639b792a5f2c7e8fcdd6d7afe407623c1d922337cfd41ac68e44",
+    "review_id": "B013",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies a bridge spanning the water.",
+      "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DM",
+    "cell_id": "h9ep03__h9ep03__i002__p02__DM",
+    "episode_alias": "h9ep03",
+    "image_count": 1,
+    "image_id": "i002",
+    "memory_bytes": 67060,
+    "probe_id": "h9ep03__i002__p02",
+    "prompt_bytes": 6509,
+    "quality_state": "M",
+    "question": "What structure spans across the body of water in the background?",
+    "reference_answer": "A suspension bridge.",
+    "request_sha256": "4b928f69519f26456641579bd14f531f51431032219373be97cb58aa05ff669c",
+    "review_id": "B013",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies a bridge spanning the water.",
+      "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "LD",
+    "cell_id": "h9ep05__h9ep05__i001__p01__LD",
+    "episode_alias": "h9ep05",
+    "image_count": 1,
+    "image_id": "i001",
+    "memory_bytes": 9472,
+    "probe_id": "h9ep05__i001__p01",
+    "prompt_bytes": 6807,
+    "quality_state": "L",
+    "question": "What color is the shirt worn by the person standing on the left side of the image?",
+    "reference_answer": "black",
+    "request_sha256": "e6a85713bec259de16625c96c23827613dffd12390e121fc97794f2103faa179",
+    "review_id": "B010",
+    "reward_interval": [
+      1.0,
+      1.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the shirt color as black.",
+      "criterion_2": "Identifies the shirt color as black."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DD",
+    "cell_id": "h9ep05__h9ep05__i002__p02__DD",
+    "episode_alias": "h9ep05",
+    "image_count": 0,
+    "image_id": "i002",
+    "memory_bytes": 5832,
+    "probe_id": "h9ep05__i002__p02",
+    "prompt_bytes": 6759,
+    "quality_state": "D",
+    "question": "Which part of the car is open and raised upwards?",
+    "reference_answer": "trunk lid",
+    "request_sha256": "ce2d28c29987cb95529c19a885e5376f9cf90946d348c038276d6387c06cb861",
+    "review_id": "B006",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+      "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DD",
+    "cell_id": "h9ep05__h9ep05__i001__p01__DD",
+    "episode_alias": "h9ep05",
+    "image_count": 0,
+    "image_id": "i001",
+    "memory_bytes": 5832,
+    "probe_id": "h9ep05__i001__p01",
+    "prompt_bytes": 6792,
+    "quality_state": "D",
+    "question": "What color is the shirt worn by the person standing on the left side of the image?",
+    "reference_answer": "black",
+    "request_sha256": "53f099f3fef1472e69d2300f7916f73accdcbe286b0ec06a15627968d3ff72bd",
+    "review_id": "B010",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the shirt color as black.",
+      "criterion_2": "Identifies the shirt color as black."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DD",
+    "cell_id": "h9ep01__h9ep01__i002__p01__DD",
+    "episode_alias": "h9ep01",
+    "image_count": 0,
+    "image_id": "i002",
+    "memory_bytes": 5957,
+    "probe_id": "h9ep01__i002__p01",
+    "prompt_bytes": 7160,
+    "quality_state": "D",
+    "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+    "reference_answer": "CONCOURSE",
+    "request_sha256": "a67c7d4b85c09137dde8357d78f2cc60f8ed8c737a8d4ff7c596fa1f432b4245",
+    "review_id": "B005",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+      "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  },
+  {
+    "allocation": "DD",
+    "cell_id": "h9ep01__h9ep01__i001__p01__DD",
+    "episode_alias": "h9ep01",
+    "image_count": 0,
+    "image_id": "i001",
+    "memory_bytes": 5957,
+    "probe_id": "h9ep01__i001__p01",
+    "prompt_bytes": 7138,
+    "quality_state": "D",
+    "question": "What color is the spoon being held by the person on the left side of the image?",
+    "reference_answer": "pink",
+    "request_sha256": "ec6ee378899d9724aba8e8a76ab718c731c311a51b269637427e14f342c475ae",
+    "review_id": "B004",
+    "reward_interval": [
+      0.0,
+      0.0
+    ],
+    "rubric": {
+      "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+      "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+    },
+    "rubric_type": "atomic",
+    "status": "scored"
+  }
+]

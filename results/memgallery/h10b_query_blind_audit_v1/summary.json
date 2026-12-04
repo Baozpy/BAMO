@@ -1,0 +1,268 @@
+{
+  "artifacts": [
+    "history_context_features.csv",
+    "probe_context_map.csv",
+    "history_context_prefixes.jsonl",
+    "paired_probe_surface_diagnostics.csv",
+    "query_blind_budget_envelope.csv",
+    "h10_query_blind_policy_evaluation.csv",
+    "summary.json",
+    "REPORT.md",
+    "manifest.json"
+  ],
+  "cohort": {
+    "distinct_probed_image_contexts": 8,
+    "episodes": 5,
+    "h10_policy_configurations": 18,
+    "history_rounds": 64,
+    "images_in_locked_pool": 11,
+    "paired_context_budget_breakpoints": 63,
+    "paired_contexts_with_p01_and_p02": 5,
+    "probes": 13
+  },
+  "guardrails": {
+    "all_future_turns_excluded": true,
+    "allocation_cells_are_not_independent_samples": true,
+    "context_certified": false,
+    "current_image_bearing_turn_excluded": true,
+    "independent_context_sample_size": 8,
+    "model_calls": 0,
+    "no_policy_generalization_claim": true,
+    "probe_question_fields_used_as_features": 0,
+    "reference_answer_fields_used_as_features": 0,
+    "reward_fields_used_as_features": 0,
+    "scoring_key_fields_used_as_features": 0,
+    "validation_test_dialogue_files_opened": 0
+  },
+  "h10_policy": {
+    "all_configurations_select_same_action_across_paired_slots": true,
+    "common_optimal_fraction_by_configuration": [
+      0.95238095
+    ],
+    "configurations": [
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "additive",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 0.01,
+        "training_label": "reward_lower"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "additive",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 0.01,
+        "training_label": "reward_midpoint"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "pairwise",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 0.01,
+        "training_label": "reward_lower"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "pairwise",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 0.01,
+        "training_label": "reward_midpoint"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "target_only",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 0.01,
+        "training_label": "reward_lower"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "target_only",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 0.01,
+        "training_label": "reward_midpoint"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "additive",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 0.1,
+        "training_label": "reward_lower"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "additive",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 0.1,
+        "training_label": "reward_midpoint"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "pairwise",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 0.1,
+        "training_label": "reward_lower"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "pairwise",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 0.1,
+        "training_label": "reward_midpoint"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "target_only",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 0.1,
+        "training_label": "reward_lower"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "target_only",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 0.1,
+        "training_label": "reward_midpoint"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "additive",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 1.0,
+        "training_label": "reward_lower"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "additive",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 1.0,
+        "training_label": "reward_midpoint"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "pairwise",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 1.0,
+        "training_label": "reward_lower"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "pairwise",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 1.0,
+        "training_label": "reward_midpoint"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "target_only",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 1.0,
+        "training_label": "reward_lower"
+      },
+      {
+        "common_optimal_selection_fraction": 0.9523809523809523,
+        "mean_equal_slot_regret_lower": 0.023809523809523808,
+        "mean_worst_case_regret_lower": 0.047619047619047616,
+        "model": "target_only",
+        "n_context_budget_decisions": 63,
+        "query_blind_consistent_fraction": 1.0,
+        "ridge_alpha": 1.0,
+        "training_label": "reward_midpoint"
+      }
+    ],
+    "failure_contexts": [
+      "h9ep05__i002"
+    ]
+  },
+  "identifiability": {
+    "common_optimal_action_exists_at_all_paired_budget_breakpoints": true,
+    "common_optimal_budget_breakpoints": 63,
+    "history_only_probe_level_reward_prediction_identified": false,
+    "paired_contexts_with_different_best_sets": 4,
+    "paired_contexts_with_different_reward_vectors": 4,
+    "reason": "p01/p02 share the same pre-image history context but can have different probe-level reward vectors; history-only features cannot distinguish the two slots. Query-blind aggregate or robust objectives require an explicit task/probe distribution or a stated uncertainty set.",
+    "strict_order_disagreements_across_jointly_strict_pairs": 0,
+    "total_paired_budget_breakpoints": 63
+  },
+  "input_verification": {
+    "h10": {
+      "checked_files": {
+        "budget_curves.csv": "590c7b8160abaf86c6fa9eb116c5a8238912d7c127aa55e36be0e5c5c515970d",
+        "summary.json": "881c263257e452a23de3ba483b5463fccd4dbbeb468c64b61ebd68f72ca585cb"
+      },
+      "manifest_sha256": "24b0dd2463e4fa55b553bac0d2532afd081a039d7e515c2c70e7d88185c30240"
+    },
+    "h9d": {
+      "checked_files": {
+        "all_cells.csv": "48e2d383194207293c618c79afa76c9c6bdef4cf619cbd91102ef40b3b8aedc3",
+        "audit_summary.json": "12f95dfd12f6d8dc34f6ff6c57b32ba7ae1fa64879f2947b9166bf22c5906491",
+        "probe_summary.csv": "085353ae199243675478bbeadc361221bfe908dedcbd2a44a41ab8f882cd26dc"
+      },
+      "manifest_sha256": "790788086e6d8254bcd7d2390824572e125a8679adadce8fa18a2fcb9ef53668"
+    },
+    "pool": {
+      "history_hashes": {
+        "h9ep01/history.json": "8b9f569171963d1a7f9336054a8806f82b4fcb2825518c10f92ed3079b797143",
+        "h9ep02/history.json": "02a230da767629d53191ef04976eab60bf982eabee6952bfb67809f507fa47aa",
+        "h9ep03/history.json": "c680ea7cca8d5879c3db3af4022b25a19ad280708d7cc2fe9095ce2216772a42",
+        "h9ep04/history.json": "d91af545a7a6ce7370dc178be7cd7130aba89d6530de2c372d7190258f993472",
+        "h9ep05/history.json": "dcb93ee8928149998147beab8b5a2c9205bf2f59544fe49211baa53f1629477b"
+      },
+      "manifest_sha256": "684bff546b862e4c44c8886cb156f2263a3486868bb35acad3242ecaca494842"
+    }
+  },
+  "protocol": "bamo-h10b-query-blind-identifiability-audit-v1",
+  "scope": "H9 development-only retrospective audit; strictly pre-image history prefixes; no model fitting or inference",
+  "status": "audit_complete"
+}

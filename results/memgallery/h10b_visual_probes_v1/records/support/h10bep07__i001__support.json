@@ -1,0 +1,66 @@
+{
+  "cost": {
+    "eval_count": 177,
+    "eval_duration": 34619047000,
+    "load_duration": 2775666,
+    "prompt_eval_count": 558,
+    "prompt_eval_duration": 6022106000,
+    "total_duration": 40720235166,
+    "wall_seconds": 40.73197758302558
+  },
+  "finished_at": "2026-12-03T10:56:41.396052+00:00",
+  "job": {
+    "asset": "h10bep07/original_images/i001.jpg",
+    "episode_alias": "h10bep07",
+    "image_id": "i001",
+    "job_id": "h10bep07__i001__support",
+    "original_bytes": 65235,
+    "original_sha256": "776bac97f69e293eba68613790f38df86ced6ddf18ba75d3315819868e36c6a8",
+    "request_body_sha256": "f82688b054aa75d0cca5d00c341b843cafa9b79017105d0a3ae41533b91835ce",
+    "requested_slots": 2,
+    "role": "support",
+    "seed": 312288425,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:56:00.662877+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:56:41.386537Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 177,
+    "eval_duration": 34619047000,
+    "load_duration": 2775666,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What color dominates the overall visual tone of the cityscape and human face overlay?\",\n    \"reference_answer\": \"Green\",\n    \"scoring_key\": [\"green\"],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The entire image, including buildings and facial features, is rendered in various shades of green.\"\n  },\n  \"p02\": {\n    \"question\": \"Which part of the human figure is shown in profile view within the composition?\",\n    \"reference_answer\": \"Face\",\n    \"scoring_key\": [\"face\"],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The right side of the image displays a human face in profile, clearly showing nose, lips, and chin.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 558,
+    "prompt_eval_duration": 6022106000,
+    "total_duration": 40720235166
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "reason": "empty_field_or_invalid_verbatim_scoring_key",
+      "slot": "p01",
+      "status": "structural_reject"
+    },
+    {
+      "reason": "empty_field_or_invalid_verbatim_scoring_key",
+      "slot": "p02",
+      "status": "structural_reject"
+    }
+  ],
+  "status": "completed"
+}

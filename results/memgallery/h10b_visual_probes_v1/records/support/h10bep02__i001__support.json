@@ -1,0 +1,75 @@
+{
+  "cost": {
+    "eval_count": 229,
+    "eval_duration": 39797700000,
+    "load_duration": 94557250,
+    "prompt_eval_count": 4264,
+    "prompt_eval_duration": 67146115999,
+    "total_duration": 108524014500,
+    "wall_seconds": 108.57896533398889
+  },
+  "finished_at": "2026-12-03T10:39:28.914362+00:00",
+  "job": {
+    "asset": "h10bep02/original_images/i001.jpg",
+    "episode_alias": "h10bep02",
+    "image_id": "i001",
+    "job_id": "h10bep02__i001__support",
+    "original_bytes": 5363000,
+    "original_sha256": "57aabf9bad2e18373668f87f1fbc7506663b8575a1b9fab792712ace777cd909",
+    "request_body_sha256": "67becdd22af8b1caf6312a159fed12ae1226c30e3d350520a6a46f15a1fc4f6e",
+    "requested_slots": 2,
+    "role": "support",
+    "seed": 1141098687,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:37:40.331231+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:39:28.894872Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 229,
+    "eval_duration": 39797700000,
+    "load_duration": 94557250,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What color are the roofs of the majority of buildings visible across the cityscape?\",\n    \"reference_answer\": \"The roofs are reddish-brown or terracotta.\",\n    \"scoring_key\": [\n      \"reddish-brown\",\n      \"terracotta\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"Visible across nearly all building rooftops in the foreground and midground, forming a consistent color pattern.\"\n  },\n  \"p02\": {\n    \"question\": \"What large structure spans the river in the middle distance and has buildings constructed along its top?\",\n    \"reference_answer\": \"A bridge with shops or buildings built on it.\",\n    \"scoring_key\": [\n      \"bridge\",\n      \"buildings on it\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"Located centrally in the image, crossing the river; clearly shows multiple stories of structures atop the bridge deck.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 4264,
+    "prompt_eval_duration": 67146115999,
+    "total_duration": 108524014500
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What color are the roofs of the majority of buildings visible across the cityscape?",
+        "reference_answer": "The roofs are reddish-brown or terracotta.",
+        "scoring_key": [
+          "reddish-brown",
+          "terracotta"
+        ],
+        "status": "OK",
+        "visual_detail": "Visible across nearly all building rooftops in the foreground and midground, forming a consistent color pattern."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "reason": "empty_field_or_invalid_verbatim_scoring_key",
+      "slot": "p02",
+      "status": "structural_reject"
+    }
+  ],
+  "status": "completed"
+}

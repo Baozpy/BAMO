@@ -1,0 +1,78 @@
+{
+  "decision": {
+    "allocation": "Full historical text held fixed; D=drop, L=JPEG max side 128, M=JPEG max side 512; H9 encoding and byte accounting unchanged. All 9 allocations per episode. This is snapshot allocation, not online retention or joint text-image allocation.",
+    "budget": "Unique realized byte costs; left-constant byte-width integration on [D-all bytes,M-all bytes]; report endpoint separately; primary equal-scenario macro over represented scenarios, secondary equal-episode macro.",
+    "time": "After complete observed episode history, before future target/question. One allocation shared by all future probes at each budget. No actual future target, question, target identity, probe slot or heldout score as policy features. Support synthetic tasks may be used for offline acquisition before choosing an allocation; generation and reward-query costs must be counted."
+  },
+  "evaluation": {
+    "baseline": "Shared calibration charged to each method (D-all and target-only L/M per accepted support probe); uniform random and balanced acquisition, existing shared-budget witness, exact one-step expected certificate reduction if feasible, simple lexical/cost baseline; matched support-call budgets and log prompt/generated tokens and latency. Final choices must depend only on acquired support values, not other oracle cells or heldout probes.",
+    "checkpoint": "After common calibration, 25/50/75/100% of remaining support cells (ceil); pre-lock exact algorithms, tie rules, seeds and cost convention before reward acquisition. Full matrix serves as replay oracle, not as free policy input.",
+    "heldout": "Heldout reward grid used exclusively for evaluation after support acquisition rules and selected actions are locked; no model/feature/hyperparameter tuning on heldout outputs. Compare heldout robust regret and excess versus heldout oracle, nominal reward, support certificate, and allocation-contrast discrepancy. The latter is empirical transfer evidence, not a confidence guarantee.",
+    "primary_objective": "Support finite-pool contamination-robust minimax regret, with target-uniform nominal weights split evenly over accepted probes within target. Proposed rho grid [0,0.25,0.5,1], predeclare primary rho=0.5 for development. Missing targets are not silently reweighted for full-target claims.",
+    "review_uncertainty": "Retain interval-valued scoring; second blinded reviewer on a prespecified subset and disagreement reporting before any certificate claim. No automatic narrowing of [0,1] for unseen cells.",
+    "statistics": "Report every episode and scenario. Primary equal-scenario macro over represented/evaluable scenarios (episode mean within scenario, then scenario mean), secondary equal-episode macro. Report denominators, missing scenario and coverage explicitly; do not impute zero for missing scenarios. No cell/probe/byte node treated as an independent episode. Seven sessions are a development feasibility pilot, not statistical evidence of population or scenario-held-out generalization. Later independent larger scenario-disjoint and actual-task evaluation required."
+  },
+  "guardrails": {
+    "context_certified": false,
+    "no_model_calls_in_this_stage": true,
+    "no_raw_dialogue_access_in_this_stage": true,
+    "no_target_qa": true,
+    "no_validation_test_access": true,
+    "step26d_remains_sealed": true
+  },
+  "limits": {
+    "generation_calls_authorized": 0,
+    "max_full_reward_cells": 504,
+    "max_generation_requests": 28,
+    "max_requested_probes": 56,
+    "per_wave": {
+      "1": {
+        "episodes": 7,
+        "generation_requests": 28,
+        "images": 14,
+        "max_common_support_calibration_cells": 84,
+        "max_heldout_reward_cells": 252,
+        "max_support_reward_cells": 252,
+        "max_total_reward_cells": 504,
+        "requested_heldout_probes": 28,
+        "requested_support_probes": 28
+      }
+    },
+    "reward_calls_authorized": 0
+  },
+  "missing_scenarios": [
+    "Global_Travel_Cultural_Sightseeing"
+  ],
+  "probe_design": {
+    "coverage_gate": {
+      "fully_covered_episodes_min_count": 5,
+      "fully_covered_episodes_min_fraction": 0.6,
+      "rule": "Before reward calls, require at least 80% of all requested target-by-role groups to have >=1 accepted probe and at least 60% of all selected episodes to cover all four groups; round both counts up. On failure stop and report; no substitution. Retain all incomplete and zero-yield episodes in coverage accounting. Restrict full-target evaluation to named complete episodes and report the selection limitation. Engineering feasibility gate, not a significance threshold.",
+      "target_role_groups_min_count": 23,
+      "target_role_groups_min_fraction": 0.8
+    },
+    "generation_contract": "Exact prompts, model digest, sampling parameters, request bodies and image hashes must be locked in B2.2 before any inference. Use stochastic separate seeded draws (temperature to be fixed before inference); temperature=0 with identical prompt is not adequate for independent draws.",
+    "review": "Blind semantic review before reward acquisition; require answerability from original image, distinct factual propositions within and across roles. Use predefined support-first deduplication (heldout duplicate rejected), preserve rejects, abstentions, all selected episodes and all requested slots. No reward-based filtering.",
+    "roles": "Distinct support and heldout generation requests per original image; two slots each. Fixed per-request seed, no other role outputs passed into generator, no replacement or retries except separately logged transport failures with identical body. Original image only, no target QA. Separate role draws are not assumed independent or samples from real user distribution."
+  },
+  "protocol": "bamo-h10b-independent-cohort-v2",
+  "represented_scenarios": [
+    "Entrepreneurship_Blockchain_Economics_Logistics_Nature",
+    "Global_Travel_Sustainable_Fashion_Design",
+    "Real_Estate_Home_Decor_DIY_Lifestyle",
+    "Technology_Ethics_Future_Society"
+  ],
+  "revision": {
+    "manifest_sha256": "1aceee06658b42209c25fac8357812e29ce3e5c2fd384636aa22a8a69a980e22",
+    "protocol": "bamo-h10b-independent-cohort-v1",
+    "reason": "Five-scenario balanced cohort infeasible (counts 1,1,0,1,4). Revised before any new probe or reward acquisition; include every remaining eligible two-image session, without changing eligibility or split.",
+    "status": "insufficient_balanced_inventory",
+    "summary_sha256": "0097aec73ce3c321ebb4412f6f51ed38cf36279ce736c9382df72c343fea36c0"
+  },
+  "scope": "Original-train, session-disjoint development in the four H7-H9 scenarios with remaining eligible two-image sessions. The fifth scenario has no eligible session. Not scenario-held-out or target-transfer evaluation.",
+  "selection": {
+    "planned_max_waves": 1,
+    "rule": "At least six rounds, exactly two images, exclude every selected H7/H8/H9 session. Include every remaining eligible session; fixed SHA256 round-robin ordering is bookkeeping only. One wave, no replacement; no new model outcomes used. Preserve v1 failed lock. Zero eligible sessions means stop.",
+    "seed": "BAMO-H10B-B2-2026-12-03-v1"
+  }
+}

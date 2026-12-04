@@ -1,0 +1,66 @@
+{
+  "cost": {
+    "eval_count": 158,
+    "eval_duration": 639951165000,
+    "load_duration": 3205958,
+    "prompt_eval_count": 283,
+    "prompt_eval_duration": 372385000,
+    "total_duration": 37931875958,
+    "wall_seconds": 37.99284025107045
+  },
+  "finished_at": "2026-12-03T11:10:32.315453+00:00",
+  "job": {
+    "asset": "h10bep07/original_images/i002.jpg",
+    "episode_alias": "h10bep07",
+    "image_id": "i002",
+    "job_id": "h10bep07__i002__heldout",
+    "original_bytes": 7164,
+    "original_sha256": "dbfb0cdfe81fd646875e8346a4ba592313307a3315e55b4ced12a3f7474fa4cb",
+    "request_body_sha256": "a97d6052df6d3a046637997ed3e17330c3bfbb4c60a49fbd5c3126f611d38fec",
+    "requested_slots": 2,
+    "role": "heldout",
+    "seed": 896269889,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:59:51.857267+00:00",
+  "response": {
+    "created_at": "2026-12-03T11:10:32.25558Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 158,
+    "eval_duration": 639951165000,
+    "load_duration": 3205958,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What label appears inside the orange box located within the larger gray area?\",\n    \"reference_answer\": \"Virtual Memory\",\n    \"scoring_key\": [\n      \"Virtual Memory\"\n    ],\n    \"status\": \"ABSTAIN\",\n    \"visual_detail\": \"\"\n  },\n  \"p02\": {\n    \"question\": \"Which component is connected to the orange box by an arrow labeled 'transfer of pages'?\",\n    \"reference_answer\": \"RAM\",\n    \"scoring_key\": [\n      \"RAM\"\n    ],\n    \"status\": \"ABSTAIN\",\n    \"visual_detail\": \"\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 279,
+    "prompt_eval_count": 283,
+    "prompt_eval_duration": 372385000,
+    "total_duration": 37931875958
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "reason": "malformed_abstention",
+      "slot": "p01",
+      "status": "structural_reject"
+    },
+    {
+      "reason": "malformed_abstention",
+      "slot": "p02",
+      "status": "structural_reject"
+    }
+  ],
+  "status": "completed"
+}

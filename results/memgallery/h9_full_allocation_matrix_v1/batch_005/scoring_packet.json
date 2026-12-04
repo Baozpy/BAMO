@@ -1,0 +1,151 @@
+{
+  "answers": [
+    {
+      "answer": "The provided image (i001) shows a plate of noodles with chopsticks and a spoon, along with a bowl of soup. There are no walls, entrance doors, or ramps visible in the image. Therefore, it is not possible to determine what word is printed on the wall above any entrance doors based on this image.",
+      "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+      "reference_answer": "CONCOURSE",
+      "response_id": "R001",
+      "rubric": {
+        "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+        "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The trim along the edges of the crocheted throw blanket is blue.",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "response_id": "R002",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "There is no spoon or person visible in the provided image (i002). The image shows an interior architectural space with staircases and balconies, but no people or utensils. Therefore, the question cannot be answered based on the available visual evidence.",
+      "question": "What color is the spoon being held by the person on the left side of the image?",
+      "reference_answer": "pink",
+      "response_id": "R003",
+      "rubric": {
+        "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+        "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i003, there are three seat cushions visible on the brown leather sofa.",
+      "question": "How many seat cushions are visible on the brown leather sofa?",
+      "reference_answer": "three",
+      "response_id": "R004",
+      "rubric": {
+        "criterion_1": "Identifies the visible seat cushion count as three (3).",
+        "criterion_2": "Identifies the visible seat cushion count as three (3)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The provided images and conversation do not include a crocheted throw blanket or any mention of its trim color. Therefore, I cannot determine the color of the trim based on the available information.",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "response_id": "R005",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on the provided images, there is no visible structure spanning across a body of water in either image. Image i001 shows the Eiffel Tower with trees and buildings in the foreground and background, but no bridge or similar structure over water. Image i002 depicts a city skyline with a park in the foreground and a river in the distance, but again, no spanning structure is visible. Therefore, the evidence is insufficient to answer the question.",
+      "question": "What structure spans across the body of water in the background?",
+      "reference_answer": "A suspension bridge.",
+      "response_id": "R006",
+      "rubric": {
+        "criterion_1": "Identifies a bridge spanning the water.",
+        "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Both individuals in image i001 are wearing military combat helmets.",
+      "question": "What type of headgear is worn by both individuals in the image?",
+      "reference_answer": "Both individuals are wearing camouflage helmets.",
+      "response_id": "R007",
+      "rubric": {
+        "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+        "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The trim along the edges of the crocheted throw blanket in image i003 is white, matching the main body of the blanket.",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "response_id": "R008",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i003, the trim along the edges of the white crocheted throw blanket is blue.",
+      "question": "What color is the trim along the edges of the crocheted throw blanket draped over the back of the sofa?",
+      "reference_answer": "blue",
+      "response_id": "R009",
+      "rubric": {
+        "criterion_1": "Identifies the blanket edging as blue, including dark or navy blue.",
+        "criterion_2": "Identifies the blanket edging as blue, including dark or navy blue."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The spoon being held by the person on the left side of the image is pink.",
+      "question": "What color is the spoon being held by the person on the left side of the image?",
+      "reference_answer": "pink",
+      "response_id": "R010",
+      "rubric": {
+        "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+        "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The spoon being held by the person on the left side of the image is pink.",
+      "question": "What color is the spoon being held by the person on the left side of the image?",
+      "reference_answer": "pink",
+      "response_id": "R011",
+      "rubric": {
+        "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+        "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i002, the word printed on the wall directly above the entrance doors at the bottom of the central ramp is **GALLERY**.",
+      "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+      "reference_answer": "CONCOURSE",
+      "response_id": "R012",
+      "rubric": {
+        "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+        "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Based on image i002, the roof section of the white Tesla vehicle is open and raised upwards. This design feature allows for a panoramic view and easy access to the interior.",
+      "question": "Which part of the car is open and raised upwards?",
+      "reference_answer": "trunk lid",
+      "response_id": "R013",
+      "rubric": {
+        "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+        "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+      },
+      "rubric_type": "atomic"
+    }
+  ],
+  "batch": 5,
+  "packet_id": "9685611ab64603289eea5caf266cb527f641202f19ec1e09e5780306562fac70",
+  "protocol": "bamo-h9-full-allocation-matrix-v1",
+  "scoring_rule": "Judge answer content only using the fixed rubric and reference. Each criterion: yes, no, or uncertain. Credit semantic paraphrases; missing content is no; genuinely ambiguous judgments are uncertain. Do not infer the allocation or reward evidence availability. Nested atomic precision implies core identification. Each criterion contributes 0.5."
+}

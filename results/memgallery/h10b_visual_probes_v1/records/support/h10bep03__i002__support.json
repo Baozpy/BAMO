@@ -1,0 +1,82 @@
+{
+  "cost": {
+    "eval_count": 217,
+    "eval_duration": 37140462000,
+    "load_duration": 7113375,
+    "prompt_eval_count": 1088,
+    "prompt_eval_duration": 12600723000,
+    "total_duration": 50036650208,
+    "wall_seconds": 50.04506012494676
+  },
+  "finished_at": "2026-12-03T10:44:33.746839+00:00",
+  "job": {
+    "asset": "h10bep03/original_images/i002.jpg",
+    "episode_alias": "h10bep03",
+    "image_id": "i002",
+    "job_id": "h10bep03__i002__support",
+    "original_bytes": 70711,
+    "original_sha256": "afe655bf51d73ad3e3496c62b2be471c187474d287e71e5b99c47749a22d9278",
+    "request_body_sha256": "a6466db223531cea64948e2704fe62452c373ad48a9c2a62f9ebdc49f0537453",
+    "requested_slots": 2,
+    "role": "support",
+    "seed": 316158908,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:43:43.685676+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:44:33.741037Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 217,
+    "eval_duration": 37140462000,
+    "load_duration": 7113375,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What text label appears directly above the icon depicting interconnected gears?\",\n    \"reference_answer\": \"Efficiency\",\n    \"scoring_key\": [\n      \"Efficiency\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"In the central timeline, there is a circular icon containing pink gears. The text label 'Efficiency' is positioned directly above this icon.\"\n  },\n  \"p02\": {\n    \"question\": \"Which specific phrase is written below the rightmost circular icon in the sequence?\",\n    \"reference_answer\": \"Medical Staff Credential Verification\",\n    \"scoring_key\": [\n      \"Medical Staff Credential Verification\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The timeline on the right side of the image ends with an icon showing a badge and cross. Directly below this final icon, the text reads 'Medical Staff Credential Verification'.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 1088,
+    "prompt_eval_duration": 12600723000,
+    "total_duration": 50036650208
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What text label appears directly above the icon depicting interconnected gears?",
+        "reference_answer": "Efficiency",
+        "scoring_key": [
+          "Efficiency"
+        ],
+        "status": "OK",
+        "visual_detail": "In the central timeline, there is a circular icon containing pink gears. The text label 'Efficiency' is positioned directly above this icon."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "Which specific phrase is written below the rightmost circular icon in the sequence?",
+        "reference_answer": "Medical Staff Credential Verification",
+        "scoring_key": [
+          "Medical Staff Credential Verification"
+        ],
+        "status": "OK",
+        "visual_detail": "The timeline on the right side of the image ends with an icon showing a badge and cross. Directly below this final icon, the text reads 'Medical Staff Credential Verification'."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

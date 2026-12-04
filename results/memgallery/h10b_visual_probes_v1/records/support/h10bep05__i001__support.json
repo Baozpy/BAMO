@@ -1,0 +1,83 @@
+{
+  "cost": {
+    "eval_count": 229,
+    "eval_duration": 38108118000,
+    "load_duration": 50011500,
+    "prompt_eval_count": 3949,
+    "prompt_eval_duration": 59473663000,
+    "total_duration": 97948933167,
+    "wall_seconds": 98.03878212498967
+  },
+  "finished_at": "2026-12-03T10:50:03.286846+00:00",
+  "job": {
+    "asset": "h10bep05/original_images/i001.png",
+    "episode_alias": "h10bep05",
+    "image_id": "i001",
+    "job_id": "h10bep05__i001__support",
+    "original_bytes": 3134340,
+    "original_sha256": "4858ea539c4acff49bda432014ffdc49221e8a54ceddcadbaf11e25f13f5580c",
+    "request_body_sha256": "71f2900621600ceaa26afeeab963fbba70b918ef3a70f81dcdeb3a4685dd4bdb",
+    "requested_slots": 2,
+    "role": "support",
+    "seed": 1376227382,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:48:25.246195+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:50:03.226389Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 229,
+    "eval_duration": 38108118000,
+    "load_duration": 50011500,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What color are the three vertical light bars on the leg of the large structure located on the right side of the image?\",\n    \"reference_answer\": \"orange\",\n    \"scoring_key\": [\n      \"orange\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"On the right side, a dark mechanical leg features three distinct vertical glowing strips that emit an orange light.\"\n  },\n  \"p02\": {\n    \"question\": \"Describe the shape and illumination of the large celestial body visible at the top center of the image.\",\n    \"reference_answer\": \"A partially illuminated sphere with a curved edge\",\n    \"scoring_key\": [\n      \"sphere\",\n      \"curved edge\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"At the very top center, a large circular object resembling a planet or moon is visible, showing a bright white crescent on its left side against a dark background.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 3949,
+    "prompt_eval_duration": 59473663000,
+    "total_duration": 97948933167
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What color are the three vertical light bars on the leg of the large structure located on the right side of the image?",
+        "reference_answer": "orange",
+        "scoring_key": [
+          "orange"
+        ],
+        "status": "OK",
+        "visual_detail": "On the right side, a dark mechanical leg features three distinct vertical glowing strips that emit an orange light."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "Describe the shape and illumination of the large celestial body visible at the top center of the image.",
+        "reference_answer": "A partially illuminated sphere with a curved edge",
+        "scoring_key": [
+          "sphere",
+          "curved edge"
+        ],
+        "status": "OK",
+        "visual_detail": "At the very top center, a large circular object resembling a planet or moon is visible, showing a bright white crescent on its left side against a dark background."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

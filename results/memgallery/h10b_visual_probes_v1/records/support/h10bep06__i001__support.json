@@ -1,0 +1,82 @@
+{
+  "cost": {
+    "eval_count": 180,
+    "eval_duration": 31161558000,
+    "load_duration": 2214000,
+    "prompt_eval_count": 328,
+    "prompt_eval_duration": 3751426000,
+    "total_duration": 35115551000,
+    "wall_seconds": 35.15996937500313
+  },
+  "finished_at": "2026-12-03T10:53:41.903563+00:00",
+  "job": {
+    "asset": "h10bep06/original_images/i001.jpg",
+    "episode_alias": "h10bep06",
+    "image_id": "i001",
+    "job_id": "h10bep06__i001__support",
+    "original_bytes": 25230,
+    "original_sha256": "c414a04c52101f993d121ff7a2c3abeb4ab30626cf4c385f05aad164ecd7dd2a",
+    "request_body_sha256": "ee66b09f19170fe7b167b15930f5dae25039adaf89317f9919074ced79f08b6f",
+    "requested_slots": 2,
+    "role": "support",
+    "seed": 1411028954,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:53:06.742286+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:53:41.860826Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 180,
+    "eval_duration": 31161558000,
+    "load_duration": 2214000,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What color is the square highlighting an area on the top-left brain scan?\",\n    \"reference_answer\": \"yellow\",\n    \"scoring_key\": [\n      \"yellow\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The top-left scan has a small yellow square drawn over a region of the brain tissue.\"\n  },\n  \"p02\": {\n    \"question\": \"How many rows of brain scans are visible in the background grid?\",\n    \"reference_answer\": \"two\",\n    \"scoring_key\": [\n      \"two\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The background consists of a grid of circular medical images arranged in two horizontal rows.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 328,
+    "prompt_eval_duration": 3751426000,
+    "total_duration": 35115551000
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What color is the square highlighting an area on the top-left brain scan?",
+        "reference_answer": "yellow",
+        "scoring_key": [
+          "yellow"
+        ],
+        "status": "OK",
+        "visual_detail": "The top-left scan has a small yellow square drawn over a region of the brain tissue."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "How many rows of brain scans are visible in the background grid?",
+        "reference_answer": "two",
+        "scoring_key": [
+          "two"
+        ],
+        "status": "OK",
+        "visual_detail": "The background consists of a grid of circular medical images arranged in two horizontal rows."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

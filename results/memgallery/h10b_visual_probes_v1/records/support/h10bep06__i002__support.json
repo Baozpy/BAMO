@@ -1,0 +1,82 @@
+{
+  "cost": {
+    "eval_count": 227,
+    "eval_duration": 38236295000,
+    "load_duration": 32724458,
+    "prompt_eval_count": 2336,
+    "prompt_eval_duration": 29242105000,
+    "total_duration": 67672092917,
+    "wall_seconds": 67.70703783305362
+  },
+  "finished_at": "2026-12-03T10:55:23.046822+00:00",
+  "job": {
+    "asset": "h10bep06/original_images/i002.jpg",
+    "episode_alias": "h10bep06",
+    "image_id": "i002",
+    "job_id": "h10bep06__i002__support",
+    "original_bytes": 1227264,
+    "original_sha256": "0a51ad2cd4681c9869abdb1418e1b2a4fc2d43f21b674a863c8398a3fb7b390d",
+    "request_body_sha256": "c0360a760613bb7cc8a0d12d9afd6f8a46f2dcca15aa0df4f3d85e132d712467",
+    "requested_slots": 2,
+    "role": "support",
+    "seed": 1966506782,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:54:15.327877+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:55:23.031261Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 227,
+    "eval_duration": 38236295000,
+    "load_duration": 32724458,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What percentage value is shown inside the circular progress indicator associated with the brain icon on the right side of the holographic display?\",\n    \"reference_answer\": \"50%\",\n    \"scoring_key\": [\n      \"50%\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"On the right panel of the hologram, next to the brain icon, there is a circular gauge with the text '50%' inside it.\"\n  },\n  \"p02\": {\n    \"question\": \"Which organ icon is located directly below the lung icon in the vertical column on the right side of the interface?\",\n    \"reference_answer\": \"stomach\",\n    \"scoring_key\": [\n      \"stomach\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"In the list of organs on the right side of the holographic display, the stomach icon is positioned immediately under the lung icon.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 2336,
+    "prompt_eval_duration": 29242105000,
+    "total_duration": 67672092917
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What percentage value is shown inside the circular progress indicator associated with the brain icon on the right side of the holographic display?",
+        "reference_answer": "50%",
+        "scoring_key": [
+          "50%"
+        ],
+        "status": "OK",
+        "visual_detail": "On the right panel of the hologram, next to the brain icon, there is a circular gauge with the text '50%' inside it."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "Which organ icon is located directly below the lung icon in the vertical column on the right side of the interface?",
+        "reference_answer": "stomach",
+        "scoring_key": [
+          "stomach"
+        ],
+        "status": "OK",
+        "visual_detail": "In the list of organs on the right side of the holographic display, the stomach icon is positioned immediately under the lung icon."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

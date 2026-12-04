@@ -1,0 +1,92 @@
+{
+  "context_certified": false,
+  "duplicate_original_hashes_within_pilot": [],
+  "episodes": [
+    {
+      "all_M_bytes": 113624,
+      "allocations": 27,
+      "episode_alias": "h11dep03",
+      "equal_L_M_payload_pairs": 0,
+      "images": 3,
+      "original_hashes": [
+        "cc39cfd9b1e9e1b286899cc9c3fb2ab2aed9b7becbbecaccfc91618a204ab2a4",
+        "bc3e3dde1cbf80842b90024f2b02e3d41bf479a69cadfbbf967df73f263a3e12",
+        "d3199e4d10d8af65d23c9331fc4c09870cd0b5970a56e26204c78d5f0010c98f"
+      ],
+      "rounds": 17,
+      "text_bytes": 5777,
+      "unique_budget_nodes": 27
+    },
+    {
+      "all_M_bytes": 173656,
+      "allocations": 243,
+      "episode_alias": "h11dep05",
+      "equal_L_M_payload_pairs": 0,
+      "images": 5,
+      "original_hashes": [
+        "a46a6777c9fdae3ce4bda8a818906358012588a1633f089dcdff0f85a3155b51",
+        "ccb90f51ef8a2f74e45bc13761676810647049e8f909b2ad08faa18abf03bcd0",
+        "1bffe2113bf832ad6804676a3a1b98dfc3756b96889c911481f4ec7bcdfbdb32",
+        "d31d08b3aa712afbab3e5fca6ad0fe7efc42ebd6c71d01666b15fa3bb24a1984",
+        "17456bd06232d67657a59a8cc1a4de6d2f35ceb29ac0a7a4169b088bdb405e0d"
+      ],
+      "rounds": 12,
+      "text_bytes": 4727,
+      "unique_budget_nodes": 243
+    },
+    {
+      "all_M_bytes": 493993,
+      "allocations": 2187,
+      "episode_alias": "h11dep07",
+      "equal_L_M_payload_pairs": 0,
+      "images": 7,
+      "original_hashes": [
+        "b7dfa9c93616616bd3a6a6f2dfcd80576c6d64d3e48cabaf8f8abe4cf6b59648",
+        "3edcf273caf09b28652a0ac71bbd3b288044475e2418ea403712ef918f7d4310",
+        "71fb34c3528f9cbab66b7ba29feaa0765c2970a751ed4fccaa371275548f0914",
+        "a4c05bcf5369a72f79bccbb2acac6ca80ec8ff611aa773f30c534502727fb0e4",
+        "cc3e643fa8f2f7ba87138a500e3c36f28f486f07d84f40e6796b723b4a71ae05",
+        "64fb08336fe9b0d31d21fbd6858310e87918858cdd4160642a19459e7fef5005",
+        "3afc5a9f42f5c14fff11aa05fb3c12a6bbf15b0eb752eda646952c5bc2cf4b8f"
+      ],
+      "rounds": 14,
+      "text_bytes": 4125,
+      "unique_budget_nodes": 2159
+    }
+  ],
+  "limits": {
+    "additional_method_calls_max": 96,
+    "allocations": 2457,
+    "annotation_slots": 30,
+    "common_calibration_max": 45,
+    "episodes": 3,
+    "full_matrix_cells_not_authorized": 16605,
+    "images": 15,
+    "max_unique_reward_calls": 141,
+    "model_calls_authorized": 0,
+    "reward_calls_authorized": 0,
+    "support_probes_max": 15
+  },
+  "model_calls": 0,
+  "packet_sha256": "a85d47c7ef840ab64978959e68350eb20195b781074db7fcea3b045e43de77c5",
+  "protocol": "bamo-h11d-real-scale-pilot-v1",
+  "raw_dialogue_files_opened": 3,
+  "reward_calls_authorized": 0,
+  "script_sha256": "05bdad53d4c18d93b0935e955ad2f50d2586bb7303167dc02b3e2902cd281f3b",
+  "source_locks": {
+    "b2_manifest": "1d2891119eaa0b9e627460927a8381ae5ffa853163f4547ada577522149b57ce",
+    "b2_summary": "6de6be48949a7f2025ddf8514d8982c9fbc2b7c9c42035fa8b860ba6fabedcd7",
+    "h11d2_manifest": "9280d942cb53de64352005238adc42cd25bc0922f07576da4f83abad9bac0cff",
+    "h11d2_summary": "d276f172ebdc81b2f1247c80dcbb416b1cad78bf1f65fae197ababc5b61d402a",
+    "h7_inventory": "a6ab8f89181ea9e27bf9eae0ac1aec1f33446df1f4b9feffee47c743d21f6ff5",
+    "split": "f3f969e3b7621b477db86385420f8a8c51c25c64e920ad1d4478e37cb7785c6d"
+  },
+  "sources": {
+    "Global_Travel_Cultural_Sightseeing.json": "775871b984df79969ac9e50d0497642d49eaa203ab09937127d6358dc7a17037",
+    "Real_Estate_Home_Decor_DIY_Lifestyle.json": "ace411b22e74f80f9e25e5bf12279133b9895e2f38c9347581ae45541b740fcd",
+    "Technology_Ethics_Future_Society.json": "11d931289ddd6bd9bd59a5564ccf6494d4ef59a10cdc5f320fbcf4a863c27fa2"
+  },
+  "status": "evidence_packet_ready",
+  "target_qa_fields_used": 0,
+  "validation_test_dialogue_files_opened": 0
+}

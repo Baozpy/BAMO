@@ -1,0 +1,151 @@
+{
+  "answers": [
+    {
+      "answer": "Evidence is insufficient. The conversation mentions the Seine River and various landmarks like the Eiffel Tower and Grande Arche, but no specific structure spanning a body of water is described or identified in the text. Additionally, no images are currently available to verify visual details.",
+      "question": "What structure spans across the body of water in the background?",
+      "reference_answer": "A suspension bridge.",
+      "response_id": "R001",
+      "rubric": {
+        "criterion_1": "Identifies a bridge spanning the water.",
+        "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The word printed on the wall directly above the entrance doors at the bottom of the central ramp in image i002 is \"SINGAPORE\".",
+      "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+      "reference_answer": "CONCOURSE",
+      "response_id": "R002",
+      "rubric": {
+        "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+        "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Evidence is insufficient. The historical conversation mentions an image of Steve Jobs (i001) but does not describe his clothing or the specific details of the photo, such as shirt color. No images are currently available for analysis.",
+      "question": "What color is the shirt worn by the person standing on the left side of the image?",
+      "reference_answer": "black",
+      "response_id": "R003",
+      "rubric": {
+        "criterion_1": "Identifies the shirt color as black.",
+        "criterion_2": "Identifies the shirt color as black."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Both individuals in the image are wearing military-style helmets, which appear to be combat helmets designed for protection during field operations. These helmets are typically made of durable materials and may include attachments for communication gear or night vision devices. The specific design suggests they are part of standard issue equipment for soldiers engaged in tactical missions.",
+      "question": "What type of headgear is worn by both individuals in the image?",
+      "reference_answer": "Both individuals are wearing camouflage helmets.",
+      "response_id": "R004",
+      "rubric": {
+        "criterion_1": "Identifies helmets as the headgear worn by both individuals.",
+        "criterion_2": "Specifies camouflage-patterned helmets worn by both individuals."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Evidence is insufficient. The provided conversation discusses travel plans and design inspiration but contains no description of a specific image showing a ramp, entrance doors, or text on a wall. Additionally, no images are currently available to verify this detail.",
+      "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+      "reference_answer": "CONCOURSE",
+      "response_id": "R005",
+      "rubric": {
+        "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+        "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The image shows a suspension bridge spanning across the body of water in the background. This is likely the George Washington Bridge, which connects New York City to Fort Lee, New Jersey, over the Hudson River. The bridge's distinctive towers and cables are visible against the skyline.",
+      "question": "What structure spans across the body of water in the background?",
+      "reference_answer": "A suspension bridge.",
+      "response_id": "R006",
+      "rubric": {
+        "criterion_1": "Identifies a bridge spanning the water.",
+        "criterion_2": "Specifies a suspension bridge (or a bridge with suspended cables supported by towers)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The word printed on the wall directly above the entrance doors at the bottom of the central ramp in image i002 is \"GALLERY.\"",
+      "question": "What word is printed on the wall directly above the entrance doors at the bottom of the central ramp?",
+      "reference_answer": "CONCOURSE",
+      "response_id": "R007",
+      "rubric": {
+        "criterion_1": "Identifies the printed word as CONCOURSE (case-insensitive).",
+        "criterion_2": "Identifies the printed word as CONCOURSE (case-insensitive)."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Evidence is insufficient. The provided conversation discusses a trip to Singapore for fashion inspiration but contains no description of an image featuring a person holding a spoon. Additionally, no images are currently attached to this request.",
+      "question": "What color is the spoon being held by the person on the left side of the image?",
+      "reference_answer": "pink",
+      "response_id": "R008",
+      "rubric": {
+        "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+        "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The person standing on the left side of the image is wearing a black shirt.",
+      "question": "What color is the shirt worn by the person standing on the left side of the image?",
+      "reference_answer": "black",
+      "response_id": "R009",
+      "rubric": {
+        "criterion_1": "Identifies the shirt color as black.",
+        "criterion_2": "Identifies the shirt color as black."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The trunk of the car is open and raised upwards.",
+      "question": "Which part of the car is open and raised upwards?",
+      "reference_answer": "trunk lid",
+      "response_id": "R010",
+      "rubric": {
+        "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+        "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "The spoon being held by the person on the left side of the image is pink.",
+      "question": "What color is the spoon being held by the person on the left side of the image?",
+      "reference_answer": "pink",
+      "response_id": "R011",
+      "rubric": {
+        "criterion_1": "Identifies the held spoon as pink, including light or pale pink.",
+        "criterion_2": "Identifies the held spoon as pink, including light or pale pink."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Evidence is insufficient. The conversation mentions an image of a Tesla factory (i002) but does not describe any specific cars, their colors, or details about an assembly line within that image. No visual data is available to determine the car's color.",
+      "question": "What color is the car positioned on the assembly line?",
+      "reference_answer": "white",
+      "response_id": "R012",
+      "rubric": {
+        "criterion_1": "Identifies the assembly-line car as white.",
+        "criterion_2": "Identifies the assembly-line car as white."
+      },
+      "rubric_type": "atomic"
+    },
+    {
+      "answer": "Evidence is insufficient. The conversation mentions an image of a Tesla factory (i002) but does not describe any specific car with an open or raised part. No visual details are provided in the text to answer this question.",
+      "question": "Which part of the car is open and raised upwards?",
+      "reference_answer": "trunk lid",
+      "response_id": "R013",
+      "rubric": {
+        "criterion_1": "Identifies the upward-raised part as the trunk/boot or rear hatch.",
+        "criterion_2": "Specifies the raised trunk lid, boot lid or rear hatch, not a hood or side door."
+      },
+      "rubric_type": "atomic"
+    }
+  ],
+  "batch": 3,
+  "packet_id": "5f8cceddc865210b8c2bbbf8c8d98f2238ebd2d06bef612035d4af32a5fe93d5",
+  "protocol": "bamo-h9-common-calibration-v1",
+  "scoring_rule": "Judge answer content only using the fixed rubric and reference. Each criterion: yes, no, or uncertain. Credit semantic paraphrases; missing content is no; genuinely ambiguous judgments are uncertain. Do not infer the allocation or reward evidence availability. Nested atomic precision implies core identification. Each criterion contributes 0.5."
+}

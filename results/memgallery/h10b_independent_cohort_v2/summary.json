@@ -1,0 +1,133 @@
+{
+  "context_certified": false,
+  "eligible_per_scenario": {
+    "Entrepreneurship_Blockchain_Economics_Logistics_Nature": 1,
+    "Global_Travel_Cultural_Sightseeing": 0,
+    "Global_Travel_Sustainable_Fashion_Design": 1,
+    "Real_Estate_Home_Decor_DIY_Lifestyle": 1,
+    "Technology_Ethics_Future_Society": 4
+  },
+  "excluded_prior_episodes": [
+    "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D1",
+    "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D3",
+    "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D5",
+    "Entrepreneurship_Blockchain_Economics_Logistics_Nature::D6",
+    "Global_Travel_Cultural_Sightseeing::D1",
+    "Global_Travel_Cultural_Sightseeing::D3",
+    "Global_Travel_Cultural_Sightseeing::D8",
+    "Global_Travel_Sustainable_Fashion_Design::D1",
+    "Global_Travel_Sustainable_Fashion_Design::D5",
+    "Global_Travel_Sustainable_Fashion_Design::D9",
+    "Real_Estate_Home_Decor_DIY_Lifestyle::D2",
+    "Real_Estate_Home_Decor_DIY_Lifestyle::D4",
+    "Real_Estate_Home_Decor_DIY_Lifestyle::D5",
+    "Technology_Ethics_Future_Society::D1",
+    "Technology_Ethics_Future_Society::D5",
+    "Technology_Ethics_Future_Society::D6"
+  ],
+  "limits": {
+    "generation_calls_authorized": 0,
+    "max_full_reward_cells": 504,
+    "max_generation_requests": 28,
+    "max_requested_probes": 56,
+    "per_wave": {
+      "1": {
+        "episodes": 7,
+        "generation_requests": 28,
+        "images": 14,
+        "max_common_support_calibration_cells": 84,
+        "max_heldout_reward_cells": 252,
+        "max_support_reward_cells": 252,
+        "max_total_reward_cells": 504,
+        "requested_heldout_probes": 28,
+        "requested_support_probes": 28
+      }
+    },
+    "reward_calls_authorized": 0
+  },
+  "missing_scenarios": [
+    "Global_Travel_Cultural_Sightseeing"
+  ],
+  "model_calls": 0,
+  "protocol": "bamo-h10b-independent-cohort-v2",
+  "raw_dialogue_files_opened": 0,
+  "remaining_capacity_by_image_count": {
+    "Entrepreneurship_Blockchain_Economics_Logistics_Nature": {
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0
+    },
+    "Global_Travel_Cultural_Sightseeing": {
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 3,
+      "8": 2
+    },
+    "Global_Travel_Sustainable_Fashion_Design": {
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 1,
+      "7": 0,
+      "8": 1
+    },
+    "Real_Estate_Home_Decor_DIY_Lifestyle": {
+      "2": 1,
+      "3": 2,
+      "4": 0,
+      "5": 3,
+      "6": 0,
+      "7": 0,
+      "8": 0
+    },
+    "Technology_Ethics_Future_Society": {
+      "2": 4,
+      "3": 1,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0
+    }
+  },
+  "represented_scenarios": [
+    "Entrepreneurship_Blockchain_Economics_Logistics_Nature",
+    "Global_Travel_Sustainable_Fashion_Design",
+    "Real_Estate_Home_Decor_DIY_Lifestyle",
+    "Technology_Ethics_Future_Society"
+  ],
+  "revision": {
+    "manifest_sha256": "1aceee06658b42209c25fac8357812e29ce3e5c2fd384636aa22a8a69a980e22",
+    "protocol": "bamo-h10b-independent-cohort-v1",
+    "reason": "Five-scenario balanced cohort infeasible (counts 1,1,0,1,4). Revised before any new probe or reward acquisition; include every remaining eligible two-image session, without changing eligibility or split.",
+    "status": "insufficient_balanced_inventory",
+    "summary_sha256": "0097aec73ce3c321ebb4412f6f51ed38cf36279ce736c9382df72c343fea36c0"
+  },
+  "scope": "Original-train, session-disjoint development in the four H7-H9 scenarios with remaining eligible two-image sessions. The fifth scenario has no eligible session. Not scenario-held-out or target-transfer evaluation.",
+  "script_sha256": "46d7fa6af60a506823763a1386ef12968054700e2ab21b9c870de72bdb452905",
+  "selected_episodes": 7,
+  "selection_seed": "BAMO-H10B-B2-2026-12-03-v1",
+  "source_locks": {
+    "h10b_target_unobserved_audit_v1/manifest.json": "a233297224c56bdc20509318a11e2235e8d948f2280cc133395bb8da4a83944e",
+    "h10b_target_unobserved_audit_v1/summary.json": "d36479de2f457b28061f8442cdcabe667f54dbf8c361688e5d7a38452de129a0",
+    "h8_development_cohort_v1/selected_episodes.json": "e351655825b5f19224005df96042fedca4da5864adffe1eb14461f97fad567c0",
+    "h8_development_cohort_v1/summary.json": "1163d1564a6c9510dece992c611d8de8a2f392eeb88777acabdca04158e4f63f",
+    "h9_development_cohort_v1/summary.json": "c12d1ba5be3f397d5a61c005e5b89cf3c98811cdf37743fef21c6eb68ad22ef4",
+    "history_evaluation_cohort_v2/inventory.json": "a6ab8f89181ea9e27bf9eae0ac1aec1f33446df1f4b9feffee47c743d21f6ff5",
+    "history_evaluation_cohort_v2/summary.json": "7f36e4f3ff0f618a96709b87139a397c679e015533d787ce22c817b1e8e1e5bd",
+    "structural_audit/scenario_split.json": "f3f969e3b7621b477db86385420f8a8c51c25c64e920ad1d4478e37cb7785c6d"
+  },
+  "status": "exhaustive_eligible_cohort_locked",
+  "target_qa_fields_used": 0,
+  "validation_test_dialogue_files_opened": 0,
+  "wave1_episodes": 7,
+  "wave2_episodes": 0
+}

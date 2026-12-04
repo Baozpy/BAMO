@@ -1,0 +1,84 @@
+{
+  "cost": {
+    "eval_count": 218,
+    "eval_duration": 36270682000,
+    "load_duration": 5067417,
+    "prompt_eval_count": 633,
+    "prompt_eval_duration": 7202908000,
+    "total_duration": 43581222875,
+    "wall_seconds": 43.59050166606903
+  },
+  "finished_at": "2026-12-03T10:45:53.430381+00:00",
+  "job": {
+    "asset": "h10bep04/original_images/i001.jpg",
+    "episode_alias": "h10bep04",
+    "image_id": "i001",
+    "job_id": "h10bep04__i001__support",
+    "original_bytes": 62370,
+    "original_sha256": "fb28996b7652cf9406ea284d8b24f903e11dfd414ff591ec5e5c925728095597",
+    "request_body_sha256": "acbce9daf11ac2f535b6916f0c3170591d8fcae69f4eb929c6e52d57ccf0681b",
+    "requested_slots": 2,
+    "role": "support",
+    "seed": 1678262334,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:45:09.838022+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:45:53.423894Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 218,
+    "eval_duration": 36270682000,
+    "load_duration": 5067417,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What activity is the person on the rock performing?\",\n    \"reference_answer\": \"The person is sitting cross-legged in a meditative posture.\",\n    \"scoring_key\": [\n      \"sitting\",\n      \"cross-legged\",\n      \"meditative\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"The central figure is seated on a large rock protruding from the water, with legs folded and hands resting on knees.\"\n  },\n  \"p02\": {\n    \"question\": \"How many birds are visible flying in the sky above the mountains?\",\n    \"reference_answer\": \"There are seven birds flying in the sky.\",\n    \"scoring_key\": [\n      \"seven\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"A flock of small dark silhouettes is scattered across the upper right quadrant of the image against the bright sky.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 633,
+    "prompt_eval_duration": 7202908000,
+    "total_duration": 43581222875
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What activity is the person on the rock performing?",
+        "reference_answer": "The person is sitting cross-legged in a meditative posture.",
+        "scoring_key": [
+          "sitting",
+          "cross-legged",
+          "meditative"
+        ],
+        "status": "OK",
+        "visual_detail": "The central figure is seated on a large rock protruding from the water, with legs folded and hands resting on knees."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "How many birds are visible flying in the sky above the mountains?",
+        "reference_answer": "There are seven birds flying in the sky.",
+        "scoring_key": [
+          "seven"
+        ],
+        "status": "OK",
+        "visual_detail": "A flock of small dark silhouettes is scattered across the upper right quadrant of the image against the bright sky."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

@@ -1,0 +1,82 @@
+{
+  "cost": {
+    "eval_count": 219,
+    "eval_duration": 36859043000,
+    "load_duration": 46066333,
+    "prompt_eval_count": 2336,
+    "prompt_eval_duration": 260000000,
+    "total_duration": 37338116958,
+    "wall_seconds": 37.35944445896894
+  },
+  "finished_at": "2026-12-03T10:56:00.529033+00:00",
+  "job": {
+    "asset": "h10bep06/original_images/i002.jpg",
+    "episode_alias": "h10bep06",
+    "image_id": "i002",
+    "job_id": "h10bep06__i002__heldout",
+    "original_bytes": 1227264,
+    "original_sha256": "0a51ad2cd4681c9869abdb1418e1b2a4fc2d43f21b674a863c8398a3fb7b390d",
+    "request_body_sha256": "dbe0f2c07c67509f522cd112ba71868388f7409d9ca2ce0ea8739a265eb35df4",
+    "requested_slots": 2,
+    "role": "heldout",
+    "seed": 1144434672,
+    "slots": [
+      "p01",
+      "p02"
+    ],
+    "wave": 1
+  },
+  "reserved_at": "2026-12-03T10:55:23.167223+00:00",
+  "response": {
+    "created_at": "2026-12-03T10:56:00.51917Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 219,
+    "eval_duration": 36859043000,
+    "load_duration": 46066333,
+    "message": {
+      "content": "{\n  \"p01\": {\n    \"question\": \"What percentage value is displayed inside the circular gauge adjacent to the brain icon within the holographic interface?\",\n    \"reference_answer\": \"50%\",\n    \"scoring_key\": [\n      \"50%\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"In the right-hand column of the hologram, the top oval panel contains a brain icon on the left and a circular gauge showing '50%' on the right.\"\n  },\n  \"p02\": {\n    \"question\": \"Which two letters appear inside the central square icon that resembles a microchip?\",\n    \"reference_answer\": \"Ai\",\n    \"scoring_key\": [\n      \"Ai\"\n    ],\n    \"status\": \"OK\",\n    \"visual_detail\": \"In the center of the holographic display, there is a square graphic representing a processor chip with the letters 'Ai' written in blue inside it.\"\n  }\n}",
+      "role": "assistant"
+    },
+    "model": "qwen3.5:27b",
+    "prompt_eval_cached_count": 2332,
+    "prompt_eval_count": 2336,
+    "prompt_eval_duration": 260000000,
+    "total_duration": 37338116958
+  },
+  "response_flags": [],
+  "runtime": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "model": "qwen3.5:27b",
+    "ollama_version": "0.40.18"
+  },
+  "slots": [
+    {
+      "candidate": {
+        "question": "What percentage value is displayed inside the circular gauge adjacent to the brain icon within the holographic interface?",
+        "reference_answer": "50%",
+        "scoring_key": [
+          "50%"
+        ],
+        "status": "OK",
+        "visual_detail": "In the right-hand column of the hologram, the top oval panel contains a brain icon on the left and a circular gauge showing '50%' on the right."
+      },
+      "slot": "p01",
+      "status": "structural_accept"
+    },
+    {
+      "candidate": {
+        "question": "Which two letters appear inside the central square icon that resembles a microchip?",
+        "reference_answer": "Ai",
+        "scoring_key": [
+          "Ai"
+        ],
+        "status": "OK",
+        "visual_detail": "In the center of the holographic display, there is a square graphic representing a processor chip with the letters 'Ai' written in blue inside it."
+      },
+      "slot": "p02",
+      "status": "structural_accept"
+    }
+  ],
+  "status": "completed"
+}

@@ -1,0 +1,70 @@
+{
+  "blind_audit": {
+    "covered_target_role_groups_upper_bound": 21,
+    "fully_covered_episodes_upper_bound": 4,
+    "gate_possible": false,
+    "per_blind_image_unique_groups": {
+      "im_0f9856df82545e60c980": 2,
+      "im_3baca9e3befbece19e1e": 1,
+      "im_3f511a2a88462b7bb091": 3,
+      "im_53966cb597dc9de8c949": 1,
+      "im_5fb24722153a68c6a48f": 1,
+      "im_8b4a4ed9c5405f286db1": 2,
+      "im_9d90b3fc0234f49e33b9": 0,
+      "im_a94260031f9189e0be8d": 2,
+      "im_b331a345fc8e3032f15e": 1,
+      "im_b35023bf098e39ec96f0": 2,
+      "im_c675640f24863943a52b": 2,
+      "im_df0be815d2becfdbff1e": 1,
+      "im_f1cbc4d0768629c888ae": 2,
+      "im_f9dc9536695ff2f7e6c1": 3
+    },
+    "required_fully_covered_episodes": 5,
+    "required_target_role_groups": 23,
+    "single_candidate_verdicts": {
+      "pass": 29,
+      "reject": 12,
+      "uncertain": 5
+    },
+    "unique_eligible_proposition_groups": 23
+  },
+  "context_certified": false,
+  "covered_groups_by_episode": {
+    "h10bep01": 2,
+    "h10bep02": 3,
+    "h10bep03": 2,
+    "h10bep04": 3,
+    "h10bep05": 2,
+    "h10bep06": 4,
+    "h10bep07": 2
+  },
+  "covered_target_role_groups": 18,
+  "custodian_map_sha256": "5dc80759e94212ccd0087bcbbd0e6d80e90445530b80db45032c5e97fa99cafb",
+  "decisions_sha256": "4a73d34d888b5f2c80cf5efdba8163c671e900e1a63b454341bee3a75a231e6a",
+  "dedup_excluded": 6,
+  "full_episode_aliases": [
+    "h10bep06"
+  ],
+  "fully_covered_episodes": 1,
+  "gate_passed": false,
+  "generation_manifest_sha256": "a9d84a0bd7c2940c1951db7d07a1122d013f5193111d8c2851a0486ed503eed9",
+  "generation_summary_sha256": "f058d5cc3cbaba6dbd0b2d479718e2db9058f92f5500c155e0b3f661b250d22a",
+  "model_calls": 0,
+  "packet_sha256": "401a1d20189e05ba7269e0970166d0c5b6867bf7043d856288df8a3dca25613d",
+  "protocol": "bamo-h10b-visual-semantic-lock-v1",
+  "requested_slots": 56,
+  "retained_by_role": {
+    "heldout": 10,
+    "support": 13
+  },
+  "retained_probes": 23,
+  "reward_calls_authorized": 0,
+  "scope": "Single model-assisted review; role mapping accessed only by local custodian lock, no reward acquisition or transfer claim. No replacement or edits; all selected episodes included in coverage accounting.",
+  "semantic_accept_before_dedup": 29,
+  "semantic_reject": 12,
+  "semantic_uncertain": 5,
+  "status": "semantic_coverage_gate_failed",
+  "structural_reject": 10,
+  "target_qa_fields_used": 0,
+  "validation_test_dialogue_files_opened": 0
+}

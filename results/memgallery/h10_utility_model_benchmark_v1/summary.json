@@ -1,0 +1,301 @@
+{
+  "protocol": "bamo-h10-loeo-utility-model-benchmark-v1",
+  "status": "benchmark_complete",
+  "data_scope": "H9 development allocation grid only; no target QA, validation/test dialogue, or external task transfer",
+  "cohort": {
+    "cells": 153,
+    "probes": 13,
+    "episodes": 5,
+    "three_image_probes": 2,
+    "three_image_episodes": [
+      "h9ep02"
+    ],
+    "exact_cells": 152,
+    "partial_cells": 1
+  },
+  "models": {
+    "target_only": "target state only",
+    "additive": "target main effect + additive counts of non-target D/L/M states",
+    "pairwise": "additive model + pairwise target-state x non-target-state count terms"
+  },
+  "training": {
+    "split": "leave-one-episode-out",
+    "folds": 5,
+    "episode_weighting": "equal total weight per training episode; equal probe weight within episode; equal cell weight within probe",
+    "ridge_alphas_sensitivity_grid": [
+      0.01,
+      0.1,
+      1.0
+    ],
+    "primary_label": "reward_lower",
+    "sensitivity_label": "reward_midpoint",
+    "prediction_clip": [
+      0.0,
+      1.0
+    ]
+  },
+  "macro_model_comparison": [
+    {
+      "ridge_alpha": 0.01,
+      "model": "target_only",
+      "training_label": "reward_lower",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.24038085380254423,
+      "macro_episode_rmse": 0.3140323891746614,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 0.01,
+      "model": "target_only",
+      "training_label": "reward_midpoint",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.24122810904666964,
+      "macro_episode_rmse": 0.31421858021528665,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 0.01,
+      "model": "additive",
+      "training_label": "reward_lower",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.24573831239011382,
+      "macro_episode_rmse": 0.3181409848444921,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 0.01,
+      "model": "additive",
+      "training_label": "reward_midpoint",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.24681029163545345,
+      "macro_episode_rmse": 0.3184222699582459,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 0.01,
+      "model": "pairwise",
+      "training_label": "reward_lower",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.24197604026273564,
+      "macro_episode_rmse": 0.3205558805839534,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 0.01,
+      "model": "pairwise",
+      "training_label": "reward_midpoint",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.24209728008746023,
+      "macro_episode_rmse": 0.32102663691619826,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 0.1,
+      "model": "target_only",
+      "training_label": "reward_lower",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.2714476387741432,
+      "macro_episode_rmse": 0.32020038375623444,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 0.1,
+      "model": "target_only",
+      "training_label": "reward_midpoint",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.2728374431885877,
+      "macro_episode_rmse": 0.3205439346701254,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 0.1,
+      "model": "additive",
+      "training_label": "reward_lower",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.27497170082174544,
+      "macro_episode_rmse": 0.3240430563442924,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 0.1,
+      "model": "additive",
+      "training_label": "reward_midpoint",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.27630882286070885,
+      "macro_episode_rmse": 0.32449800497935,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 0.1,
+      "model": "pairwise",
+      "training_label": "reward_lower",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.2663234419120299,
+      "macro_episode_rmse": 0.32369113199280775,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 0.1,
+      "model": "pairwise",
+      "training_label": "reward_midpoint",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.2675673877872103,
+      "macro_episode_rmse": 0.3243253129931545,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 1.0,
+      "model": "target_only",
+      "training_label": "reward_lower",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.3712765115542894,
+      "macro_episode_rmse": 0.38889600908134486,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 1.0,
+      "model": "target_only",
+      "training_label": "reward_midpoint",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.3736057409668522,
+      "macro_episode_rmse": 0.38976447414985743,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 1.0,
+      "model": "additive",
+      "training_label": "reward_lower",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.3732175831712865,
+      "macro_episode_rmse": 0.39067685386046913,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 1.0,
+      "model": "additive",
+      "training_label": "reward_midpoint",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.3756121022324722,
+      "macro_episode_rmse": 0.3915967732953513,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 1.0,
+      "model": "pairwise",
+      "training_label": "reward_lower",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.3550175503178482,
+      "macro_episode_rmse": 0.3752587444251146,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    },
+    {
+      "ridge_alpha": 1.0,
+      "model": "pairwise",
+      "training_label": "reward_midpoint",
+      "n_heldout_episodes": 5,
+      "macro_episode_mae": 0.3574260498024235,
+      "macro_episode_rmse": 0.3762574380988059,
+      "macro_episode_regret_auc_lower": 0.040361905104975296,
+      "macro_episode_regret_auc_midpoint": 0.040361905104975296
+    }
+  ],
+  "policy_decision_disagreement": [
+    {
+      "ridge_alpha": 0.01,
+      "n_budget_decisions": 153,
+      "n_decisions_with_model_disagreement": 0,
+      "fraction_with_model_disagreement": 0.0
+    },
+    {
+      "ridge_alpha": 0.1,
+      "n_budget_decisions": 153,
+      "n_decisions_with_model_disagreement": 0,
+      "fraction_with_model_disagreement": 0.0
+    },
+    {
+      "ridge_alpha": 1.0,
+      "n_budget_decisions": 153,
+      "n_decisions_with_model_disagreement": 0,
+      "fraction_with_model_disagreement": 0.0
+    }
+  ],
+  "three_way": {
+    "probes_with_nonzero_three_way_interaction": 1,
+    "n_three_image_probes": 2,
+    "three_image_episodes": [
+      "h9ep02"
+    ],
+    "fitted": false,
+    "reason": "Only two three-image probes are available and both belong to one episode; a three-way predictor would not be meaningfully testable under leave-one-episode-out evaluation."
+  },
+  "limitations": [
+    "The 153 allocation cells are repeated conditions nested within 13 probes and five episodes, not independent samples.",
+    "Leave-one-episode-out provides only five development folds; uncertainty is high.",
+    "The benchmark is retrospective on the H9 development reward surface and is not a prospective online policy evaluation.",
+    "The models use only allocation-state structure and target position; no probe text, image embeddings, or semantic history features are used.",
+    "The primary pairwise model includes target-context interactions, not context-context interactions.",
+    "Three-way terms are reported descriptively only and are not fitted.",
+    "The reward labels come from one model-assisted semantic reviewer; no independent human adjudication is available here.",
+    "context_certified remains false; no target-transfer or validation/test claim is supported."
+  ],
+  "input_audit_manifest_verified": true,
+  "input_audit_manifest_hashes": {
+    "REPORT.md": "94063adee48a3961348e0319abfecf82ee2ae8864337539b6aca007dc5643968",
+    "all_cells.csv": "48e2d383194207293c618c79afa76c9c6bdef4cf619cbd91102ef40b3b8aedc3",
+    "allocation_summary.csv": "94815c0d8e69a9138f184055666b73fbf5bd8a562d80b1df4a5e3c27058f935b",
+    "audit_summary.json": "12f95dfd12f6d8dc34f6ff6c57b32ba7ae1fa64879f2947b9166bf22c5906491",
+    "calibration_effects.csv": "cf9d06d372dbb92bebced22f767e87c61feaf28bc301eb9da715869ba7b17da1",
+    "episode_summary.csv": "da17bf87274d228df26c7550256f5720c8732a49c7fd2c21c0b136ce807f8ada",
+    "interaction_summary.csv": "75beb31cee473d4a3b4724e71c12d6e032d07f1c12fff1bddeb5f8f227fc3f81",
+    "main_effects.csv": "29cd05a0b89d553fa6a28b70738e6e3a63e18e46912b528611d41f81b8580bcb",
+    "pareto_frontiers.csv": "75f4422fe3499794dca991677a50aa40a1ef39d04fc391ab28daefc155264c70",
+    "probe_summary.csv": "085353ae199243675478bbeadc361221bfe908dedcbd2a44a41ab8f882cd26dc",
+    "target_quality_summary.csv": "fa41e52d6ad60744990183843256e78a650ba3577bd50eee97f7ca6f01667772"
+  },
+  "input_surface_manifest_verified": true,
+  "input_surface_manifest_hashes": {
+    "REPORT.md": "799fd17cdbf339922b7c895c279b90df234ea20adf05ad65e6d2791add129661",
+    "effect_role_summary.csv": "d09a29fdcb4d3cd5dc23706374569ac9893066487f944f0de3bf26d6cd82eb7b",
+    "probe_reward_surface.csv": "5366a27145583f4b017455dc845ca65d4ea96a928ceb5fe87da81c1b081c34e2",
+    "stage_reward_distribution.csv": "386f3e52dd9465f986453479b63476acdb8b499680e674b6ad867ee0fde4aad7",
+    "summary.json": "541fcc0752ffa8ba010f4f2c4f2148a68fa77e83c20cc5c338dc13e9e28e5ac2",
+    "target_state_by_stage.csv": "967ce7063e7892dc5564b49d08921abd3c8039d79abac992e2eefd181657f823",
+    "target_vs_non_target_effects.csv": "2bf152dfb26db32e9920917a8fec37aa82925c23d2098770a7488f6c27a45b19",
+    "three_image_conditional_rewards.csv": "6e8becea67ce33b40eb6c985c574cbf9523f8c88952dd8155c66f356ee05baf4",
+    "two_image_conditional_rewards.csv": "fc7e0c0542fce98a2c2eb8eac22a1287e257e581ffafcbf93488dce8c1e64d3e"
+  },
+  "audit_scope": "offline integrity audit and descriptive analysis of original-train session-disjoint development; no target QA, validation/test data, target transfer, or model inference",
+  "h9e_scope": "offline integrity audit and descriptive analysis of original-train session-disjoint development; no target QA, validation/test data, target transfer, or model inference",
+  "model_calls": 0,
+  "target_qa_fields_used": 0,
+  "validation_test_dialogue_files_opened": 0,
+  "artifacts": [
+    "cell_predictions.csv",
+    "budget_curves.csv",
+    "probe_metrics.csv",
+    "episode_fold_metrics.csv",
+    "macro_model_comparison.csv",
+    "fold_coefficients.csv",
+    "three_way_exploratory.csv",
+    "summary.json",
+    "REPORT.md",
+    "manifest.json"
+  ]
+}

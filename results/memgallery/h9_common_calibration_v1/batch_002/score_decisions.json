@@ -1,0 +1,111 @@
+{
+  "packet_id": "3ccb14c9b855a67e152963bed64bf7f1898adb410ee9ca56122e82445990a7e9",
+  "protocol": "bamo-h9-common-calibration-v1",
+  "reviewer": "ChatGPT GPT-6.2 (model-assisted reviewer)",
+  "rows": [
+    {
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer explicitly identifies the clouds above the Eiffel Tower as soft pink, satisfying both identical rubric criteria.",
+      "response_id": "R001"
+    },
+    {
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "no"
+      },
+      "notes": "The answer identifies helmets as the headgear, but does not specify a camouflage pattern. Its question/reference/rubric text exactly duplicates R012; the packet does not expose source image IDs, so same-image duplication cannot be determined here.",
+      "response_id": "R002"
+    },
+    {
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer explicitly states that three seat cushions are visible. Its question/reference/rubric text exactly duplicates R008; the packet does not expose source image IDs, so same-image duplication cannot be determined here.",
+      "response_id": "R003"
+    },
+    {
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer says the evidence is insufficient and does not identify the blanket edging as blue.",
+      "response_id": "R004"
+    },
+    {
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer identifies the tower's metal structure as golden or yellowish, which satisfies the gold/golden rubric. Its question/reference/rubric text exactly duplicates R010; the packet does not expose source image IDs, so same-image duplication cannot be determined here.",
+      "response_id": "R005"
+    },
+    {
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer explicitly identifies the held spoon as pink, satisfying both identical rubric criteria.",
+      "response_id": "R006"
+    },
+    {
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer identifies a glass skylight or glazed roof over the atrium, satisfying both the overhead-skylight and transparent-glazing criteria.",
+      "response_id": "R007"
+    },
+    {
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer explicitly states that three seat cushions are visible. Its question/reference/rubric text exactly duplicates R003; the packet does not expose source image IDs, so same-image duplication cannot be determined here.",
+      "response_id": "R008"
+    },
+    {
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer explicitly identifies the shirt worn by the person on the left as black, satisfying both identical rubric criteria.",
+      "response_id": "R009"
+    },
+    {
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer states that the available evidence is insufficient and does not identify the tower framework as gold. Its question/reference/rubric text exactly duplicates R005; the packet does not expose source image IDs, so same-image duplication cannot be determined here.",
+      "response_id": "R010"
+    },
+    {
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "uncertain"
+      },
+      "notes": "The answer clearly identifies a bridge spanning the water. It mentions the George Washington Bridge as one possible example but hedges with 'or another nearby span' and does not clearly specify a suspension bridge or describe suspended cables; the second criterion is therefore genuinely ambiguous.",
+      "response_id": "R011"
+    },
+    {
+      "judgments": {
+        "criterion_1": "no",
+        "criterion_2": "no"
+      },
+      "notes": "The answer says the evidence is insufficient and does not identify helmets or a camouflage pattern. Its question/reference/rubric text exactly duplicates R002; the packet does not expose source image IDs, so same-image duplication cannot be determined here.",
+      "response_id": "R012"
+    },
+    {
+      "judgments": {
+        "criterion_1": "yes",
+        "criterion_2": "yes"
+      },
+      "notes": "The answer explicitly identifies the assembly-line car as white, satisfying both identical rubric criteria.",
+      "response_id": "R013"
+    }
+  ]
+}

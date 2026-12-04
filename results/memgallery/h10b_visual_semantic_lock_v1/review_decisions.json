@@ -1,0 +1,609 @@
+{
+  "decisions": [
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_0f9856df82545e60c980",
+      "proposition_group": "roof_color",
+      "reason": "Terracotta/red-brown roof color is visible; the two color terms are semantic alternatives, not separate facts.",
+      "review_id": "p_345afb8feda5145524244997e721a269",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_0f9856df82545e60c980",
+      "proposition_group": null,
+      "reason": "A bridge with buildings on top crosses the river in the middle ground.",
+      "review_id": "p_ed3a91c9b7642a95d803fdb0dfa909e3",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_0f9856df82545e60c980",
+      "proposition_group": "roof_color",
+      "reason": "Red-brown roof tiles visible across the cityscape; same color proposition as the other roof-color question.",
+      "review_id": "p_f286e59d6e0bd7c5fb8885ed3c75f07b",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "fail",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_3baca9e3befbece19e1e",
+      "proposition_group": null,
+      "reason": "The cabinet shows two columns and three rows of drawer fronts (six, not three); the proposed explanation conflates rows and drawers.",
+      "review_id": "p_3fd87184ffb5eff06c26690beaf4aacf",
+      "verdict": "reject"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_3baca9e3befbece19e1e",
+      "proposition_group": "curtain_pattern_color",
+      "reason": "Gold/tan floral bands are visible on the cream curtains.",
+      "review_id": "p_41b78d8484d2a1eb059bbf297cca9bbe",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "fail",
+        "scoring_key_validity": "fail"
+      },
+      "image_id": "im_3baca9e3befbece19e1e",
+      "proposition_group": null,
+      "reason": "Singular object question does not distinguish the several objects on the dresser; reference requires two objects, vase and clock, without specifying that both are requested.",
+      "review_id": "p_742f351741b9c5d3370769d825d7463d",
+      "verdict": "reject"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_3baca9e3befbece19e1e",
+      "proposition_group": "curtain_pattern_color",
+      "reason": "Cream curtains with gold patterns are visible; the answer includes the same pattern-color proposition as the other curtain question.",
+      "review_id": "p_cf3565ad68acfbc5f0537298e410e450",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_3f511a2a88462b7bb091",
+      "proposition_group": null,
+      "reason": "The stomach icon is below the lungs in the right-hand panel.",
+      "review_id": "p_0d4a1a6ee8f83988eef475a675717f7e",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_3f511a2a88462b7bb091",
+      "proposition_group": "brain_gauge",
+      "reason": "The brain-associated gauge clearly reads 50%.",
+      "review_id": "p_7d473e282d8dd326e1137f401233cc80",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_3f511a2a88462b7bb091",
+      "proposition_group": "brain_gauge",
+      "reason": "Same 50% brain-gauge proposition as the other candidate.",
+      "review_id": "p_8374fbebc21d1f89276f38ddc60056fb",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_3f511a2a88462b7bb091",
+      "proposition_group": null,
+      "reason": "The chip graphic clearly reads Ai.",
+      "review_id": "p_f9e15f42ed63ff6bf955e1edcfc2ef20",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "fail",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_53966cb597dc9de8c949",
+      "proposition_group": null,
+      "reason": "Hard Drive appears above the orange box; Virtual Memory is inside it, contradicting the question location.",
+      "review_id": "p_42e8aee73e68b9068f069f3db492c7f0",
+      "verdict": "reject"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_53966cb597dc9de8c949",
+      "proposition_group": null,
+      "reason": "The double-headed arrow between RAM and Virtual Memory has an arrowhead pointing into Virtual Memory.",
+      "review_id": "p_a44c49c9f5f33fe0ab7743b1f76ee1e9",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "fail",
+        "referent_clarity": "fail",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_5fb24722153a68c6a48f",
+      "proposition_group": null,
+      "reason": "The three bars identified by the visual detail are vertical, not horizontal. Other horizontal lights are present, so the stated referent is not clear.",
+      "review_id": "p_2b1396fcec3317c0f3ae2a4c6235c556",
+      "verdict": "reject"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_5fb24722153a68c6a48f",
+      "proposition_group": null,
+      "reason": "Three vertical orange/amber luminous bars with red halos appear on the right mechanical structure.",
+      "review_id": "p_b277124421e176b92997b70f1c92a955",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "fail"
+      },
+      "image_id": "im_5fb24722153a68c6a48f",
+      "proposition_group": null,
+      "reason": "The reference mentions partial illumination but the keys only encode sphere and curved edge; a correct shape alone could satisfy the listed keys without answering illumination.",
+      "review_id": "p_bee4dea5f8e7b9645aae70d9b09db460",
+      "verdict": "reject"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_8b4a4ed9c5405f286db1",
+      "proposition_group": "sky_condition",
+      "reason": "Cloudy/overcast sky visible; cloudy and overcast describe the same requested concept here.",
+      "review_id": "p_1518d2620f0815e3c8f9e4a117ba378b",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_8b4a4ed9c5405f286db1",
+      "proposition_group": null,
+      "reason": "Green vegetation patches are visible on the lower slopes.",
+      "review_id": "p_5254bbcc3912e63a2265f87c82ca56b0",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_8b4a4ed9c5405f286db1",
+      "proposition_group": "sky_condition",
+      "reason": "Gray overcast sky and mist obscuring parts of mountain ridges; overlapping sky-condition proposition.",
+      "review_id": "p_8d539d8d66988cfefa420ae8e3e3fc5c",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "fail"
+      },
+      "image_id": "im_8b4a4ed9c5405f286db1",
+      "proposition_group": null,
+      "reason": "Yellowish-brown is supported, but grasses is a separate material/type requirement not necessary for the color question; vegetation type cannot be determined confidently from the image.",
+      "review_id": "p_f9147c57e118b10d718d63a3e662e8c0",
+      "verdict": "reject"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "fail",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_9d90b3fc0234f49e33b9",
+      "proposition_group": null,
+      "reason": "Five visible hands with cards can be distinguished, including the partial hand at the top right; the stated count of four is not supported.",
+      "review_id": "p_6f2fd8ee25b072e9c6c81e0086b68a06",
+      "verdict": "reject"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "fail",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_9d90b3fc0234f49e33b9",
+      "proposition_group": null,
+      "reason": "The foreground card is labeled VOTE, not identifiable as a credit card with an EMV chip.",
+      "review_id": "p_7670569ecac0a2a36b611fb8f705700a",
+      "verdict": "reject"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "fail"
+      },
+      "image_id": "im_9d90b3fc0234f49e33b9",
+      "proposition_group": null,
+      "reason": "Cyan glow is visible, but white text is a separate, unnecessary requirement for the cube-color question and the lettering itself is pale cyan/white.",
+      "review_id": "p_8a4ab2a6315cc9fed3c62cbeb6b85f6e",
+      "verdict": "reject"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_a94260031f9189e0be8d",
+      "proposition_group": null,
+      "reason": "The upper-left foliage is reddish/orange-red, consistent with red as a broad color category.",
+      "review_id": "p_723a400a1cc755358876e58783c5d81f",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "uncertain",
+        "reference_correctness": "uncertain",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_a94260031f9189e0be8d",
+      "proposition_group": "bird_count",
+      "reason": "Several clear bird silhouettes plus small distant marks are present; exactly seven cannot be confirmed unambiguously.",
+      "review_id": "p_8817e1f48378a5a731554b413c1bfe3d",
+      "verdict": "uncertain"
+    },
+    {
+      "checks": {
+        "answerability": "uncertain",
+        "reference_correctness": "uncertain",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_a94260031f9189e0be8d",
+      "proposition_group": "bird_count",
+      "reason": "Same count proposition; distant marks prevent confident verification of seven.",
+      "review_id": "p_d20dbde037686e15bfb1f2b7cba075aa",
+      "verdict": "uncertain"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_a94260031f9189e0be8d",
+      "proposition_group": null,
+      "reason": "Seated figure on the rock has folded legs in a meditation-like posture; accept the visible posture, not an inference about mental state.",
+      "review_id": "p_e8e8f1ddf4345086bfe46dd5774d03f9",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "uncertain",
+        "reference_correctness": "pass",
+        "referent_clarity": "uncertain",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_b331a345fc8e3032f15e",
+      "proposition_group": null,
+      "reason": "There is a black-and-gold horizontal strip as well as the red scalloped border between the tassel sets; the term decorative band is not defined clearly enough for an exact count.",
+      "review_id": "p_56977a75d5e71fffea75a078a1eb1e16",
+      "verdict": "uncertain"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_b331a345fc8e3032f15e",
+      "proposition_group": null,
+      "reason": "Upper tassels are gold-colored; the noun tassels adds no separate fact to the requested color.",
+      "review_id": "p_eabc5ff8fbecf48b2c97c2ec5282f501",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_b35023bf098e39ec96f0",
+      "proposition_group": null,
+      "reason": "The right-side double exposure depicts a human face.",
+      "review_id": "p_762a7b9ff2551d17ffe48604a45e819f",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_b35023bf098e39ec96f0",
+      "proposition_group": null,
+      "reason": "Green dominates the overall image tint.",
+      "review_id": "p_82d5646f5a6681c4890195f2af26ce67",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "fail",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_c675640f24863943a52b",
+      "proposition_group": "gear_efficiency",
+      "reason": "The gear node corresponds to System Interoperability via the lower connector; Efficiency is associated with the next gauge-like icon, not the gear node.",
+      "review_id": "p_25041f6cf1c23a91f38ae39fc4dfc643",
+      "verdict": "reject"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_c675640f24863943a52b",
+      "proposition_group": null,
+      "reason": "The final icon is associated with Medical Staff Credential Verification via its lower-left connector.",
+      "review_id": "p_38a248f47f445f5233028a0dc285e57d",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_c675640f24863943a52b",
+      "proposition_group": null,
+      "reason": "Control Over the Data is the label linked below-left to the database-with-gear node.",
+      "review_id": "p_5f26072466fcf3b369a9191c9bf74f9a",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "fail",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_c675640f24863943a52b",
+      "proposition_group": "gear_efficiency",
+      "reason": "Same misassociation as the other Efficiency/gear question; the Efficiency connector leads to the next gauge node.",
+      "review_id": "p_6ca2d33d2c044867674ed5baf016b9c0",
+      "verdict": "reject"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "fail",
+        "referent_clarity": "fail",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_df0be815d2becfdbff1e",
+      "proposition_group": null,
+      "reason": "The black outline forms a roughly rectangular quadrilateral divided into a grid; asking for geometric shape while requiring grid (an arrangement) is ambiguous.",
+      "review_id": "p_034ea225fba6808fac98cb9e5e478d6f",
+      "verdict": "reject"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "uncertain",
+        "referent_clarity": "uncertain",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_df0be815d2becfdbff1e",
+      "proposition_group": null,
+      "reason": "A large blue circular field surrounds a prominent solid black central circle; dominant central element is ambiguous between them.",
+      "review_id": "p_364425ca4b5fd6c2eb9d76d50bb7a297",
+      "verdict": "uncertain"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_df0be815d2becfdbff1e",
+      "proposition_group": null,
+      "reason": "A distinct solid blue circle is visible at the bottom right.",
+      "review_id": "p_71c2873559c61399d3adb5be311168f1",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_f1cbc4d0768629c888ae",
+      "proposition_group": "paris_text",
+      "reason": "Paris is readable in black on the left white wall.",
+      "review_id": "p_38c480b47a2cef277415c1c907b46263",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_f1cbc4d0768629c888ae",
+      "proposition_group": "price_color_disclosure",
+      "reason": "The purple sign reads ¥324; the other color question supplies this answer in its stem, and this question supplies its color.",
+      "review_id": "p_559ab0fb2995c42ba330f5f389832995",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_f1cbc4d0768629c888ae",
+      "proposition_group": "paris_text",
+      "reason": "The same Paris text is legible on the left wall; duplicate factual proposition.",
+      "review_id": "p_aa8465f2657f96f52d023851534be9a9",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_f1cbc4d0768629c888ae",
+      "proposition_group": "price_color_disclosure",
+      "reason": "The ¥324 sign is purple; its stem reveals the answer to the price question and vice versa. Treat as an answer-disclosure conflict, not an exact semantic duplicate.",
+      "review_id": "p_ab89a495c31c52ef327ca96d7fff60ef",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_f9dc9536695ff2f7e6c1",
+      "proposition_group": null,
+      "reason": "The indicated second scan in the top row has a yellow glow.",
+      "review_id": "p_10198464cfb0569175cc0dd8934a9787",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_f9dc9536695ff2f7e6c1",
+      "proposition_group": null,
+      "reason": "The top-left scan has a yellow square outline, a different localized feature from the second-scan glow.",
+      "review_id": "p_40cfade68a2f90c52255e828a0833dd1",
+      "verdict": "pass"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "uncertain",
+        "referent_clarity": "uncertain",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_f9dc9536695ff2f7e6c1",
+      "proposition_group": null,
+      "reason": "Two complete rows and portions of another row are visible at the bottom. The question does not restrict counting to complete rows.",
+      "review_id": "p_5bef5b1b8c027c29b637b0f48a9c1319",
+      "verdict": "uncertain"
+    },
+    {
+      "checks": {
+        "answerability": "pass",
+        "reference_correctness": "pass",
+        "referent_clarity": "pass",
+        "scoring_key_validity": "pass"
+      },
+      "image_id": "im_f9dc9536695ff2f7e6c1",
+      "proposition_group": null,
+      "reason": "The extended index finger next to the thumb points to the screen; the claim that it is the longest digit in visual_detail is not required for the answer.",
+      "review_id": "p_888a45cc221d09fc349b56a76ed41766",
+      "verdict": "pass"
+    }
+  ],
+  "group_rule": "Support-first among eligible candidates with same/overlapping factual proposition, including reciprocal answer-disclosure conflict; within role choose lowest locked slot then review ID. Reject and uncertain candidates never revived. No replacement or editing.",
+  "packet_sha256": "401a1d20189e05ba7269e0970166d0c5b6867bf7043d856288df8a3dca25613d",
+  "protocol": "bamo-h10b-semantic-review-decisions-v1",
+  "review_items_sha256": "d5ab41fe2add16b6aadee49e37e86310cea1d0a1e37cac4d2e57c4b76e8427dc",
+  "review_scope": "Image-only review; candidate-to-role mapping not accessed. Aggregate/per-job structural counts were supplied separately; not independently blinded human adjudication.",
+  "reviewer": "ChatGPT GPT-6.2 (single model-assisted reviewer)",
+  "scoring_key_rule": "Semantic concepts rather than literal token matching: synonymous alternatives and redundant referent nouns do not add independent requirements. Missing requested facts or separate unrequested facts in scoring keys are rejected."
+}

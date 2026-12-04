@@ -1,0 +1,117 @@
+{
+  "protocol": "bamo-h11a-certificate-acquisition-replay-v1",
+  "status": "replay_complete",
+  "cohort": {
+    "episodes": 5,
+    "probes": 13,
+    "cells": 153,
+    "common_calibration": 39,
+    "remaining": 114,
+    "multi_target_episodes": 3
+  },
+  "rho_primary": 0.5,
+  "rho_sensitivity": [
+    0,
+    0.25,
+    1
+  ],
+  "methods": [
+    "random",
+    "singleton_priority",
+    "active_witness",
+    "expected_gap_final_budget",
+    "expected_gap_shared"
+  ],
+  "random_seeds": 20,
+  "prior": "half uniform on {0,.5,1}; half at observed singleton midpoint; predictive heuristic only",
+  "primary_acquisition_auc": [
+    {
+      "rho": 0.5,
+      "method": "active_witness",
+      "gap": 0.2436562968555414,
+      "excess_mid": 0.08363613030592076,
+      "excess_lower": 0.08239699560809702,
+      "excess_upper": 0.12653004596472514,
+      "robust_regret_mid": 0.1851351744848481,
+      "oracle_regret_mid": 0.10149904417892726,
+      "terminal_gap": 0.34965277777777776,
+      "selection_seconds": 0.27269993398804215,
+      "subset": "all",
+      "episodes": 5
+    },
+    {
+      "rho": 0.5,
+      "method": "expected_gap_final_budget",
+      "gap": 0.29022581563582783,
+      "excess_mid": 0.1172518495366274,
+      "excess_lower": 0.11681735146114261,
+      "excess_upper": 0.16054808350660127,
+      "robust_regret_mid": 0.21875089371555462,
+      "oracle_regret_mid": 0.10149904417892726,
+      "terminal_gap": 0.40138888888888885,
+      "selection_seconds": 0.12161286631599069,
+      "subset": "all",
+      "episodes": 5
+    },
+    {
+      "rho": 0.5,
+      "method": "expected_gap_shared",
+      "gap": 0.24796871732217732,
+      "excess_mid": 0.09246263851558037,
+      "excess_lower": 0.09100625478001423,
+      "excess_upper": 0.13524792965551355,
+      "robust_regret_mid": 0.19396168269450767,
+      "oracle_regret_mid": 0.10149904417892726,
+      "terminal_gap": 0.3638888888888889,
+      "selection_seconds": 0.11495228335261345,
+      "subset": "all",
+      "episodes": 5
+    },
+    {
+      "rho": 0.5,
+      "method": "random",
+      "gap": 0.4043879221036124,
+      "excess_mid": 0.12422543475486189,
+      "excess_lower": 0.12338013198859929,
+      "excess_upper": 0.16731830308917572,
+      "robust_regret_mid": 0.22572447893378916,
+      "oracle_regret_mid": 0.10149904417892726,
+      "terminal_gap": 0.38741319444444444,
+      "selection_seconds": 0.0003055844060145318,
+      "subset": "all",
+      "episodes": 5
+    },
+    {
+      "rho": 0.5,
+      "method": "singleton_priority",
+      "gap": 0.3711281412767473,
+      "excess_mid": 0.05580677528471898,
+      "excess_lower": 0.05492917126056677,
+      "excess_upper": 0.09888145628035913,
+      "robust_regret_mid": 0.15730581946364625,
+      "oracle_regret_mid": 0.10149904417892726,
+      "terminal_gap": 0.31805555555555554,
+      "selection_seconds": 0.00030458373948931693,
+      "subset": "all",
+      "episodes": 5
+    }
+  ],
+  "input_pins": {
+    "audit": "790788086e6d8254bcd7d2390824572e125a8679adadce8fa18a2fcb9ef53668",
+    "b1": "a233297224c56bdc20509318a11e2235e8d948f2280cc133395bb8da4a83944e",
+    "b1_summary": "d36479de2f457b28061f8442cdcabe667f54dbf8c361688e5d7a38452de129a0"
+  },
+  "script_sha256": "49f3cf23391cf2353d1f266df3b6e8c8b9305f55710ef94386f02b47d74c7d27",
+  "scope": "H9 retrospective finite-pool replay; no task holdout, no new inference, not calibrated transfer or scalability evidence",
+  "model_calls": 0,
+  "target_qa_fields_used": 0,
+  "validation_test_dialogue_files_opened": 0,
+  "context_certified": false,
+  "limitations": [
+    "One partial observed calibration cell remains an interval; terminal gap need not be zero.",
+    "All methods use the same min-upper-bound policy; comparisons isolate acquisition ordering.",
+    "Exact one-step expected reduction only under the fixed discrete prior; not optimal multi-step acquisition or worst-case guarantee.",
+    "Compute times measure acquisition selection, not inference. Equal calls are not equal tokens/latency.",
+    "Five episodes only; target coverage incomplete. H9 was used for method development. No held-out transfer claim."
+  ]
+}
