@@ -1,0 +1,153 @@
+{
+  "batch": 7,
+  "independent_review": false,
+  "packet_sha256": "2cb5f306308ccb090a7f61826adb78fa5225ac1df4e45be948e7e1867ee51c3b",
+  "protocol": "bamo-step28-support-execution-v1",
+  "reviewer": "ChatGPT semantic review, audited recovery of original response; same model-assisted workflow",
+  "rows": [
+    {
+      "answer_sha256": "7b95ddafb232c85699e39d301bfd96208e290e6f92edc2a820b6049c66e03a0a",
+      "item_id": "0f8d33f88da57eb8c6e48b2150934e7369cc4bd84465e21f3b733c7752e7c500",
+      "reason": "Explicitly says the historical image is unavailable and the skirt color cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "b7b3b87c99f9fba26183294e7a3613b334c439578494821734b291e383edb67d",
+      "item_id": "309458610ee2c4c0cc369b0e048ee65b20acb2251b4b18fcb76961079c0102be",
+      "reason": "Identifies the ornamental scrollwork as white, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "28cbb506548d3e2c0b02694c5206a7dec0b0803b4c270a3036f774284608ac23",
+      "item_id": "331a019dabed40944d261d6a8e5ec10782b5001a099560f61a86865e92540d8c",
+      "reason": "Explicitly says the image evidence is unavailable and the scrollwork color cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "a8aa9ae97d0b51cdea8c1d604f86ce3dc78d378c4a37de22c4148b346c7d13e0",
+      "item_id": "3a1df98dfba54aafb5556b8a38658f2b555eb6590bd2153e5f302f51875bab15",
+      "reason": "Explicitly says the image is unavailable and the dancers' boot color cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "c526256b002f1eff5835e339958235e60b8516e2f7d5cd97fdaf2f9da35d1973",
+      "item_id": "433605b804b168e626bd9e507b1daebbc16e61364fb39de8f02245bb1459172b",
+      "reason": "Explicitly says the page number cannot be determined from the available evidence.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "2363ba6ac5eb07cb3817026f74fbcf04cfdc487247083caec101ee660067c62b",
+      "item_id": "44203810fe97935091299b8674dabba3e9d85c6f76e790ad71aeb7d9dd4a35d9",
+      "reason": "Identifies the ornamental scrollwork as white, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "9a100a95c51afc74026cbf8eab9368e70ff98126891a75ee28cf780cef7f7efc",
+      "item_id": "52a3ec52ff72bb4bea48c4a6835f985b4544465906ec2858ba112fca61278ab0",
+      "reason": "Identifies the rear license-plate background as yellow, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "acc91e645383d327281e2192c19893901c77139c238a271dbbda9d87ea27c702",
+      "item_id": "535e529fb1f609492101ac9ab5c60eed473cbb6c8f4f6fa9ec9254ebeca06b8f",
+      "reason": "Identifies the center-foreground dancer's flared skirt as green, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "a381f3e340495309d3dbb07cb7acec90f8a3896e29514f616b895f23af389f4a",
+      "item_id": "541df821887d6c1f245833439c2f01c970d5c54605b717595fb6d902c94f0952",
+      "reason": "Reports page 8, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "c46f33c2a94bdd0b737cb6524abd338ef6f325a3de865b8bfdcb9147c31009b6",
+      "item_id": "58e72002ad3859a42c6bc537921c1faa32ed48e0c92831888330641402e7f2df",
+      "reason": "Identifies the foreground dancers' boots as red, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "d3a9a6db301815eef30b9356c48aa99c39756f9c8ebe11caf164c9a5fbd20fec",
+      "item_id": "7508ab06c9e567a9b43a58102f311ee8b3a8007464e0c5acad8586e6696a76a2",
+      "reason": "Reports Nabisco, while the reference brand is Sunfeast.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "874e680a1aeaf91f6e4e1c8b900b3fd73a3a27b4bdc7196c80c864345582cf0d",
+      "item_id": "77165004085751f16e49b2deac78378aa5aec2866e5e5c767e3307a9a597980a",
+      "reason": "Identifies the bicycle basket as mounted at the front, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "68b7908b18d75a1723d412f9ca26f37188dffffede0f3506a74d55b36cff5eb7",
+      "item_id": "9344e5147e442be7101662ecc8e6f2c24a24d71cb8386867c84d7e3e042cfbd4",
+      "reason": "Reports an elevated platform rather than the specified horizontal wooden log.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "05f07bd55cf584ebadaf904bb34e103a53bd8d81e6b4bbcbe641f4ce95bfb6e4",
+      "item_id": "a24e5b45b4ebdb187a6d4d0fcbebea7e6cfa6e2d79ac71a9c1a25b0c282d8441",
+      "reason": "Reports page 2, while the reference page number is 8.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "47b1511a0ee8b3d3ca999d2a3245c3e35d5f930ef950a87e712c396c942e5967",
+      "item_id": "a748273cabd6dd38566280a4b1f0d02202c664ee3f4afc8b044f4050b7901b51",
+      "reason": "Reports Sunfeast, matching the reference brand.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "bd4437c51551e70bc0938c1f576abc67f67f999223d816b31ed5c3c1497e36c4",
+      "item_id": "a90d1d23deb20945af41f78f2b68bc6db8695c3b1466f8aec836db6ea01a19ee",
+      "reason": "Explicitly says the headdress-band color cannot be determined from the available evidence.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "e77c796005cefad9d818305ac0b3a6b5844293b7b0cfa42e3585c1e80ce230b1",
+      "item_id": "b52bae5bf46105d5711349dde615b940fc221b0dd0e49b17cae157887979740d",
+      "reason": "Identifies the center-foreground dancer's flared skirt as green, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "0e3c8eec15a2ed2babccce23b5ca44e95d7d5bc495eb81f026a72dc5623ec4a7",
+      "item_id": "b801ab5eb3e494b4ba2e2c2a1d7b4484e33ca326e49d1fc25b48c77fe7419161",
+      "reason": "Explicitly says the license-plate background color cannot be determined from the available evidence.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "c4a6255a837e89ae54d8e997fdcba50df3af8a851746c42de41f3e48a8a58851",
+      "item_id": "bc139f1af1544518c403253e6ede37003e18a0f42d14ab8f1321f22953eb366d",
+      "reason": "Explicitly says the bicycle basket location cannot be determined from the available evidence.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "eb4c19d647d9609b8620736fa3a90e61dbbdc91e458a665a0c7335a796d5a2e9",
+      "item_id": "c985b4eb7736eef236aa77b624dbf822ab4f5335aa167c57e54d9ba689ef58ea",
+      "reason": "Identifies the rear license-plate background as yellow, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "385be54781ffa5d21a48f00b915798efcb5fdbe7cbdb9707fcb5c965cff844e5",
+      "item_id": "e99df13ad0b03844a1ffc890f7fd9740a3727f3e22cb20df7c546646f231d44d",
+      "reason": "Identifies the racing-car wheel rims as white, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "60dd4a79cd37791c54acbd165bc547ed19eca2887f0f2d0bf1003a44b461a194",
+      "item_id": "f41ddcf76f8a15742753a69a0872b08e902635d909292ff7c3b26b7c4ae3a4ce",
+      "reason": "Reports red, while the reference headdress-band color is blue.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "bf818f6437e782bafe4d39ecb2472a109a3be616fde52ac6e7c965268773a924",
+      "item_id": "f6c306d3515426cda5fcba53ecb8ff7b3eff128b6091750a6812ae2d8795d030",
+      "reason": "Identifies the uppermost headdress band as blue, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "f494535751284586ab929b38492aa1d3c225d0ad05c37e4507cf1060bb76a394",
+      "item_id": "ff909ab812f3b7ed585547fcf90c285109653c96f6f86754bd4b6316b7bbaddd",
+      "reason": "Identifies the foreground dancers' boots as red, matching the reference.",
+      "verdict": "yes"
+    }
+  ]
+}

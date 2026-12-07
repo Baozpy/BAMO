@@ -1,0 +1,153 @@
+{
+  "batch": 6,
+  "independent_review": false,
+  "packet_sha256": "9ed5deaa51e618f5dafbca96ee1ef538656487b33a5f6c21c074f55961eb6e50",
+  "protocol": "bamo-step28-support-execution-v1",
+  "reviewer": "ChatGPT semantic review, audited recovery of original response; same model-assisted workflow",
+  "rows": [
+    {
+      "answer_sha256": "19e6fbd3ab5cf139f4e4e2381b59429cc20b3cf978f62258242abec86caf7c82",
+      "item_id": "00952a1f078676233b9d1049cb879baa8a3b817c4f5b0235e1f4807a9e837a34",
+      "reason": "Identifies the object in the bicycle-frame cage as a water bottle, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "94c3fb0dec4020761305135c47d4a92e6d504395d439a6b48bdd83f7dcbaf753",
+      "item_id": "0338d08a0599d2b727e510f3ade1fcb868339ae44b576797b79997bdf445722a",
+      "reason": "Identifies the recessed opening as triangular, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "ba98ddb395b704950c6e35fece779bb49406074508c524b058d1d5adcdd7cc55",
+      "item_id": "06e70446c4b05802f862d6ef334def110e3412a17945697943f1a18f39a39400",
+      "reason": "Identifies two triangular frames forming the star-shaped structure, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "4ec986129d2f00e49004933a13ec05373976ae83a09b83c4649531bf2eeeb8c4",
+      "item_id": "19ee6227b54ec7fd7005a872e94e7639848af480379b00358dbdfb81a264c2d5",
+      "reason": "Reports 'Organic Flour', while the reference label is 'Atta Multigrains'.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "fdebcc30538ba5cf77a6f21061d1358914d132f1ab4fa82c864637fa0979014a",
+      "item_id": "1f7e09cda77e464125e478caac8c958b3a6ec10e36ae773b6ac3ec3924a485ad",
+      "reason": "Reports four upright snack bags, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "ff052c0ffb6efff752dfa734883448333a436cd14faaf2f3fd57f78712e7fc1a",
+      "item_id": "246d9bb35c8649b2292f29183f9190d1d776d9d574ef5ad711e4a0e62da18ca8",
+      "reason": "Explicitly states that the evidence is insufficient to determine the recessed opening's shape.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "9342aa50fb6f4d45a595802915bab8515d95ae4d4ea1895fe81709c2887069cf",
+      "item_id": "27a0c2a690f39b739a4e094444c72ebfe732ce03567aa30d323c8ac261a47832",
+      "reason": "Identifies the recessed opening as triangular, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "b64cc4c72b9e0c743b5f1863afbc1877468e9d83be1df0bd59e733800c6ebbbd",
+      "item_id": "27c7692cb4ac3e8fe54b05edbc7bb4f184f3604caf86b81500a53460029e7515",
+      "reason": "Reports three upright snack bags, while the reference answer is four.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "2cec2e257ac1500c1a0bb0fe4db6b75a4a6d6f8fda0902682f9ac5fbb21197cc",
+      "item_id": "402957c11fe73b3d8ebde9c0f02419449453c47ea8ba7e7fa83ad25d81eee6a6",
+      "reason": "Explicitly states that the evidence is insufficient to identify the product label.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "a8c88f15c65d965b9c547ba35d6abf3aeebcf6a0adfcb1158002dc5c87e5763d",
+      "item_id": "5067eb249652e90daf6603823d8f35895e7d1141874b2d29dde615f24875ef32",
+      "reason": "Provides only 'MULTIGRAINS' rather than the requested two-word label 'Atta Multigrains'.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "e7274fe8a947fa23d6a076ea1e390b949a938e8f11646e1148d6b550c081cfa4",
+      "item_id": "60698d1957a9cfaa371ab859cf9510ffab384849a27556b6c33da8cc1fe9e320",
+      "reason": "Explicitly states that the evidence is insufficient to identify the sports car's body color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "2440c535ff7498edf026feff9d6afc763d4689415fcd29b28e8c32813e4587d1",
+      "item_id": "73b2a8e4d976aeff509d77008b9a2641ae57c274ca7b4b14a429b2a6c4aff52d",
+      "reason": "Identifies the object as a brown paper bag, while the reference is a water bottle.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "24d17c53b8008ddc38796327382e06d8850571d7b9d9c53f8bfe7164a52ce6dc",
+      "item_id": "8ddd4e290b271faf5beb8a9fbd96427221f6103f84e59e66cbba7bc8d58061d3",
+      "reason": "Reports racing number 3, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "9e08cf7259dcbf21ee762c8f2e6e51692a6be6b7037a4a98281a2c6d17a08320",
+      "item_id": "a2ac857599c3ec5eefdc0208a13fce0c6cce7e40ff74af9a2f329b194ec0e64a",
+      "reason": "Reports racing number 2, while the reference answer is 3.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "d80b12892116fca9cca8a7addb288373ee83ec7bcb0a18ed540db135bfc66793",
+      "item_id": "a2c2c2307e0e01d8ce004b97f1165de19d3413132951bf27841dcfba44b95f48",
+      "reason": "Explicitly states that the evidence is insufficient to identify the racing number.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "c6d25afe22501de2b4c5eb353ca9d05e6520ae8997dab27078b52c7c447651d8",
+      "item_id": "ac712a485292fb861afe700203c4f52f57f60c657fd17caae4e3bec777b8e61b",
+      "reason": "Identifies the sports car's main body as red, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "0f3ef122619c03f5e153b4f9467325bc4dec060fcee82f6bad622fd8fbd5d2fe",
+      "item_id": "bdcb596b770d9360fd7e1b29abc9ac2c73986e2b70bf1ab264b18ab40a5464b8",
+      "reason": "Explicitly states that the evidence is insufficient to identify the object in the bicycle-frame cage.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "3a269bbe45ff9c8dd2bf8624f563618d66f0e85ff10087383c9807e48bed6606",
+      "item_id": "c588acf8ae44dbddfdd5006ac06deacec1930a31f7de4fcd73490b532724d357",
+      "reason": "Identifies two interlocking triangular frames, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "a3defcad7239e17d6b81e5e7cd2e9ae5325c0279a0fbd19466db5f4b36e410d2",
+      "item_id": "cfa3d46364bb2d6ea09699bbc6c9c991782476f5fd7409bbe1542f56f674f830",
+      "reason": "Identifies the sports car's main body as red, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "09d3aa061604f8033adcf75b3f9f635aada79b52f0c5bb566262c3047b6cb965",
+      "item_id": "d5562cf5df5cd7a997b1ece57310f4024e7a14f01205fd93ed29909347c6c70b",
+      "reason": "Reports silver wheel rims, while the reference answer is white.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "fa9d16031d0da973e731a8ab003803a9a22d31d8d42d8ae43ef398efb45b4df3",
+      "item_id": "d9a62ca6f38a6533149904b8d9e55ab6d9b8fbac5c7bfd74fde03d64c322f569",
+      "reason": "Explicitly states that the evidence is insufficient to identify the wheel-rim color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "e41f095a813391aa991177bbecd1a08ce08a5e05c34f7cb0fb3de50e2d37ecd2",
+      "item_id": "f30210b6dd78269b7ac56c82b147ee33e856ad5cdb00391635158a0514c8fe34",
+      "reason": "Explicitly states that the evidence is insufficient to count the upright snack bags.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "a142355f533dc3b317163d6c1d9b005feec9731a7adaf73e21eea90651b3c72c",
+      "item_id": "f6ec3d2eb0307329171e7243f06b725127264d5c1bab2a718faeb5f9199d468b",
+      "reason": "Identifies two interlocking triangular frames, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "deceaf4c9af668b2b050833c27db796beafdc2ec0677ac11167ed42e1936ca74",
+      "item_id": "fc526ce37c1d734d9672a265c81721423b4863c303da79ce44e19da17a3c97a8",
+      "reason": "Explicitly states that the evidence is insufficient to identify the brand name.",
+      "verdict": "no"
+    }
+  ]
+}

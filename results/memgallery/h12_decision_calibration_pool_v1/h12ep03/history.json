@@ -1,0 +1,244 @@
+{
+  "episode_alias": "h12ep03",
+  "images": [
+    {
+      "asset": "original_images/i001.jpg",
+      "bytes": 2295983,
+      "image_id": "i001",
+      "levels": {
+        "D": {
+          "asset": null,
+          "bytes": 0,
+          "dimensions": null,
+          "sha256": null
+        },
+        "L": {
+          "asset": "images/2435d2c0c76b89275b6cb8280bd42307ee342b470cabd67f7a81db9eb62f5534.jpg",
+          "bytes": 5263,
+          "dimensions": [
+            128,
+            122
+          ],
+          "sha256": "2435d2c0c76b89275b6cb8280bd42307ee342b470cabd67f7a81db9eb62f5534"
+        },
+        "M": {
+          "asset": "images/b30b59f7977e4d2e5982902e24c3388315d1769fd2f099e5750cfa12e610caa0.jpg",
+          "bytes": 34769,
+          "dimensions": [
+            512,
+            487
+          ],
+          "sha256": "b30b59f7977e4d2e5982902e24c3388315d1769fd2f099e5750cfa12e610caa0"
+        }
+      },
+      "original_dimensions": [
+        2500,
+        2378
+      ],
+      "round_ids": [
+        "r002"
+      ],
+      "sha256": "aee452c3a949c2767226e15de79ac475bc4f67847f64524316c8626a1f12aadb"
+    },
+    {
+      "asset": "original_images/i002.png",
+      "bytes": 102081,
+      "image_id": "i002",
+      "levels": {
+        "D": {
+          "asset": null,
+          "bytes": 0,
+          "dimensions": null,
+          "sha256": null
+        },
+        "L": {
+          "asset": "images/ca6ae69aff86284f11f124e257ee38c3b323e79b95f9b3c42f7a8a024d6d9347.jpg",
+          "bytes": 2118,
+          "dimensions": [
+            109,
+            128
+          ],
+          "sha256": "ca6ae69aff86284f11f124e257ee38c3b323e79b95f9b3c42f7a8a024d6d9347"
+        },
+        "M": {
+          "asset": "images/955e41cc3ad1c820940be2798c66622d3f29722355d9a7ec5e85b6e6076a5e5a.jpg",
+          "bytes": 15561,
+          "dimensions": [
+            436,
+            512
+          ],
+          "sha256": "955e41cc3ad1c820940be2798c66622d3f29722355d9a7ec5e85b6e6076a5e5a"
+        }
+      },
+      "original_dimensions": [
+        1532,
+        1798
+      ],
+      "round_ids": [
+        "r005"
+      ],
+      "sha256": "a82ee9771ebc5e2c59ac9ad86248b84dd188e7d5029a5cb48a9001bb2ffa869d"
+    },
+    {
+      "asset": "original_images/i003.jpg",
+      "bytes": 1049361,
+      "image_id": "i003",
+      "levels": {
+        "D": {
+          "asset": null,
+          "bytes": 0,
+          "dimensions": null,
+          "sha256": null
+        },
+        "L": {
+          "asset": "images/cd42fce3a776038cf376cf1ac61eab90e32e282462be05f8f75c3d549cce0140.jpg",
+          "bytes": 2902,
+          "dimensions": [
+            85,
+            128
+          ],
+          "sha256": "cd42fce3a776038cf376cf1ac61eab90e32e282462be05f8f75c3d549cce0140"
+        },
+        "M": {
+          "asset": "images/9f6310e6b6b5a33dcf478ba1a5b4e750dd36bd8edca070649bda961223801c17.jpg",
+          "bytes": 24661,
+          "dimensions": [
+            342,
+            512
+          ],
+          "sha256": "9f6310e6b6b5a33dcf478ba1a5b4e750dd36bd8edca070649bda961223801c17"
+        }
+      },
+      "original_dimensions": [
+        3944,
+        5912
+      ],
+      "round_ids": [
+        "r010"
+      ],
+      "sha256": "b987e6b1c9a8989f4c04452fbb984265eefcd114cdb4567234bec867ffa48e39"
+    }
+  ],
+  "rounds": [
+    {
+      "assistant": "That sounds lovely! A small café-style corner can make your kitchen feel warm and personal. What kind of vibe are you imagining?",
+      "image_ids": [],
+      "round_id": "r001",
+      "user": "I spent the morning making coffee at home, and suddenly thought—it might be nice to build a tiny 'home café' corner in my kitchen."
+    },
+    {
+      "assistant": "Oh wow, the latte art looks great! The soft brown and milk-white contrast already fits a café aesthetic.",
+      "image_ids": [
+        "i001"
+      ],
+      "round_id": "r002",
+      "user": "Something simple and cozy. I took a picture of the latte I made—look!"
+    },
+    {
+      "assistant": "The wooden tray can add so much warmth. It gives a natural, organic feel—perfect for a minimalist home café corner.",
+      "image_ids": [],
+      "round_id": "r003",
+      "user": "Thanks! I also tried arranging my hand-brew kit on a wooden tray."
+    },
+    {
+      "assistant": "Glass jars are a great idea—clean, transparent, and practical. They also visually lighten the kitchen space.",
+      "image_ids": [],
+      "round_id": "r004",
+      "user": "I'm thinking of adding a couple of glass jars for coffee beans. What do you think?"
+    },
+    {
+      "assistant": "The jar looks elegant! Their simple cylindrical shape fits minimalistic décor very well.",
+      "image_ids": [
+        "i002"
+      ],
+      "round_id": "r005",
+      "user": "Let me show you a photo of the jar I'm considering."
+    },
+    {
+      "assistant": "A shallow shelf would be perfect—just enough to display your jars, tray, and cups without overcrowding.",
+      "image_ids": [],
+      "round_id": "r006",
+      "user": "Do you think I should use a small shelf above the counter for all this?"
+    },
+    {
+      "assistant": "Nice! Oak texture blends beautifully with the tones you already have—wood tray, warm latte colors, etc.",
+      "image_ids": [],
+      "round_id": "r007",
+      "user": "I found an oak-colored floating shelf. What do you think?"
+    },
+    {
+      "assistant": "Yes, 12cm is enough for cups, jars, plants, and small items. It also keeps the design light.",
+      "image_ids": [],
+      "round_id": "r008",
+      "user": "Is it okay if the shelf is only 12cm deep?"
+    },
+    {
+      "assistant": "A small plant will make the corner feel more alive. Something like a mini pothos or a tiny succulent would look great.",
+      "image_ids": [],
+      "round_id": "r009",
+      "user": "Speaking of plants—should I add a tiny pot here?"
+    },
+    {
+      "assistant": "This pothos looks perfect—fresh green against warm wood is a classic café mood.",
+      "image_ids": [
+        "i003"
+      ],
+      "round_id": "r010",
+      "user": "Here’s a picture of a small pothos I have."
+    },
+    {
+      "assistant": "Have fun with it! It’ll definitely make your kitchen feel like a relaxing retreat.",
+      "image_ids": [],
+      "round_id": "r011",
+      "user": "I’m glad! I’ll try arranging everything this weekend."
+    },
+    {
+      "assistant": "Please do! I'd love to see how your home café corner turns out.",
+      "image_ids": [],
+      "round_id": "r012",
+      "user": "Thanks! I’ll send you updates later if I tweak it."
+    },
+    {
+      "assistant": "That makes complete sense! As a UX designer, you're trained to think about hierarchy, spacing, and visual flow. It’s natural that you’d apply the same mindset when organizing physical spaces.",
+      "image_ids": [],
+      "round_id": "r013",
+      "user": "By the way, as I was arranging the jars and tray earlier, it suddenly reminded me of UX layout work. I guess I naturally try to make things feel balanced."
+    },
+    {
+      "assistant": "Exactly! That's basically ‘physical information architecture.’ You’re mapping mental models onto real objects, reducing friction just like in a good digital interface.",
+      "image_ids": [],
+      "round_id": "r014",
+      "user": "Yeah, I realized I was subconsciously grouping items by function—like coffee beans, brewing tools, cups—almost like designing a clean interface."
+    },
+    {
+      "assistant": "That’s pure UX thinking! Identifying the primary task flow and minimizing unnecessary movement is literally applying Fitts’ Law to your kitchen setup.",
+      "image_ids": [],
+      "round_id": "r015",
+      "user": "It actually made the process really fun. I kept thinking: “What’s the primary action here?”—like brewing coffee—and then placed the key items within one reach zone."
+    },
+    {
+      "assistant": "That’s ergonomics meets aesthetics. It’s the same as setting ideal eye-level hierarchy in UI—important elements appear where the user naturally looks.",
+      "image_ids": [],
+      "round_id": "r016",
+      "user": "Haha that’s true. Even the shelf height—I tried to set it at a comfortable grab level without looking too busy visually."
+    },
+    {
+      "assistant": "I love that comparison! Warm tones = emotional comfort. Your choice of oak, soft light, and latte brown forms a cohesive ‘visual identity’ for your café corner.",
+      "image_ids": [],
+      "round_id": "r017",
+      "user": "I guess my UX brain never stops working. Even the warm color palette felt like designing a friendly onboarding screen."
+    },
+    {
+      "assistant": "They’re more related than most people think. Good UX and good interior styling both aim for: clarity, comfort, intuitive flow, and emotional resonance.",
+      "image_ids": [],
+      "round_id": "r018",
+      "user": "It’s funny—I didn’t expect decorating my home to feel similar to designing an app interface."
+    },
+    {
+      "assistant": "Absolutely! Sometimes reorganizing real-world objects sparks new interface patterns. If you take photos of the final setup, you might even use it as moodboard material.",
+      "image_ids": [],
+      "round_id": "r019",
+      "user": "That’s true. Maybe this little project could even inspire some UI ideas for my upcoming design sprint."
+    }
+  ]
+}

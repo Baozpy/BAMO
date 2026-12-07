@@ -1,0 +1,153 @@
+{
+  "batch": 2,
+  "independent_review": false,
+  "packet_sha256": "48eb8b5fe0c31298edd914177b8fe30dc793fbece153c4f647dde50500256490",
+  "protocol": "bamo-step28-support-execution-v1",
+  "reviewer": "ChatGPT semantic review (same model-assisted annotation and review workflow)",
+  "rows": [
+    {
+      "answer_sha256": "0c7db0c8294d5db5bcb605c2fdcd6759659d1745f339777cca29f2d01688e750",
+      "item_id": "023d312c687908b903650ffdf843e5a87399196aaa2730a9995bc0ff77d3fb89",
+      "reason": "Correctly identifies a platter or tray containing food.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "961e3003cacf866ac46b1a45da31bd9caba811304fb97cdc97af2727b4787ce6",
+      "item_id": "10fd37366aed785f4c4d00818ce63368b794b056028399f5be69d1ca33f3d022",
+      "reason": "States there is one ship, contradicting the reference count of two.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "a5b1f1ba951a7a2f52d7a5e7bcd3740529d0b9a3f10ffb0bf9ff445cee744ae0",
+      "item_id": "14ffd10a86f1c8675aa217a7a4c82b33392e5b0aa82ba8a4344e9c28dfd44152",
+      "reason": "Identifies a knife rather than the platter of food.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "4ee93b83d04d8f76c6a1929f48198967edb95655a90e20c4ca5844415b2b186d",
+      "item_id": "1febc19606fd68d376cc08479daabf8a6a579f6dfdf6590c6db13c378211b842",
+      "reason": "Correctly identifies red as the color alternating with white.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "a90212be1e90e09c0bfeaee927e41ed4fcb9c944bb34d42cce6028aa2e3ad88f",
+      "item_id": "2b35f4f0b9f892465a45b61217195902c0a441903da550856f070e7722b1f35b",
+      "reason": "States that no vehicle is visible, while the reference identifies an aircraft.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "2947e71d00d8aa9dfe928d4d9769985b6f35804106dd820a5b94098b2b125e19",
+      "item_id": "3014e1a064fba9272db3e81e54a0d339666c2fc1a675f9b27fb2d535802611c9",
+      "reason": "Gives round/circular rather than the specified oval shape.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "d8218f543de96e8b97c0c0a613279ed6c5d943ae8a6b115d8f6f17fe85b786a5",
+      "item_id": "372ab916e3d8e1794418d90bd80759c3d92bc49ddae9ca7db05a5464711e35d3",
+      "reason": "Explicitly reports insufficient evidence and does not identify the grass.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "64eb07239a93a26b102356f20967b0a23cff3edd1b00721e3938c96b0656d71b",
+      "item_id": "3838fcecfa6b6374057d420e72aa99c3d79484a47e43f88c4e308dec671b9a36",
+      "reason": "Correctly identifies the padlock shackle as silver/metallic grey.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "12b684f26c6c50c34804df69550ba94b822309dd025ad925a402552378c25e6a",
+      "item_id": "4187f6ae59eff2ed6809a5f43b8577e72d1924e34d8eea147e9e3344b5651ecc",
+      "reason": "Correctly gives the number of yellow flower heads as two.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "e2f349a33ab38f8d6ab539fa4d6849d79cb7adf5fbc99cd88173e35a327526d6",
+      "item_id": "48689f22539e1198675fb5d328a317be03ef1f1dbc56017da9c2b06b82f42c4e",
+      "reason": "Correctly gives the number of ships as two.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "3338f640c40633262f57f7f680bb87a6280a607d38b8ebb3b25e731350168b30",
+      "item_id": "4fc46fbaa35e4906091ad87a2cd01bd8701259f2e4efd0ee580f4af4683eff65",
+      "reason": "Correctly identifies the leaf margins as serrated.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "03cdb76dc98064bf4ced680528318e231aeb3f47c3a585af3447fc3665d3c486",
+      "item_id": "587e0b3e0c7e29583a1df7ef355ef959db59dcd68683aab87689dfb12f73b573",
+      "reason": "Correctly identifies red as the color alternating with white.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "09b2f5d6758ebd54b2da1802e104b975ee79991e39b90563af512452aa5c5feb",
+      "item_id": "5d74905f671dd492c628e9bc8e93ef1c05971703b62e94baf74f4385762b7a5f",
+      "reason": "Uses 'toothed,' a semantic equivalent of 'serrated' for leaf margins.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "159d63255a0918a5e875d067726741d0c024e656da62b50abcac413fefedc5cc",
+      "item_id": "71ab03e41b5115e7ad02f391a291d889b39800261cb974bd2c3b9264bb384201",
+      "reason": "Explicitly reports insufficient evidence and does not identify the spots as black.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "29754f03cd2fe05af1e4bf1904fc4654ba6aa0671968746569da102f7d7a559b",
+      "item_id": "74089d63a418768a99f936266cc45189c714e7477a1a1d2a2e966aa36f625791",
+      "reason": "Correctly identifies the leaf margins as serrated.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "853309e49f5ad8edf79f055de9fc2d5841a3ca2b715169e7c8e6da5560021675",
+      "item_id": "75d1e8ec384683cb7810ecab9c4e83fcfcf6fa9e8ddcf7913f45eb5b6f1abafe",
+      "reason": "Correctly identifies grass growing between the paving blocks.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "27e89e101ddd6d19ea387fffb17f3da22617062ca61ee2bddaff95a1427a3846",
+      "item_id": "7eaf561bf240372285fe1261173b1d98d50226de991b62c4f0d6d21cfe03e762",
+      "reason": "Correctly identifies the vehicle on the upper deck as an aircraft.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "333db1ca613e99eecfe46513002529ac66267a54fa09c57570221e1d8f5cafdc",
+      "item_id": "9a1c557aeb1e0a01f01a9c2b97ca2d81e00fc2fc1b7cd62ed756789fefef4c1b",
+      "reason": "Explicitly reports insufficient evidence and does not identify the shackle as silver.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "8329d09c32462ab94f1f6b437c2c02e9cb19652ccb69fe372aa86a21f64d7689",
+      "item_id": "9af100824c2fbdf4930b9f4c8ffd7d60f94444e3cbd5af1ccf6ccbfd876fb8ca",
+      "reason": "Correctly identifies grass growing between the paving blocks.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "3e2de4bc5d8ad8fa22158c546cc009b2f2d4f531aa4ec087b7a39a46b2ef0bff",
+      "item_id": "a5c20305232c98d73d85ddab7392a8301ac47e6af2e17c9924fa512dd0c56aae",
+      "reason": "Explicitly reports insufficient evidence and does not count the flower heads.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "b2f7cf5725962682b6b21900945938f971f8e7be34d4490372f1e939161c132f",
+      "item_id": "bea790310f350596e487767323384e16eb88c00028aa51d926c298266ca4abee",
+      "reason": "Does not provide the requested oval shape and says the exact shape cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "fbb03c9077663facbf4a28faa185bea0eadddf2e5fba287ba582788d882d4b7a",
+      "item_id": "c3f93b14e2bbe4d50ef74c585fbb0395dbeae4fbbfa5357cc507efbc4fdad508",
+      "reason": "Explicitly reports insufficient evidence and does not identify the platter of food.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "1ee9411f10ce1ad6956c076eecb49b3a0b4aae1a34cc45e0a0086a45a78b75aa",
+      "item_id": "d0da4c51236f5077c80751f979030d08623f9ad8d65c765acc1a139df9273b68",
+      "reason": "Correctly identifies the padlock shackle as silver/metallic grey.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "27b60c75c5740fb010be79192d0fc26d51461906e044803cc44ec229cb995a73",
+      "item_id": "e97b0584ce8c1345496e4e1fc5a64157b42eb0d002299905798f08526c2870e1",
+      "reason": "Correctly gives the number of yellow flower heads as two.",
+      "verdict": "yes"
+    }
+  ]
+}

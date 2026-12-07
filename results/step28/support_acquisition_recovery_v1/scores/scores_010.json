@@ -1,0 +1,153 @@
+{
+  "batch": 10,
+  "independent_review": false,
+  "packet_sha256": "205404fb043cece3ecf0e16cd21f838827c7eb2ca0bbefe036c4593014741e9b",
+  "protocol": "bamo-step28-support-execution-v1",
+  "reviewer": "ChatGPT semantic review, audited recovery of original response; same model-assisted workflow",
+  "rows": [
+    {
+      "answer_sha256": "26c60b24c514c639bb27bac68b4ef71e91af6f11aa078396654af480a912a9ea",
+      "item_id": "00a7a052313e6225185dc4cef1901c618a6415483a1e58b0c9da35172518a7b2",
+      "reason": "Identifies the object in the hand next to the palette as a paintbrush.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "17dd6327a39881cde59ca19af76fe3fc1bb5116162c7acb024f11d18c3f87a18",
+      "item_id": "14a57bfc2bfb882ece72a221e93a5e1ceceeb43bafffeb4b55d032f4a1f7640e",
+      "reason": "States that the available evidence is insufficient to determine the color of the cross.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "c0d54a37038d2b235d72aac99ab011dc045491d7f3526c04b19a69fb4959b3ab",
+      "item_id": "15b3b37e4dbad908a853f26fe1c435c4cc028159e41609ae1006d7a991b9d9f6",
+      "reason": "Reports two makeup brushes, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "b51698137e74d2ed87f9af87399fe78488a35b18b9750506389ba18ac2057a24",
+      "item_id": "2189784e474cc03f8a7c2c13100732f8baa3d190ac86fb2ad0a5f08ee0108c06",
+      "reason": "Identifies the requested eyewear as sunglasses.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "d12feeb6d805a97afd8e56bd0d4cced4ed51a43920ca1433f52ca7d6ab1a607a",
+      "item_id": "2e9420408ff10e7b7a6cf33562f43d8ce93f4345e0ea7794405b0c4cdf4b6866",
+      "reason": "Identifies the implement as a scull or oar, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "2e22c58d0be9917f085818d7836ba7b9cf72791b00de18e5e3ee5eba8bc01216",
+      "item_id": "4c21230b008bfed15391bdc4e0507df379fbe87956577c2841427416ac811010",
+      "reason": "Reports three visible arched openings and gives three as the final answer, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "528f21ba03515208c012ae16c36797717303cfa04d9bb25515ecf93a01485610",
+      "item_id": "56826497cb71a6756716f7dfeac8a8ce47c187c83d19bd2869af7ca545fba1f4",
+      "reason": "States that the evidence is insufficient to count the makeup brushes.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "376f66ad3b20850322f07624e638b359432216ed5bc00a196f2c9527402502cf",
+      "item_id": "57acb843b4a78ad3b7f53cfca4acbf9c66d46cc797fa73727162508a676d28ce",
+      "reason": "Identifies the surface beneath the camera and lens as blue.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "696f1600d19171059ea8878005a34595edebe87afef0e1bca67c48c57cba3043",
+      "item_id": "5bb8736b14e614b8d07e7b356fe266a05b1659d71bdccd08f4178caff9281c75",
+      "reason": "Identifies the requested eyewear as sunglasses.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "932e14f3209a3be37b2225929adf62a9feccd15b7c40ca6ad7f018fec5948253",
+      "item_id": "663ca7c51b6758292eed73dcfcef579dd25a68e4c6363134e61538f3b735d35d",
+      "reason": "Describes the leaf edges as curly, ruffled or frilly, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "9c8d4566c0d2ed2ffcbd61dd02aac7afebb9ab4a1816b8ade7e3b975ee520895",
+      "item_id": "6dfe70552638dfe991e8096f0f3ac3b1fa7b4bf91d9ad4de90924770e3d1c23e",
+      "reason": "Identifies the implement as a paddle or oar, both accepted by the rubric.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "b1ce9d3808d5c565ef3936bc98450c3981641cb07d09a48a2c8445690b0df9ed",
+      "item_id": "7126c9d2f356dc7ecc3292c2537db506cbbfae9308f61f07ba066e1cb47c5c01",
+      "reason": "Reports four arched openings instead of the reference count of three.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "514e58b897d7aa62b4ee1d741e777b4f26d45af520f47ee56ba63d019881f7fd",
+      "item_id": "71c31bef7b2d871b49ec5a3ccd62dd17766e986c30eede37d8c6e38b2c6883b0",
+      "reason": "Reports two upholstered chairs, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "2c4aa60e039c3c6d021e5a7a95449980f8850cfc69b848f6f7692b16aabe9249",
+      "item_id": "740e5332395ecf669e621d224ada8f4a442765cd2b55cc0f14fd6999913c6bdc",
+      "reason": "Explicitly states that the evidence is insufficient to identify the eyewear.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "376f66ad3b20850322f07624e638b359432216ed5bc00a196f2c9527402502cf",
+      "item_id": "7a4877b1e3575af7499e2ea6b64ace5605c6d45ba4763c937acb09bb1a0a636e",
+      "reason": "Identifies the surface beneath the camera and lens as blue.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "e4be97db1e2fe2dcf4fdbc5f9c74f5dbd1e44fc6cd461ab782fa3276030f201d",
+      "item_id": "7ad896bd4b086039556aec474fd6432c6e5e3a127255f98829722f5fe803c385",
+      "reason": "States that the evidence is insufficient to determine the surface color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "7a5b53ee2002848463a13fa9069bc6e69d51e19602a37f746a0d0d5004a5f09b",
+      "item_id": "8da7f95a4087845d92cd73321dd82cf37cbc13edb7a520d8aab6e0b49b904c01",
+      "reason": "States that the evidence is insufficient to identify the object held beside the palette.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "9038c1a43ff8864fb52fcc6233e44be0d7ead37a41d6cc9b4d4d50a9775b2bbd",
+      "item_id": "912a65cefbbaa5de0e27562cdda7352f36e3978848f83ccb9fb8f29f5a1051cd",
+      "reason": "Identifies the cross on the largest dome as gold.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "23c485b3ca9fcddefd44986aa0ab4208771a48c28ccc9ed47e4ffce6d0c6d909",
+      "item_id": "98225d1f55dbd10a450f53748f0594677ea04cc748e5e1751f1843d57dd09aa6",
+      "reason": "Identifies the cross on the largest dome as gold or golden.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "4fae41bf5654759b6ce9b0ccf0479efff726b554f1f04b7316b25f7aac7d62db",
+      "item_id": "a668c22d3c423b6b49dcf40424533317110b8cb1843e13d63f76de0665cfa55a",
+      "reason": "States that the evidence is insufficient to count the arched openings.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "417a86b05540a8c7035df9412cecda7de242e10f3a25a016f857a27e4f057195",
+      "item_id": "adf3adcc8d188b23f71220d2c8228d98a37ffa195901b345d04bd4ba5b206cea",
+      "reason": "Identifies the object in the hand next to the palette as a paintbrush.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "03412dbcd7028608bac0ddf8c1388f9147831b52717949be3c7f815ab8984a8b",
+      "item_id": "be9a071421b37d94448a3015b3e744a3336c8102e2cc6f248d0c244c53eefc37",
+      "reason": "Describes the leaf edges as ruffled, curly or frilly, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "c4e78ac49b1fa15aeab3d0ee62557069f75730779881cd474dc2eb9f5ff2744b",
+      "item_id": "cc6f23a12fc48e22f4e8776b6b6b7db636d30aeb917224a24c35df8396cdac53",
+      "reason": "Reports two makeup brushes, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "7225d5326cec0b0b580a96356601c57bbf9a7722a6695fb8590e259234f9f690",
+      "item_id": "d94f0b5530c0c2ccb98e46458885da85c8fd3fe3ffeb904c6eb98797755d6355",
+      "reason": "Infers and explicitly identifies the implement as an oar, matching the reference.",
+      "verdict": "yes"
+    }
+  ]
+}

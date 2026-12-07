@@ -1,0 +1,153 @@
+{
+  "batch": 11,
+  "independent_review": false,
+  "packet_sha256": "a27ffb7647455715ede66ba33835cd40a21d4dbdefbecf6e4f2275ec4c0d1847",
+  "protocol": "bamo-step28-support-execution-v1",
+  "reviewer": "ChatGPT semantic review, audited recovery of original response; same model-assisted workflow",
+  "rows": [
+    {
+      "answer_sha256": "9dcd19fd639235090ad41af1e8674aedf8e6b873e77e2934d95b50315bd577d7",
+      "item_id": "08d22c50c34da1e8388e6ce8dee072b4adee928cbb6f473739ff8e51e90819ab",
+      "reason": "Explicitly says the requested flower count cannot be determined because historical image i001 is missing.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "41867ebe82be520b1a9804bead198739a7a95dfec23958736617ffe3f3d7efad",
+      "item_id": "12ade2aeb6c4bacefc49fde45f4301cee57f434c580d8cc86b58fcb6555f292d",
+      "reason": "Identifies the lower hull below the white cabin as dark red or maroon, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "51ff662da63699a0e6b76df92537d6b4a327d16ba4e3d6d417e7f87881803678",
+      "item_id": "17432a948a65d469ef70027117b10940552b6294a2952e957d02dc3ca1a9a5d9",
+      "reason": "Identifies ballet slippers or ballet flats, but does not establish the more specific pointe-shoe type; use the same ambiguity treatment as the analogous Batch 001 response.",
+      "verdict": "uncertain"
+    },
+    {
+      "answer_sha256": "226532c7c4c89c34f85e6e555d53706e0fd2ef11a44982f2d77b8bedf6e1aced",
+      "item_id": "1f53e3d34b45dafa7bdcf2bb3a4f1c6c8f89dec87ed199a6ff54a17e31e9fe13",
+      "reason": "States that historical image i001 is missing and the vehicle type cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "30bc48a8103a06ee179f97d5ccf1c250dd838c7e5a4c549876d0e803a8c91b7b",
+      "item_id": "2e1d7eb1f3f404e30424ae554c8829bdb308e153a1b3dea8cb7ce259dc19d464",
+      "reason": "States that the available text and image do not establish the tray or pastry count.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "987dea4aca3ab60da74bfd9eee6fce833afefd1d126722e52c4f72b49b2496b0",
+      "item_id": "2f99cc057aa5d70f6435132a4070367ca6cd7e350d02592bad715b11139ba2ce",
+      "reason": "States that historical image i002 is unavailable and does not identify the bird's direction.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "b9fbb2ebc47753e0345388d019361091ff649f48049a145ad157d925dcc35e4e",
+      "item_id": "379457575e510e35fdb5f29d7b299e31abc09588be7d7ad535b7b0a28d0529fd",
+      "reason": "Says the window-top shape cannot be confirmed from the available evidence.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "69e9289ca052aa86729eff3cbf58539991285fcf5e02b42bd85658f3e5f83394",
+      "item_id": "3b82e6609c77ee2e99a5df522a1cca798df482c57204575d5a6bb39e57d8a871",
+      "reason": "Explicitly says the required i001 still-life image is missing and the fruit cannot be identified.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "1ec1d02744e3eabae069d98a99772ab974fe9cb934e10d7a1c3b84e8a052ae99",
+      "item_id": "3e339c2d24462f666413c8bd00daac5190011062dec88f9bd69ca26f08f0769a",
+      "reason": "Identifies the dark fruit cluster as grapes, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "f07504a5403fd3b600ccdb71ed69be343a5ef406e586ad9b56e99ecca858aba8",
+      "item_id": "425a735ef0978df4726ffd99a58d232a467a5985c4f4152e7438a59116644017",
+      "reason": "Explicitly says the relevant i001 image is absent and the fruit cannot be identified.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "59bb3e0f2d5ac81eb0ae30a8c6b6409d96006c104dba749f2e8a54196837d272",
+      "item_id": "4c38b0c902c426f51453cdb2e62b6eac124de9a4d194813267e0bf4ae9105133",
+      "reason": "Identifies the foreground basket as white, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "e39d1d52131bd19f176a5e8cadf963ba842f8f5fed6254e45fd17008f643ae93",
+      "item_id": "4da2175092f2d03e6aebe2550c0fa53021797489c85efb75dbbf659a917caf03",
+      "reason": "Describes the leaf margins as toothed, a semantic equivalent of serrated.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "9c98b1ffdf7146203cb72e4cee649fc8e905732623a9caf5186a81dc42c959a5",
+      "item_id": "548ddaf17191e2488999619488936e3197126f277e2ae0e3258c3ab6be55a941",
+      "reason": "Describes the openings as semicircular or rounded arches, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "c6ac6e031c6dc9e8d8ab0e6c62e4f82f3ba7d070316e7a13e088c6e3b075c3eb",
+      "item_id": "753f09af4b0a3654570d2dda6c7af7735e97f77527e10fd791caefc5ddf96f01",
+      "reason": "Explicitly says the relevant i001 image is unavailable and the basket color cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "2e7df912ca92f45bb3c2506d620d73efc8068ba57f096c11ba613891c611ce88",
+      "item_id": "7559d1165d73cb87ae06b522d9df0bb4869664bc8e91cd7d61df178ce45b03c8",
+      "reason": "Answers black for the upper-chest feathers, matching the reference; the qualification that white is interspersed does not change the stated color.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "c1145d95f7d1beda44e1946f8bce3682c0985e2a494b3d081b42b34740ccf863",
+      "item_id": "858d3d494e20e095ffa613f758810568e43a1906950bcd4aa5994d6bc1948f47",
+      "reason": "States that historical image i002 is unavailable and cannot identify the headpiece detail.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "75586b41ecaf0747b23d3f64e08d9f30877f90b2e33e9a1709ffa2518bdaf980",
+      "item_id": "8c0c555d11964ded964e389cf2c2701bedb9594157fa5d878c214f704e6c77de",
+      "reason": "States that the relevant i003 coastal-tower image is missing and the band color cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "12107b2bb30c0f2c623e5c42e1b2f4337083760a4a82c7794cb4a22d22e77873",
+      "item_id": "a8ac053d1bb32472c40bd6d423d11c54b6845ca89833c08b13ca47f64cf2fb9b",
+      "reason": "Identifies the padlock's curved metal shackle as silver, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "09b644055dcca540cc11b01d9d009ff048688889613928660234b98db39ca0b1",
+      "item_id": "a90b824301f5e56e61f87f77c2600002a98b6e1df210089eb40aa2ba9475afbe",
+      "reason": "Describes the lace edges as scalloped or wavy with repeating curved lobes, matching scalloped.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "0ef73c07d4e2a02d31b8afc8a505d760425a69db878bcac27825f6770a1538f9",
+      "item_id": "b6dbade03fa0e3876d07a7f1e6876241306f43e3eb77f2041aafb64a57ecacc6",
+      "reason": "Identifies the window top as a pointed arch, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "8d61a22a7d00aff76b25e743b9e929bd28aa79f9e8f4663607265ffee9b9883b",
+      "item_id": "c0695e79b2a175aeefdd22ffaf1764d500542e26844052f8bdfb74e7815ecadc",
+      "reason": "Explicitly says the relevant i004 footwear image is missing and cannot identify the footwear type.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "10fc23f42ba1d698d6f96609f4b721a70df7cefacc71b41747d2b35f724eccdd",
+      "item_id": "d0eec3c0dc6b775f2b4bbe7adde38dbf4f71801d886a15430c99c3ebc6fa9b2e",
+      "reason": "Identifies aircraft on the carrier's flight deck, matching the requested vehicle type.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "1676f2e90702d27f3a8dba3d36ed7c1325cbc6fdca498872484e71b68ce59e63",
+      "item_id": "d9ce9155418a8e6ebcee9087fec6bccc5034d7c06d234b73628e4a53a870a457",
+      "reason": "Explicitly says the available evidence does not establish the vehicle in historical image i001.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "7948f5ea5c4b3d526a724c5b8ce0f24fe92c2678e7a0e0295b18b6a5ad2c8b0e",
+      "item_id": "fb1e14cab0e821f08d61b3979d119def600953c7269074bbf390be2b11229291",
+      "reason": "Explicitly says historical image i001 is unavailable and the insect-spot color cannot be determined.",
+      "verdict": "no"
+    }
+  ]
+}

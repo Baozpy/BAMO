@@ -1,0 +1,410 @@
+[
+  {
+    "annotation_id": "h12ep01__i001",
+    "episode_alias": "h12ep01",
+    "evidence_location": "Top row of the table below the title.",
+    "image_id": "i001",
+    "original_sha256": "1b7c88d59d45daf9c9ef090e7e3d003b1bcb326d14973c98afca176ba9c3f144",
+    "probe_id": "h12ep01__i001__p01",
+    "question": "For historical image i001, what color is the header row of the comparison table?",
+    "reference_answer": "Blue.",
+    "role": "heldout",
+    "scoring_key": [
+      "Blue"
+    ],
+    "slot": 1,
+    "standalone_question": "What color is the header row of the comparison table?",
+    "visible_fact": "The comparison table has a blue header row."
+  },
+  {
+    "annotation_id": "h12ep01__i003",
+    "episode_alias": "h12ep01",
+    "evidence_location": "Horizontal banner across the middle of the infographic.",
+    "image_id": "i003",
+    "original_sha256": "52600f446bb28b8a4c25e554137f02b114df62f94b07e5692cca5028dc0bf69a",
+    "probe_id": "h12ep01__i003__p02",
+    "question": "For historical image i003, what color is the background of the Business Cycle Theory banner?",
+    "reference_answer": "Yellow.",
+    "role": "heldout",
+    "scoring_key": [
+      "Yellow"
+    ],
+    "slot": 2,
+    "standalone_question": "What color is the background of the Business Cycle Theory banner?",
+    "visible_fact": "The Business Cycle Theory banner has a yellow background."
+  },
+  {
+    "annotation_id": "h12ep02__i001",
+    "episode_alias": "h12ep02",
+    "evidence_location": "Rear-right area of the desktop.",
+    "image_id": "i001",
+    "original_sha256": "feec711bac93ce893ad7e44481c0187d8b9824c8a02f171643f22466a51d5bf7",
+    "probe_id": "h12ep02__i001__p01",
+    "question": "For historical image i001, what drinking vessel is on the desktop near its back-right corner?",
+    "reference_answer": "A cup.",
+    "role": "heldout",
+    "scoring_key": [
+      "cup"
+    ],
+    "slot": 1,
+    "standalone_question": "What drinking vessel is on the desktop near its back-right corner?",
+    "visible_fact": "A white cup and saucer sit on the desk."
+  },
+  {
+    "annotation_id": "h12ep02__i003",
+    "episode_alias": "h12ep02",
+    "evidence_location": "Bottom-left and lower front edge of the planter.",
+    "image_id": "i003",
+    "original_sha256": "9e8ef4cd7ea2b1b6844f72b1ef141b9423e347b61ecdff2ceff8ac4a5ae9cad3",
+    "probe_id": "h12ep02__i003__p02",
+    "question": "For historical image i003, what shape are the green leaves spilling over the front edge?",
+    "reference_answer": "Round.",
+    "role": "heldout",
+    "scoring_key": [
+      "Round"
+    ],
+    "slot": 2,
+    "standalone_question": "What shape are the green leaves spilling over the front edge?",
+    "visible_fact": "Round bead-like green leaves spill over the front edge."
+  },
+  {
+    "annotation_id": "h12ep03__i002",
+    "episode_alias": "h12ep03",
+    "evidence_location": "Curved shoulder just below the neck.",
+    "image_id": "i002",
+    "original_sha256": "a82ee9771ebc5e2c59ac9ad86248b84dd188e7d5029a5cb48a9001bb2ffa869d",
+    "probe_id": "h12ep03__i002__p02",
+    "question": "For historical image i002, how does the width of the container change from its body toward its neck?",
+    "reference_answer": "Narrows.",
+    "role": "heldout",
+    "scoring_key": [
+      "Narrows"
+    ],
+    "slot": 2,
+    "standalone_question": "How does the width of the container change from its body toward its neck?",
+    "visible_fact": "The shoulder narrows toward the neck."
+  },
+  {
+    "annotation_id": "h12ep03__i003",
+    "episode_alias": "h12ep03",
+    "evidence_location": "Lower center, pot body.",
+    "image_id": "i003",
+    "original_sha256": "b987e6b1c9a8989f4c04452fbb984265eefcd114cdb4567234bec867ffa48e39",
+    "probe_id": "h12ep03__i003__p01",
+    "question": "For historical image i003, what color is the plant pot?",
+    "reference_answer": "White.",
+    "role": "heldout",
+    "scoring_key": [
+      "White"
+    ],
+    "slot": 1,
+    "standalone_question": "What color is the plant pot?",
+    "visible_fact": "The plant pot is white."
+  },
+  {
+    "annotation_id": "h12ep04__i001",
+    "episode_alias": "h12ep04",
+    "evidence_location": "Dark process node near the middle of the diagram.",
+    "image_id": "i001",
+    "original_sha256": "4edb31432d0dd7d7067a2434804a8d4c708462d3181b931331dc4e1a06cd5629",
+    "probe_id": "h12ep04__i001__p01",
+    "question": "For historical image i001, what shape are the dark process-step boxes?",
+    "reference_answer": "Rectangular.",
+    "role": "heldout",
+    "scoring_key": [
+      "Rectangular"
+    ],
+    "slot": 1,
+    "standalone_question": "What shape are the dark process-step boxes?",
+    "visible_fact": "The process steps are drawn inside rectangular boxes."
+  },
+  {
+    "annotation_id": "h12ep04__i004",
+    "episode_alias": "h12ep04",
+    "evidence_location": "Top-center cell of the six-panel icon grid.",
+    "image_id": "i004",
+    "original_sha256": "e5492baab7b9c82237b31b1e907cbcad068136be836f754d915376d5ab8e57ed",
+    "probe_id": "h12ep04__i004__p01",
+    "question": "For historical image i004, what object is depicted by the icon in the top middle panel?",
+    "reference_answer": "An umbrella.",
+    "role": "heldout",
+    "scoring_key": [
+      "umbrella"
+    ],
+    "slot": 1,
+    "standalone_question": "What object is depicted by the icon in the top middle panel?",
+    "visible_fact": "An umbrella icon appears in the top middle panel."
+  },
+  {
+    "annotation_id": "h12ep05__i001",
+    "episode_alias": "h12ep05",
+    "evidence_location": "Lower center-right courtyard among the buildings.",
+    "image_id": "i001",
+    "original_sha256": "ad312faf5e0ba248b340bad08c0f4b850d856a381efcfa3bc8fb5562c748fca1",
+    "probe_id": "h12ep05__i001__p02",
+    "question": "For historical image i001, what color is the pool-like feature near the base of the towers in the lower center-right?",
+    "reference_answer": "Blue.",
+    "role": "heldout",
+    "scoring_key": [
+      "Blue"
+    ],
+    "slot": 2,
+    "standalone_question": "What color is the pool-like feature near the base of the towers in the lower center-right?",
+    "visible_fact": "A bright blue pool is visible near the base of the towers."
+  },
+  {
+    "annotation_id": "h12ep05__i005",
+    "episode_alias": "h12ep05",
+    "evidence_location": "Large open rectangular patch in the upper-middle of the site plan.",
+    "image_id": "i005",
+    "original_sha256": "f4aca56afc1c9c1c57a5faa08398ae38155294e89c26ce6c60b44d34ee03bf5b",
+    "probe_id": "h12ep05__i005__p01",
+    "question": "For historical image i005, what color is the large open rectangular landscaping patch in the upper-middle of the plan?",
+    "reference_answer": "Green.",
+    "role": "heldout",
+    "scoring_key": [
+      "Green"
+    ],
+    "slot": 1,
+    "standalone_question": "What color is the large open rectangular landscaping patch in the upper-middle of the plan?",
+    "visible_fact": "The broad open landscaping area near the upper middle is green."
+  },
+  {
+    "annotation_id": "h12ep06__i001",
+    "episode_alias": "h12ep06",
+    "evidence_location": "Head and beak on the left side of the bird.",
+    "image_id": "i001",
+    "original_sha256": "6993efb6e979555080d02cbc773d6d7a3fde20d4fe07a410bbddfa1f0b290345",
+    "probe_id": "h12ep06__i001__p01",
+    "question": "For historical image i001, which direction is the bird facing in the picture?",
+    "reference_answer": "Left.",
+    "role": "heldout",
+    "scoring_key": [
+      "Left"
+    ],
+    "slot": 1,
+    "standalone_question": "Which direction is the bird facing in the picture?",
+    "visible_fact": "The bird faces left."
+  },
+  {
+    "annotation_id": "h12ep06__i004",
+    "episode_alias": "h12ep06",
+    "evidence_location": "Water and shoreline around the legs.",
+    "image_id": "i004",
+    "original_sha256": "789df5b06955edf8dba580add89e8c1c7e5201a5bcc83818f329fa77bcb0ef9d",
+    "probe_id": "h12ep06__i004__p02",
+    "question": "For historical image i004, what is the color of the foam visible around the bird’s feet?",
+    "reference_answer": "White.",
+    "role": "heldout",
+    "scoring_key": [
+      "White"
+    ],
+    "slot": 2,
+    "standalone_question": "What is the color of the foam visible around the bird’s feet?",
+    "visible_fact": "The water around the feet has white foam."
+  },
+  {
+    "annotation_id": "h12ep07__i002",
+    "episode_alias": "h12ep07",
+    "evidence_location": "Front facade spanning the middle and right of the image.",
+    "image_id": "i002",
+    "original_sha256": "38c8bdbb9b9acac184c1b1a2602f983d7bb52fea084c56386d96b4cf0406d93b",
+    "probe_id": "h12ep07__i002__p01",
+    "question": "For historical image i002, what vertical architectural features support the front facade?",
+    "reference_answer": "Columns.",
+    "role": "heldout",
+    "scoring_key": [
+      "Columns"
+    ],
+    "slot": 1,
+    "standalone_question": "What vertical architectural features support the front facade?",
+    "visible_fact": "The facade is supported by tall columns."
+  },
+  {
+    "annotation_id": "h12ep07__i004",
+    "episode_alias": "h12ep07",
+    "evidence_location": "Foreground capsule attached to the wheel structure.",
+    "image_id": "i004",
+    "original_sha256": "67fa0abb623747e880eb978f683a302fceb310cea1c9c3c85d09e5a4cb942843",
+    "probe_id": "h12ep07__i004__p01",
+    "question": "For historical image i004, on which side of the image is the passenger capsule?",
+    "reference_answer": "Left.",
+    "role": "heldout",
+    "scoring_key": [
+      "Left"
+    ],
+    "slot": 1,
+    "standalone_question": "On which side of the image is the passenger capsule?",
+    "visible_fact": "The passenger capsule is on the left side of the image."
+  },
+  {
+    "annotation_id": "h12ep08__i004",
+    "episode_alias": "h12ep08",
+    "evidence_location": "Outline of the large central glass structure.",
+    "image_id": "i004",
+    "original_sha256": "aa056fa908800ffa08b66d42692ef6459a73800d15f4ed53c7e6fcc388334db2",
+    "probe_id": "h12ep08__i004__p01",
+    "question": "For historical image i004, what shape is the silhouette of the large central glass structure?",
+    "reference_answer": "Triangular.",
+    "role": "heldout",
+    "scoring_key": [
+      "Triangular"
+    ],
+    "slot": 1,
+    "standalone_question": "What shape is the silhouette of the large central glass structure?",
+    "visible_fact": "The main glass structure has a triangular silhouette."
+  },
+  {
+    "annotation_id": "h12ep08__i005",
+    "episode_alias": "h12ep08",
+    "evidence_location": "Central facade, large window above the trees.",
+    "image_id": "i005",
+    "original_sha256": "34698f7b5e7081dce6481e724ca7b0d26bab07a0cf814a27e164e052f49209bb",
+    "probe_id": "h12ep08__i005__p01",
+    "question": "For historical image i005, what shape is the large decorative window on the central facade?",
+    "reference_answer": "Circular.",
+    "role": "heldout",
+    "scoring_key": [
+      "Circular"
+    ],
+    "slot": 1,
+    "standalone_question": "What shape is the large decorative window on the central facade?",
+    "visible_fact": "The large decorative window is circular."
+  },
+  {
+    "annotation_id": "h12ep09__i003",
+    "episode_alias": "h12ep09",
+    "evidence_location": "Upper front of the metal viewing device.",
+    "image_id": "i003",
+    "original_sha256": "da18b7ce91fce4f1768e9082e5aa1e3784ecc0d85f2b859e79de2f5d56efb66f",
+    "probe_id": "h12ep09__i003__p01",
+    "question": "For historical image i003, how many round eyepieces are visible on the foreground viewing device?",
+    "reference_answer": "Two.",
+    "role": "heldout",
+    "scoring_key": [
+      "Two"
+    ],
+    "slot": 1,
+    "standalone_question": "How many round eyepieces are visible on the foreground viewing device?",
+    "visible_fact": "The foreground viewing device has two eyepieces."
+  },
+  {
+    "annotation_id": "h12ep09__i004",
+    "episode_alias": "h12ep09",
+    "evidence_location": "Right foreground beside the skyline.",
+    "image_id": "i004",
+    "original_sha256": "bf31d7792c7f677d946b1c00b6894f0c1b383870921ed06a347bbd82c066a8a2",
+    "probe_id": "h12ep09__i004__p02",
+    "question": "For historical image i004, on which side of the picture is the prominent bare-branched tree?",
+    "reference_answer": "Right.",
+    "role": "heldout",
+    "scoring_key": [
+      "Right"
+    ],
+    "slot": 2,
+    "standalone_question": "On which side of the picture is the prominent bare-branched tree?",
+    "visible_fact": "A bare-branched tree stands at the right edge."
+  },
+  {
+    "annotation_id": "h12ep10__i003",
+    "episode_alias": "h12ep10",
+    "evidence_location": "Long wall below the left-hand corner building.",
+    "image_id": "i003",
+    "original_sha256": "3f6ef90ddbfee7edd516bd183a959fb8939ad997104469b62e926b87825efe71",
+    "probe_id": "h12ep10__i003__p01",
+    "question": "For historical image i003, what color is the long wall beneath the left corner building?",
+    "reference_answer": "Red.",
+    "role": "heldout",
+    "scoring_key": [
+      "Red"
+    ],
+    "slot": 1,
+    "standalone_question": "What color is the long wall beneath the left corner building?",
+    "visible_fact": "The walls beneath the corner buildings are red."
+  },
+  {
+    "annotation_id": "h12ep10__i006",
+    "episode_alias": "h12ep10",
+    "evidence_location": "Lower foreground road surface.",
+    "image_id": "i006",
+    "original_sha256": "9c04ac5fd7ad748e0373f4bc04c6bdb1872a3043d404ad876100af2d24322566",
+    "probe_id": "h12ep10__i006__p02",
+    "question": "For historical image i006, what pattern do the painted lines on the pavement in front of the gateway form?",
+    "reference_answer": "A grid.",
+    "role": "heldout",
+    "scoring_key": [
+      "grid"
+    ],
+    "slot": 2,
+    "standalone_question": "What pattern do the painted lines on the pavement in front of the gateway form?",
+    "visible_fact": "The painted lines on the pavement form a grid."
+  },
+  {
+    "annotation_id": "h12ep11__i003",
+    "episode_alias": "h12ep11",
+    "evidence_location": "Blue water along the right half of the beach scene.",
+    "image_id": "i003",
+    "original_sha256": "adf658a3163ceeb03a98a2ad2b217856c60c1fe9d31eebfb7c6fa282829e52ad",
+    "probe_id": "h12ep11__i003__p01",
+    "question": "For historical image i003, on which side of the image is the sea?",
+    "reference_answer": "Right.",
+    "role": "heldout",
+    "scoring_key": [
+      "Right"
+    ],
+    "slot": 1,
+    "standalone_question": "On which side of the image is the sea?",
+    "visible_fact": "The sea lies on the right side of the picture."
+  },
+  {
+    "annotation_id": "h12ep11__i008",
+    "episode_alias": "h12ep11",
+    "evidence_location": "Upper-right outline of the bridge.",
+    "image_id": "i008",
+    "original_sha256": "b233b7a35f23bb99249c92b36d650ae9b1940205b1a3b756849447c2777d9758",
+    "probe_id": "h12ep11__i008__p01",
+    "question": "For historical image i008, what shape is the upper structural span of the bridge?",
+    "reference_answer": "An arch.",
+    "role": "heldout",
+    "scoring_key": [
+      "arch"
+    ],
+    "slot": 1,
+    "standalone_question": "What shape is the upper structural span of the bridge?",
+    "visible_fact": "The bridge has a curved arch above its deck."
+  },
+  {
+    "annotation_id": "h12ep12__i002",
+    "episode_alias": "h12ep12",
+    "evidence_location": "Vegetation to either side of the foreground path.",
+    "image_id": "i002",
+    "original_sha256": "79911698c8a01e578ee0e377d0db22e9ae023c2461375d5cbee53b48634b9e98",
+    "probe_id": "h12ep12__i002__p02",
+    "question": "For historical image i002, what kind of trees are visible beside the illuminated path?",
+    "reference_answer": "Palm trees.",
+    "role": "heldout",
+    "scoring_key": [
+      "Palm"
+    ],
+    "slot": 2,
+    "standalone_question": "What kind of trees are visible beside the illuminated path?",
+    "visible_fact": "Palm trees line the illuminated path."
+  },
+  {
+    "annotation_id": "h12ep12__i005",
+    "episode_alias": "h12ep12",
+    "evidence_location": "Upper-right statue mouth and curving stream.",
+    "image_id": "i005",
+    "original_sha256": "99dfb0eafd6b97e17661248045e48b9b0cb66d685e6b2e691fcf803ad064c873",
+    "probe_id": "h12ep12__i005__p01",
+    "question": "For historical image i005, what is coming out of the mouth of the large statue?",
+    "reference_answer": "Water.",
+    "role": "heldout",
+    "scoring_key": [
+      "Water"
+    ],
+    "slot": 1,
+    "standalone_question": "What is coming out of the mouth of the large statue?",
+    "visible_fact": "Water is spraying from the mouth of the statue."
+  }
+]

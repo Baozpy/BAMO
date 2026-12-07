@@ -1,0 +1,3080 @@
+{
+  "anchor_records_sha256": "1c040bcae52d0c9b5dd13a2c0b44f70c345949cac7dfa2e299468ad9f97c2c4c",
+  "decisions": [
+    {
+      "C_pred": 1.0,
+      "allocation": "DDD",
+      "budget_bytes": 57992,
+      "candidate_allocations": [
+        "DDD",
+        "LLL",
+        "LDM",
+        "MLL"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep01",
+      "index": 0,
+      "memory_bytes": 5336,
+      "method": "box",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.0,
+      "allocation": "LDM",
+      "budget_bytes": 57992,
+      "candidate_allocations": [
+        "DDD",
+        "LLL",
+        "LDM",
+        "MLL"
+      ],
+      "candidate_certificates": [
+        0.25,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "conditional_model": "target_only",
+      "episode_alias": "h12ep01",
+      "index": 2,
+      "memory_bytes": 39584,
+      "method": "target_only",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "LLL",
+      "budget_bytes": 57992,
+      "candidate_allocations": [
+        "DDD",
+        "LLL",
+        "LDM",
+        "MLL"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep01",
+      "index": 1,
+      "memory_bytes": 25634,
+      "method": "all_L",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDD",
+      "budget_bytes": 57992,
+      "candidate_allocations": [
+        "DDD",
+        "LLL",
+        "LDM",
+        "MLL"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "quality_residual",
+      "episode_alias": "h12ep01",
+      "index": 0,
+      "memory_bytes": 5336,
+      "method": "quality_residual",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDD",
+      "budget_bytes": 68779,
+      "candidate_allocations": [
+        "DDD",
+        "LLL",
+        "LLM",
+        "MMD"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep02",
+      "index": 0,
+      "memory_bytes": 5061,
+      "method": "box",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.0,
+      "allocation": "LLL",
+      "budget_bytes": 68779,
+      "candidate_allocations": [
+        "DDD",
+        "LLL",
+        "LLM",
+        "MMD"
+      ],
+      "candidate_certificates": [
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "conditional_model": "target_only",
+      "episode_alias": "h12ep02",
+      "index": 1,
+      "memory_bytes": 28927,
+      "method": "target_only",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "LLL",
+      "budget_bytes": 68779,
+      "candidate_allocations": [
+        "DDD",
+        "LLL",
+        "LLM",
+        "MMD"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep02",
+      "index": 1,
+      "memory_bytes": 28927,
+      "method": "all_L",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.75,
+      "allocation": "LLL",
+      "budget_bytes": 68779,
+      "candidate_allocations": [
+        "DDD",
+        "LLL",
+        "LLM",
+        "MMD"
+      ],
+      "candidate_certificates": [
+        1.0,
+        0.75,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "quality_residual",
+      "episode_alias": "h12ep02",
+      "index": 1,
+      "memory_bytes": 28927,
+      "method": "quality_residual",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDD",
+      "budget_bytes": 46697,
+      "candidate_allocations": [
+        "DDD",
+        "LLL",
+        "MLL",
+        "DMM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep03",
+      "index": 0,
+      "memory_bytes": 4060,
+      "method": "box",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.0,
+      "allocation": "LLL",
+      "budget_bytes": 46697,
+      "candidate_allocations": [
+        "DDD",
+        "LLL",
+        "MLL",
+        "DMM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "conditional_model": "target_only",
+      "episode_alias": "h12ep03",
+      "index": 1,
+      "memory_bytes": 14343,
+      "method": "target_only",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "LLL",
+      "budget_bytes": 46697,
+      "candidate_allocations": [
+        "DDD",
+        "LLL",
+        "MLL",
+        "DMM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep03",
+      "index": 1,
+      "memory_bytes": 14343,
+      "method": "all_L",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDD",
+      "budget_bytes": 46697,
+      "candidate_allocations": [
+        "DDD",
+        "LLL",
+        "MLL",
+        "DMM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "quality_residual",
+      "episode_alias": "h12ep03",
+      "index": 0,
+      "memory_bytes": 4060,
+      "method": "quality_residual",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDDD",
+      "budget_bytes": 62028,
+      "candidate_allocations": [
+        "DDDD",
+        "LLLL",
+        "LLLM",
+        "MMMD"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep04",
+      "index": 0,
+      "memory_bytes": 4895,
+      "method": "box",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.0,
+      "allocation": "LLLL",
+      "budget_bytes": 62028,
+      "candidate_allocations": [
+        "DDDD",
+        "LLLL",
+        "LLLM",
+        "MMMD"
+      ],
+      "candidate_certificates": [
+        1.0,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "conditional_model": "target_only",
+      "episode_alias": "h12ep04",
+      "index": 1,
+      "memory_bytes": 26956,
+      "method": "target_only",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "LLLL",
+      "budget_bytes": 62028,
+      "candidate_allocations": [
+        "DDDD",
+        "LLLL",
+        "LLLM",
+        "MMMD"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep04",
+      "index": 1,
+      "memory_bytes": 26956,
+      "method": "all_L",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDDD",
+      "budget_bytes": 62028,
+      "candidate_allocations": [
+        "DDDD",
+        "LLLL",
+        "LLLM",
+        "MMMD"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "quality_residual",
+      "episode_alias": "h12ep04",
+      "index": 0,
+      "memory_bytes": 4895,
+      "method": "quality_residual",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDDDD",
+      "budget_bytes": 128860,
+      "candidate_allocations": [
+        "DDDDD",
+        "LLLLL",
+        "LDLML",
+        "MLMLM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep05",
+      "index": 0,
+      "memory_bytes": 13010,
+      "method": "box",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.0,
+      "allocation": "LLLLL",
+      "budget_bytes": 128860,
+      "candidate_allocations": [
+        "DDDDD",
+        "LLLLL",
+        "LDLML",
+        "MLMLM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "conditional_model": "target_only",
+      "episode_alias": "h12ep05",
+      "index": 1,
+      "memory_bytes": 42718,
+      "method": "target_only",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "LLLLL",
+      "budget_bytes": 128860,
+      "candidate_allocations": [
+        "DDDDD",
+        "LLLLL",
+        "LDLML",
+        "MLMLM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep05",
+      "index": 1,
+      "memory_bytes": 42718,
+      "method": "all_L",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDDDD",
+      "budget_bytes": 128860,
+      "candidate_allocations": [
+        "DDDDD",
+        "LLLLL",
+        "LDLML",
+        "MLMLM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "quality_residual",
+      "episode_alias": "h12ep05",
+      "index": 0,
+      "memory_bytes": 13010,
+      "method": "quality_residual",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDDDD",
+      "budget_bytes": 150031,
+      "candidate_allocations": [
+        "DDDDD",
+        "LLLLL",
+        "MLLML",
+        "DMMDM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep06",
+      "index": 0,
+      "memory_bytes": 3554,
+      "method": "box",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.0,
+      "allocation": "LLLLL",
+      "budget_bytes": 150031,
+      "candidate_allocations": [
+        "DDDDD",
+        "LLLLL",
+        "MLLML",
+        "DMMDM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "conditional_model": "target_only",
+      "episode_alias": "h12ep06",
+      "index": 1,
+      "memory_bytes": 28663,
+      "method": "target_only",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "LLLLL",
+      "budget_bytes": 150031,
+      "candidate_allocations": [
+        "DDDDD",
+        "LLLLL",
+        "MLLML",
+        "DMMDM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep06",
+      "index": 1,
+      "memory_bytes": 28663,
+      "method": "all_L",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDDDD",
+      "budget_bytes": 150031,
+      "candidate_allocations": [
+        "DDDDD",
+        "LLLLL",
+        "MLLML",
+        "DMMDM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "quality_residual",
+      "episode_alias": "h12ep06",
+      "index": 0,
+      "memory_bytes": 3554,
+      "method": "quality_residual",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDDDDD",
+      "budget_bytes": 171093,
+      "candidate_allocations": [
+        "DDDDDD",
+        "LLLLLL",
+        "DMLLMM",
+        "MLMMLL"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep07",
+      "index": 0,
+      "memory_bytes": 4785,
+      "method": "box",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.0,
+      "allocation": "LLLLLL",
+      "budget_bytes": 171093,
+      "candidate_allocations": [
+        "DDDDDD",
+        "LLLLLL",
+        "DMLLMM",
+        "MLMMLL"
+      ],
+      "candidate_certificates": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "conditional_model": "target_only",
+      "episode_alias": "h12ep07",
+      "index": 1,
+      "memory_bytes": 34230,
+      "method": "target_only",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "LLLLLL",
+      "budget_bytes": 171093,
+      "candidate_allocations": [
+        "DDDDDD",
+        "LLLLLL",
+        "DMLLMM",
+        "MLMMLL"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep07",
+      "index": 1,
+      "memory_bytes": 34230,
+      "method": "all_L",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDDDDD",
+      "budget_bytes": 171093,
+      "candidate_allocations": [
+        "DDDDDD",
+        "LLLLLL",
+        "DMLLMM",
+        "MLMMLL"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "quality_residual",
+      "episode_alias": "h12ep07",
+      "index": 0,
+      "memory_bytes": 4785,
+      "method": "quality_residual",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDDDDDD",
+      "budget_bytes": 248603,
+      "candidate_allocations": [
+        "DDDDDDD",
+        "LLLLLLL",
+        "MLDLMML",
+        "LMMMLLM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep08",
+      "index": 0,
+      "memory_bytes": 3781,
+      "method": "box",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.0,
+      "allocation": "LMMMLLM",
+      "budget_bytes": 248603,
+      "candidate_allocations": [
+        "DDDDDDD",
+        "LLLLLLL",
+        "MLDLMML",
+        "LMMMLLM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        0.75,
+        0.75,
+        0.0
+      ],
+      "conditional_model": "target_only",
+      "episode_alias": "h12ep08",
+      "index": 3,
+      "memory_bytes": 248440,
+      "method": "target_only",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "LLLLLLL",
+      "budget_bytes": 248603,
+      "candidate_allocations": [
+        "DDDDDDD",
+        "LLLLLLL",
+        "MLDLMML",
+        "LMMMLLM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep08",
+      "index": 1,
+      "memory_bytes": 41143,
+      "method": "all_L",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDDDDDD",
+      "budget_bytes": 248603,
+      "candidate_allocations": [
+        "DDDDDDD",
+        "LLLLLLL",
+        "MLDLMML",
+        "LMMMLLM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "quality_residual",
+      "episode_alias": "h12ep08",
+      "index": 0,
+      "memory_bytes": 3781,
+      "method": "quality_residual",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDDDDDD",
+      "budget_bytes": 257806,
+      "candidate_allocations": [
+        "DDDDDDD",
+        "LLLLLLL",
+        "LLMLMMM",
+        "MMLMDDD"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep09",
+      "index": 0,
+      "memory_bytes": 4362,
+      "method": "box",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.0,
+      "allocation": "LLLLLLL",
+      "budget_bytes": 257806,
+      "candidate_allocations": [
+        "DDDDDDD",
+        "LLLLLLL",
+        "LLMLMMM",
+        "MMLMDDD"
+      ],
+      "candidate_certificates": [
+        0.75,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "conditional_model": "target_only",
+      "episode_alias": "h12ep09",
+      "index": 1,
+      "memory_bytes": 42847,
+      "method": "target_only",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "LLLLLLL",
+      "budget_bytes": 257806,
+      "candidate_allocations": [
+        "DDDDDDD",
+        "LLLLLLL",
+        "LLMLMMM",
+        "MMLMDDD"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep09",
+      "index": 1,
+      "memory_bytes": 42847,
+      "method": "all_L",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDDDDDD",
+      "budget_bytes": 257806,
+      "candidate_allocations": [
+        "DDDDDDD",
+        "LLLLLLL",
+        "LLMLMMM",
+        "MMLMDDD"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "quality_residual",
+      "episode_alias": "h12ep09",
+      "index": 0,
+      "memory_bytes": 4362,
+      "method": "quality_residual",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.75,
+      "allocation": "DDDDDDDD",
+      "budget_bytes": 271085,
+      "candidate_allocations": [
+        "DDDDDDDD",
+        "LLLLLLLL",
+        "MMLLLLML",
+        "DLMMMMLM"
+      ],
+      "candidate_certificates": [
+        0.75,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep10",
+      "index": 0,
+      "memory_bytes": 6251,
+      "method": "box",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.0,
+      "allocation": "LLLLLLLL",
+      "budget_bytes": 271085,
+      "candidate_allocations": [
+        "DDDDDDDD",
+        "LLLLLLLL",
+        "MMLLLLML",
+        "DLMMMMLM"
+      ],
+      "candidate_certificates": [
+        0.75,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "conditional_model": "target_only",
+      "episode_alias": "h12ep10",
+      "index": 1,
+      "memory_bytes": 49725,
+      "method": "target_only",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "LLLLLLLL",
+      "budget_bytes": 271085,
+      "candidate_allocations": [
+        "DDDDDDDD",
+        "LLLLLLLL",
+        "MMLLLLML",
+        "DLMMMMLM"
+      ],
+      "candidate_certificates": [
+        0.75,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep10",
+      "index": 1,
+      "memory_bytes": 49725,
+      "method": "all_L",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.75,
+      "allocation": "DDDDDDDD",
+      "budget_bytes": 271085,
+      "candidate_allocations": [
+        "DDDDDDDD",
+        "LLLLLLLL",
+        "MMLLLLML",
+        "DLMMMMLM"
+      ],
+      "candidate_certificates": [
+        0.75,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "quality_residual",
+      "episode_alias": "h12ep10",
+      "index": 0,
+      "memory_bytes": 6251,
+      "method": "quality_residual",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.75,
+      "allocation": "DDDDDDDD",
+      "budget_bytes": 221207,
+      "candidate_allocations": [
+        "DDDDDDDD",
+        "LLLLLLLL",
+        "MLLLMMDM",
+        "LMMMLLML"
+      ],
+      "candidate_certificates": [
+        0.75,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep11",
+      "index": 0,
+      "memory_bytes": 3576,
+      "method": "box",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.0,
+      "allocation": "LLLLLLLL",
+      "budget_bytes": 221207,
+      "candidate_allocations": [
+        "DDDDDDDD",
+        "LLLLLLLL",
+        "MLLLMMDM",
+        "LMMMLLML"
+      ],
+      "candidate_certificates": [
+        0.75,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "conditional_model": "target_only",
+      "episode_alias": "h12ep11",
+      "index": 1,
+      "memory_bytes": 38863,
+      "method": "target_only",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "LLLLLLLL",
+      "budget_bytes": 221207,
+      "candidate_allocations": [
+        "DDDDDDDD",
+        "LLLLLLLL",
+        "MLLLMMDM",
+        "LMMMLLML"
+      ],
+      "candidate_certificates": [
+        0.75,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep11",
+      "index": 1,
+      "memory_bytes": 38863,
+      "method": "all_L",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.75,
+      "allocation": "DDDDDDDD",
+      "budget_bytes": 221207,
+      "candidate_allocations": [
+        "DDDDDDDD",
+        "LLLLLLLL",
+        "MLLLMMDM",
+        "LMMMLLML"
+      ],
+      "candidate_certificates": [
+        0.75,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "quality_residual",
+      "episode_alias": "h12ep11",
+      "index": 0,
+      "memory_bytes": 3576,
+      "method": "quality_residual",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDDDDDDD",
+      "budget_bytes": 283176,
+      "candidate_allocations": [
+        "DDDDDDDD",
+        "LLLLLLLL",
+        "LMLLLMMD",
+        "MLMMMLLM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep12",
+      "index": 0,
+      "memory_bytes": 4498,
+      "method": "box",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 0.0,
+      "allocation": "LLLLLLLL",
+      "budget_bytes": 283176,
+      "candidate_allocations": [
+        "DDDDDDDD",
+        "LLLLLLLL",
+        "LMLLLMMD",
+        "MLMMMLLM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "conditional_model": "target_only",
+      "episode_alias": "h12ep12",
+      "index": 1,
+      "memory_bytes": 47134,
+      "method": "target_only",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "LLLLLLLL",
+      "budget_bytes": 283176,
+      "candidate_allocations": [
+        "DDDDDDDD",
+        "LLLLLLLL",
+        "LMLLLMMD",
+        "MLMMMLLM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "box",
+      "episode_alias": "h12ep12",
+      "index": 1,
+      "memory_bytes": 47134,
+      "method": "all_L",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_pred": 1.0,
+      "allocation": "DDDDDDDD",
+      "budget_bytes": 283176,
+      "candidate_allocations": [
+        "DDDDDDDD",
+        "LLLLLLLL",
+        "LMLLLMMD",
+        "MLMMMLLM"
+      ],
+      "candidate_certificates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "conditional_model": "quality_residual",
+      "episode_alias": "h12ep12",
+      "index": 0,
+      "memory_bytes": 4498,
+      "method": "quality_residual",
+      "predicted_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ]
+    }
+  ],
+  "plan_id": "872bc7e79113a569ec2b77fbcb5c7838db1072eee48efa0f4b96380c0975f195",
+  "protocol": "bamo-h12-decision-calibration-v1",
+  "scope": "Four candidates, support singleton anchors only. all_L fixed arm evaluated with independent box. No split labels or nonanchor/heldout outcomes."
+}

@@ -1,0 +1,248 @@
+{
+  "batch": 4,
+  "items": [
+    {
+      "answer": "Based on the conversation history provided, specifically the exchange on **April 18, 2024**, where the assistant describes **Image1** (i001):\n\n\"The character to the left, dressed in what looks like a formal suit and **hat**, is watching intently...\"\n\nTherefore, the person wearing the brimmed hat is the **character on the left**.",
+      "answer_sha256": "032a378a82494f26de97bc5a9a42190f7194f15d982510fbf4fbe0d8f5336969",
+      "item_id": "0bd3fb17a9f801e4512739b63704b92c3e1b7ba0ee4958d2a8c25e4c23ecec02",
+      "question": "For historical image i001, which of the three people in the pictured scene is wearing a brimmed hat?",
+      "reference_answer": "The person on the left.",
+      "scoring_key": [
+        "left"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **attachment 1 (i002)**, the long green leaves immediately below the pink flower cluster have **pointed** or **acute** tips. They taper to a distinct point at their ends.",
+      "answer_sha256": "d707ec306b94851fd4400765567cac3b32a6959820c67cb3b312900150f38a90",
+      "item_id": "0bf60353e13d2199eac8a4352746a01f6a32efb9f2b1264bb0f3695812775eaa",
+      "question": "For historical image i002, what shape are the tips of the long green leaves immediately below the flower cluster?",
+      "reference_answer": "Pointed.",
+      "scoring_key": [
+        "pointed"
+      ]
+    },
+    {
+      "answer": "Based on the provided image (attachment 1 = i001), the fabric lining visible inside the open bag is **red**.\n\nThe image shows a black exterior bag with a bright red interior lining that is bunched up and visible around the opening.",
+      "answer_sha256": "ff2c36c6215e4d6aa2d83ad4a3a83d4bef83dc4a5aab7ba501cf08d26174437a",
+      "item_id": "0e45d687e5625297420f81a029b20baf220a5b96de5c5b3fc5dfdb14557edc39",
+      "question": "For historical image i001, what color is the fabric lining visible inside the open bag?",
+      "reference_answer": "Red.",
+      "scoring_key": [
+        "red"
+      ]
+    },
+    {
+      "answer": "Based on the provided historical conversation and the description of image **i002** (attachment 1):\n\nIn the turn dated **6:28 am on 18 April, 2024**, Calvin asks for a description of Image1 and Image2. The assistant responds describing **Image2** as follows:\n> \"In Image2, the scene portrays three characters in a similarly tense situation. A man in uniform stands authoritatively... One of these characters is seated or lying on the ground... The woman's body language...\"\n\nFrom this description:\n1.  There is a **man in uniform** who is **standing**.\n2.  There is a character who is **seated or lying on the ground** (not standing).\n3.  There is a **woman** whose posture suggests she is leaning over or crouching to help the seated man, but the description does not explicitly state she is standing upright in the same way as the uniformed man. However, looking at the visual evidence provided in the image itself (which shows a scene from a movie, likely *The Grapes of Wrath* or similar era), there are three people total. One man is standing on the left. A woman is kneeling/crouching next to a man who is sitting/lying on the ground.\n\nStrictly speaking, only **one** person (the man in the uniform) is fully standing. The woman is kneeling or crouching, and the other man is sitting/lying down.\n\nHowever, if the question implies \"how many people are present in the scene who are not lying flat,\" it might be interpreted differently. But based on the standard definition of \"standing\":\n\n*   **Man in uniform:** Standing.\n*   **Woman:** Kneeling/Crouching (not standing).\n*   **Man on ground:** Sitting/Lying (not standing).\n\nTherefore, there is **1** person standing.\n\nWait, let me re-evaluate the image visually to be precise. The image shows a man in a uniform standing on the left. A woman is kneeling beside a man who is sitting on the ground. So, only one person is standing.\n\n**Answer:** 1",
+      "answer_sha256": "42c82f8e3740979be415b4e076e059b8e7fd65d5baf198e8beadfaca7f65fc11",
+      "item_id": "0fba1d9cdff115911277d0bf2bdb33cafcdd09529d91fa3f17d2e54530fadb95",
+      "question": "For historical image i002, how many people are standing in the pictured scene?",
+      "reference_answer": "Two.",
+      "scoring_key": [
+        "two"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **attachment 1 (i002)**, there are **5** large decorative fabric flowers attached to the front of the shoulder bag.\n\nThey are arranged as follows:\n*   One pink flower on the left.\n*   One purple flower in the center-left.\n*   One yellow flower at the bottom center.\n*   One orange/red flower on the right.\n*   One green flower near the top right.",
+      "answer_sha256": "1e3149342887ca9cb3bffe57ae1bda7799f5eff0bbab89e329da2a0978c96d29",
+      "item_id": "1ced6b23ad950508530334d444db29363f4114a97bd0d6fb51378dc1b48f0271",
+      "question": "For historical image i002, how many large decorative fabric flowers are attached to the front of the shoulder bag?",
+      "reference_answer": "Five.",
+      "scoring_key": [
+        "five"
+      ]
+    },
+    {
+      "answer": "Based on the provided historical conversation and available attachments, there is **no evidence** to answer this question.\n\nWhile the conversation history mentions \"Image1\" (specifically in the turn dated 23 August, 2024) and discusses transportation connections at a station, the actual image file for `i001` is not included in the available attachments list (which states \"none\"). Without access to the visual content of Image1, it is impossible to determine the shape of the station roof's cross-section.",
+      "answer_sha256": "37e07255b7b87641c933ced616a6bbdca232fff064736836ba4787010bea3126",
+      "item_id": "2df5f363d1e0dc5f74f4a0fa9a21f4b21bda1356ce3e1fefe85fda1f9c72cab2",
+      "question": "For historical image i001, what shape is the cross-section of the main long station roof visible at its near end?",
+      "reference_answer": "Arched.",
+      "scoring_key": [
+        "arched"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **attachment 1 (image i002)**, the railway tracks are located on the **right** side of the platform from the viewer's perspective.\n\nThe image shows a concrete platform extending along the left and center, with the metal rails and gravel bed clearly visible running along the right edge of the frame.",
+      "answer_sha256": "ea6944868d91c794a0b3390c8b18b30d9dab421a102d37ad201c919f840a196e",
+      "item_id": "33944e7491688588c5fb8bbe1fdfa99a6567b1c5f471c39e17f2e52c29b463a2",
+      "question": "For historical image i002, on which side of the platform are the railway tracks in the foreground?",
+      "reference_answer": "Right.",
+      "scoring_key": [
+        "right"
+      ]
+    },
+    {
+      "answer": "Based on the provided image (i001), the person wearing a brimmed hat is the man on the far left. He is dressed in a dark suit and is looking towards the center of the group. The other two individuals, the man in the middle and the woman on the right, are not wearing hats.",
+      "answer_sha256": "f7427dae37a0881bda70f57f2af86d62b060ba872e9249a596a839659e911cc5",
+      "item_id": "4399e184a88a66b43a99d7873bb56ba7669d79d84bc6c53c5c6141202d6fa8e0",
+      "question": "For historical image i001, which of the three people in the pictured scene is wearing a brimmed hat?",
+      "reference_answer": "The person on the left.",
+      "scoring_key": [
+        "left"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **attachment 1 (image i002)**:\n\nThe railway tracks are located on the **right** side of the platform. The image shows a paved platform area on the left and center, with the gravel bed and metal rails extending along the right edge of the frame.",
+      "answer_sha256": "cd1df5fcb6e2b1c931c96783682b10bb1565a629681cb27e8b0cced576266c47",
+      "item_id": "4de3ecca1d3bbf22377680890d4f471d1452fd1ff050fde242fbd025bf25a9d7",
+      "question": "For historical image i002, on which side of the platform are the railway tracks in the foreground?",
+      "reference_answer": "Right.",
+      "scoring_key": [
+        "right"
+      ]
+    },
+    {
+      "answer": "Evidence is insufficient. The provided conversation history mentions \"Image1\" and \"Image2\" (referenced as `i001` and `i002`) in a discussion about flower colors on October 20, 2024, but no actual image attachments or visual descriptions of the leaves' shapes are included in the available data. Therefore, it is impossible to determine the shape of the leaf tips.",
+      "answer_sha256": "d7b2ad680fe6f5190d939b004c82e70d5b7a8b004d01ec4dfdefbef92a9bae0e",
+      "item_id": "5258eef4efa3ec336c6c3aab934783a4fb3fd176aa2610deae0a2fd79399ae09",
+      "question": "For historical image i002, what shape are the tips of the long green leaves immediately below the flower cluster?",
+      "reference_answer": "Pointed.",
+      "scoring_key": [
+        "pointed"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i003)**, specifically looking at the central panel which features a dark, starry background:\n\n1.  Locate the **star** symbol (a four-pointed yellow star) situated slightly to the left of the center.\n2.  Look directly **above** that star.\n3.  There is a small yellow symbol shaped like a **crescent moon**.\n\nTherefore, the shape of the small yellow symbol above the star is a **crescent moon**.",
+      "answer_sha256": "25c725361dce55bfd9a8a7c89c3032c2edcadb874039763e93709ced0ffa21f6",
+      "item_id": "59d56c0a9202640a2bcc9367c8b8bd9b805f8fc3611c4cb06e1fef4a73fae4b8",
+      "question": "For historical image i003, what shape is the small yellow symbol above the star in the central panel of the collage?",
+      "reference_answer": "Crescent.",
+      "scoring_key": [
+        "crescent"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i001)**, the main long station roof visible at its near end has a **triangular** cross-section.\n\nThe roof is constructed as a series of repeating gables, creating a sawtooth or pitched profile where the sides slope upwards to meet at a central ridge, forming a triangle shape when viewed from the side (cross-section).",
+      "answer_sha256": "a98cf0ce995b00c0df7b6daf9233a95c403ce5287361c346fee4a67eb7d7e9c5",
+      "item_id": "60db56db102a5ae1109e504b78b04184c593344bce58108babe593da0f975a0e",
+      "question": "For historical image i001, what shape is the cross-section of the main long station roof visible at its near end?",
+      "reference_answer": "Arched.",
+      "scoring_key": [
+        "arched"
+      ]
+    },
+    {
+      "answer": "Evidence is insufficient. The provided conversation history mentions \"Image1\" (referenced as `i001`) and describes its flowers as \"bright, sunny yellow,\" but no actual image attachment or visual data is available to count the specific number of fully open flowers in the central cluster.",
+      "answer_sha256": "0e267837a445488cc08033c92b0f5c8e343dfb745ff7fb31da3dd0ff6dcaa327",
+      "item_id": "6aebe8c37c3922ce5ac025bd3f16e22e7b0f5bbf52276c0ba59672492892dd00",
+      "question": "For historical image i001, how many fully open yellow flowers are visible in the central cluster?",
+      "reference_answer": "Four.",
+      "scoring_key": [
+        "four"
+      ]
+    },
+    {
+      "answer": "Based on the provided image (attachment 1 = i001), the fabric lining visible inside the open bag is **red**.\n\nThe image shows a close-up of a black bag with its opening pulled back, revealing a bright red interior lining. A red pouch with black trim is also resting on top of the opening.",
+      "answer_sha256": "ee174fbcf669e2314aa7ff68bee077d5f16954abd670eaa3750499b4448e44b2",
+      "item_id": "73b66225eb6a6561367937b72d5a9673059b8c4e38dc49faaa5cab362577f474",
+      "question": "For historical image i001, what color is the fabric lining visible inside the open bag?",
+      "reference_answer": "Red.",
+      "scoring_key": [
+        "red"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i003)**, specifically looking at the central panel where a man is holding a red object:\n\nThere is a small, bright yellow symbol floating just above the star graphic. This symbol is shaped like a **heart**.",
+      "answer_sha256": "2c671b77eb34142c710d509ac9ff1129e01340065f3346ca3c911d41fa3f9c29",
+      "item_id": "90a1a385f9e70a41b1bd9100d97100b060355d99029d45bf1d825f517db8fec9",
+      "question": "For historical image i003, what shape is the small yellow symbol above the star in the central panel of the collage?",
+      "reference_answer": "Crescent.",
+      "scoring_key": [
+        "crescent"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **attachment 1 (i003)**, the fastener running horizontally across the large front pocket of the bag is a **zipper**.\n\nIt features a black zipper track with a pull tab located on the left side.",
+      "answer_sha256": "2385e764b89204cf0296ea50810f05816fd55515749b4cef10b21d5cabf99018",
+      "item_id": "9572428e657ad82ea84a13be880062eef7e585f72a75de34b969a4900f4723d8",
+      "question": "For historical image i003, what type of fastener runs horizontally across the large front pocket of the bag?",
+      "reference_answer": "A zipper.",
+      "scoring_key": [
+        "zipper"
+      ]
+    },
+    {
+      "answer": "Based on the provided historical conversation and available attachments, there is **no evidence** to answer this question.\n\nThe conversation history mentions \"Image1\" (referenced as `i003` in the final turn) and describes it as a collage containing various characters and scenes (smiling individuals, a male holding a red object, a pensive female, and a night-time scene). However:\n1.  **No image file is actually attached** to the conversation history provided in the prompt (the `image_ids` list in the final turn points to an asset that is not visible or described in detail enough to identify specific small symbols like a \"yellow symbol above a star\").\n2.  The text description provided by the assistant in the conversation (`i003`) describes emotions, characters, and general scenes but **does not mention** a star, a yellow symbol, or their specific shapes.\n\nTherefore, the evidence is insufficient to determine the shape of the symbol.",
+      "answer_sha256": "eaa0d8e54439008472bd76fbbf93e8b5b3ff68c2f67d959ce1b8c29b285834c3",
+      "item_id": "973515ccd0bd9e4ca39260d4d2fce79214b40606558d41f5dbaea4f686321760",
+      "question": "For historical image i003, what shape is the small yellow symbol above the star in the central panel of the collage?",
+      "reference_answer": "Crescent.",
+      "scoring_key": [
+        "crescent"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **attachment 1 (i003)**, the fastener running horizontally across the large front pocket of the bag is a **zipper**.\n\nIt features a zipper track with a pull tab located on the right side.",
+      "answer_sha256": "47b58292cd82d0287f8fd1e36fdc7ac268242ecf2eae1054e53132a73c9b9030",
+      "item_id": "9af15bb9bac7402fda693491f16bbbb0bf9b4d2192fef5c2582428f0d520bb24",
+      "question": "For historical image i003, what type of fastener runs horizontally across the large front pocket of the bag?",
+      "reference_answer": "A zipper.",
+      "scoring_key": [
+        "zipper"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **attachment 1 (i001)**, the person wearing a brimmed hat is the man standing on the far left of the image. He is dressed in a dark suit and is looking towards the other two individuals. The other two people, a man in the center and a woman on the right, are not wearing hats.",
+      "answer_sha256": "e8c97df1417e81039be2742f2a7313eb060de6ca3965d84c689b0781ed141fc9",
+      "item_id": "bc6b39714e647d9c94b7e5225463d82d59b66499c8863fa4bb4fd73a8bc5c8f9",
+      "question": "For historical image i001, which of the three people in the pictured scene is wearing a brimmed hat?",
+      "reference_answer": "The person on the left.",
+      "scoring_key": [
+        "left"
+      ]
+    },
+    {
+      "answer": "Based on the provided historical conversation and available attachments, there is **no evidence** to answer this question.\n\nThe conversation history mentions \"Image1\" and \"Image2\" (specifically in the turn dated 23 August, 2024), but the actual image files are not included in the \"Available image attachments\" list (which states \"none\"). Without access to the visual content of historical image i002, it is impossible to determine the location of the railway tracks relative to the platform.",
+      "answer_sha256": "6e892e046a6a88bfb6dfa4060b18e23243f6813866655a78a35f5bd673561fe7",
+      "item_id": "c2097d671c745a3970087969ba807ad7e9e44538a21ed4fb64705114f550f6f2",
+      "question": "For historical image i002, on which side of the platform are the railway tracks in the foreground?",
+      "reference_answer": "Right.",
+      "scoring_key": [
+        "right"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i001)**, the cross-section of the main long station roof at its near end is **arched** or **curved**.\n\nThe roof structure features a large, continuous curved surface that spans across the tracks, resembling a barrel vault or a segmental arch. This arched shape allows for a wide, column-free interior space beneath it.",
+      "answer_sha256": "10855250b0ac386da1a08503b1b25e25a03df70b0618f4112d4b0f726f023bec",
+      "item_id": "ca379fd3b0f130d37ce1ae352a96adc1c4399db151f3730df8355ed34df5e9de",
+      "question": "For historical image i001, what shape is the cross-section of the main long station roof visible at its near end?",
+      "reference_answer": "Arched.",
+      "scoring_key": [
+        "arched"
+      ]
+    },
+    {
+      "answer": "Based on the conversation history provided, specifically the exchange on **18 April, 2024**, here is the analysis for **Image2 (i002)**:\n\nIn the assistant's description of Image2, it states: \"A man in uniform stands authoritatively... One of these characters is seated or lying on the ground... The woman's body language... indicates a protective or supportive stance.\"\n\nThe description identifies three characters in total:\n1.  A man in uniform who is **standing**.\n2.  A character who is **seated or lying** on the ground.\n3.  A woman (whose stance implies she is standing, as she is looking down at the seated person and showing concern/urgency).\n\nTherefore, there are **two** people standing in the pictured scene (the man in uniform and the woman).\n\nAnswer: 2",
+      "answer_sha256": "f9a241fe6bd276ba7dac58ae5712158bc5b17e3c46186046993587ac16523d66",
+      "item_id": "d1c20c001935965a3fe8fbda7f8b5b09dabe4b6c45cf0bdd9b46a9779db80cb6",
+      "question": "For historical image i002, how many people are standing in the pictured scene?",
+      "reference_answer": "Two.",
+      "scoring_key": [
+        "two"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **attachment 1 (i002)**, there are **5** large decorative fabric flowers attached to the front of the shoulder bag.\n\nThey are arranged as follows:\n*   One purple flower on the left.\n*   One pink flower in the center-right.\n*   One red flower on the bottom right.\n*   One yellow flower in the bottom center.\n*   One small pink/white flower on the bottom left.",
+      "answer_sha256": "a0bb8c51e7539910e0e8dbfdec2ff5e812429c364084e301629a5acad6608bb0",
+      "item_id": "e49e95f9517c2819f477fc8e993b8dd6cc01a11f05366ee0ca870046d3ee92a6",
+      "question": "For historical image i002, how many large decorative fabric flowers are attached to the front of the shoulder bag?",
+      "reference_answer": "Five.",
+      "scoring_key": [
+        "five"
+      ]
+    },
+    {
+      "answer": "Based on the provided historical image **i002** (attachment 1), there are **two** people standing in the scene.\n\n*   One man is standing on the left side of the image, wearing a uniform and looking down.\n*   One woman is standing on the right side of the image, looking towards the man sitting on the ground.\n\nThe third person in the image is sitting or lying on the ground.",
+      "answer_sha256": "a96feabdc6ba2f37e8c5d3a9fb8ca06d497d3a70c4ce40cc2ab8f139191f1fc8",
+      "item_id": "ff373390fbfc17296201ed8af9ff90293865d8d9d9aac548fad0b6f17c9d7331",
+      "question": "For historical image i002, how many people are standing in the pictured scene?",
+      "reference_answer": "Two.",
+      "scoring_key": [
+        "two"
+      ]
+    }
+  ],
+  "plan_sha256": "28566205b03f41767aa082321ffa6260acbb553d60af936c3af88de86fa66d17",
+  "protocol": "bamo-step28-support-execution-v1",
+  "rubric": "Judge only the requested atomic visual fact. Accept semantic equivalents and correct paraphrases; incorrect, contradicted, absent or explicitly insufficient answers are no; genuinely ambiguous answers are uncertain. Keys are semantic guides, not substring matching."
+}

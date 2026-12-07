@@ -1,0 +1,410 @@
+[
+  {
+    "annotation_id": "h12ep01__i001",
+    "episode_alias": "h12ep01",
+    "evidence_location": "Middle column in the Money row of the table.",
+    "image_id": "i001",
+    "original_sha256": "1b7c88d59d45daf9c9ef090e7e3d003b1bcb326d14973c98afca176ba9c3f144",
+    "probe_id": "h12ep01__i001__p02",
+    "question": "For historical image i001, according to the parenthetical text in the middle column of the Money row, how is money characterized?",
+    "reference_answer": "Neutral.",
+    "role": "support",
+    "scoring_key": [
+      "Neutral"
+    ],
+    "slot": 2,
+    "standalone_question": "According to the parenthetical text in the middle column of the Money row, how is money characterized?",
+    "visible_fact": "The Neoclassical theory entry in the Money row contains the phrase money is neutral."
+  },
+  {
+    "annotation_id": "h12ep01__i003",
+    "episode_alias": "h12ep01",
+    "evidence_location": "Upper-left portion below the colored formula.",
+    "image_id": "i003",
+    "original_sha256": "52600f446bb28b8a4c25e554137f02b114df62f94b07e5692cca5028dc0bf69a",
+    "probe_id": "h12ep01__i003__p01",
+    "question": "For historical image i003, what three-letter acronym is printed prominently below the colored formula on the left?",
+    "reference_answer": "GDP.",
+    "role": "support",
+    "scoring_key": [
+      "GDP"
+    ],
+    "slot": 1,
+    "standalone_question": "What three-letter acronym is printed prominently below the colored formula on the left?",
+    "visible_fact": "The acronym GDP is printed in large dark red letters."
+  },
+  {
+    "annotation_id": "h12ep02__i001",
+    "episode_alias": "h12ep02",
+    "evidence_location": "Front underside of the desk.",
+    "image_id": "i001",
+    "original_sha256": "feec711bac93ce893ad7e44481c0187d8b9824c8a02f171643f22466a51d5bf7",
+    "probe_id": "h12ep02__i001__p02",
+    "question": "For historical image i001, what is the position of the large drawer beneath the desktop?",
+    "reference_answer": "Pulled out.",
+    "role": "support",
+    "scoring_key": [
+      "Pulled out"
+    ],
+    "slot": 2,
+    "standalone_question": "What is the position of the large drawer beneath the desktop?",
+    "visible_fact": "The large drawer beneath the desk is pulled open."
+  },
+  {
+    "annotation_id": "h12ep02__i003",
+    "episode_alias": "h12ep02",
+    "evidence_location": "Right-middle edge of the arrangement.",
+    "image_id": "i003",
+    "original_sha256": "9e8ef4cd7ea2b1b6844f72b1ef141b9423e347b61ecdff2ceff8ac4a5ae9cad3",
+    "probe_id": "h12ep02__i003__p01",
+    "question": "For historical image i003, what color is the large rosette of leaves on the right side?",
+    "reference_answer": "Purple.",
+    "role": "support",
+    "scoring_key": [
+      "Purple"
+    ],
+    "slot": 1,
+    "standalone_question": "What color is the large rosette of leaves on the right side?",
+    "visible_fact": "A large purple rosette is visible on the right."
+  },
+  {
+    "annotation_id": "h12ep03__i002",
+    "episode_alias": "h12ep03",
+    "evidence_location": "Uppermost part of the container.",
+    "image_id": "i002",
+    "original_sha256": "a82ee9771ebc5e2c59ac9ad86248b84dd188e7d5029a5cb48a9001bb2ffa869d",
+    "probe_id": "h12ep03__i002__p01",
+    "question": "For historical image i002, what direction do the raised bands across the top closure run?",
+    "reference_answer": "Horizontally.",
+    "role": "support",
+    "scoring_key": [
+      "Horizontally"
+    ],
+    "slot": 1,
+    "standalone_question": "What direction do the raised bands across the top closure run?",
+    "visible_fact": "Horizontal raised bands encircle the top closure."
+  },
+  {
+    "annotation_id": "h12ep03__i003",
+    "episode_alias": "h12ep03",
+    "evidence_location": "Left edge of the foliage above the pot.",
+    "image_id": "i003",
+    "original_sha256": "b987e6b1c9a8989f4c04452fbb984265eefcd114cdb4567234bec867ffa48e39",
+    "probe_id": "h12ep03__i003__p02",
+    "question": "For historical image i003, on which side of the plant is the long looping stem extending beyond the pot?",
+    "reference_answer": "Left.",
+    "role": "support",
+    "scoring_key": [
+      "Left"
+    ],
+    "slot": 2,
+    "standalone_question": "On which side of the plant is the long looping stem extending beyond the pot?",
+    "visible_fact": "Several leaves extend to the left on long stems."
+  },
+  {
+    "annotation_id": "h12ep04__i001",
+    "episode_alias": "h12ep04",
+    "evidence_location": "Vertical connector below the second box from the left in the top row.",
+    "image_id": "i001",
+    "original_sha256": "4edb31432d0dd7d7067a2434804a8d4c708462d3181b931331dc4e1a06cd5629",
+    "probe_id": "h12ep04__i001__p02",
+    "question": "For historical image i001, in which direction does the vertical arrow leaving the second top-row box point?",
+    "reference_answer": "Downward.",
+    "role": "support",
+    "scoring_key": [
+      "Downward"
+    ],
+    "slot": 2,
+    "standalone_question": "In which direction does the vertical arrow leaving the second top-row box point?",
+    "visible_fact": "An arrow points downward from the second top-row box."
+  },
+  {
+    "annotation_id": "h12ep04__i004",
+    "episode_alias": "h12ep04",
+    "evidence_location": "Bottom-left cell of the grid.",
+    "image_id": "i004",
+    "original_sha256": "e5492baab7b9c82237b31b1e907cbcad068136be836f754d915376d5ab8e57ed",
+    "probe_id": "h12ep04__i004__p02",
+    "question": "For historical image i004, what vehicle is depicted in the bottom-left panel?",
+    "reference_answer": "A truck.",
+    "role": "support",
+    "scoring_key": [
+      "truck"
+    ],
+    "slot": 2,
+    "standalone_question": "What vehicle is depicted in the bottom-left panel?",
+    "visible_fact": "The bottom-left panel contains a truck icon."
+  },
+  {
+    "annotation_id": "h12ep05__i001",
+    "episode_alias": "h12ep05",
+    "evidence_location": "Upper-left background behind the tower complex.",
+    "image_id": "i001",
+    "original_sha256": "ad312faf5e0ba248b340bad08c0f4b850d856a381efcfa3bc8fb5562c748fca1",
+    "probe_id": "h12ep05__i001__p01",
+    "question": "For historical image i001, what natural feature is visible behind the buildings on the left?",
+    "reference_answer": "A body of water.",
+    "role": "support",
+    "scoring_key": [
+      "water"
+    ],
+    "slot": 1,
+    "standalone_question": "What natural feature is visible behind the buildings on the left?",
+    "visible_fact": "A body of water is visible behind the buildings on the left."
+  },
+  {
+    "annotation_id": "h12ep05__i005",
+    "episode_alias": "h12ep05",
+    "evidence_location": "Lower half of the site plan, large filled building shapes.",
+    "image_id": "i005",
+    "original_sha256": "f4aca56afc1c9c1c57a5faa08398ae38155294e89c26ce6c60b44d34ee03bf5b",
+    "probe_id": "h12ep05__i005__p02",
+    "question": "For historical image i005, what is the predominant color of the large filled building footprints in the lower half of the plan?",
+    "reference_answer": "Brown.",
+    "role": "support",
+    "scoring_key": [
+      "Brown"
+    ],
+    "slot": 2,
+    "standalone_question": "What is the predominant color of the large filled building footprints in the lower half of the plan?",
+    "visible_fact": "The large filled building footprints in the lower half are brown."
+  },
+  {
+    "annotation_id": "h12ep06__i001",
+    "episode_alias": "h12ep06",
+    "evidence_location": "Underside of the bird between the breast and legs.",
+    "image_id": "i001",
+    "original_sha256": "6993efb6e979555080d02cbc773d6d7a3fde20d4fe07a410bbddfa1f0b290345",
+    "probe_id": "h12ep06__i001__p02",
+    "question": "For historical image i001, what color is the prominent patch on the lower belly of the bird?",
+    "reference_answer": "Black.",
+    "role": "support",
+    "scoring_key": [
+      "Black"
+    ],
+    "slot": 2,
+    "standalone_question": "What color is the prominent patch on the lower belly of the bird?",
+    "visible_fact": "The lower belly has a prominent black patch."
+  },
+  {
+    "annotation_id": "h12ep06__i004",
+    "episode_alias": "h12ep06",
+    "evidence_location": "Head and beak at the right end of the bird.",
+    "image_id": "i004",
+    "original_sha256": "789df5b06955edf8dba580add89e8c1c7e5201a5bcc83818f329fa77bcb0ef9d",
+    "probe_id": "h12ep06__i004__p01",
+    "question": "For historical image i004, which direction is the bird facing in the picture?",
+    "reference_answer": "Right.",
+    "role": "support",
+    "scoring_key": [
+      "Right"
+    ],
+    "slot": 1,
+    "standalone_question": "Which direction is the bird facing in the picture?",
+    "visible_fact": "The bird faces right."
+  },
+  {
+    "annotation_id": "h12ep07__i002",
+    "episode_alias": "h12ep07",
+    "evidence_location": "Upper-left sky above the roofline.",
+    "image_id": "i002",
+    "original_sha256": "38c8bdbb9b9acac184c1b1a2602f983d7bb52fea084c56386d96b4cf0406d93b",
+    "probe_id": "h12ep07__i002__p02",
+    "question": "For historical image i002, what color are the prominent dark clouds above the roof?",
+    "reference_answer": "Gray.",
+    "role": "support",
+    "scoring_key": [
+      "Gray"
+    ],
+    "slot": 2,
+    "standalone_question": "What color are the prominent dark clouds above the roof?",
+    "visible_fact": "The sky contains dark gray clouds."
+  },
+  {
+    "annotation_id": "h12ep07__i004",
+    "episode_alias": "h12ep07",
+    "evidence_location": "Right background, upper portion of the tower.",
+    "image_id": "i004",
+    "original_sha256": "67fa0abb623747e880eb978f683a302fceb310cea1c9c3c85d09e5a4cb942843",
+    "probe_id": "h12ep07__i004__p02",
+    "question": "For historical image i004, what color is the top of the blurred tower in the background?",
+    "reference_answer": "Green.",
+    "role": "support",
+    "scoring_key": [
+      "Green"
+    ],
+    "slot": 2,
+    "standalone_question": "What color is the top of the blurred tower in the background?",
+    "visible_fact": "The blurred tower in the background has a green top."
+  },
+  {
+    "annotation_id": "h12ep08__i004",
+    "episode_alias": "h12ep08",
+    "evidence_location": "Water feature near the lower-right part of the main glass structure.",
+    "image_id": "i004",
+    "original_sha256": "aa056fa908800ffa08b66d42692ef6459a73800d15f4ed53c7e6fcc388334db2",
+    "probe_id": "h12ep08__i004__p02",
+    "question": "For historical image i004, what rises vertically from the water in front of the right half of the glass structure?",
+    "reference_answer": "A fountain jet.",
+    "role": "support",
+    "scoring_key": [
+      "fountain"
+    ],
+    "slot": 2,
+    "standalone_question": "What rises vertically from the water in front of the right half of the glass structure?",
+    "visible_fact": "A narrow fountain jet rises in front of the glass structure."
+  },
+  {
+    "annotation_id": "h12ep08__i005",
+    "episode_alias": "h12ep08",
+    "evidence_location": "Upper center of the building against the sky.",
+    "image_id": "i005",
+    "original_sha256": "34698f7b5e7081dce6481e724ca7b0d26bab07a0cf814a27e164e052f49209bb",
+    "probe_id": "h12ep08__i005__p02",
+    "question": "For historical image i005, what tall pointed architectural feature rises above the central roofline?",
+    "reference_answer": "A spire.",
+    "role": "support",
+    "scoring_key": [
+      "spire"
+    ],
+    "slot": 2,
+    "standalone_question": "What tall pointed architectural feature rises above the central roofline?",
+    "visible_fact": "A tall pointed spire extends above the roofline."
+  },
+  {
+    "annotation_id": "h12ep09__i003",
+    "episode_alias": "h12ep09",
+    "evidence_location": "Small price plate on the lower front of the device.",
+    "image_id": "i003",
+    "original_sha256": "da18b7ce91fce4f1768e9082e5aa1e3784ecc0d85f2b859e79de2f5d56efb66f",
+    "probe_id": "h12ep09__i003__p02",
+    "question": "For historical image i003, what price is marked on the coin mechanism?",
+    "reference_answer": "50 cents.",
+    "role": "support",
+    "scoring_key": [
+      "50 cents"
+    ],
+    "slot": 2,
+    "standalone_question": "What price is marked on the coin mechanism?",
+    "visible_fact": "The price on the coin mechanism is 50 cents."
+  },
+  {
+    "annotation_id": "h12ep09__i004",
+    "episode_alias": "h12ep09",
+    "evidence_location": "Lower center foreground.",
+    "image_id": "i004",
+    "original_sha256": "bf31d7792c7f677d946b1c00b6894f0c1b383870921ed06a347bbd82c066a8a2",
+    "probe_id": "h12ep09__i004__p01",
+    "question": "For historical image i004, what type of seating is visible in front of the waterfront railing?",
+    "reference_answer": "A bench.",
+    "role": "support",
+    "scoring_key": [
+      "bench"
+    ],
+    "slot": 1,
+    "standalone_question": "What type of seating is visible in front of the waterfront railing?",
+    "visible_fact": "A bench stands in front of the waterfront railing."
+  },
+  {
+    "annotation_id": "h12ep10__i003",
+    "episode_alias": "h12ep10",
+    "evidence_location": "Lower central foreground.",
+    "image_id": "i003",
+    "original_sha256": "3f6ef90ddbfee7edd516bd183a959fb8939ad997104469b62e926b87825efe71",
+    "probe_id": "h12ep10__i003__p02",
+    "question": "For historical image i003, what shape are the large paving slabs in the central foreground?",
+    "reference_answer": "Rectangular.",
+    "role": "support",
+    "scoring_key": [
+      "Rectangular"
+    ],
+    "slot": 2,
+    "standalone_question": "What shape are the large paving slabs in the central foreground?",
+    "visible_fact": "The courtyard foreground is paved with rectangular stone slabs."
+  },
+  {
+    "annotation_id": "h12ep10__i006",
+    "episode_alias": "h12ep10",
+    "evidence_location": "Large central opening of the stone gateway.",
+    "image_id": "i006",
+    "original_sha256": "9c04ac5fd7ad748e0373f4bc04c6bdb1872a3043d404ad876100af2d24322566",
+    "probe_id": "h12ep10__i006__p01",
+    "question": "For historical image i006, what shape is the top of the main central gateway opening?",
+    "reference_answer": "Arched.",
+    "role": "support",
+    "scoring_key": [
+      "Arched"
+    ],
+    "slot": 1,
+    "standalone_question": "What shape is the top of the main central gateway opening?",
+    "visible_fact": "The main central gateway opening is arched."
+  },
+  {
+    "annotation_id": "h12ep11__i003",
+    "episode_alias": "h12ep11",
+    "evidence_location": "Bottom-left corner in front of the beach.",
+    "image_id": "i003",
+    "original_sha256": "adf658a3163ceeb03a98a2ad2b217856c60c1fe9d31eebfb7c6fa282829e52ad",
+    "probe_id": "h12ep11__i003__p02",
+    "question": "For historical image i003, what color is the vegetation in the bottom-left foreground?",
+    "reference_answer": "Green.",
+    "role": "support",
+    "scoring_key": [
+      "Green"
+    ],
+    "slot": 2,
+    "standalone_question": "What color is the vegetation in the bottom-left foreground?",
+    "visible_fact": "Green vegetation occupies the bottom-left foreground."
+  },
+  {
+    "annotation_id": "h12ep11__i008",
+    "episode_alias": "h12ep11",
+    "evidence_location": "Bottom-right background beneath the bridge.",
+    "image_id": "i008",
+    "original_sha256": "b233b7a35f23bb99249c92b36d650ae9b1940205b1a3b756849447c2777d9758",
+    "probe_id": "h12ep11__i008__p02",
+    "question": "For historical image i008, what lies between the foreground and the distant illuminated buildings?",
+    "reference_answer": "Water.",
+    "role": "support",
+    "scoring_key": [
+      "Water"
+    ],
+    "slot": 2,
+    "standalone_question": "What lies between the foreground and the distant illuminated buildings?",
+    "visible_fact": "The distant illuminated skyline lies across the water."
+  },
+  {
+    "annotation_id": "h12ep12__i002",
+    "episode_alias": "h12ep12",
+    "evidence_location": "Upper-middle building silhouette.",
+    "image_id": "i002",
+    "original_sha256": "79911698c8a01e578ee0e377d0db22e9ae023c2461375d5cbee53b48634b9e98",
+    "probe_id": "h12ep12__i002__p01",
+    "question": "For historical image i002, how many tall towers support the long rooftop structure?",
+    "reference_answer": "Three.",
+    "role": "support",
+    "scoring_key": [
+      "Three"
+    ],
+    "slot": 1,
+    "standalone_question": "How many tall towers support the long rooftop structure?",
+    "visible_fact": "The building consists of three towers joined at the top."
+  },
+  {
+    "annotation_id": "h12ep12__i005",
+    "episode_alias": "h12ep12",
+    "evidence_location": "Lower-left sky behind the distant buildings.",
+    "image_id": "i005",
+    "original_sha256": "99dfb0eafd6b97e17661248045e48b9b0cb66d685e6b2e691fcf803ad064c873",
+    "probe_id": "h12ep12__i005__p02",
+    "question": "For historical image i005, what color is the sky near the horizon to the left of the statue?",
+    "reference_answer": "Orange.",
+    "role": "support",
+    "scoring_key": [
+      "Orange"
+    ],
+    "slot": 2,
+    "standalone_question": "What color is the sky near the horizon to the left of the statue?",
+    "visible_fact": "The sky near the horizon is orange."
+  }
+]

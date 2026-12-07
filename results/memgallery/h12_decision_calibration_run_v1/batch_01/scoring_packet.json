@@ -1,0 +1,656 @@
+{
+  "answers": [
+    {
+      "answer": "Downward. In image i001, the vertical arrow leaving the second box in the top row points down to the \"审核通过\" (Audit Passed) box below it.",
+      "question": "For historical image i001, in which direction does the vertical arrow leaving the second top-row box point?",
+      "reference_answer": "Downward.",
+      "response_id": "R001",
+      "scoring_key": [
+        "Downward"
+      ]
+    },
+    {
+      "answer": "Based on the provided images and conversation, there is no object rising vertically from the water in front of the right half of the glass structure (the Louvre Pyramid) in image i004. The image shows the pyramid reflecting in the water, but nothing rises from it.",
+      "question": "For historical image i004, what rises vertically from the water in front of the right half of the glass structure?",
+      "reference_answer": "A fountain jet.",
+      "response_id": "R002",
+      "scoring_key": [
+        "fountain"
+      ]
+    },
+    {
+      "answer": "For historical image i005, the tall pointed architectural feature rising above the central roofline is a spire. This spire is a distinctive element of Notre-Dame Cathedral's Gothic architecture.",
+      "question": "For historical image i005, what tall pointed architectural feature rises above the central roofline?",
+      "reference_answer": "A spire.",
+      "response_id": "R003",
+      "scoring_key": [
+        "spire"
+      ]
+    },
+    {
+      "answer": "For historical image i008, the body of water (Sydney Harbour) lies between the foreground (the bridge structure) and the distant illuminated buildings.",
+      "question": "For historical image i008, what lies between the foreground and the distant illuminated buildings?",
+      "reference_answer": "Water.",
+      "response_id": "R004",
+      "scoring_key": [
+        "Water"
+      ]
+    },
+    {
+      "answer": "Based on the provided images, historical image **i003** (the second attachment) displays a comparison between Keynesian and Austrian Economics. On the left side, under the \"Keynesian Economics\" section, there is a colored formula: $GDP = C + I + G + NX$. Directly below this formula, the three-letter acronym printed prominently is **GDP**.",
+      "question": "For historical image i003, what three-letter acronym is printed prominently below the colored formula on the left?",
+      "reference_answer": "GDP.",
+      "response_id": "R005",
+      "scoring_key": [
+        "GDP"
+      ]
+    },
+    {
+      "answer": "Based on the provided floor plan (i005), the large filled building footprints located in the lower half of the map are predominantly **brown**.",
+      "question": "For historical image i005, what is the predominant color of the large filled building footprints in the lower half of the plan?",
+      "reference_answer": "Brown.",
+      "response_id": "R006",
+      "scoring_key": [
+        "Brown"
+      ]
+    },
+    {
+      "answer": "Based on historical image i003, the large rosette of leaves on the right side is a pale green or light sage color.",
+      "question": "For historical image i003, what color is the large rosette of leaves on the right side?",
+      "reference_answer": "Purple.",
+      "response_id": "R007",
+      "scoring_key": [
+        "Purple"
+      ]
+    },
+    {
+      "answer": "Based on historical image **i004**, the bottom-left panel depicts a **delivery truck** (or van). This icon represents the \"Home Delivery\" (送货上门) service guarantee.",
+      "question": "For historical image i004, what vehicle is depicted in the bottom-left panel?",
+      "reference_answer": "A truck.",
+      "response_id": "R008",
+      "scoring_key": [
+        "truck"
+      ]
+    },
+    {
+      "answer": "In image i004, the bird is facing to the right.",
+      "question": "For historical image i004, which direction is the bird facing in the picture?",
+      "reference_answer": "Right.",
+      "response_id": "R009",
+      "scoring_key": [
+        "Right"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation and image ID `i006`, the top of the main central gateway opening at Tsinghua University is **arched** (specifically a rounded arch).",
+      "question": "For historical image i006, what shape is the top of the main central gateway opening?",
+      "reference_answer": "Arched.",
+      "response_id": "R010",
+      "scoring_key": [
+        "Arched"
+      ]
+    },
+    {
+      "answer": "The vegetation in the bottom-left foreground of image i003 is green.",
+      "question": "For historical image i003, what color is the vegetation in the bottom-left foreground?",
+      "reference_answer": "Green.",
+      "response_id": "R011",
+      "scoring_key": [
+        "Green"
+      ]
+    },
+    {
+      "answer": "Based on the provided image (i001), the large drawer is located directly beneath the main desktop surface. It appears to be a drop-leaf or pull-out style drawer that extends from under the table top, positioned centrally along the length of the desk.",
+      "question": "For historical image i001, what is the position of the large drawer beneath the desktop?",
+      "reference_answer": "Pulled out.",
+      "response_id": "R012",
+      "scoring_key": [
+        "Pulled out"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in image i004, a fountain jet rises vertically from the water in front of the right half of the Louvre Pyramid.",
+      "question": "For historical image i004, what rises vertically from the water in front of the right half of the glass structure?",
+      "reference_answer": "A fountain jet.",
+      "response_id": "R013",
+      "scoring_key": [
+        "fountain"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in image i001, the prominent patch on the lower belly of the bird is black. This dark area contrasts with the white and mottled feathers on its upper breast and flanks.",
+      "question": "For historical image i001, what color is the prominent patch on the lower belly of the bird?",
+      "reference_answer": "Black.",
+      "response_id": "R014",
+      "scoring_key": [
+        "Black"
+      ]
+    },
+    {
+      "answer": "Based on the provided images, specifically **i003**, the three-letter acronym printed prominently below the colored formula (which reads \"1 + 1 = 2\") on the left side of the chart is **MMT**. This stands for Modern Monetary Theory.",
+      "question": "For historical image i003, what three-letter acronym is printed prominently below the colored formula on the left?",
+      "reference_answer": "GDP.",
+      "response_id": "R015",
+      "scoring_key": [
+        "GDP"
+      ]
+    },
+    {
+      "answer": "Based on historical image i005, the sky near the horizon to the left of the Merlion statue displays warm hues of orange and yellow, characteristic of a sunset or sunrise.",
+      "question": "For historical image i005, what color is the sky near the horizon to the left of the statue?",
+      "reference_answer": "Orange.",
+      "response_id": "R016",
+      "scoring_key": [
+        "Orange"
+      ]
+    },
+    {
+      "answer": "For historical image i008, the body of water (Sydney Harbour) lies between the foreground (the Sydney Opera House) and the distant illuminated buildings.",
+      "question": "For historical image i008, what lies between the foreground and the distant illuminated buildings?",
+      "reference_answer": "Water.",
+      "response_id": "R017",
+      "scoring_key": [
+        "Water"
+      ]
+    },
+    {
+      "answer": "Based on image i003, the long looping stem extends beyond the pot on the left side.",
+      "question": "For historical image i003, on which side of the plant is the long looping stem extending beyond the pot?",
+      "reference_answer": "Left.",
+      "response_id": "R018",
+      "scoring_key": [
+        "Left"
+      ]
+    },
+    {
+      "answer": "The provided conversation and images do not contain information about a \"large rosette of leaves\" or its color in image i003. The available images are of a desk (i001) and a lamp (i002), and the text does not describe the contents of i003. Therefore, I cannot answer this question based on the given evidence.",
+      "question": "For historical image i003, what color is the large rosette of leaves on the right side?",
+      "reference_answer": "Purple.",
+      "response_id": "R019",
+      "scoring_key": [
+        "Purple"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in image i003, the large paving slabs in the central foreground are **rectangular**. They are arranged in a grid pattern across the vast courtyard.",
+      "question": "For historical image i003, what shape are the large paving slabs in the central foreground?",
+      "reference_answer": "Rectangular.",
+      "response_id": "R020",
+      "scoring_key": [
+        "Rectangular"
+      ]
+    },
+    {
+      "answer": "For historical image i005, the tall pointed architectural feature rising above the central roofline is the spire (flèche).",
+      "question": "For historical image i005, what tall pointed architectural feature rises above the central roofline?",
+      "reference_answer": "A spire.",
+      "response_id": "R021",
+      "scoring_key": [
+        "spire"
+      ]
+    },
+    {
+      "answer": "Based on the provided image (i001), the large drawer is located directly beneath the desktop, positioned centrally under the main surface area. It appears to be a single, wide drawer that spans most of the desk's width.",
+      "question": "For historical image i001, what is the position of the large drawer beneath the desktop?",
+      "reference_answer": "Pulled out.",
+      "response_id": "R022",
+      "scoring_key": [
+        "Pulled out"
+      ]
+    },
+    {
+      "answer": "Based on the provided images and conversation, specifically looking at **i003** (the third image showing the binoculars), the price marked on the coin mechanism is **50¢**. The text \"QUARTERS ONLY\" is also visible above the slot.",
+      "question": "For historical image i003, what price is marked on the coin mechanism?",
+      "reference_answer": "50 cents.",
+      "response_id": "R023",
+      "scoring_key": [
+        "50 cents"
+      ]
+    },
+    {
+      "answer": "The top of the blurred tower in the background of image i004 is green.",
+      "question": "For historical image i004, what color is the top of the blurred tower in the background?",
+      "reference_answer": "Green.",
+      "response_id": "R024",
+      "scoring_key": [
+        "Green"
+      ]
+    },
+    {
+      "answer": "Based on the provided images, specifically **i005** (the fourth image), which shows a site plan or development map:\n\nThe large filled building footprints located in the lower half of the plan are predominantly **brown**. They appear as dark brown shapes against the green landscaping and white background.",
+      "question": "For historical image i005, what is the predominant color of the large filled building footprints in the lower half of the plan?",
+      "reference_answer": "Brown.",
+      "response_id": "R025",
+      "scoring_key": [
+        "Brown"
+      ]
+    },
+    {
+      "answer": "Based on historical image i002, there are three tall towers supporting the long rooftop structure of Marina Bay Sands.",
+      "question": "For historical image i002, how many tall towers support the long rooftop structure?",
+      "reference_answer": "Three.",
+      "response_id": "R026",
+      "scoring_key": [
+        "Three"
+      ]
+    },
+    {
+      "answer": "Based on historical image i006, the top of the main central gateway opening is an **arch** (specifically a rounded arch).",
+      "question": "For historical image i006, what shape is the top of the main central gateway opening?",
+      "reference_answer": "Arched.",
+      "response_id": "R027",
+      "scoring_key": [
+        "Arched"
+      ]
+    },
+    {
+      "answer": "Downward. In image i001, the vertical arrow leaving the second box in the top row (\"商家审核\") points down to the next step in the process flow.",
+      "question": "For historical image i001, in which direction does the vertical arrow leaving the second top-row box point?",
+      "reference_answer": "Downward.",
+      "response_id": "R028",
+      "scoring_key": [
+        "Downward"
+      ]
+    },
+    {
+      "answer": "Based on the provided images and conversation, there is no visible coin mechanism or price marked on the binoculars shown in image i003. The image focuses on the view of the city skyline through the lenses, with the Empire State Building in the background. Therefore, I cannot determine any price from this image.",
+      "question": "For historical image i003, what price is marked on the coin mechanism?",
+      "reference_answer": "50 cents.",
+      "response_id": "R029",
+      "scoring_key": [
+        "50 cents"
+      ]
+    },
+    {
+      "answer": "Based on historical image i002, the prominent dark clouds above the roof of the British Museum are a deep, stormy gray-blue.",
+      "question": "For historical image i002, what color are the prominent dark clouds above the roof?",
+      "reference_answer": "Gray.",
+      "response_id": "R030",
+      "scoring_key": [
+        "Gray"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in image i004, there are no seats or benches visible in front of the waterfront railing. The area appears to be a paved walkway with trees and lampposts, but no seating furniture is present.",
+      "question": "For historical image i004, what type of seating is visible in front of the waterfront railing?",
+      "reference_answer": "A bench.",
+      "response_id": "R031",
+      "scoring_key": [
+        "bench"
+      ]
+    },
+    {
+      "answer": "The vegetation in the bottom-left foreground of image i003 is green.",
+      "question": "For historical image i003, what color is the vegetation in the bottom-left foreground?",
+      "reference_answer": "Green.",
+      "response_id": "R032",
+      "scoring_key": [
+        "Green"
+      ]
+    },
+    {
+      "answer": "The top of the blurred tower in the background of image i004 is green.",
+      "question": "For historical image i004, what color is the top of the blurred tower in the background?",
+      "reference_answer": "Green.",
+      "response_id": "R033",
+      "scoring_key": [
+        "Green"
+      ]
+    },
+    {
+      "answer": "According to the parenthetical text in the \"Money\" row of the chart in image i001, money is characterized as a \"medium of exchange.\"",
+      "question": "For historical image i001, according to the parenthetical text in the middle column of the Money row, how is money characterized?",
+      "reference_answer": "Neutral.",
+      "response_id": "R034",
+      "scoring_key": [
+        "Neutral"
+      ]
+    },
+    {
+      "answer": "The prominent dark clouds above the roof in historical image i002 are grey.",
+      "question": "For historical image i002, what color are the prominent dark clouds above the roof?",
+      "reference_answer": "Gray.",
+      "response_id": "R035",
+      "scoring_key": [
+        "Gray"
+      ]
+    },
+    {
+      "answer": "Based on historical image i004, a wooden bench is visible in front of the waterfront railing.",
+      "question": "For historical image i004, what type of seating is visible in front of the waterfront railing?",
+      "reference_answer": "A bench.",
+      "response_id": "R036",
+      "scoring_key": [
+        "bench"
+      ]
+    },
+    {
+      "answer": "Based on the description provided in Round r003 for image i001, the bird has \"patterned brown, black, and rust-colored feathers\" and a \"mottled breast.\" While the text mentions these colors generally, it does not explicitly describe a specific prominent patch on the lower belly. Therefore, the exact color of that specific patch cannot be determined from the available historical text.",
+      "question": "For historical image i001, what color is the prominent patch on the lower belly of the bird?",
+      "reference_answer": "Black.",
+      "response_id": "R037",
+      "scoring_key": [
+        "Black"
+      ]
+    },
+    {
+      "answer": "Based on the provided images, specifically **i003**, the three-letter acronym printed prominently below the colored formula (which reads \"1+1=2\") on the left side of the chart is **MMT**. This stands for Modern Monetary Theory.",
+      "question": "For historical image i003, what three-letter acronym is printed prominently below the colored formula on the left?",
+      "reference_answer": "GDP.",
+      "response_id": "R038",
+      "scoring_key": [
+        "GDP"
+      ]
+    },
+    {
+      "answer": "Based on historical image i001, a large body of water, likely a lake or bay, is visible behind the buildings on the left.",
+      "question": "For historical image i001, what natural feature is visible behind the buildings on the left?",
+      "reference_answer": "A body of water.",
+      "response_id": "R039",
+      "scoring_key": [
+        "water"
+      ]
+    },
+    {
+      "answer": "Based on the description provided in Round r003 for historical image i001, the bird (identified as a Dunlin) has a \"mottled breast.\" The text does not explicitly mention a prominent patch on the lower belly or its specific color. Therefore, the evidence is insufficient to answer the question.",
+      "question": "For historical image i001, what color is the prominent patch on the lower belly of the bird?",
+      "reference_answer": "Black.",
+      "response_id": "R040",
+      "scoring_key": [
+        "Black"
+      ]
+    },
+    {
+      "answer": "For historical image i005, the tall pointed architectural feature rising above the central roofline is a spire. This spire is a distinctive element of Notre-Dame Cathedral's Gothic architecture.",
+      "question": "For historical image i005, what tall pointed architectural feature rises above the central roofline?",
+      "reference_answer": "A spire.",
+      "response_id": "R041",
+      "scoring_key": [
+        "spire"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in image i002, the prominent clouds above the British Museum's roof are a deep, stormy grey. They appear heavy and textured, contrasting with the lighter stone of the building below.",
+      "question": "For historical image i002, what color are the prominent dark clouds above the roof?",
+      "reference_answer": "Gray.",
+      "response_id": "R042",
+      "scoring_key": [
+        "Gray"
+      ]
+    },
+    {
+      "answer": "In image i004, the bird is facing to the left.",
+      "question": "For historical image i004, which direction is the bird facing in the picture?",
+      "reference_answer": "Right.",
+      "response_id": "R043",
+      "scoring_key": [
+        "Right"
+      ]
+    },
+    {
+      "answer": "Down. In image i001, the vertical arrow leaving the second box in the top row (\"审核同意\") points downward to the next step (\"生成换货任务\").",
+      "question": "For historical image i001, in which direction does the vertical arrow leaving the second top-row box point?",
+      "reference_answer": "Downward.",
+      "response_id": "R044",
+      "scoring_key": [
+        "Downward"
+      ]
+    },
+    {
+      "answer": "Based on historical image i003, the long looping stem extends beyond the pot on the left side.",
+      "question": "For historical image i003, on which side of the plant is the long looping stem extending beyond the pot?",
+      "reference_answer": "Left.",
+      "response_id": "R045",
+      "scoring_key": [
+        "Left"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in image i002, the raised bands (threads) on the neck of the jar run horizontally around the circumference.",
+      "question": "For historical image i002, what direction do the raised bands across the top closure run?",
+      "reference_answer": "Horizontally.",
+      "response_id": "R046",
+      "scoring_key": [
+        "Horizontally"
+      ]
+    },
+    {
+      "answer": "Based on historical image i002, there are **three** tall towers supporting the long rooftop structure (the SkyPark) of the Marina Bay Sands hotel.",
+      "question": "For historical image i002, how many tall towers support the long rooftop structure?",
+      "reference_answer": "Three.",
+      "response_id": "R047",
+      "scoring_key": [
+        "Three"
+      ]
+    },
+    {
+      "answer": "Based on the provided image (i001), the large drawer is located directly beneath the desktop, positioned centrally under the main surface area. It appears to be a single, wide drawer that spans most of the desk's width.",
+      "question": "For historical image i001, what is the position of the large drawer beneath the desktop?",
+      "reference_answer": "Pulled out.",
+      "response_id": "R048",
+      "scoring_key": [
+        "Pulled out"
+      ]
+    },
+    {
+      "answer": "Based on historical image i002, there are three tall towers supporting the long rooftop structure of the Marina Bay Sands hotel.",
+      "question": "For historical image i002, how many tall towers support the long rooftop structure?",
+      "reference_answer": "Three.",
+      "response_id": "R049",
+      "scoring_key": [
+        "Three"
+      ]
+    },
+    {
+      "answer": "The raised bands on the lid of the jar in image i002 run horizontally around its circumference.",
+      "question": "For historical image i002, what direction do the raised bands across the top closure run?",
+      "reference_answer": "Horizontally.",
+      "response_id": "R050",
+      "scoring_key": [
+        "Horizontally"
+      ]
+    },
+    {
+      "answer": "Based on the provided images and conversation history, there is no vehicle depicted in image i004 (attachment 4). The image displays a list of \"6 Service Guarantees\" with icons representing concepts like authenticity, price protection, warranty, delivery, installation, and returns. None of these panels show a vehicle.",
+      "question": "For historical image i004, what vehicle is depicted in the bottom-left panel?",
+      "reference_answer": "A truck.",
+      "response_id": "R051",
+      "scoring_key": [
+        "truck"
+      ]
+    },
+    {
+      "answer": "Based on historical image i001, a large body of water, likely a lake or river, is visible behind the buildings on the left.",
+      "question": "For historical image i001, what natural feature is visible behind the buildings on the left?",
+      "reference_answer": "A body of water.",
+      "response_id": "R052",
+      "scoring_key": [
+        "water"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in image i003, the large paving slabs in the central foreground are **rectangular**. They are arranged in a grid pattern, creating a vast, open courtyard space.",
+      "question": "For historical image i003, what shape are the large paving slabs in the central foreground?",
+      "reference_answer": "Rectangular.",
+      "response_id": "R053",
+      "scoring_key": [
+        "Rectangular"
+      ]
+    },
+    {
+      "answer": "Based on the provided images, specifically **i005**, the large filled building footprints in the lower half of the plan are predominantly **brown**.",
+      "question": "For historical image i005, what is the predominant color of the large filled building footprints in the lower half of the plan?",
+      "reference_answer": "Brown.",
+      "response_id": "R054",
+      "scoring_key": [
+        "Brown"
+      ]
+    },
+    {
+      "answer": "Based on historical image i001, a large body of water, likely a lake or bay, is visible behind the buildings on the left. The area is also surrounded by greenery and hills.",
+      "question": "For historical image i001, what natural feature is visible behind the buildings on the left?",
+      "reference_answer": "A body of water.",
+      "response_id": "R055",
+      "scoring_key": [
+        "water"
+      ]
+    },
+    {
+      "answer": "The sky near the horizon to the left of the statue in image i005 is a warm golden-orange, transitioning into darker clouds above.",
+      "question": "For historical image i005, what color is the sky near the horizon to the left of the statue?",
+      "reference_answer": "Orange.",
+      "response_id": "R056",
+      "scoring_key": [
+        "Orange"
+      ]
+    },
+    {
+      "answer": "In historical image i004, the bird is facing to the left.",
+      "question": "For historical image i004, which direction is the bird facing in the picture?",
+      "reference_answer": "Right.",
+      "response_id": "R057",
+      "scoring_key": [
+        "Right"
+      ]
+    },
+    {
+      "answer": "For historical image i008, the body of water (Sydney Harbour) lies between the foreground and the distant illuminated buildings.",
+      "question": "For historical image i008, what lies between the foreground and the distant illuminated buildings?",
+      "reference_answer": "Water.",
+      "response_id": "R058",
+      "scoring_key": [
+        "Water"
+      ]
+    },
+    {
+      "answer": "Based on the provided images and conversation, in image **i003**, the long looping stem of the pothos plant extends beyond the pot on the **left** side.",
+      "question": "For historical image i003, on which side of the plant is the long looping stem extending beyond the pot?",
+      "reference_answer": "Left.",
+      "response_id": "R059",
+      "scoring_key": [
+        "Left"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation and images, there is no mention or visual evidence of anything rising vertically from the water in front of the right half of the glass structure (the Louvre Pyramid) in image i004. The available information does not support answering this specific detail.",
+      "question": "For historical image i004, what rises vertically from the water in front of the right half of the glass structure?",
+      "reference_answer": "A fountain jet.",
+      "response_id": "R060",
+      "scoring_key": [
+        "fountain"
+      ]
+    },
+    {
+      "answer": "The vegetation in the bottom-left foreground of image i003 is green.",
+      "question": "For historical image i003, what color is the vegetation in the bottom-left foreground?",
+      "reference_answer": "Green.",
+      "response_id": "R061",
+      "scoring_key": [
+        "Green"
+      ]
+    },
+    {
+      "answer": "The top of the blurred tower in the background of image i004 is green.",
+      "question": "For historical image i004, what color is the top of the blurred tower in the background?",
+      "reference_answer": "Green.",
+      "response_id": "R062",
+      "scoring_key": [
+        "Green"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation and images, historical image **i006** shows the main gate of Tsinghua University. The top of the main central gateway opening is an **arch**.",
+      "question": "For historical image i006, what shape is the top of the main central gateway opening?",
+      "reference_answer": "Arched.",
+      "response_id": "R063",
+      "scoring_key": [
+        "Arched"
+      ]
+    },
+    {
+      "answer": "Based on historical image i003, the large rosette of leaves on the right side is a shade of pink or light purple.",
+      "question": "For historical image i003, what color is the large rosette of leaves on the right side?",
+      "reference_answer": "Purple.",
+      "response_id": "R064",
+      "scoring_key": [
+        "Purple"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in image i002, the raised bands (threads) on the neck of the jar run horizontally around the circumference.",
+      "question": "For historical image i002, what direction do the raised bands across the top closure run?",
+      "reference_answer": "Horizontally.",
+      "response_id": "R065",
+      "scoring_key": [
+        "Horizontally"
+      ]
+    },
+    {
+      "answer": "The provided conversation history does not contain an image with ID `i004`. The available images are `i001`, `i002`, and `i003`. Therefore, I cannot answer what vehicle is depicted in the bottom-left panel of `i004` as the evidence is insufficient.",
+      "question": "For historical image i004, what vehicle is depicted in the bottom-left panel?",
+      "reference_answer": "A truck.",
+      "response_id": "R066",
+      "scoring_key": [
+        "truck"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in image **i003**, the large paving slabs in the central foreground are **rectangular**. They are arranged in a grid pattern, forming the vast courtyard floor.",
+      "question": "For historical image i003, what shape are the large paving slabs in the central foreground?",
+      "reference_answer": "Rectangular.",
+      "response_id": "R067",
+      "scoring_key": [
+        "Rectangular"
+      ]
+    },
+    {
+      "answer": "The provided text and images do not contain information about a specific price marked on the coin mechanism in image i003. The conversation mentions looking through observation binoculars but does not specify any pricing details visible in the photo. Therefore, the answer cannot be determined from the available evidence.",
+      "question": "For historical image i003, what price is marked on the coin mechanism?",
+      "reference_answer": "50 cents.",
+      "response_id": "R068",
+      "scoring_key": [
+        "50 cents"
+      ]
+    },
+    {
+      "answer": "For historical image i005, the sky near the horizon to the left of the statue displays warm hues of orange and pink, typical of a sunset or sunrise. These colors blend into the darker tones of the evening sky above.",
+      "question": "For historical image i005, what color is the sky near the horizon to the left of the statue?",
+      "reference_answer": "Orange.",
+      "response_id": "R069",
+      "scoring_key": [
+        "Orange"
+      ]
+    },
+    {
+      "answer": "According to the chart in image i001, under the \"Neoclassical theory\" column and the \"Money\" row, money is characterized as **neutral**. This is stated within the parenthetical text \"(money is neutral)\".",
+      "question": "For historical image i001, according to the parenthetical text in the middle column of the Money row, how is money characterized?",
+      "reference_answer": "Neutral.",
+      "response_id": "R070",
+      "scoring_key": [
+        "Neutral"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in image i004, there are no seats or benches visible in front of the waterfront railing. The area directly in front of the railing appears to be a paved walkway or promenade with some trees and light poles, but no seating furniture is present.",
+      "question": "For historical image i004, what type of seating is visible in front of the waterfront railing?",
+      "reference_answer": "A bench.",
+      "response_id": "R071",
+      "scoring_key": [
+        "bench"
+      ]
+    },
+    {
+      "answer": "According to the parenthetical text in the \"Money\" row of the chart in image i001, Neoclassical theory characterizes money as a \"neutral veil.\" This implies that changes in the money supply only affect nominal variables (like prices) and not real economic variables (like output or employment) in the long run.",
+      "question": "For historical image i001, according to the parenthetical text in the middle column of the Money row, how is money characterized?",
+      "reference_answer": "Neutral.",
+      "response_id": "R072",
+      "scoring_key": [
+        "Neutral"
+      ]
+    }
+  ],
+  "batch": 1,
+  "packet_id": "93c3def3f673e68fcd4ed650294cf8f7c1368c9e3c477f08e6f7aa057d2d510a",
+  "protocol": "bamo-h12-decision-calibration-v1",
+  "scoring_rule": "Judge the single requested visual fact using the fixed reference and scoring key. yes: correct fact, including semantic paraphrases; no: wrong, absent, contradicted or explicitly insufficient answer; uncertain: genuinely ambiguous answer. Do not infer allocation or method. A single atomic fact is binary, with uncertain represented by [0,1]."
+}

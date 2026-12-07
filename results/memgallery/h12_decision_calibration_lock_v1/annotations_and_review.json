@@ -1,0 +1,1020 @@
+{
+  "annotation_review_labor_seconds": null,
+  "annotator": "ChatGPT GPT-6.2 (model-assisted)",
+  "independent_review": false,
+  "labor_note": "48 annotations and 48 same-model review decisions; labor time not instrumented. No independent review claimed.",
+  "packet_sha256": "f4396d97dcf20454e61750dad486753448a8ea83d84a3dd2aae968a878f1ff91",
+  "pool_summary_sha256": "e2452ff295df38d291e4a2bbfe60ba7c416fe8b98f003644df485e37bceacae5",
+  "protocol": "bamo-h12-decision-calibration-v1",
+  "reviewer": "ChatGPT GPT-6.2 (same-model self-review)",
+  "rows": [
+    {
+      "annotation_id": "h12ep01__i001",
+      "evidence_location": "Top row of the table below the title.",
+      "question": "What color is the header row of the comparison table?",
+      "reference_answer": "Blue.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Blue"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The comparison table has a blue header row."
+    },
+    {
+      "annotation_id": "h12ep01__i001",
+      "evidence_location": "Middle column in the Money row of the table.",
+      "question": "According to the parenthetical text in the middle column of the Money row, how is money characterized?",
+      "reference_answer": "Neutral.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Neutral"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The Neoclassical theory entry in the Money row contains the phrase money is neutral."
+    },
+    {
+      "annotation_id": "h12ep01__i003",
+      "evidence_location": "Upper-left portion below the colored formula.",
+      "question": "What three-letter acronym is printed prominently below the colored formula on the left?",
+      "reference_answer": "GDP.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "GDP"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The acronym GDP is printed in large dark red letters."
+    },
+    {
+      "annotation_id": "h12ep01__i003",
+      "evidence_location": "Horizontal banner across the middle of the infographic.",
+      "question": "What color is the background of the Business Cycle Theory banner?",
+      "reference_answer": "Yellow.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Yellow"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The Business Cycle Theory banner has a yellow background."
+    },
+    {
+      "annotation_id": "h12ep02__i001",
+      "evidence_location": "Rear-right area of the desktop.",
+      "question": "What drinking vessel is on the desktop near its back-right corner?",
+      "reference_answer": "A cup.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "cup"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "A white cup and saucer sit on the desk."
+    },
+    {
+      "annotation_id": "h12ep02__i001",
+      "evidence_location": "Front underside of the desk.",
+      "question": "What is the position of the large drawer beneath the desktop?",
+      "reference_answer": "Pulled out.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Pulled out"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The large drawer beneath the desk is pulled open."
+    },
+    {
+      "annotation_id": "h12ep02__i003",
+      "evidence_location": "Right-middle edge of the arrangement.",
+      "question": "What color is the large rosette of leaves on the right side?",
+      "reference_answer": "Purple.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Purple"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "A large purple rosette is visible on the right."
+    },
+    {
+      "annotation_id": "h12ep02__i003",
+      "evidence_location": "Bottom-left and lower front edge of the planter.",
+      "question": "What shape are the green leaves spilling over the front edge?",
+      "reference_answer": "Round.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Round"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "Round bead-like green leaves spill over the front edge."
+    },
+    {
+      "annotation_id": "h12ep03__i002",
+      "evidence_location": "Uppermost part of the container.",
+      "question": "What direction do the raised bands across the top closure run?",
+      "reference_answer": "Horizontally.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Horizontally"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "Horizontal raised bands encircle the top closure."
+    },
+    {
+      "annotation_id": "h12ep03__i002",
+      "evidence_location": "Curved shoulder just below the neck.",
+      "question": "How does the width of the container change from its body toward its neck?",
+      "reference_answer": "Narrows.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Narrows"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The shoulder narrows toward the neck."
+    },
+    {
+      "annotation_id": "h12ep03__i003",
+      "evidence_location": "Lower center, pot body.",
+      "question": "What color is the plant pot?",
+      "reference_answer": "White.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "White"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The plant pot is white."
+    },
+    {
+      "annotation_id": "h12ep03__i003",
+      "evidence_location": "Left edge of the foliage above the pot.",
+      "question": "On which side of the plant is the long looping stem extending beyond the pot?",
+      "reference_answer": "Left.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Left"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "Several leaves extend to the left on long stems."
+    },
+    {
+      "annotation_id": "h12ep04__i001",
+      "evidence_location": "Dark process node near the middle of the diagram.",
+      "question": "What shape are the dark process-step boxes?",
+      "reference_answer": "Rectangular.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Rectangular"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The process steps are drawn inside rectangular boxes."
+    },
+    {
+      "annotation_id": "h12ep04__i001",
+      "evidence_location": "Vertical connector below the second box from the left in the top row.",
+      "question": "In which direction does the vertical arrow leaving the second top-row box point?",
+      "reference_answer": "Downward.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Downward"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "An arrow points downward from the second top-row box."
+    },
+    {
+      "annotation_id": "h12ep04__i004",
+      "evidence_location": "Top-center cell of the six-panel icon grid.",
+      "question": "What object is depicted by the icon in the top middle panel?",
+      "reference_answer": "An umbrella.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "umbrella"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "An umbrella icon appears in the top middle panel."
+    },
+    {
+      "annotation_id": "h12ep04__i004",
+      "evidence_location": "Bottom-left cell of the grid.",
+      "question": "What vehicle is depicted in the bottom-left panel?",
+      "reference_answer": "A truck.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "truck"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The bottom-left panel contains a truck icon."
+    },
+    {
+      "annotation_id": "h12ep05__i001",
+      "evidence_location": "Upper-left background behind the tower complex.",
+      "question": "What natural feature is visible behind the buildings on the left?",
+      "reference_answer": "A body of water.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "water"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "A body of water is visible behind the buildings on the left."
+    },
+    {
+      "annotation_id": "h12ep05__i001",
+      "evidence_location": "Lower center-right courtyard among the buildings.",
+      "question": "What color is the pool-like feature near the base of the towers in the lower center-right?",
+      "reference_answer": "Blue.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Blue"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "A bright blue pool is visible near the base of the towers."
+    },
+    {
+      "annotation_id": "h12ep05__i005",
+      "evidence_location": "Large open rectangular patch in the upper-middle of the site plan.",
+      "question": "What color is the large open rectangular landscaping patch in the upper-middle of the plan?",
+      "reference_answer": "Green.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Green"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The broad open landscaping area near the upper middle is green."
+    },
+    {
+      "annotation_id": "h12ep05__i005",
+      "evidence_location": "Lower half of the site plan, large filled building shapes.",
+      "question": "What is the predominant color of the large filled building footprints in the lower half of the plan?",
+      "reference_answer": "Brown.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Brown"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The large filled building footprints in the lower half are brown."
+    },
+    {
+      "annotation_id": "h12ep06__i001",
+      "evidence_location": "Head and beak on the left side of the bird.",
+      "question": "Which direction is the bird facing in the picture?",
+      "reference_answer": "Left.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Left"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The bird faces left."
+    },
+    {
+      "annotation_id": "h12ep06__i001",
+      "evidence_location": "Underside of the bird between the breast and legs.",
+      "question": "What color is the prominent patch on the lower belly of the bird?",
+      "reference_answer": "Black.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Black"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The lower belly has a prominent black patch."
+    },
+    {
+      "annotation_id": "h12ep06__i004",
+      "evidence_location": "Head and beak at the right end of the bird.",
+      "question": "Which direction is the bird facing in the picture?",
+      "reference_answer": "Right.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Right"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The bird faces right."
+    },
+    {
+      "annotation_id": "h12ep06__i004",
+      "evidence_location": "Water and shoreline around the legs.",
+      "question": "What is the color of the foam visible around the bird’s feet?",
+      "reference_answer": "White.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "White"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The water around the feet has white foam."
+    },
+    {
+      "annotation_id": "h12ep07__i002",
+      "evidence_location": "Front facade spanning the middle and right of the image.",
+      "question": "What vertical architectural features support the front facade?",
+      "reference_answer": "Columns.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Columns"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The facade is supported by tall columns."
+    },
+    {
+      "annotation_id": "h12ep07__i002",
+      "evidence_location": "Upper-left sky above the roofline.",
+      "question": "What color are the prominent dark clouds above the roof?",
+      "reference_answer": "Gray.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Gray"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The sky contains dark gray clouds."
+    },
+    {
+      "annotation_id": "h12ep07__i004",
+      "evidence_location": "Foreground capsule attached to the wheel structure.",
+      "question": "On which side of the image is the passenger capsule?",
+      "reference_answer": "Left.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Left"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The passenger capsule is on the left side of the image."
+    },
+    {
+      "annotation_id": "h12ep07__i004",
+      "evidence_location": "Right background, upper portion of the tower.",
+      "question": "What color is the top of the blurred tower in the background?",
+      "reference_answer": "Green.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Green"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The blurred tower in the background has a green top."
+    },
+    {
+      "annotation_id": "h12ep08__i004",
+      "evidence_location": "Outline of the large central glass structure.",
+      "question": "What shape is the silhouette of the large central glass structure?",
+      "reference_answer": "Triangular.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Triangular"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The main glass structure has a triangular silhouette."
+    },
+    {
+      "annotation_id": "h12ep08__i004",
+      "evidence_location": "Water feature near the lower-right part of the main glass structure.",
+      "question": "What rises vertically from the water in front of the right half of the glass structure?",
+      "reference_answer": "A fountain jet.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "fountain"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "A narrow fountain jet rises in front of the glass structure."
+    },
+    {
+      "annotation_id": "h12ep08__i005",
+      "evidence_location": "Central facade, large window above the trees.",
+      "question": "What shape is the large decorative window on the central facade?",
+      "reference_answer": "Circular.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Circular"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The large decorative window is circular."
+    },
+    {
+      "annotation_id": "h12ep08__i005",
+      "evidence_location": "Upper center of the building against the sky.",
+      "question": "What tall pointed architectural feature rises above the central roofline?",
+      "reference_answer": "A spire.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "spire"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "A tall pointed spire extends above the roofline."
+    },
+    {
+      "annotation_id": "h12ep09__i003",
+      "evidence_location": "Upper front of the metal viewing device.",
+      "question": "How many round eyepieces are visible on the foreground viewing device?",
+      "reference_answer": "Two.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Two"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The foreground viewing device has two eyepieces."
+    },
+    {
+      "annotation_id": "h12ep09__i003",
+      "evidence_location": "Small price plate on the lower front of the device.",
+      "question": "What price is marked on the coin mechanism?",
+      "reference_answer": "50 cents.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "50 cents"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The price on the coin mechanism is 50 cents."
+    },
+    {
+      "annotation_id": "h12ep09__i004",
+      "evidence_location": "Lower center foreground.",
+      "question": "What type of seating is visible in front of the waterfront railing?",
+      "reference_answer": "A bench.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "bench"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "A bench stands in front of the waterfront railing."
+    },
+    {
+      "annotation_id": "h12ep09__i004",
+      "evidence_location": "Right foreground beside the skyline.",
+      "question": "On which side of the picture is the prominent bare-branched tree?",
+      "reference_answer": "Right.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Right"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "A bare-branched tree stands at the right edge."
+    },
+    {
+      "annotation_id": "h12ep10__i003",
+      "evidence_location": "Long wall below the left-hand corner building.",
+      "question": "What color is the long wall beneath the left corner building?",
+      "reference_answer": "Red.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Red"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The walls beneath the corner buildings are red."
+    },
+    {
+      "annotation_id": "h12ep10__i003",
+      "evidence_location": "Lower central foreground.",
+      "question": "What shape are the large paving slabs in the central foreground?",
+      "reference_answer": "Rectangular.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Rectangular"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The courtyard foreground is paved with rectangular stone slabs."
+    },
+    {
+      "annotation_id": "h12ep10__i006",
+      "evidence_location": "Large central opening of the stone gateway.",
+      "question": "What shape is the top of the main central gateway opening?",
+      "reference_answer": "Arched.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Arched"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The main central gateway opening is arched."
+    },
+    {
+      "annotation_id": "h12ep10__i006",
+      "evidence_location": "Lower foreground road surface.",
+      "question": "What pattern do the painted lines on the pavement in front of the gateway form?",
+      "reference_answer": "A grid.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "grid"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The painted lines on the pavement form a grid."
+    },
+    {
+      "annotation_id": "h12ep11__i003",
+      "evidence_location": "Blue water along the right half of the beach scene.",
+      "question": "On which side of the image is the sea?",
+      "reference_answer": "Right.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Right"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The sea lies on the right side of the picture."
+    },
+    {
+      "annotation_id": "h12ep11__i003",
+      "evidence_location": "Bottom-left corner in front of the beach.",
+      "question": "What color is the vegetation in the bottom-left foreground?",
+      "reference_answer": "Green.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Green"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "Green vegetation occupies the bottom-left foreground."
+    },
+    {
+      "annotation_id": "h12ep11__i008",
+      "evidence_location": "Upper-right outline of the bridge.",
+      "question": "What shape is the upper structural span of the bridge?",
+      "reference_answer": "An arch.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "arch"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The bridge has a curved arch above its deck."
+    },
+    {
+      "annotation_id": "h12ep11__i008",
+      "evidence_location": "Bottom-right background beneath the bridge.",
+      "question": "What lies between the foreground and the distant illuminated buildings?",
+      "reference_answer": "Water.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Water"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The distant illuminated skyline lies across the water."
+    },
+    {
+      "annotation_id": "h12ep12__i002",
+      "evidence_location": "Upper-middle building silhouette.",
+      "question": "How many tall towers support the long rooftop structure?",
+      "reference_answer": "Three.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Three"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "The building consists of three towers joined at the top."
+    },
+    {
+      "annotation_id": "h12ep12__i002",
+      "evidence_location": "Vegetation to either side of the foreground path.",
+      "question": "What kind of trees are visible beside the illuminated path?",
+      "reference_answer": "Palm trees.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Palm"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "Palm trees line the illuminated path."
+    },
+    {
+      "annotation_id": "h12ep12__i005",
+      "evidence_location": "Upper-right statue mouth and curving stream.",
+      "question": "What is coming out of the mouth of the large statue?",
+      "reference_answer": "Water.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Water"
+      ],
+      "slot": 1,
+      "status": "OK",
+      "visible_fact": "Water is spraying from the mouth of the statue."
+    },
+    {
+      "annotation_id": "h12ep12__i005",
+      "evidence_location": "Lower-left sky behind the distant buildings.",
+      "question": "What color is the sky near the horizon to the left of the statue?",
+      "reference_answer": "Orange.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "nonoverlapping_pair": true,
+        "notes": "Same-model visual self-review of the original-image packet; distinct fact from the other slot.",
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "Orange"
+      ],
+      "slot": 2,
+      "status": "OK",
+      "visible_fact": "The sky near the horizon is orange."
+    }
+  ]
+}

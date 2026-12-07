@@ -1,0 +1,88 @@
+{
+  "allocation": "One budget per episode: floor((all-L bytes+all-M bytes)/2). Four candidates: all-D, all-L, M-containing max effective-M/retained/bytes/state; second maximizes payload Hamming distance from first then same tie keys. Costs and image encodings only. Full-lattice claims forbidden.",
+  "cohort": "All 12 previously unused eligible original-train sessions from pinned H7/B2/H11 inventory; session-disjoint, not scenario-heldout. No substitutions.",
+  "evaluation": {
+    "calibration": "9 calibration scores; alpha=0.1; k=ceil((n+1)*(1-alpha)); unavailable rank => 1. q=score order statistic. Bound min(1,C_pred+q). 90% marginal coverage for a uniformly selected heldout member under random split of fixed potential scores and no split-dependent execution. Not simultaneous coverage of all test episodes, not conditional coverage, not new-population or full-lattice guarantee.",
+    "diagnostics": "C_S-C_pred and C_T-C_S; positive-part sum sensitivity. Report exact vs interval labels, all baselines and coverage failures, threshold and vacuity. No test tuning or post-hoc method selection.",
+    "heldout": "All four candidate rewards for two separate heldout probes; no access before decision lock. C_S and C_T computed by exact coupled certificate of fully scored interval matrices at the fixed decision. If exact scores, equal true robust excess within four candidates; failed/uncertain remain [0,1] and counted. No missing reward dropped.",
+    "primary_score": "max(0,C_T(a)-C_pred(a)), one score per eligible episode for the primary frozen rule.",
+    "support": "All four candidate rewards for two support probes after decision lock; reuse 2 all-D cells. Not used to change decisions."
+  },
+  "isolation": "No target QA, validation/test, Step26D, or prior heldout rewards. Freeze later scoring/decision runner before inference. No guarantee for unobserved allocations or arbitrary future tasks.",
+  "limits": {
+    "anchor_calls_max": 72,
+    "annotation_slots": 48,
+    "candidate_arms": 48,
+    "episodes": 12,
+    "extra_support_calls_max": 72,
+    "heldout_calls_max": 96,
+    "heldout_probes": 24,
+    "images": 67,
+    "model_calls_authorized": 0,
+    "physical_calls_max": 240,
+    "reward_calls_authorized": 0,
+    "support_probes": 24,
+    "target_images": 24
+  },
+  "model": {
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "name": "qwen3.5:27b",
+    "options": {
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "seed": 2026,
+      "temperature": 0
+    },
+    "scoring": "Atomic fact yes/no/uncertain, failed or context flagged [0,1], no retry; allocation/method blind; fixed role-independent evaluation order, log costs.",
+    "stream": false,
+    "think": false
+  },
+  "policy": {
+    "baselines": [
+      "box",
+      "target_only",
+      "all_L"
+    ],
+    "decision": "Observe 3 singleton anchors per support probe. On four candidates use pinned H12b.1 interval construction and H11d.1 min coupled certificate, ties first in cost/lexicographic order within 1e-10. Freeze decisions and conditional C_pred before non-anchor support or heldout rewards. all_L fixed baseline. Anchor inference may be outside deployment candidate family/budget; charge equally. No H12b.2 fitting or acquisition tuning.",
+    "envelope_source": "Pinned H12b.1 H9-only fit; already falsified, treated only as conditional prediction.",
+    "nominal": "Uniform over two support probes, and separately two heldout probes.",
+    "primary": "quality_residual",
+    "quality_residual": [
+      {
+        "delta": [
+          0.0,
+          0.0
+        ],
+        "group": [
+          "D"
+        ],
+        "training_cells": 38
+      },
+      {
+        "delta": [
+          -1.0,
+          1.0
+        ],
+        "group": [
+          "L"
+        ],
+        "training_cells": 38
+      },
+      {
+        "delta": [
+          -1.0,
+          0.0
+        ],
+        "group": [
+          "M"
+        ],
+        "training_cells": 38
+      }
+    ],
+    "rho": 0.5
+  },
+  "protocol": "bamo-h12-decision-calibration-v1",
+  "selection_seed": "BAMO-H12B2-2026-12-04-v1",
+  "split": "After semantic gate and before any reward, use uniform random permutation (OS randomness, store full realized order); first 9 eligible episodes calibration, remaining test. At least 10 eligible required for a nontrivial 90% rank. If fewer, stop; no replacements, report failed gate. Keep split labels out of model/decision inputs; fixed execution order independent of split; no cal/test tuning.",
+  "tasks": "After family construction select two target image IDs by fixed SHA ranking, no reward or QA access. Two distinct evidence-first atomic facts per target, two fixed role-free slots; both pass independent review if available, then randomly assign one to support and one to heldout, before reward access. No repair or substitution after review; incomplete episodes excluded with counts before split. Same-model review must be labeled exploratory. Target panel is restricted to two targets; not all future queries."
+}

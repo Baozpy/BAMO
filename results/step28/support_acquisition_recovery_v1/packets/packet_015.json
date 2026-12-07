@@ -1,0 +1,31 @@
+{
+  "batch": 15,
+  "items": [
+    {
+      "answer": "Based on the provided conversation and image attachments, there is no information or visual evidence available for an image labeled **i003**.\n\nThe only image attachment provided in the context is **i001**, which is a portrait of a man. While the historical conversation mentions \"Image2\" (which corresponds to i001) and discusses buildings in \"Image1\" and \"Image2\" (referring to hypothetical images i002 and i003), the actual image files for i002 and i003 are not included in the available attachments.\n\nTherefore, it is impossible to determine the number of arched openings in the ground-level arcade to the right of the central entrance tower for image i003.\n\n**Answer:** Evidence is insufficient.",
+      "answer_sha256": "f7a48ae33c4462da128cfe76a99dbe296ef93e33a026aebe566f7871a84c5b84",
+      "item_id": "71aa79c4ed16566438f8da7d45c428e8af7889bd48067c857697fa5ac3f6e72d",
+      "question": "For historical image i003, how many arched openings are in the ground-level arcade to the right of the central entrance tower?",
+      "reference_answer": "Three.",
+      "scoring_key": [
+        "three",
+        "3"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i001)**, the person in the portrait is holding a **palette** in their left hand. In their right hand, which is positioned near the palette, they are holding a **paintbrush**.\n\nTherefore, the object held in the hand next to the palette is a **paintbrush**.",
+      "answer_sha256": "26c60b24c514c639bb27bac68b4ef71e91af6f11aa078396654af480a912a9ea",
+      "item_id": "a9a9d7fca8fad42afa5586e84030993cb840bebae7c91380583a5f62165db8aa",
+      "question": "For historical image i001, what is the person in the portrait holding in the hand next to the palette?",
+      "reference_answer": "A paintbrush.",
+      "scoring_key": [
+        "paintbrush",
+        "painting brush",
+        "artist’s brush"
+      ]
+    }
+  ],
+  "plan_sha256": "28566205b03f41767aa082321ffa6260acbb553d60af936c3af88de86fa66d17",
+  "protocol": "bamo-step28-support-execution-v1",
+  "rubric": "Judge only the requested atomic visual fact. Accept semantic equivalents and correct paraphrases; incorrect, contradicted, absent or explicitly insufficient answers are no; genuinely ambiguous answers are uncertain. Keys are semantic guides, not substring matching."
+}

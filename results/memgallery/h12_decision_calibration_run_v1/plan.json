@@ -1,0 +1,75 @@
+{
+  "actual_planned_cells": [
+    72,
+    72,
+    96
+  ],
+  "all_L_prediction": "independent box evaluated at fixed all-L",
+  "envelope": {
+    "D": [
+      0.0,
+      0.0
+    ],
+    "L": [
+      -1.0,
+      1.0
+    ],
+    "M": [
+      -1.0,
+      0.0
+    ]
+  },
+  "execution_order": [
+    "h12ep01",
+    "h12ep02",
+    "h12ep03",
+    "h12ep04",
+    "h12ep05",
+    "h12ep06",
+    "h12ep07",
+    "h12ep08",
+    "h12ep09",
+    "h12ep10",
+    "h12ep11",
+    "h12ep12"
+  ],
+  "methods": [
+    "box",
+    "target_only",
+    "all_L",
+    "quality_residual"
+  ],
+  "model": "qwen3.5:27b",
+  "options": {
+    "num_ctx": 8192,
+    "num_predict": 512,
+    "seed": 2026,
+    "temperature": 0
+  },
+  "physical_cap": 240,
+  "pins": {
+    "episode_split": "33a535d567e7abb79167eaf21dae28def94ae18db35cdca0cd7c349c0cb041d6",
+    "helpers": {
+      "h7": "202771d5ad6abd43eaaf72c1e61d64418ae42ed0e686f3cb34484f3fbe21c56b",
+      "prep": "651f919f20a9dc7e41ef7c0df53e84288284868baa76cc8c9de25aaabdae5352",
+      "runner": "4c9b1494ec7e775ec14dab084132496f4a06ff1fe81ed6df2e91f3cbc0cf8b47",
+      "solver": "881fc37c235eb52042ec0a70b2eef7150a57be1837750bb99d4d4c9dbe41cc31"
+    },
+    "lock_manifest": "3222d9241ec40c0744ba06ca37884eb4b56fd1d6e8ddad57bb2e655c4be0f48f",
+    "lock_summary": "03c1d4ee284622e49bd8693b90136072bfc9f4a660b7dc1e5a671f48ffdd7c4c",
+    "pool_manifest": "cec65524660357fff2ad87a60ca5f51dd3339a141c2533c9a7ffdaa3b5596cbe",
+    "pool_summary": "e2452ff295df38d291e4a2bbfe60ba7c416fe8b98f003644df485e37bceacae5",
+    "role_assignment": "be465ae2c1d6c1cea0351d11c2ee362e6d79b631bc53f7a6cc6451be0b616d86",
+    "script": "cacdcb9646403f5658a106f34052603e60095b1d5bd03d21cccc1f7fce267f1a"
+  },
+  "plan_id": "872bc7e79113a569ec2b77fbcb5c7838db1072eee48efa0f4b96380c0975f195",
+  "protocol": "bamo-h12-decision-calibration-v1",
+  "rho": 0.5,
+  "scope": "Split labels not parsed until finalization; no tuning.",
+  "scoring_rule": "Judge the single requested visual fact using the fixed reference and scoring key. yes: correct fact, including semantic paraphrases; no: wrong, absent, contradicted or explicitly insufficient answer; uncertain: genuinely ambiguous answer. Do not infer allocation or method. A single atomic fact is binary, with uncertain represented by [0,1].",
+  "stage_limits": [
+    72,
+    72,
+    96
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "h12ep01": {
+    "all_D": "DDD",
+    "all_L": "LLL",
+    "budget_bytes": 57992,
+    "candidates": [
+      {
+        "allocation": "DDD",
+        "memory_bytes": 5336
+      },
+      {
+        "allocation": "LLL",
+        "memory_bytes": 25634
+      },
+      {
+        "allocation": "LDM",
+        "memory_bytes": 39584
+      },
+      {
+        "allocation": "MLL",
+        "memory_bytes": 50805
+      }
+    ],
+    "feasible_lattice_size": 20,
+    "full_lattice_size": 27,
+    "scope": "four fixed payload-distinct candidates only"
+  },
+  "h12ep02": {
+    "all_D": "DDD",
+    "all_L": "LLL",
+    "budget_bytes": 68779,
+    "candidates": [
+      {
+        "allocation": "DDD",
+        "memory_bytes": 5061
+      },
+      {
+        "allocation": "LLL",
+        "memory_bytes": 28927
+      },
+      {
+        "allocation": "LLM",
+        "memory_bytes": 59612
+      },
+      {
+        "allocation": "MMD",
+        "memory_bytes": 66169
+      }
+    ],
+    "feasible_lattice_size": 21,
+    "full_lattice_size": 27,
+    "scope": "four fixed payload-distinct candidates only"
+  },
+  "h12ep03": {
+    "all_D": "DDD",
+    "all_L": "LLL",
+    "budget_bytes": 46697,
+    "candidates": [
+      {
+        "allocation": "DDD",
+        "memory_bytes": 4060
+      },
+      {
+        "allocation": "LLL",
+        "memory_bytes": 14343
+      },
+      {
+        "allocation": "MLL",
+        "memory_bytes": 43849
+      },
+      {
+        "allocation": "DMM",
+        "memory_bytes": 44282
+      }
+    ],
+    "feasible_lattice_size": 21,
+    "full_lattice_size": 27,
+    "scope": "four fixed payload-distinct candidates only"
+  },
+  "h12ep04": {
+    "all_D": "DDDD",
+    "all_L": "LLLL",
+    "budget_bytes": 62028,
+    "candidates": [
+      {
+        "allocation": "DDDD",
+        "memory_bytes": 4895
+      },
+      {
+        "allocation": "LLLL",
+        "memory_bytes": 26956
+      },
+      {
+        "allocation": "LLLM",
+        "memory_bytes": 55938
+      },
+      {
+        "allocation": "MMMD",
+        "memory_bytes": 61809
+      }
+    ],
+    "feasible_lattice_size": 65,
+    "full_lattice_size": 81,
+    "scope": "four fixed payload-distinct candidates only"
+  },
+  "h12ep05": {
+    "all_D": "DDDDD",
+    "all_L": "LLLLL",
+    "budget_bytes": 128860,
+    "candidates": [
+      {
+        "allocation": "DDDDD",
+        "memory_bytes": 13010
+      },
+      {
+        "allocation": "LLLLL",
+        "memory_bytes": 42718
+      },
+      {
+        "allocation": "LDLML",
+        "memory_bytes": 97007
+      },
+      {
+        "allocation": "MLMLM",
+        "memory_bytes": 107429
+      }
+    ],
+    "feasible_lattice_size": 195,
+    "full_lattice_size": 243,
+    "scope": "four fixed payload-distinct candidates only"
+  },
+  "h12ep06": {
+    "all_D": "DDDDD",
+    "all_L": "LLLLL",
+    "budget_bytes": 150031,
+    "candidates": [
+      {
+        "allocation": "DDDDD",
+        "memory_bytes": 3554
+      },
+      {
+        "allocation": "LLLLL",
+        "memory_bytes": 28663
+      },
+      {
+        "allocation": "MLLML",
+        "memory_bytes": 142433
+      },
+      {
+        "allocation": "DMMDM",
+        "memory_bytes": 146002
+      }
+    ],
+    "feasible_lattice_size": 193,
+    "full_lattice_size": 243,
+    "scope": "four fixed payload-distinct candidates only"
+  },
+  "h12ep07": {
+    "all_D": "DDDDDD",
+    "all_L": "LLLLLL",
+    "budget_bytes": 171093,
+    "candidates": [
+      {
+        "allocation": "DDDDDD",
+        "memory_bytes": 4785
+      },
+      {
+        "allocation": "LLLLLL",
+        "memory_bytes": 34230
+      },
+      {
+        "allocation": "DMLLMM",
+        "memory_bytes": 167594
+      },
+      {
+        "allocation": "MLMMLL",
+        "memory_bytes": 170815
+      }
+    ],
+    "feasible_lattice_size": 597,
+    "full_lattice_size": 729,
+    "scope": "four fixed payload-distinct candidates only"
+  },
+  "h12ep08": {
+    "all_D": "DDDDDDD",
+    "all_L": "LLLLLLL",
+    "budget_bytes": 248603,
+    "candidates": [
+      {
+        "allocation": "DDDDDDD",
+        "memory_bytes": 3781
+      },
+      {
+        "allocation": "LLLLLLL",
+        "memory_bytes": 41143
+      },
+      {
+        "allocation": "MLDLMML",
+        "memory_bytes": 246403
+      },
+      {
+        "allocation": "LMMMLLM",
+        "memory_bytes": 248440
+      }
+    ],
+    "feasible_lattice_size": 1776,
+    "full_lattice_size": 2187,
+    "scope": "four fixed payload-distinct candidates only"
+  },
+  "h12ep09": {
+    "all_D": "DDDDDDD",
+    "all_L": "LLLLLLL",
+    "budget_bytes": 257806,
+    "candidates": [
+      {
+        "allocation": "DDDDDDD",
+        "memory_bytes": 4362
+      },
+      {
+        "allocation": "LLLLLLL",
+        "memory_bytes": 42847
+      },
+      {
+        "allocation": "LLMLMMM",
+        "memory_bytes": 242288
+      },
+      {
+        "allocation": "MMLMDDD",
+        "memory_bytes": 257222
+      }
+    ],
+    "feasible_lattice_size": 1788,
+    "full_lattice_size": 2187,
+    "scope": "four fixed payload-distinct candidates only"
+  },
+  "h12ep10": {
+    "all_D": "DDDDDDDD",
+    "all_L": "LLLLLLLL",
+    "budget_bytes": 271085,
+    "candidates": [
+      {
+        "allocation": "DDDDDDDD",
+        "memory_bytes": 6251
+      },
+      {
+        "allocation": "LLLLLLLL",
+        "memory_bytes": 49725
+      },
+      {
+        "allocation": "MMLLLLML",
+        "memory_bytes": 266444
+      },
+      {
+        "allocation": "DLMMMMLM",
+        "memory_bytes": 270085
+      }
+    ],
+    "feasible_lattice_size": 5613,
+    "full_lattice_size": 6561,
+    "scope": "four fixed payload-distinct candidates only"
+  },
+  "h12ep11": {
+    "all_D": "DDDDDDDD",
+    "all_L": "LLLLLLLL",
+    "budget_bytes": 221207,
+    "candidates": [
+      {
+        "allocation": "DDDDDDDD",
+        "memory_bytes": 3576
+      },
+      {
+        "allocation": "LLLLLLLL",
+        "memory_bytes": 38863
+      },
+      {
+        "allocation": "MLLLMMDM",
+        "memory_bytes": 218375
+      },
+      {
+        "allocation": "LMMMLLML",
+        "memory_bytes": 220401
+      }
+    ],
+    "feasible_lattice_size": 5675,
+    "full_lattice_size": 6561,
+    "scope": "four fixed payload-distinct candidates only"
+  },
+  "h12ep12": {
+    "all_D": "DDDDDDDD",
+    "all_L": "LLLLLLLL",
+    "budget_bytes": 283176,
+    "candidates": [
+      {
+        "allocation": "DDDDDDDD",
+        "memory_bytes": 4498
+      },
+      {
+        "allocation": "LLLLLLLL",
+        "memory_bytes": 47134
+      },
+      {
+        "allocation": "LMLLLMMD",
+        "memory_bytes": 280935
+      },
+      {
+        "allocation": "MLMMMLLM",
+        "memory_bytes": 281883
+      }
+    ],
+    "feasible_lattice_size": 5528,
+    "full_lattice_size": 6561,
+    "scope": "four fixed payload-distinct candidates only"
+  }
+}

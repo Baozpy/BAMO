@@ -1,0 +1,80 @@
+{
+  "answers": [
+    {
+      "answer": "The sky behind the mounted apparatus in historical image i002 is blue.",
+      "question": "For historical image i002, what color is the sky behind the mounted apparatus?",
+      "reference_answer": "Blue.",
+      "response_id": "R001",
+      "scoring_key": [
+        "Blue"
+      ]
+    },
+    {
+      "answer": "The sky behind the mounted apparatus in historical image i002 is a pale blue with scattered white clouds.",
+      "question": "For historical image i002, what color is the sky behind the mounted apparatus?",
+      "reference_answer": "Blue.",
+      "response_id": "R002",
+      "scoring_key": [
+        "Blue"
+      ]
+    },
+    {
+      "answer": "For historical image i006, most of the open ground in the courtyard is covered by a perfectly green lawn. This detail highlights the serene and elegant atmosphere of Holyrood Palace's courtyard.",
+      "question": "For historical image i006, what covers most of the open ground in the courtyard?",
+      "reference_answer": "Grass.",
+      "response_id": "R003",
+      "scoring_key": [
+        "Grass"
+      ]
+    },
+    {
+      "answer": "Based on historical image i006, most of the open ground in the courtyard is covered by a perfectly green lawn.",
+      "question": "For historical image i006, what covers most of the open ground in the courtyard?",
+      "reference_answer": "Grass.",
+      "response_id": "R004",
+      "scoring_key": [
+        "Grass"
+      ]
+    },
+    {
+      "answer": "The flower-like structures above the leaves in historical image i005 are white. These structures are known as spathes, which are characteristic of peace lilies. They add to the plant's aesthetic appeal and contribute to its air-purifying qualities.",
+      "question": "For historical image i005, what color are the flower-like structures above the leaves?",
+      "reference_answer": "White.",
+      "response_id": "R005",
+      "scoring_key": [
+        "White"
+      ]
+    },
+    {
+      "answer": "In image i001, the flying drone is positioned to the left of the standing person from the viewer's perspective.",
+      "question": "For historical image i001, on which side of the standing person is the flying drone, as viewed in the image?",
+      "reference_answer": "Left.",
+      "response_id": "R006",
+      "scoring_key": [
+        "Left"
+      ]
+    },
+    {
+      "answer": "Based on historical image i001, there is a round area rug with a grey and white pattern underneath the central desk.",
+      "question": "For historical image i001, what floor covering is underneath the central desk?",
+      "reference_answer": "A rug.",
+      "response_id": "R007",
+      "scoring_key": [
+        "rug"
+      ]
+    },
+    {
+      "answer": "The provided text does not contain a description of historical image i003 or any details about a robot-like figure within it. Therefore, I cannot determine the color of an illuminated strip based on the available information.",
+      "question": "For historical image i003, what color is the illuminated strip on the face of the robot-like figure?",
+      "reference_answer": "Blue.",
+      "response_id": "R008",
+      "scoring_key": [
+        "Blue"
+      ]
+    }
+  ],
+  "batch": 1,
+  "packet_id": "0a87577606f738ab2641579193b8b81e914580e1dc8c2226898eef54b9e3a129",
+  "protocol": "bamo-h11d-real-scale-acquisition-v1",
+  "scoring_rule": "Judge the single requested visual fact using the fixed reference and scoring key. yes: correct fact, including semantic paraphrases; no: wrong, absent, contradicted or explicitly insufficient answer; uncertain: genuinely ambiguous answer. Do not infer allocation or method. A single atomic fact is binary, with uncertain represented by [0,1]."
+}

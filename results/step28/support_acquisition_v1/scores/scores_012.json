@@ -1,0 +1,147 @@
+{
+  "batch": 12,
+  "independent_review": false,
+  "packet_sha256": "8f6bdeedb73ca340a1e09b209adc59be0824b2f017725f34a1301a297f2068c1",
+  "protocol": "bamo-step28-support-execution-v1",
+  "reviewer": "ChatGPT semantic review (same model-assisted annotation and review workflow)",
+  "rows": [
+    {
+      "answer_sha256": "ce97507a0cd724132129be26b4994527a68507d5aa79c5e8310a2acafb3a0c94",
+      "item_id": "105bb5ab25bd2372b2afa8f084eb7a9bec9386b8d722d08f6ae7767c978b3155",
+      "reason": "Reports three fully open yellow flowers instead of four.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "7e8b7aeeec4481e068aa43c1d1505d730902c73da1b5cb265d0aba1fb92456e5",
+      "item_id": "2ba6db380d94263a5bfc91379458c865b7a96a6a28e0aef8722180e14db60932",
+      "reason": "Explicitly states that the target image is missing and the flower count cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "e69a677583ac3b310fe82ffc534a38441e748ea8155b329e6a1e8c13fb7b9922",
+      "item_id": "2c79dc84cab03b936f9206a51e366ea401098527a37e164b0dbd08c2e54d5372",
+      "reason": "Identifies the predominant flower color as red, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "d126ddb6206e9f630f38fcd0934aa763872b19e286a277f6a87d95cb0e5318dd",
+      "item_id": "3775b91c59352bc39d6ca5fef1f71587985a6323283ffc99903999832699c5df",
+      "reason": "Identifies DELIVERED rather than the requested marked checkbox Telephoned.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "d0bf77ebb61a5ff0cf3c0bd3d2143b22c6e29cbde440d44ca56fd9a2fd3c0c98",
+      "item_id": "3e03bf1f9a64c6cd91a7a9608ef0423ebce48cc33319ade5261947b50580e100",
+      "reason": "Describes a triangular cross-section rather than an arched one.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "261fd8317da69055cf98db41c8dac8c0e1149277113ee680606bdae460f1fcb7",
+      "item_id": "52794608059563b0b0465aabc1e3b4a5861c9e650b2f19c4c674b0c7aef34a30",
+      "reason": "Explicitly states that the evidence is insufficient to determine the lining color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "27f99c3bc8827722abaaff80db141453444648c230a51a7e4d0da1ef50afc3c7",
+      "item_id": "5645b06bf794c0ccfcd04de7af2d020d27f3b5114e85f7b161a0627530d0c4e4",
+      "reason": "Explicitly states that the instrument cannot be identified from the available evidence.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "4bda183eeba672663d678edef0464dbdd2bb35f0b2eac87f212ba9549f2e1c69",
+      "item_id": "599545ef3bc9d09f0ccbf5e24723edb6d2cda3873206626eb48d37aa6c7ad363",
+      "reason": "Explicitly states that the emblem shape cannot be determined from the available evidence.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "3ec7eb4ad8c4947a7d91a2f4eafaf7dbe86a50f1646f16eebda32e72650f2471",
+      "item_id": "5fb9c51e0fc28a27b8bf1db8d126ee67b98a36cd968b9274333570bf018110ca",
+      "reason": "Explicitly states that the bell towers cannot be counted from the available evidence.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "5f8266b7ebe4a81c8cc1d33700b739eb3ce1fcf2b626d04715c9145dd3ad0a96",
+      "item_id": "6444097c503688813fa528563cdf4b466c261c0059fae76bd9feac56834fc98a",
+      "reason": "Concludes that the exact housing shape cannot be determined; listing oval as an example is not an answer.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "702dd06c89831cc6ae3dcf24ceeb5cc5cf6dceb72e12ea5f2ef4ec4f18a2e891",
+      "item_id": "6b765a6c8b395e63f40c7a06966ebdc833db38ad54ee2124e16734122065c5af",
+      "reason": "Identifies the housings as oval, with a rounded rectangular description of their curved shape; the requested oval shape is explicitly supplied.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "f41eee65e789adab0375777bdc56299ae31d5a632f4bdb9fe6e4745f0b9ca5bf",
+      "item_id": "7d67a5904a5d4274447975b6c3710c5d189beb1e29abbce1cedcac47c4e5487c",
+      "reason": "Identifies the person wearing the brimmed hat as the person on the far left.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "cf7bfd6529725d5e81f22d8f33ea79ce26f11001db86967791fae3bf677ef0bd",
+      "item_id": "964648388ecb20ee0445e151d8739a4c35a79841e7945fab217960706044d640",
+      "reason": "Identifies the predominant flower color as red, with reddish-orange as a shade description.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "ce37a2df0637d4289727f7deedc630cc0b2095a29f33c6ab711db4931f14e2aa",
+      "item_id": "a4642bdc5ed42083c46dab473991e511a182551be206f7a7891f80550aa6eec0",
+      "reason": "Identifies the tracks as being on the right side of the platform.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "02b3a5ec05942b9afe7ba6b78ac055258191f135fa0dfe0a992a98ac786d0da7",
+      "item_id": "a7320937c49a89f733c49e86a7a450eca9fce3ef7c283f752b38edde67e5f959",
+      "reason": "Reports two bell towers flanking the central facade.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "c20eb7a3b3e456d795713ff5b8f9ce1377cdc61a689548b30cd61eac7d3f1657",
+      "item_id": "aa63c0e5d381eeb84e6cd3c4aa30533e8903809e4f95c8aed64b70ca0699f200",
+      "reason": "Concludes that the target figure gaze direction cannot be determined; the leftward gaze described belongs to a different image.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "cfedcc6ee1a9618141da5308fe78e182d68c80586b4050b2c0432191edb3607a",
+      "item_id": "b7484f471c66685108a1a37a27cb9ac77738837e3a387cc6bb49596dcae5b0ba",
+      "reason": "Describes a triangular or gabled cross-section rather than an arched one.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "a2b2097d1c5bac184ac2bd2142e9bd90f76447ed28b78756e9135da8eee2c227",
+      "item_id": "bb6733c8b967ab13bc502ab48b7879078faf389eb44dae206f47f49d3f67c23d",
+      "reason": "Explicitly concludes that the evidence is insufficient to count the fully open yellow flowers.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "8fc637e74f0d296bb1255c078bb0260a9d35995e5cd44a491ead5f8b2754a505",
+      "item_id": "e5bfab3ad9000d846ac862ecb910eaece388fc62ef07f8316fc5bbb88de249b2",
+      "reason": "Describes a triangular cross-section rather than an arched one.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "fafeb5a087d9f78f73d4f74bb7e77b4390a3ce102be2c60096d54a78d730fd66",
+      "item_id": "e8d5ab24b279a26b57d567ce21f5b7b7121f0af49e523a2f7386e598e437a812",
+      "reason": "Explicitly states that the marked checkbox cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "90589c0d513f360162501bc0e3c3d5f79617f5d0344373625d228fc6fb26ca7b",
+      "item_id": "f5bd7f79906057850ac76d8dae7220a442c7f8fa1a1e94dc220e7b15a83dae85",
+      "reason": "Explicitly states that the target bag lining color cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "61ef30270b8f84ef8391f679fdcea4d3fba333aec8553436cdf6a18a53565eda",
+      "item_id": "fe3b5dceb47dfe0726f705325e9f70e6ef661df410763a7f90033d04a4ed67e2",
+      "reason": "Identifies the musical instrument as a saxophone.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "65fbc5fc32d7c7ca5a0a5c74d1f7f56cc6cdd722385c65012e590257ae927770",
+      "item_id": "ffede22324b8304cb2f06167571479e8a8bbbfce50d7647316be18ceead73f36",
+      "reason": "Explicitly states that the fabric lining color cannot be determined.",
+      "verdict": "no"
+    }
+  ]
+}

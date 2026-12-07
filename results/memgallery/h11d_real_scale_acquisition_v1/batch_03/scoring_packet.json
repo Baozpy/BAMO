@@ -1,0 +1,80 @@
+{
+  "answers": [
+    {
+      "answer": "For historical image i003, a clock face is visible on the front of the prominent tower slightly right of center. This detail adds to the historic charm and functionality of Edinburgh Castle, reflecting its long-standing role in the city's history. The presence of such features highlights the blend of utility and aesthetics characteristic of medieval architecture.",
+      "question": "For historical image i003, what circular feature is visible on the front of the prominent tower slightly right of center?",
+      "reference_answer": "A clock face.",
+      "response_id": "R001",
+      "scoring_key": [
+        "clock"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history and images, there is no information or visual evidence available for historical image ID `i003`. The available images correspond to IDs `i001`, `i002`, `i004`, and `i005`. Therefore, I cannot answer how many guest chairs are in front of the large desk in that specific image.",
+      "question": "For historical image i003, how many guest chairs are positioned in front of the large desk?",
+      "reference_answer": "Two.",
+      "response_id": "R002",
+      "scoring_key": [
+        "Two"
+      ]
+    },
+    {
+      "answer": "For historical image i006, most of the open ground in the courtyard is covered by a perfectly green lawn. This detail highlights the serene and elegant atmosphere of Holyrood Palace's courtyard.",
+      "question": "For historical image i006, what covers most of the open ground in the courtyard?",
+      "reference_answer": "Grass.",
+      "response_id": "R003",
+      "scoring_key": [
+        "Grass"
+      ]
+    },
+    {
+      "answer": "The flower-like structures above the leaves in historical image i005 are white. These structures are known as spathes, which are characteristic of peace lilies. They add to the plant's aesthetic appeal and contribute to its air-purifying qualities.",
+      "question": "For historical image i005, what color are the flower-like structures above the leaves?",
+      "reference_answer": "White.",
+      "response_id": "R004",
+      "scoring_key": [
+        "White"
+      ]
+    },
+    {
+      "answer": "Based on the provided images and conversation history, specifically referencing **i001** (the first image shown), the flying drone is located to the **left** of the standing person.",
+      "question": "For historical image i001, on which side of the standing person is the flying drone, as viewed in the image?",
+      "reference_answer": "Left.",
+      "response_id": "R005",
+      "scoring_key": [
+        "Left"
+      ]
+    },
+    {
+      "answer": "The sky behind the mounted apparatus in historical image i002 is blue.",
+      "question": "For historical image i002, what color is the sky behind the mounted apparatus?",
+      "reference_answer": "Blue.",
+      "response_id": "R006",
+      "scoring_key": [
+        "Blue"
+      ]
+    },
+    {
+      "answer": "Based on historical image i002, a small body of water, likely a pond or loch, is visible in the depression between the grassy slopes in the foreground. A path also appears to wind near it.",
+      "question": "For historical image i002, what is visible in the depression between the grassy slopes in the foreground?",
+      "reference_answer": "A body of water.",
+      "response_id": "R007",
+      "scoring_key": [
+        "water"
+      ]
+    },
+    {
+      "answer": "There is no evidence in the provided conversation or images to determine the number of guest chairs positioned in front of a large desk for historical image i003. The available information does not include details about this specific setup.",
+      "question": "For historical image i003, how many guest chairs are positioned in front of the large desk?",
+      "reference_answer": "Two.",
+      "response_id": "R008",
+      "scoring_key": [
+        "Two"
+      ]
+    }
+  ],
+  "batch": 3,
+  "packet_id": "b45bd81302fe1de348eb08329da6c9eb47abaaed795c622dc76983da10902911",
+  "protocol": "bamo-h11d-real-scale-acquisition-v1",
+  "scoring_rule": "Judge the single requested visual fact using the fixed reference and scoring key. yes: correct fact, including semantic paraphrases; no: wrong, absent, contradicted or explicitly insufficient answer; uncertain: genuinely ambiguous answer. Do not infer allocation or method. A single atomic fact is binary, with uncertain represented by [0,1]."
+}

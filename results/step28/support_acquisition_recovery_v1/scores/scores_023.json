@@ -1,0 +1,135 @@
+{
+  "batch": 23,
+  "independent_review": false,
+  "packet_sha256": "6c202a5f144ff1eb6b2f36e5cd281a75b3f4572e566890d91bcb759fbfa7bbac",
+  "protocol": "bamo-step28-support-execution-v1",
+  "reviewer": "ChatGPT semantic review (same model-assisted annotation and review workflow)",
+  "rows": [
+    {
+      "answer_sha256": "9c8b4bbbe657f1e2480d6e55272f69d1713b190da3f85ae7d955e07c47230d2e",
+      "item_id": "0712337e2a25e608e66207456ab13cd036aeab4359e054a2cf1584233ca2e298",
+      "reason": "Correctly identifies the object as an open book.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "60f6f0e6d027e812c93c7b5724fc6d8304331b2ca6250152e6b189e8d89ad011",
+      "item_id": "1a6d90000ca741fd2d5f9b27078a0f59b34764bac43f2e4b35a96da6bb42c25b",
+      "reason": "Identifies sunglasses; uncertainty about frame style is irrelevant.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "655eb6e02883d755138416488a9eb152997d79907f3b6fe1a0f27b26524fd208",
+      "item_id": "1c13b8897ec4401b8b438cc04f6ba35ae48c2a9f8d1dde28feccfeabf153e225",
+      "reason": "Mentions rectangular as a possibility but explicitly declines to determine the niche shape.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "c7d964fb8604e2d655af55a77f741a7492c64dfc51cb5d13beee5b0b1c7447cf",
+      "item_id": "287dc2db0ae6a9418a6abd814408fdec695ab861cb9f89978a5302189acd4d94",
+      "reason": "Correctly identifies the foreground dancers' boots as red.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "a9dce3fdfbd5d5fe7c2b36f5b819407100af2ceffecfbe9ef35a2a9da07b93a8",
+      "item_id": "4fb2363dc701052ae2367ef40c0820aba39eb5fea81fe9453affede1b6dd441d",
+      "reason": "Reports three makeup brushes rather than two.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "1fa7e4173864be9a8cfdad3f5530d5a523e5e228b5b6b2fdb7936d6486da1cc5",
+      "item_id": "51fcf35f6a9c23775e8465bdae054f6ccda9c4243aef65f45f6ff115df05bf2f",
+      "reason": "Correctly counts three openings in the specified arcade.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "7ec2666debe0f2cade031028a68b944cfd1fc7a7354d2c38e8eab5d727deef7d",
+      "item_id": "574c0604b63f502006fe7f4bd701f3acf8a547c7649df60ffd7701baafa07fbf",
+      "reason": "Explicitly reports insufficient evidence and does not identify a paintbrush.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "3e6c3b641c03ed1afb6c624e8344d5b9c2075325b6fd92b0d854ff3d4cf7d192",
+      "item_id": "65e18742ff0d3a4b8f9b77d09afe70374d487ec41e9d072a2af683fb73c0ec98",
+      "reason": "Identifies shell-like roof forms, an accepted equivalent of curved sails.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "30e52b06ac0ac87b694778449286e5ad21e0f870976ff19a4e55fb9dc7ed2d9e",
+      "item_id": "662996f44487adb32d2f8973d8ebd8845ed0cefc525ef2f8065ebbd9184afcc1",
+      "reason": "Explicitly reports insufficient evidence and supplies no surface color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "38990505b768e19b675f00ff46d4ae836a2342e77bdb5758f8b292816f418c45",
+      "item_id": "70d33bd47a2065fad1a54353d2dfcae64853f6a62f5eeae8588658ebf29a0ce4",
+      "reason": "Explicitly declines to identify the window shape.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "59484e2e5d60ce2592b2851449d12928b543f59ecea8c8e4bd5730df2cd81667",
+      "item_id": "8f62937fa2c796b1067c90fcf76720f783913224970d8c342d4b5d504704f17c",
+      "reason": "Correctly identifies the leaf margins as curly or ruffled.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "f3db8ae7e7b4d24994c5bbd848d0d4368808bfc183888c21deb023ff4aebaf37",
+      "item_id": "b4994d598c8835179e6b190d844021e4fd7e3351b8404e2d3e904119eb17ab95",
+      "reason": "Correctly reports the number 40.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "26c60b24c514c639bb27bac68b4ef71e91af6f11aa078396654af480a912a9ea",
+      "item_id": "b5a8e4840128fce074543d0d08cea1a44408f06b12782d6a9ebc5d988340b718",
+      "reason": "Correctly identifies the object beside the palette as a paintbrush.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "cb07b0167300f146e718f5e6bc963ddb7627051c35c361e2d58eb68b8c28bbf9",
+      "item_id": "cdff0ba9fc41c2ad93f8ba2d8ab13f4d32f5920e16c08415eed7262da50578d0",
+      "reason": "Explicitly identifies the roof as red, matching the reference; terracotta is an additional qualifier.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "a897273930955f86b6e821062ecf246fd5fbd0b78a28fd830237d8e614d32a6d",
+      "item_id": "d66fbfa921b544cee9d32505559e9abd0f18c3e17f85c563b22cc8976b64a4d5",
+      "reason": "Does not provide the color of the dancers' boots.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "3d7f3bf6c64a3e53634ae066a3d10d97384d7db41ab98f397dbd22450b00b3cb",
+      "item_id": "e26fa49418973e943e96d6e226cd4c1b3dee1f6401ad28bb72389beed89ee505",
+      "reason": "Explicitly reports insufficient evidence and supplies no stripe direction.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "ac74374515c623563daba079bb9fd7d2b70acf4e2a5361cddc0cf6c85d876f6c",
+      "item_id": "e7f217e33d1211616c619f4429905664dc38a65ee23e15770be992a2de896eff",
+      "reason": "Identifies the implement as an oar, matching the requested object despite uncertainty about its side.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "4e23be6f92163aa70b586f11111e94b796b99ff97562210075c81171e2b7f896",
+      "item_id": "ec927818fbbc80b7162a13081c47079a742328fd99a44c45917e1053127c6fb0",
+      "reason": "Reports rounded toe ends and explicitly denies the correct pointed shape.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "e2cd5d8327462ebbf362a908c666373aa91821472ee0ac355199afaa06711071",
+      "item_id": "f19f00a0a90c207ca9b654667f2694b6f7671a9590b46cac9073e0987b7a2e0f",
+      "reason": "Correctly reports the year 2005.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "ece86bc509bb5d37b48fa0459084b4c8380f610eecbe03508a4ff3223ce6aa79",
+      "item_id": "f59da04813028a6d6eb8490ea190df3f4701e482c9423875bd53188b0303360d",
+      "reason": "Correctly identifies the uppermost headdress band as blue.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "889b08664f5467c6e57c1b700eecd58f9c99a1163983d5ae600f74f28729a1d3",
+      "item_id": "fcddd7196326bcfc266046800a1648fe4513bd11f48993df80351e32ab12ebde",
+      "reason": "Correctly identifies gills, also called lamellae.",
+      "verdict": "yes"
+    }
+  ]
+}

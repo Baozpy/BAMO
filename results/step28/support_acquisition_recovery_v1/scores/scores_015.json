@@ -1,0 +1,21 @@
+{
+  "batch": 15,
+  "independent_review": false,
+  "packet_sha256": "214cd952c9edd02e30b617a1d35274d4bc2e3a6cee06157bfe9044b56e24b16c",
+  "protocol": "bamo-step28-support-execution-v1",
+  "reviewer": "ChatGPT semantic review (same model-assisted annotation and review workflow)",
+  "rows": [
+    {
+      "answer_sha256": "f7a48ae33c4462da128cfe76a99dbe296ef93e33a026aebe566f7871a84c5b84",
+      "item_id": "71aa79c4ed16566438f8da7d45c428e8af7889bd48067c857697fa5ac3f6e72d",
+      "reason": "Explicitly states that the evidence is insufficient to count the requested arched openings and provides no count.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "26c60b24c514c639bb27bac68b4ef71e91af6f11aa078396654af480a912a9ea",
+      "item_id": "a9a9d7fca8fad42afa5586e84030993cb840bebae7c91380583a5f62165db8aa",
+      "reason": "Identifies the object in the hand next to the palette as a paintbrush, matching the reference.",
+      "verdict": "yes"
+    }
+  ]
+}

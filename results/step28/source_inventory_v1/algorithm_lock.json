@@ -1,0 +1,20 @@
+{
+  "implementation_pins": {
+    "bamo/policies/budget_allocator.py": "82d0f4d93163f1ac3955d5a8ca20159bb4697ea6fd9c1b5eaea35585f165d39d",
+    "bamo/policies/counterfactual_acquisition.py": "252e19b3faf7ed21af354e14aff8ce35ab3e201ff6f15f6a7619786ca30b99bb",
+    "bamo/policies/reference_certificate.py": "f667b4accd2b2874fdc81efa8599b4aaf2128ed15647f1743883ab24e9f530f4",
+    "bamo/policies/utility_proposal.py": "c3a3ed6a63cfcff9242468778cf3481ff36ae4cce3130de86acb2bc2f0166871",
+    "experiments/memgallery/h11/benchmark_h11d_scalable_certificate.py": "881fc37c235eb52042ec0a70b2eef7150a57be1837750bb99d4d4c9dbe41cc31",
+    "experiments/memgallery/h11/replay_h11_certificate_acquisition.py": "49f3cf23391cf2353d1f266df3b6e8c8b9305f55710ef94386f02b47d74c7d27",
+    "experiments/memgallery/h11/replay_h11c_coupled_acquisition.py": "33308b94408e5318d4e23749ad7f9a8cc09353227b27c4663086546b2ef2d203",
+    "experiments/memgallery/step27/replay_step27b_ablation.py": "4b95b56cb8a349ddac4cceca68bd6102c2bd4de625e61d85871d7b1cfeb336d3",
+    "experiments/memgallery/step27/replay_step27b_allocator.py": "3807851df2bd58ce88387e6f1b02ddb4c6c83ddf7811bff08298225a9fb4cd25"
+  },
+  "model_calls_authorized": 0,
+  "primary_rho": 0.5,
+  "protocol": "bamo-step28-source-inventory-v1",
+  "reward_calls_authorized": 0,
+  "scope": "Algorithm freeze only; no independent cohort locked.",
+  "step27b_manifest_sha256": "4a1361b8a08f135a4e1f774f284d65ff00db00baca6ec5af5ff4b510bd57800b",
+  "step27b_summary_sha256": "c0abddcc14586499c6f99121aa192660d9be390a35f769407677a91a6038a43f"
+}

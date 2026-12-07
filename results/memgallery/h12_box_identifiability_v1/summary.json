@@ -1,0 +1,41 @@
+{
+  "archive_manifest_sha256": "8e9dd2f234c29da464ae91166d75cf61f9083bce98138230782a357cc0a5c829",
+  "archive_summary_sha256": "572061c818ffa992ce9b86012998df5164ef04af7c2754a666ef1fea081ff3ea",
+  "context_certified": false,
+  "full_budget_audit": true,
+  "macro": {
+    "active_witness": {
+      "certificate_auc": 0.7293583312933685,
+      "final": 0.6785330554834352,
+      "initial": 0.862526367863107
+    },
+    "coupled_expected_shared": {
+      "certificate_auc": 0.7175824540156841,
+      "final": 0.6649645198214775,
+      "initial": 0.862526367863107
+    },
+    "random": {
+      "certificate_auc": 0.8590114957882764,
+      "final": 0.824330435100115,
+      "initial": 0.862526367863107
+    },
+    "singleton_priority": {
+      "certificate_auc": 0.7627817880525772,
+      "final": 0.7241861542005911,
+      "initial": 0.862526367863107
+    }
+  },
+  "manifest_files": 147,
+  "model_calls": 0,
+  "physical_records": 117,
+  "prefix_checks": 86616,
+  "prefix_max_abs_error": 0.0,
+  "prior_round_cache_hits": 12,
+  "repeated_answer_instances": 15,
+  "reward_calls": 0,
+  "same_round_duplicate_calls": 12,
+  "scope": "Finite support interval-box obstruction; no future-task transfer certificate.",
+  "status": "box_identifiability_audit_complete",
+  "terminal_checks": 108,
+  "terminal_max_abs_error": 0.0
+}

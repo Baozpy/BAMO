@@ -1,0 +1,33 @@
+{
+  "algorithm_lock_sha256": "b78664561caf5a171e3f3d4412a5a7057c36f7e5a610bc165feb69bccb8b50eb",
+  "budget_rule": "D+floor((L-D)/2), L, L+floor((M-L)/2); equal weights; D/L/M denote full quality endpoint byte costs",
+  "call_rule": "3q paid common anchors, min(8, eligible nonanchor cells) extra per method; shared physical cache only after each method selects its own cell. Logical calls charged per method.",
+  "context_certified": false,
+  "media_manifest_sha256": "8936270e5ef85119ea1989b4ca8a80282c96aea558019d9de76f107048be6dda",
+  "methods": [
+    "random",
+    "active_witness",
+    "coupled_expected_shared",
+    "exploration_only",
+    "reference_directed"
+  ],
+  "model": "qwen3.5:27b",
+  "model_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+  "num_ctx": 32768,
+  "num_predict": 512,
+  "official_qa_fields_used": 0,
+  "official_rule": "Official QA isolated until ALL allocation decisions locked. Evaluate final gated and paired ungated decisions plus coverage reference, deduplicate identical allocations within episode; no full heldout oracle claim. Final scoring protocol to be locked before any reward call.",
+  "protocol": "bamo-step28-cohort-v1",
+  "reference_margin": 1e-08,
+  "report_manifest_sha256": "132ac930a2b3d09cc78d94a2611cc352621a4525abb4d5d28116fb6e3b31d215",
+  "reward_calls_authorized": 0,
+  "rho": 0.5,
+  "script_sha256": "95dfc5b5ed8b42778c36e3395130092a2a98f7795f8bceee41b30a34f3426727",
+  "seed": 2026,
+  "selection_rule": "One minimum SHA256(seed|history_sha256) per raw-or-RGB overlap component; no replacement after annotation gate.",
+  "selection_seed": "BAMO-STEP28-COMPONENT-2026-12-05-v1",
+  "source_revision": "b9ec71b0a22dc36f08c28b51e4cdaf9979213a68",
+  "support_rule": "One atomic fact per distinct image, all slots must pass semantic review before reward authorization; no replacement. Independent reviewer status must be recorded.",
+  "temperature": 0,
+  "think": false
+}

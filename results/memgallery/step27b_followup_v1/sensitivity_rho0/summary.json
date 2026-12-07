@@ -1,0 +1,89 @@
+{
+  "status": "step27b_sensitivity_complete",
+  "protocol": "bamo-step27b-ablation-v1",
+  "pins": {
+    "bamo/policies/budget_allocator.py": "82d0f4d93163f1ac3955d5a8ca20159bb4697ea6fd9c1b5eaea35585f165d39d",
+    "bamo/policies/utility_proposal.py": "c3a3ed6a63cfcff9242468778cf3481ff36ae4cce3130de86acb2bc2f0166871",
+    "bamo/policies/counterfactual_acquisition.py": "252e19b3faf7ed21af354e14aff8ce35ab3e201ff6f15f6a7619786ca30b99bb",
+    "bamo/policies/reference_certificate.py": "f667b4accd2b2874fdc81efa8599b4aaf2128ed15647f1743883ab24e9f530f4",
+    "experiments/memgallery/h11/replay_h11_certificate_acquisition.py": "49f3cf23391cf2353d1f266df3b6e8c8b9305f55710ef94386f02b47d74c7d27",
+    "experiments/memgallery/h11/replay_h11c_coupled_acquisition.py": "33308b94408e5318d4e23749ad7f9a8cc09353227b27c4663086546b2ef2d203",
+    "experiments/memgallery/h11/benchmark_h11d_scalable_certificate.py": "881fc37c235eb52042ec0a70b2eef7150a57be1837750bb99d4d4c9dbe41cc31"
+  },
+  "script_sha256": "4b95b56cb8a349ddac4cceca68bd6102c2bd4de625e61d85871d7b1cfeb336d3",
+  "rhos": [
+    0.0
+  ],
+  "random_seeds": 20,
+  "episodes": 5,
+  "acquisition_runs": 120,
+  "trajectory_rows": 7632,
+  "budget_rows": 129600,
+  "logical_replay_calls": 3360,
+  "model_calls": 0,
+  "inventory": [
+    {
+      "rho": 0.0,
+      "episode": "h9ep01",
+      "anchors": 12,
+      "eligible_extra": 20,
+      "excluded_zero_weight_extra": 4,
+      "budget_nodes": 9
+    },
+    {
+      "rho": 0.0,
+      "episode": "h9ep02",
+      "anchors": 6,
+      "eligible_extra": 46,
+      "excluded_zero_weight_extra": 2,
+      "budget_nodes": 27
+    },
+    {
+      "rho": 0.0,
+      "episode": "h9ep03",
+      "anchors": 9,
+      "eligible_extra": 15,
+      "excluded_zero_weight_extra": 3,
+      "budget_nodes": 9
+    },
+    {
+      "rho": 0.0,
+      "episode": "h9ep04",
+      "anchors": 3,
+      "eligible_extra": 5,
+      "excluded_zero_weight_extra": 1,
+      "budget_nodes": 9
+    },
+    {
+      "rho": 0.0,
+      "episode": "h9ep05",
+      "anchors": 9,
+      "eligible_extra": 15,
+      "excluded_zero_weight_extra": 3,
+      "budget_nodes": 9
+    }
+  ],
+  "primary_auc": [],
+  "primary_final": [],
+  "scope": "Post-hoc H9 development only; no H12 or 26D reads; no population guarantee.",
+  "limits": [
+    "Full reward intervals are evaluation-only except reserved cells. Midpoint regret is a descriptive point estimate; improvement_lower and excess_upper use full observed interval box.",
+    "Same certified and ungated policies evaluated on each acquisition trace; fixed reference has no acquisition requirement, timing/calls shown for its paired trace only.",
+    "Acquisition excludes unobserved cells feasible only at the zero-weight terminal budget. Terminal decisions reported, not included in byte-weighted AUC.",
+    "H11 selectors rerun on matched eligible sets, not copied historical traces; fixed anchor prior for coupled baseline.",
+    "AUC integrates additional-call fraction with paid anchors reported separately; equal episode macro after averaging random seeds; 5 development episodes, no inferential claim.",
+    "Policy view and request timings separated; evaluator time excluded, historical baseline implementation not optimized to same extent; no speedup claim.",
+    "Exploration-only removes directed lookahead; all other policies unchanged.",
+    "No retuning or selection of primary rho. Existing rho=.5 primary results not recomputed."
+  ],
+  "primary_script_sha256": "3807851df2bd58ce88387e6f1b02ddb4c6c83ddf7811bff08298225a9fb4cd25",
+  "primary_manifest_sha256": "ca0ad218c5c644c36a87ea2a3dc2426a8f7812db8ac6e8ad25a4e7a63c2a3335",
+  "primary_summary_sha256": "bff72ce915160364575d17e15caf8ea7ced8bcc3d9841a10b72dd62c6b54fc4b",
+  "methods": [
+    "random",
+    "active_witness",
+    "coupled_expected_shared",
+    "reference_directed",
+    "exploration_only"
+  ]
+}

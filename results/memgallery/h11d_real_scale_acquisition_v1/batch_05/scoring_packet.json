@@ -1,0 +1,98 @@
+{
+  "answers": [
+    {
+      "answer": "Based on the provided images, historical image **i002** shows a mounted apparatus against a clear, bright **blue** sky.",
+      "question": "For historical image i002, what color is the sky behind the mounted apparatus?",
+      "reference_answer": "Blue.",
+      "response_id": "R001",
+      "scoring_key": [
+        "Blue"
+      ]
+    },
+    {
+      "answer": "Based on the provided images and conversation history, specifically looking at **i003** (the second image shown), the illuminated strip on the face of the robot-like figure is **blue**.",
+      "question": "For historical image i003, what color is the illuminated strip on the face of the robot-like figure?",
+      "reference_answer": "Blue.",
+      "response_id": "R002",
+      "scoring_key": [
+        "Blue"
+      ]
+    },
+    {
+      "answer": "There are two guest chairs positioned in front of the large desk in historical image i003.",
+      "question": "For historical image i003, how many guest chairs are positioned in front of the large desk?",
+      "reference_answer": "Two.",
+      "response_id": "R003",
+      "scoring_key": [
+        "Two"
+      ]
+    },
+    {
+      "answer": "The terrain directly beneath the elevated stone building in historical image i005 is grassy. The image shows a sloping green hillside supporting the structure, indicating natural vegetation rather than paved or rocky ground.",
+      "question": "For historical image i005, what type of terrain is directly beneath the elevated stone building?",
+      "reference_answer": "A rocky hill.",
+      "response_id": "R004",
+      "scoring_key": [
+        "rocky"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in image i001, the flying drone is located to the **left** of the standing person.",
+      "question": "For historical image i001, on which side of the standing person is the flying drone, as viewed in the image?",
+      "reference_answer": "Left.",
+      "response_id": "R005",
+      "scoring_key": [
+        "Left"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in image **i002**, a small body of water, likely a pond or loch, is visible in the depression between the grassy slopes in the foreground.",
+      "question": "For historical image i002, what is visible in the depression between the grassy slopes in the foreground?",
+      "reference_answer": "A body of water.",
+      "response_id": "R006",
+      "scoring_key": [
+        "water"
+      ]
+    },
+    {
+      "answer": "For historical image i006, most of the open ground in the courtyard is covered by a perfectly green lawn. This detail was highlighted as particularly striking for its quiet and sunlit appearance.",
+      "question": "For historical image i006, what covers most of the open ground in the courtyard?",
+      "reference_answer": "Grass.",
+      "response_id": "R007",
+      "scoring_key": [
+        "Grass"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in image i001, there is a large, patterned area rug placed directly underneath the central desk and the surrounding seating area. The rug features a geometric or abstract design with various shades of grey, black, and white.",
+      "question": "For historical image i001, what floor covering is underneath the central desk?",
+      "reference_answer": "A rug.",
+      "response_id": "R008",
+      "scoring_key": [
+        "rug"
+      ]
+    },
+    {
+      "answer": "Based on historical image i005, the flower-like structures (spathes) above the leaves of the peace lily are white.",
+      "question": "For historical image i005, what color are the flower-like structures above the leaves?",
+      "reference_answer": "White.",
+      "response_id": "R009",
+      "scoring_key": [
+        "White"
+      ]
+    },
+    {
+      "answer": "The provided text does not contain information about the position of the chair footrest relative to the seat for historical image i002. The conversation discusses general features of office chairs but does not specify details about a particular chair's footrest in relation to its seat based on the available images or descriptions.",
+      "question": "For historical image i002, what is the position of the chair footrest relative to the seat?",
+      "reference_answer": "Extended outward.",
+      "response_id": "R010",
+      "scoring_key": [
+        "Extended"
+      ]
+    }
+  ],
+  "batch": 5,
+  "packet_id": "db86ab9cb2b49350ecd9f7e9cd1ffd303a90c23fcf4ee1b68c9050ba1f2bae9c",
+  "protocol": "bamo-h11d-real-scale-acquisition-v1",
+  "scoring_rule": "Judge the single requested visual fact using the fixed reference and scoring key. yes: correct fact, including semantic paraphrases; no: wrong, absent, contradicted or explicitly insufficient answer; uncertain: genuinely ambiguous answer. Do not infer allocation or method. A single atomic fact is binary, with uncertain represented by [0,1]."
+}

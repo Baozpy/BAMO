@@ -1,0 +1,147 @@
+{
+  "batch": 16,
+  "independent_review": false,
+  "packet_sha256": "a661ee03bbc95470ba8a0e091e887c73b77b3e60128c88e7e7dce3d63222abb0",
+  "protocol": "bamo-step28-support-execution-v1",
+  "reviewer": "ChatGPT semantic review (same model-assisted annotation and review workflow)",
+  "rows": [
+    {
+      "answer_sha256": "27dfd25560976b80e5406808e325bf482de88287d70b3abab4a8a295cd04ba3d",
+      "item_id": "03d6ea5d89351dd6af62c6e7ebc840fc440ab7d2e0f42ff095bc864d4e412566",
+      "reason": "Explicitly states that the footwear type cannot be determined because the target image is absent.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "f621c8ebed261721f4e797418d32b5c99bb46b34f9bc54b2d8d6c85f274053a9",
+      "item_id": "1c3a0845e9a5073cd20532b6b1b55f265603cc9f8cb00fce26d785c7bdf84745",
+      "reason": "Identifies a needle or spire rather than a feather.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "eecacd8a33d7c622cd97727e499a9025c58dbda9d66c7dda11be573c8e9f1446",
+      "item_id": "1cc7ac59f7046b6b26eab4e58e8414ba7d339c372586a1a62caada6f388d8465",
+      "reason": "Identifies the open flowers as purple, consistent with the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "3543771c0fe432e6c33e02f0294375e052534cd6257f6201c586ffc8f3af2ef2",
+      "item_id": "247ca8f78a00cfe6056b93fbe28e4d91f015592b92f791b55123897bcbf57f01",
+      "reason": "Explicitly states that the material growing between the paving blocks cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "2b4d7f1122a523a0ff910e9ce123b8d65842fb90c5581236a2efeb6b970ccacd",
+      "item_id": "265de354efe500390e8d63bfb80d99df60245ead847bc94541757d8516862f02",
+      "reason": "Explicitly states that the color of the requested car cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "957ece1506f47cee151aa288c0eb59f7d0f56be31b1f49e10e14a88d4851db0d",
+      "item_id": "39cf09ed95c91c671fc4f45294b05e4d0c7b75b8cd94c8284a8b91bb0395f68d",
+      "reason": "Explicitly states that the number of ships in the target image cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "336e8d357114ec676da27fda336ad52dc514c86f3a4c21d4be0dd0c7a3de6bdf",
+      "item_id": "3a009ab5ef4ec33b41d6d71902b95bc0c69566ab6d222b889edb6f86952d1249",
+      "reason": "States that the evidence is insufficient to identify the protruding headpiece detail.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "6f590544c22b39388f287c2f98ea56151d23ca65a9cee0f94c0cee9d4784bbdc",
+      "item_id": "55f86c9afdd61b885c03eff913a0a0cbb9008a1a8feaca5d0a495a4ab5c45619",
+      "reason": "Explicitly states that the color of the wing-cover spots cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "d93b20ec50e2fea663a495063ad204bbed13907990c687da8781777ea228654d",
+      "item_id": "63c63ad15509292916be1d9b726349e945209d2061d9db0efbfb76637e648183",
+      "reason": "Explicitly states that the direction of the bird in the target image cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "1989d94cc63bf8059a6342b97cc550790817b0850919ec810c72ab61631dbda5",
+      "item_id": "6e29fb62d53bf89695782a18f440c05e43b88e11e1e6a2fa4929706793bfe500",
+      "reason": "Explicitly states that the requested sail color cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "eefcfc2da1c86270e1afa9fa15b9ed9ea26afd1512da270a08bee6551fa1a271",
+      "item_id": "6e8d3cf03830bed0c841f92c8bff78a8bb2c8f3157c12313298746d81e03ed85",
+      "reason": "Identifies the large billowing sail on the left as blue.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "17a28385f4f46777a619a2866d7c2409566602e83e3e2194dcde5cf454b2269b",
+      "item_id": "754d10809dd898635e7756d04d803a1deaa2b4685ced82be167e16838e802572",
+      "reason": "Identifies the flowers as lavender, an accepted shade of purple.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "10568d3c842e721e455eabb2d65e2a49244028f3d7057d6021c970233bed9f9e",
+      "item_id": "811fd542fbf0d0a679cfff06e1ba2ab4e4684725f5cb7621f6c580f6719879d3",
+      "reason": "Explicitly states that the direction of the bird cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "0cbdd391da20b4ae6d95c72acdca1eed91e2979deb654447238c755d3de855b7",
+      "item_id": "9368ac0a43fffcb6eae12e00e05dddd62b80df555797d00094306d713f67f441",
+      "reason": "Identifies the car behind the white car on the right as red.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "ffeb7209fcdf7633ea089bc987238222b0b07cc89055c88a7bb2e3f8fa660617",
+      "item_id": "a3205c56efac3e1463b49d9441cd468c05759ae743208cc269c4264e4f9b8344",
+      "reason": "Explicitly states that the padlock shackle color cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "0a58372525eedaa4d2d0a8945f680330c7edcf0040f14a24ce1701d45e173d5e",
+      "item_id": "a87bcc65a62dceec0bad63692c8622cd6f4a22fd5a96a42b619883d2883ed7f4",
+      "reason": "States that the required visual evidence is missing and does not identify the object held in front of the waist.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "150e44d2038d3287dbab5945494c32e535ea1aa53f6bc7e301c90cbc3b0c0120",
+      "item_id": "aa28b19e54308a4f2ca4983ae2ed8c04d10e375654737635147b28f6b1906c5e",
+      "reason": "Identifies the car behind the white car on the right as red.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "f4d0611507cf1aa7d3172349b6bbb2df40dab55277f8fa97a77e76697bd4dc4e",
+      "item_id": "b40598c1246363a8af9d9dfe816b0223ded4c2cadfa63f63c80c5d2bc8762584",
+      "reason": "Identifies the curved shackle as silver, consistent with the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "36bad16e75740164d091928a8af02b1bf4f086dc7becb9f1833e70962f26db14",
+      "item_id": "b5513e77ce99a470eae71079e2ade614d3cf84faee0ac5f6c206b18b1b360c42",
+      "reason": "Identifies the leaf margins as toothed or serrated, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "01dcf10814eb67f094b267b751c188b976f1e7127b22e750a576ac9ae5dc1b85",
+      "item_id": "c41433a647fc4d9905efe8ec12151274b2f9d337b58410e61ca1af3ecbf024f5",
+      "reason": "Reports one large ship instead of two.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "eedcd74a865666661c5d4c96189808054ac015c198c6373a0e26d305b443de29",
+      "item_id": "e8d95cc6c72cd40bb59835491db91695253084fe77769489c2dc5040af79c4b4",
+      "reason": "Explicitly states that the number of ships cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "625c31d6d18afe2bc5e55ebc08305b9f7a56beab36bbc88815c4279e3b6e1d7f",
+      "item_id": "f4f73d7600a9c2343cd7835c573586af79b70aa55911a748b808d5a6a91a47b6",
+      "reason": "Identifies a needle or sharp spike rather than a feather.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "af397a8d2fa19b59da32a3db27988862269a77fbd49e6d2cf927817989b1ff1f",
+      "item_id": "fb0655b3097ca82848fda9399b9a7fb410f26754acf691161e9ec9fe966693a8",
+      "reason": "Identifies the predominant basket color as white; the lighting qualification does not change the answer.",
+      "verdict": "yes"
+    }
+  ]
+}

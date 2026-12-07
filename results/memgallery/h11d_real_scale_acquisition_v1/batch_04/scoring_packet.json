@@ -1,0 +1,80 @@
+{
+  "answers": [
+    {
+      "answer": "The planter in image i004 appears to be a light color, possibly white or cream, which contrasts with the dark green foliage of the ZZ plant. This makes the planter seem brighter compared to the darker leaves. The brightness difference highlights the plant's glossy texture and vibrant color.",
+      "question": "For historical image i004, how does the brightness of the planter compare with that of the foliage?",
+      "reference_answer": "Lighter.",
+      "response_id": "R001",
+      "scoring_key": [
+        "Lighter"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in image i001, the large exposed rock face is located on the **right** side of the image.",
+      "question": "For historical image i001, on which side of the image is the large exposed rock face?",
+      "reference_answer": "Right.",
+      "response_id": "R002",
+      "scoring_key": [
+        "Right"
+      ]
+    },
+    {
+      "answer": "The sky behind the mounted apparatus in historical image i002 appears to be a pale, hazy yellow or beige, consistent with a dusty or overcast desert environment.",
+      "question": "For historical image i002, what color is the sky behind the mounted apparatus?",
+      "reference_answer": "Blue.",
+      "response_id": "R003",
+      "scoring_key": [
+        "Blue"
+      ]
+    },
+    {
+      "answer": "For historical image i006, most of the open ground in the courtyard is covered by a perfectly green lawn. This detail highlights the serene and elegant atmosphere of Holyrood Palace's courtyard.",
+      "question": "For historical image i006, what covers most of the open ground in the courtyard?",
+      "reference_answer": "Grass.",
+      "response_id": "R004",
+      "scoring_key": [
+        "Grass"
+      ]
+    },
+    {
+      "answer": "Based on the provided images, there are **three** guest chairs positioned in front of the large desk in image **i003**.",
+      "question": "For historical image i003, how many guest chairs are positioned in front of the large desk?",
+      "reference_answer": "Two.",
+      "response_id": "R005",
+      "scoring_key": [
+        "Two"
+      ]
+    },
+    {
+      "answer": "The provided conversation and images do not contain information about an \"illuminated strip\" or a \"robot-like figure\" in historical image i003. Therefore, I cannot answer this question based on the available evidence.",
+      "question": "For historical image i003, what color is the illuminated strip on the face of the robot-like figure?",
+      "reference_answer": "Blue.",
+      "response_id": "R006",
+      "scoring_key": [
+        "Blue"
+      ]
+    },
+    {
+      "answer": "The flower-like structures above the leaves in historical image i005 are white. These structures are known as spathes, which are characteristic of peace lilies. They add to the plant's aesthetic appeal and contribute to its air-purifying qualities.",
+      "question": "For historical image i005, what color are the flower-like structures above the leaves?",
+      "reference_answer": "White.",
+      "response_id": "R007",
+      "scoring_key": [
+        "White"
+      ]
+    },
+    {
+      "answer": "The sky behind the mounted apparatus in image i002 is blue.",
+      "question": "For historical image i002, what color is the sky behind the mounted apparatus?",
+      "reference_answer": "Blue.",
+      "response_id": "R008",
+      "scoring_key": [
+        "Blue"
+      ]
+    }
+  ],
+  "batch": 4,
+  "packet_id": "3d8e68a696d84dceffdc596983234b10d8a7d7254d7e0e9dbb08700e30f85414",
+  "protocol": "bamo-h11d-real-scale-acquisition-v1",
+  "scoring_rule": "Judge the single requested visual fact using the fixed reference and scoring key. yes: correct fact, including semantic paraphrases; no: wrong, absent, contradicted or explicitly insufficient answer; uncertain: genuinely ambiguous answer. Do not infer allocation or method. A single atomic fact is binary, with uncertain represented by [0,1]."
+}

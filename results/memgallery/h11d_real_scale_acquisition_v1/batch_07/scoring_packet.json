@@ -1,0 +1,107 @@
+{
+  "answers": [
+    {
+      "answer": "The large exposed rock face in historical image i001 is on the left side of the image.",
+      "question": "For historical image i001, on which side of the image is the large exposed rock face?",
+      "reference_answer": "Right.",
+      "response_id": "R001",
+      "scoring_key": [
+        "Right"
+      ]
+    },
+    {
+      "answer": "The provided conversation and images do not contain information about the floor covering under the desk in image i001. The available images (i002, i004, i005) show a recliner on a rug and two potted plants, but none depict the desk from i001 or its surroundings. Therefore, I cannot answer this question based on the given information.",
+      "question": "For historical image i001, what floor covering is underneath the central desk?",
+      "reference_answer": "A rug.",
+      "response_id": "R002",
+      "scoring_key": [
+        "rug"
+      ]
+    },
+    {
+      "answer": "Based on the provided images and conversation history, specifically looking at **i003**, the robot-like figure has a distinct **blue** illuminated strip across its face/visor area.",
+      "question": "For historical image i003, what color is the illuminated strip on the face of the robot-like figure?",
+      "reference_answer": "Blue.",
+      "response_id": "R003",
+      "scoring_key": [
+        "Blue"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence provided for historical image ID **i002**, a small body of water, appearing to be a pond or pool, is visible in the depression between the grassy slopes in the foreground.",
+      "question": "For historical image i002, what is visible in the depression between the grassy slopes in the foreground?",
+      "reference_answer": "A body of water.",
+      "response_id": "R004",
+      "scoring_key": [
+        "water"
+      ]
+    },
+    {
+      "answer": "Based on the provided image (i001), the flying drone is located to the **left** of the standing person.",
+      "question": "For historical image i001, on which side of the standing person is the flying drone, as viewed in the image?",
+      "reference_answer": "Left.",
+      "response_id": "R005",
+      "scoring_key": [
+        "Left"
+      ]
+    },
+    {
+      "answer": "The provided information does not contain sufficient evidence to answer the evaluation question about the position of the chair footrest relative to the seat in historical image i002. The conversation discusses office chairs and their features but does not describe specific details of any particular chair shown in an image, including the presence or position of a footrest.",
+      "question": "For historical image i002, what is the position of the chair footrest relative to the seat?",
+      "reference_answer": "Extended outward.",
+      "response_id": "R006",
+      "scoring_key": [
+        "Extended"
+      ]
+    },
+    {
+      "answer": "Based on the conversation in Round r009, the user describes the courtyard lawn as \"perfectly green.\" Therefore, grass covers most of the open ground in the courtyard shown in image i006.",
+      "question": "For historical image i006, what covers most of the open ground in the courtyard?",
+      "reference_answer": "Grass.",
+      "response_id": "R007",
+      "scoring_key": [
+        "Grass"
+      ]
+    },
+    {
+      "answer": "The provided information does not include details about the floor covering under the desk in historical image i001. Therefore, I cannot answer this question based on the available data.",
+      "question": "For historical image i001, what floor covering is underneath the central desk?",
+      "reference_answer": "A rug.",
+      "response_id": "R008",
+      "scoring_key": [
+        "rug"
+      ]
+    },
+    {
+      "answer": "The provided conversation and images do not contain information about the color of the sky behind the mounted apparatus in historical image i002. Therefore, I cannot answer this question based on the available evidence.",
+      "question": "For historical image i002, what color is the sky behind the mounted apparatus?",
+      "reference_answer": "Blue.",
+      "response_id": "R009",
+      "scoring_key": [
+        "Blue"
+      ]
+    },
+    {
+      "answer": "The provided conversation and images do not include visual details of historical image i002 or its background. Therefore, I cannot determine the color of the sky behind the mounted apparatus in that image.",
+      "question": "For historical image i002, what color is the sky behind the mounted apparatus?",
+      "reference_answer": "Blue.",
+      "response_id": "R010",
+      "scoring_key": [
+        "Blue"
+      ]
+    },
+    {
+      "answer": "Based on historical image i005, the flower-like structures (spathes) above the leaves of the peace lily are white.",
+      "question": "For historical image i005, what color are the flower-like structures above the leaves?",
+      "reference_answer": "White.",
+      "response_id": "R011",
+      "scoring_key": [
+        "White"
+      ]
+    }
+  ],
+  "batch": 7,
+  "packet_id": "002fc3adfa6aa63d8abff2376467a7a2b76e275e04594dfe3c70a7d6cf022460",
+  "protocol": "bamo-h11d-real-scale-acquisition-v1",
+  "scoring_rule": "Judge the single requested visual fact using the fixed reference and scoring key. yes: correct fact, including semantic paraphrases; no: wrong, absent, contradicted or explicitly insufficient answer; uncertain: genuinely ambiguous answer. Do not infer allocation or method. A single atomic fact is binary, with uncertain represented by [0,1]."
+}

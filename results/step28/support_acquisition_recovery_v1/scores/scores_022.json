@@ -1,0 +1,153 @@
+{
+  "batch": 22,
+  "independent_review": false,
+  "packet_sha256": "b20411e1b9cd00393473074d12affcde6e440bc54b17d584dec37e055ec536a0",
+  "protocol": "bamo-step28-support-execution-v1",
+  "reviewer": "ChatGPT semantic review (same model-assisted annotation and review workflow)",
+  "rows": [
+    {
+      "answer_sha256": "e5ddb7f30c0c2ed2956b9a0042b19debef80695b5bb14247b9ebd2f852529a0a",
+      "item_id": "073a6d1a5646f153203869d4359faad489990b4492201f5d8a0156b5b85b6c55",
+      "reason": "Identifies the symbol atop the facade as a cross.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "4c4296b57d47dd91dddb7a9aff491bfd6cfa433d3db50f8d63130e1c51ee9e49",
+      "item_id": "0a34d6fb627fff2b197670b22cbfb902c548e851f050d1071e727061e50020c2",
+      "reason": "Identifies the gaze as directed toward the left side of the image.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "25bfa499b5be184dd8caafafea60a2c12d65999a47ab73f7ef7d2a63520875ce",
+      "item_id": "0c921499b01c43cf9235d7110a14ecafdccdd68e0ae9bc560bdecb086653e2e5",
+      "reason": "Places the railway tracks on the right side of the platform.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "bd0909e5dbbf96b09a5a0a127d805e3ac2a0ec8c701e6f2cd4bb17eadec4f5e6",
+      "item_id": "122a65acf74439ec576c8ed47454170f64e495312025e0be9e019d924ac1d5b4",
+      "reason": "Reports page 15 instead of page 8.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "dad06280ce13ad0b5bd6464fb6a8a418d4945236cb26ed4466a0a33f9f217790",
+      "item_id": "221a46bd327ea70f5b699fc22ea5fee4a08fe0df724d3d06eb656ccffd9731bb",
+      "reason": "Gives only Multigrains rather than the requested complete two-word product label Atta Multigrains.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "4e8af72c23db6038ef2c8009b70524ae616463c00e32a42de8cc12bdf02e3728",
+      "item_id": "28091e28575b888c34cc6a33616b979804f0bf35b6268da7b95f434e887ddb53",
+      "reason": "Explicitly states that the snack-bag count cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "ee57348a3f8ea391a6098d5c5a3f3835ef814f9de90c81a7f28d016a6d9023c9",
+      "item_id": "310a69c7bf23e28282179147fcbd74cdf24e260c336c7b91e4c46c0e0d413c3f",
+      "reason": "Reports four upright snack bags, matching the requested count.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "c2ddb750e19a85797afd3e025bea8d8c941b66f9f2b38d846be97aaf427a5771",
+      "item_id": "5218f576affbd18f813071cadedf458a240d6b90262f98dc3a1161478e26286e",
+      "reason": "Reports racing number 2 instead of 3.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "f0ed8e4c7f768afed83c010ab83c172fd5faf4026da8af11249a83028b139098",
+      "item_id": "528030d6be8a7c5c1b2db8505ec989829a8dcc7afd488c3b4c83f1cb842009b1",
+      "reason": "Explicitly states that the emblem shape cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "ef07fccfe2b190c8b7244061c100638be5a86805f9e65dfd5a1ae22c4f637bb0",
+      "item_id": "71e310c53ceb33f9e5bdae91cb4101b7ebb8e6777bc081806c96d20694ab5338",
+      "reason": "Does not identify the lining color and explicitly reports insufficient evidence.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "0d203fa63c6b2f2ae0b0ed6af1c13982629fbc483f60929ba67f3f42b697d0e6",
+      "item_id": "72337339bcffbdda25df6d50d65237d67f0e15cd56e299e6c6fec64c311741cb",
+      "reason": "Does not identify the requested piping color and concludes that evidence is insufficient.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "49aa5040f63eb15f7308b754154abf14a408bbfc1407b8d7bf2cf63d6b49cf4e",
+      "item_id": "751b8a73127d4785183369c07715ffdec7146206314d87607faa3dca2adf4e40",
+      "reason": "Reports racing number 3 on the front hood.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "ce97507a0cd724132129be26b4994527a68507d5aa79c5e8310a2acafb3a0c94",
+      "item_id": "7e0737dd92b8d5b9370943b5c71effd40854394f624ad3511a25efce63626da5",
+      "reason": "Reports three open yellow flowers rather than four.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "72ec4cbfabecebeccab5aa23031ea57d833a10150df6403bf0324ed4ddffc981",
+      "item_id": "8c967ec177b937467a918f59e4392d39db130b9d6d8009e5dd20c3d49e0bfe08",
+      "reason": "Identifies the ornamental scrollwork as white.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "4d76a36b04caf22408f8dc8bea52970def486982f3deaa686938cb472c4d09a1",
+      "item_id": "970c333783261a068699573b676c44222699da10cb6c00a664ac64f4ce436eb6",
+      "reason": "Reports two drumsticks, matching the reference count.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "9176b4d44a79d9046c63dfaf972ec95c87a890097261c13fe59c9d8796a0eeeb",
+      "item_id": "98b616cf37b843e8fb4986f40312d93914b93f846b3af75f1ba272997fc9e07f",
+      "reason": "Identifies the recessed opening as triangular, distinct from the symbol within it.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "01da5e9073baaed023c2563710c2b981ebfc143db990293ae84ddaf8310cfccd",
+      "item_id": "9f50bb1eef9b71031f561e9a631b1d1d6fb19b5fa552ea931c8eac73dcfe41f6",
+      "reason": "Explicitly answers zipper, matching the requested atomic fact despite the attachment-ID caveat.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "c21ff3fb4494908a12d8ab37cdbca0afbc90a135b361e58b926d7d3ecacf1a12",
+      "item_id": "a017fd8bfa72e43e1d3bb9549db2876dd3dd0c433d6e0b0e2f703fc6c3446d86",
+      "reason": "Reports red rather than blue for the uppermost headdress band.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "c286e4a72a83bf2132ee2b3f1745f19fb04225385f179210c667d6c37dcda47c",
+      "item_id": "af001b20591d782fb5e4ecd9bc8650bebec60cafde7c4fefd62019464ab9f9ce",
+      "reason": "Explicitly states that the racing number cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "68dbe455eeacb489f80d0f4097b6054c6a9895ab22373aa30bb462e71b93d7a8",
+      "item_id": "bf8c7067259340fd104c86043ab27cc3ba841063a5bed2f489f44b69a76b1410",
+      "reason": "Explicitly states that the sports-car body color cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "9e9127a3c054a29a9de626bd66e966d820ca453f8a3e82050979ffc3a844429a",
+      "item_id": "ecfea0950452b0c71b928f5daaa60ec89b1063499deec87b2fe1c096a7805214",
+      "reason": "Identifies the marked checkbox as Urgent instead of Telephoned.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "611b35dba67b53b323dc1e43b1cd8580f740e0c4ce74db9c0ef618adbaa23d79",
+      "item_id": "ee453ba2a037ec5d6e762364e58ca7e530d21219d0a91edd9e07d499b7bb30e6",
+      "reason": "Identifies the small yellow symbol as a crescent moon.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "045d3cd42b7ef17f4d087dcad8cef144cf10ca3944c9fc4483ca74117558f0f2",
+      "item_id": "efc81156e4800f9a5a3620fa541374bc4d75e5c6ae3681354060dc000e85e10d",
+      "reason": "Explicitly states that the shape of the leaf tips cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "80ef095f33ed0e322800e6b0bd6121a5c699f0cc7f6e7d0372d0619d606d49d2",
+      "item_id": "fb553450acc039697fd73e2e6fa5b129846a1f268c27fdd24939be2e89be0f1f",
+      "reason": "Explicitly states that the brand name cannot be determined.",
+      "verdict": "no"
+    }
+  ]
+}

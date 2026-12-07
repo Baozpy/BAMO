@@ -1,0 +1,285 @@
+{
+  "cohort_selected": 0,
+  "context_certified": false,
+  "distinct_original_hashes": 170,
+  "eligible_image_components": [
+    [
+      "br001",
+      "br057"
+    ],
+    [
+      "br002",
+      "br032"
+    ],
+    [
+      "br003",
+      "br035",
+      "br044"
+    ],
+    [
+      "br004",
+      "br006",
+      "br010",
+      "br013",
+      "br015",
+      "br016",
+      "br021",
+      "br026",
+      "br028",
+      "br030",
+      "br031",
+      "br034",
+      "br045",
+      "br046",
+      "br047",
+      "br050",
+      "br051",
+      "br052",
+      "br053",
+      "br054",
+      "br056",
+      "br060",
+      "br061",
+      "br064",
+      "br065"
+    ],
+    [
+      "br005",
+      "br049",
+      "br067"
+    ],
+    [
+      "br007"
+    ],
+    [
+      "br008"
+    ],
+    [
+      "br009",
+      "br020",
+      "br039"
+    ],
+    [
+      "br011"
+    ],
+    [
+      "br012",
+      "br037",
+      "br041"
+    ],
+    [
+      "br014",
+      "br022",
+      "br040"
+    ],
+    [
+      "br017",
+      "br048"
+    ],
+    [
+      "br018"
+    ],
+    [
+      "br019",
+      "br058"
+    ],
+    [
+      "br023"
+    ],
+    [
+      "br024"
+    ],
+    [
+      "br025"
+    ],
+    [
+      "br027"
+    ],
+    [
+      "br029"
+    ],
+    [
+      "br033"
+    ],
+    [
+      "br036"
+    ],
+    [
+      "br038"
+    ],
+    [
+      "br042"
+    ],
+    [
+      "br043"
+    ],
+    [
+      "br055"
+    ],
+    [
+      "br059"
+    ],
+    [
+      "br062"
+    ],
+    [
+      "br063"
+    ],
+    [
+      "br066"
+    ]
+  ],
+  "histories": 67,
+  "image_paths": 223,
+  "inventory_manifest_sha256": "369103d92d0aa44b804b5c6724b1706c829a7e7f264e322c0c16469de7d38338",
+  "media_eligible": 67,
+  "model_calls": 0,
+  "preflight_exclusions": {},
+  "prior_hash_counts": {
+    "h10b_quality_pool_v1": 14,
+    "h11d_real_scale_pilot_v1": 15,
+    "h12_decision_calibration_pool_v1": 67,
+    "h9_quality_pool_v1": 11
+  },
+  "prior_hash_metadata_pins": {
+    "h10b_quality_pool_v1": "1d956f6d4662bf29c234060f0f039cf0a6c593ce64097f431ec62bc5e9f124ba",
+    "h11d_real_scale_pilot_v1": "a36c3922cc4f244771e4b41005687e373ad1b2a99bfb3e4946e5649f5b82cd61",
+    "h12_decision_calibration_pool_v1": "cec65524660357fff2ad87a60ca5f51dd3339a141c2533c9a7ffdaa3b5596cbe",
+    "h9_quality_pool_v1": "684bff546b862e4c44c8886cb156f2263a3486868bb35acad3242ecaca494842"
+  },
+  "prior_hash_union": 107,
+  "protocol": "bamo-step28-history-preflight-v1",
+  "qa_text_fields_used": 0,
+  "reward_calls_authorized": 0,
+  "scope": "Full serialized history fixed; one asset per distinct source path with repeated references preserved; memory cost is canonical UTF-8 session serialization plus encoded JPEG bytes, excluding request envelope. Exact byte overlap checked against H9/B2/H11/H12 image metadata only, not all prior datasets or semantic near duplicates. No 26D or prior QA/reward read. No final selection.",
+  "script_sha256": "b2c7d588411f451ed2f4af6076b7c106b776e2678755a0bcbf19fdf41022f355",
+  "shared_image_components": [
+    [
+      "br001",
+      "br057"
+    ],
+    [
+      "br002",
+      "br032"
+    ],
+    [
+      "br003",
+      "br035",
+      "br044"
+    ],
+    [
+      "br004",
+      "br006",
+      "br010",
+      "br013",
+      "br015",
+      "br016",
+      "br021",
+      "br026",
+      "br028",
+      "br030",
+      "br031",
+      "br034",
+      "br045",
+      "br046",
+      "br047",
+      "br050",
+      "br051",
+      "br052",
+      "br053",
+      "br054",
+      "br056",
+      "br060",
+      "br061",
+      "br064",
+      "br065"
+    ],
+    [
+      "br005",
+      "br049",
+      "br067"
+    ],
+    [
+      "br007"
+    ],
+    [
+      "br008"
+    ],
+    [
+      "br009",
+      "br020",
+      "br039"
+    ],
+    [
+      "br011"
+    ],
+    [
+      "br012",
+      "br037",
+      "br041"
+    ],
+    [
+      "br014",
+      "br022",
+      "br040"
+    ],
+    [
+      "br017",
+      "br048"
+    ],
+    [
+      "br018"
+    ],
+    [
+      "br019",
+      "br058"
+    ],
+    [
+      "br023"
+    ],
+    [
+      "br024"
+    ],
+    [
+      "br025"
+    ],
+    [
+      "br027"
+    ],
+    [
+      "br029"
+    ],
+    [
+      "br033"
+    ],
+    [
+      "br036"
+    ],
+    [
+      "br038"
+    ],
+    [
+      "br042"
+    ],
+    [
+      "br043"
+    ],
+    [
+      "br055"
+    ],
+    [
+      "br059"
+    ],
+    [
+      "br062"
+    ],
+    [
+      "br063"
+    ],
+    [
+      "br066"
+    ]
+  ],
+  "source_revision": "b9ec71b0a22dc36f08c28b51e4cdaf9979213a68",
+  "status": "history_media_preflight_complete"
+}

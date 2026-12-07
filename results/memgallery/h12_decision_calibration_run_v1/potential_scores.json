@@ -1,0 +1,4758 @@
+{
+  "decision_sha256": "060aa67c2b341c85c70df085649489fd3181c39382dbeb12b74574cc8d56230e",
+  "protocol": "bamo-h12-decision-calibration-v1",
+  "scores": [
+    {
+      "C_S": 1.0,
+      "C_T": 1.0,
+      "C_pred": 1.0,
+      "allocation": "DDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep01",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 5336,
+      "method": "box",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.0,
+      "C_T": 0.0,
+      "C_pred": 0.0,
+      "allocation": "LDM",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep01",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 39584,
+      "method": "target_only",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 0.75,
+      "C_pred": 1.0,
+      "allocation": "LLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep01",
+      "heldout_exact": true,
+      "heldout_gap": -0.25,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 25634,
+      "method": "all_L",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 1.0,
+      "C_pred": 1.0,
+      "allocation": "DDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep01",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 5336,
+      "method": "quality_residual",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.75,
+      "C_T": 0.25,
+      "C_pred": 1.0,
+      "allocation": "DDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep02",
+      "heldout_exact": true,
+      "heldout_gap": -0.5,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 5061,
+      "method": "box",
+      "score": 0.0,
+      "support_exact": false,
+      "support_gap": -0.25,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.75,
+      "C_T": 0.0,
+      "C_pred": 0.0,
+      "allocation": "LLL",
+      "decomposed_score": 0.75,
+      "episode_alias": "h12ep02",
+      "heldout_exact": true,
+      "heldout_gap": -0.75,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 28927,
+      "method": "target_only",
+      "score": 0.0,
+      "support_exact": false,
+      "support_gap": 0.75,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.75,
+      "C_T": 0.0,
+      "C_pred": 1.0,
+      "allocation": "LLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep02",
+      "heldout_exact": true,
+      "heldout_gap": -0.75,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 28927,
+      "method": "all_L",
+      "score": 0.0,
+      "support_exact": false,
+      "support_gap": -0.25,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.75,
+      "C_T": 0.0,
+      "C_pred": 0.75,
+      "allocation": "LLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep02",
+      "heldout_exact": true,
+      "heldout_gap": -0.75,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 28927,
+      "method": "quality_residual",
+      "score": 0.0,
+      "support_exact": false,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 1.0,
+      "C_pred": 1.0,
+      "allocation": "DDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep03",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 4060,
+      "method": "box",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.0,
+      "C_T": 0.0,
+      "C_pred": 0.0,
+      "allocation": "LLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep03",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 14343,
+      "method": "target_only",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.0,
+      "C_T": 0.0,
+      "C_pred": 1.0,
+      "allocation": "LLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep03",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 14343,
+      "method": "all_L",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": -1.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 1.0,
+      "C_pred": 1.0,
+      "allocation": "DDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep03",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 4060,
+      "method": "quality_residual",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 1.0,
+      "C_pred": 1.0,
+      "allocation": "DDDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep04",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 4895,
+      "method": "box",
+      "score": 0.0,
+      "support_exact": false,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.75,
+      "C_T": 0.75,
+      "C_pred": 0.0,
+      "allocation": "LLLL",
+      "decomposed_score": 0.75,
+      "episode_alias": "h12ep04",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 26956,
+      "method": "target_only",
+      "score": 0.75,
+      "support_exact": false,
+      "support_gap": 0.75,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.75,
+      "C_T": 0.75,
+      "C_pred": 1.0,
+      "allocation": "LLLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep04",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 26956,
+      "method": "all_L",
+      "score": 0.0,
+      "support_exact": false,
+      "support_gap": -0.25,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 1.0,
+      "C_pred": 1.0,
+      "allocation": "DDDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep04",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 4895,
+      "method": "quality_residual",
+      "score": 0.0,
+      "support_exact": false,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 1.0,
+      "C_pred": 1.0,
+      "allocation": "DDDDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep05",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 13010,
+      "method": "box",
+      "score": 0.0,
+      "support_exact": false,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.0,
+      "C_T": 0.0,
+      "C_pred": 0.0,
+      "allocation": "LLLLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep05",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 42718,
+      "method": "target_only",
+      "score": 0.0,
+      "support_exact": false,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.0,
+      "C_T": 0.0,
+      "C_pred": 1.0,
+      "allocation": "LLLLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep05",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 42718,
+      "method": "all_L",
+      "score": 0.0,
+      "support_exact": false,
+      "support_gap": -1.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 1.0,
+      "C_pred": 1.0,
+      "allocation": "DDDDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep05",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 13010,
+      "method": "quality_residual",
+      "score": 0.0,
+      "support_exact": false,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 0.75,
+      "C_pred": 1.0,
+      "allocation": "DDDDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep06",
+      "heldout_exact": true,
+      "heldout_gap": -0.25,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 3554,
+      "method": "box",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 0.0,
+      "C_pred": 0.0,
+      "allocation": "LLLLL",
+      "decomposed_score": 1.0,
+      "episode_alias": "h12ep06",
+      "heldout_exact": true,
+      "heldout_gap": -1.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 28663,
+      "method": "target_only",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 1.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 0.0,
+      "C_pred": 1.0,
+      "allocation": "LLLLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep06",
+      "heldout_exact": true,
+      "heldout_gap": -1.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 28663,
+      "method": "all_L",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 0.75,
+      "C_pred": 1.0,
+      "allocation": "DDDDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep06",
+      "heldout_exact": true,
+      "heldout_gap": -0.25,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "memory_bytes": 3554,
+      "method": "quality_residual",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 0.75,
+      "C_pred": 1.0,
+      "allocation": "DDDDDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep07",
+      "heldout_exact": false,
+      "heldout_gap": -0.25,
+      "heldout_intervals": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 4785,
+      "method": "box",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.0,
+      "C_T": 0.0,
+      "C_pred": 0.0,
+      "allocation": "LLLLLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep07",
+      "heldout_exact": false,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 34230,
+      "method": "target_only",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.0,
+      "C_T": 0.0,
+      "C_pred": 1.0,
+      "allocation": "LLLLLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep07",
+      "heldout_exact": false,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 34230,
+      "method": "all_L",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": -1.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 0.75,
+      "C_pred": 1.0,
+      "allocation": "DDDDDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep07",
+      "heldout_exact": false,
+      "heldout_gap": -0.25,
+      "heldout_intervals": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 4785,
+      "method": "quality_residual",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 0.75,
+      "C_pred": 1.0,
+      "allocation": "DDDDDDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep08",
+      "heldout_exact": true,
+      "heldout_gap": -0.25,
+      "heldout_intervals": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 3781,
+      "method": "box",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.0,
+      "C_T": 0.0,
+      "C_pred": 0.0,
+      "allocation": "LMMMLLM",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep08",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 248440,
+      "method": "target_only",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.75,
+      "C_T": 0.0,
+      "C_pred": 1.0,
+      "allocation": "LLLLLLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep08",
+      "heldout_exact": true,
+      "heldout_gap": -0.75,
+      "heldout_intervals": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 41143,
+      "method": "all_L",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": -0.25,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 0.75,
+      "C_pred": 1.0,
+      "allocation": "DDDDDDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep08",
+      "heldout_exact": true,
+      "heldout_gap": -0.25,
+      "heldout_intervals": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 3781,
+      "method": "quality_residual",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.25,
+      "C_T": 1.0,
+      "C_pred": 1.0,
+      "allocation": "DDDDDDD",
+      "decomposed_score": 0.75,
+      "episode_alias": "h12ep09",
+      "heldout_exact": true,
+      "heldout_gap": 0.75,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 4362,
+      "method": "box",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": -0.75,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.25,
+      "C_T": 0.0,
+      "C_pred": 0.0,
+      "allocation": "LLLLLLL",
+      "decomposed_score": 0.25,
+      "episode_alias": "h12ep09",
+      "heldout_exact": true,
+      "heldout_gap": -0.25,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 42847,
+      "method": "target_only",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.25,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.25,
+      "C_T": 0.0,
+      "C_pred": 1.0,
+      "allocation": "LLLLLLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep09",
+      "heldout_exact": true,
+      "heldout_gap": -0.25,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 42847,
+      "method": "all_L",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": -0.75,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.25,
+      "C_T": 1.0,
+      "C_pred": 1.0,
+      "allocation": "DDDDDDD",
+      "decomposed_score": 0.75,
+      "episode_alias": "h12ep09",
+      "heldout_exact": true,
+      "heldout_gap": 0.75,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 4362,
+      "method": "quality_residual",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": -0.75,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.75,
+      "C_T": 0.75,
+      "C_pred": 0.75,
+      "allocation": "DDDDDDDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep10",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 6251,
+      "method": "box",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.0,
+      "C_T": 0.0,
+      "C_pred": 0.0,
+      "allocation": "LLLLLLLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep10",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 49725,
+      "method": "target_only",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.0,
+      "C_T": 0.0,
+      "C_pred": 1.0,
+      "allocation": "LLLLLLLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep10",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 49725,
+      "method": "all_L",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": -1.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.75,
+      "C_T": 0.75,
+      "C_pred": 0.75,
+      "allocation": "DDDDDDDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep10",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 6251,
+      "method": "quality_residual",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.75,
+      "C_T": 1.0,
+      "C_pred": 0.75,
+      "allocation": "DDDDDDDD",
+      "decomposed_score": 0.25,
+      "episode_alias": "h12ep11",
+      "heldout_exact": true,
+      "heldout_gap": 0.25,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 3576,
+      "method": "box",
+      "score": 0.25,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.0,
+      "C_T": 0.0,
+      "C_pred": 0.0,
+      "allocation": "LLLLLLLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep11",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 38863,
+      "method": "target_only",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.0,
+      "C_T": 0.0,
+      "C_pred": 1.0,
+      "allocation": "LLLLLLLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep11",
+      "heldout_exact": true,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 38863,
+      "method": "all_L",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": -1.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.75,
+      "C_T": 1.0,
+      "C_pred": 0.75,
+      "allocation": "DDDDDDDD",
+      "decomposed_score": 0.25,
+      "episode_alias": "h12ep11",
+      "heldout_exact": true,
+      "heldout_gap": 0.25,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 3576,
+      "method": "quality_residual",
+      "score": 0.25,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 0.75,
+      "C_pred": 1.0,
+      "allocation": "DDDDDDDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep12",
+      "heldout_exact": false,
+      "heldout_gap": -0.25,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 4498,
+      "method": "box",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.0,
+      "C_T": 0.0,
+      "C_pred": 0.0,
+      "allocation": "LLLLLLLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep12",
+      "heldout_exact": false,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 47134,
+      "method": "target_only",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 0.0,
+      "C_T": 0.0,
+      "C_pred": 1.0,
+      "allocation": "LLLLLLLL",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep12",
+      "heldout_exact": false,
+      "heldout_gap": 0.0,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 47134,
+      "method": "all_L",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": -1.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "C_S": 1.0,
+      "C_T": 0.75,
+      "C_pred": 1.0,
+      "allocation": "DDDDDDDD",
+      "decomposed_score": 0.0,
+      "episode_alias": "h12ep12",
+      "heldout_exact": false,
+      "heldout_gap": -0.25,
+      "heldout_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "memory_bytes": 4498,
+      "method": "quality_residual",
+      "score": 0.0,
+      "support_exact": true,
+      "support_gap": 0.0,
+      "support_intervals": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    }
+  ]
+}

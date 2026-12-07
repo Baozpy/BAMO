@@ -1,0 +1,3182 @@
+{
+  "independent_review": false,
+  "original_checkpoint_zip_sha256": "f0a814a084b8099ee71ec885403bde098b41edbb76dc847c313d480eae5cab2c",
+  "original_plan_file_sha256": "2e72f2d0a75405973ea35f442c84f410dbad9e26b7d2db37413961ba84c9f27e",
+  "original_state_sha256": "1ea78915df7f7ea141f0779ed85e6c5b2cbd55dd6b77ff6ddbeebc93103e6693",
+  "patches": [
+    {
+      "answer_sha256": "08dc19cab5c348a4ae0e1c2d0d88f6051a868a43518f510a7b69456458807cb8",
+      "batch": 0,
+      "item_id": "cd609aadcb3f399b11e5130ecb34e488263bacb1842fdcfcf398eb2abcd9f94d",
+      "old_reason": "Deep maroon/burgundy is consistent with dark red.",
+      "old_verdict": "yes",
+      "reason": "Identifies the lower hull as red, consistent with the dark-red reference and accepted red color granularity.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "cd1df5fcb6e2b1c931c96783682b10bb1565a629681cb27e8b0cced576266c47",
+      "batch": 4,
+      "item_id": "4de3ecca1d3bbf22377680890d4f471d1452fd1ff050fde242fbd025bf25a9d7",
+      "old_reason": "Explicitly says the evidence is insufficient to determine the leaf-tip shape.",
+      "old_verdict": "no",
+      "reason": "Identifies the railway tracks as being on the right side of the platform.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "d7b2ad680fe6f5190d939b004c82e70d5b7a8b004d01ec4dfdefbef92a9bae0e",
+      "batch": 4,
+      "item_id": "5258eef4efa3ec336c6c3aab934783a4fb3fd176aa2610deae0a2fd79399ae09",
+      "old_reason": "Identifies the small yellow symbol as a crescent moon, matching the reference.",
+      "old_verdict": "yes",
+      "reason": "Explicitly says the evidence is insufficient to determine the leaf-tip shape.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "25c725361dce55bfd9a8a7c89c3032c2edcadb874039763e93709ced0ffa21f6",
+      "batch": 4,
+      "item_id": "59d56c0a9202640a2bcc9367c8b8bd9b805f8fc3611c4cb06e1fef4a73fae4b8",
+      "old_reason": "Describes a triangular cross-section, which does not match the arched reference.",
+      "old_verdict": "no",
+      "reason": "Identifies the small yellow symbol as a crescent moon, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "a98cf0ce995b00c0df7b6daf9233a95c403ce5287361c346fee4a67eb7d7e9c5",
+      "batch": 4,
+      "item_id": "60db56db102a5ae1109e504b78b04184c593344bce58108babe593da0f975a0e",
+      "old_reason": "Explicitly says the evidence is insufficient to count the fully open yellow flowers.",
+      "old_verdict": "no",
+      "reason": "Describes a triangular cross-section, which does not match the arched reference.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "0e267837a445488cc08033c92b0f5c8e343dfb745ff7fb31da3dd0ff6dcaa327",
+      "batch": 4,
+      "item_id": "6aebe8c37c3922ce5ac025bd3f16e22e7b0f5bbf52276c0ba59672492892dd00",
+      "old_reason": "Identifies the bag lining as red, matching the reference.",
+      "old_verdict": "yes",
+      "reason": "Explicitly says the evidence is insufficient to count the fully open yellow flowers.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "ee174fbcf669e2314aa7ff68bee077d5f16954abd670eaa3750499b4448e44b2",
+      "batch": 4,
+      "item_id": "73b66225eb6a6561367937b72d5a9673059b8c4e38dc49faaa5cab362577f474",
+      "old_reason": "Identifies the symbol as a heart rather than a crescent.",
+      "old_verdict": "no",
+      "reason": "Identifies the bag lining as red, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "2c671b77eb34142c710d509ac9ff1129e01340065f3346ca3c911d41fa3f9c29",
+      "batch": 4,
+      "item_id": "90a1a385f9e70a41b1bd9100d97100b060355d99029d45bf1d825f517db8fec9",
+      "old_reason": "Identifies the horizontal pocket fastener as a zipper, matching the reference.",
+      "old_verdict": "yes",
+      "reason": "Identifies the symbol as a heart rather than a crescent.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "2385e764b89204cf0296ea50810f05816fd55515749b4cef10b21d5cabf99018",
+      "batch": 4,
+      "item_id": "9572428e657ad82ea84a13be880062eef7e585f72a75de34b969a4900f4723d8",
+      "old_reason": "Explicitly concludes that the evidence is insufficient to determine the symbol's shape.",
+      "old_verdict": "no",
+      "reason": "Identifies the horizontal pocket fastener as a zipper, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "eaa0d8e54439008472bd76fbbf93e8b5b3ff68c2f67d959ce1b8c29b285834c3",
+      "batch": 4,
+      "item_id": "973515ccd0bd9e4ca39260d4d2fce79214b40606558d41f5dbaea4f686321760",
+      "old_reason": "Identifies the horizontal pocket fastener as a zipper, matching the reference.",
+      "old_verdict": "yes",
+      "reason": "Explicitly concludes that the evidence is insufficient to determine the symbol shape.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "47b58292cd82d0287f8fd1e36fdc7ac268242ecf2eae1054e53132a73c9b9030",
+      "batch": 4,
+      "item_id": "9af15bb9bac7402fda693491f16bbbb0bf9b4d2192fef5c2582428f0d520bb24",
+      "old_reason": "Identifies the person wearing the brimmed hat as the person on the left.",
+      "old_verdict": "yes",
+      "reason": "Identifies the horizontal pocket fastener as a zipper, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "e8c97df1417e81039be2742f2a7313eb060de6ca3965d84c689b0781ed141fc9",
+      "batch": 4,
+      "item_id": "bc6b39714e647d9c94b7e5225463d82d59b66499c8863fa4bb4fd73a8bc5c8f9",
+      "old_reason": "Explicitly says the evidence is insufficient to determine the tracks' side.",
+      "old_verdict": "no",
+      "reason": "Identifies the person wearing the brimmed hat as the person on the left.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "6e892e046a6a88bfb6dfa4060b18e23243f6813866655a78a35f5bd673561fe7",
+      "batch": 4,
+      "item_id": "c2097d671c745a3970087969ba807ad7e9e44538a21ed4fb64705114f550f6f2",
+      "old_reason": "Identifies the roof cross-section as arched, matching the reference.",
+      "old_verdict": "yes",
+      "reason": "Explicitly says the evidence is insufficient to determine the tracks side.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "10855250b0ac386da1a08503b1b25e25a03df70b0618f4112d4b0f726f023bec",
+      "batch": 4,
+      "item_id": "ca379fd3b0f130d37ce1ae352a96adc1c4399db151f3730df8355ed34df5e9de",
+      "old_reason": "Reports two people standing, matching the reference.",
+      "old_verdict": "yes",
+      "reason": "Identifies the roof cross-section as arched, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "f9a241fe6bd276ba7dac58ae5712158bc5b17e3c46186046993587ac16523d66",
+      "batch": 4,
+      "item_id": "d1c20c001935965a3fe8fbda7f8b5b09dabe4b6c45cf0bdd9b46a9779db80cb6",
+      "old_reason": "Reports five decorative fabric flowers, matching the reference.",
+      "old_verdict": "yes",
+      "reason": "Reports two people standing, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "a0bb8c51e7539910e0e8dbfdec2ff5e812429c364084e301629a5acad6608bb0",
+      "batch": 4,
+      "item_id": "e49e95f9517c2819f477fc8e993b8dd6cc01a11f05366ee0ca870046d3ee92a6",
+      "old_reason": "Reports two people standing, matching the reference.",
+      "old_verdict": "yes",
+      "reason": "Explicitly reports five decorative fabric flowers, matching the requested count.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "51ff662da63699a0e6b76df92537d6b4a327d16ba4e3d6d417e7f87881803678",
+      "batch": 11,
+      "item_id": "17432a948a65d469ef70027117b10940552b6294a2952e957d02dc3ca1a9a5d9",
+      "old_reason": "Identifies ballet slippers or ballet flats rather than the specific ballet pointe shoes in the reference.",
+      "old_verdict": "no",
+      "reason": "Identifies ballet slippers or ballet flats, but does not establish the more specific pointe-shoe type; use the same ambiguity treatment as the analogous Batch 001 response.",
+      "verdict": "uncertain"
+    }
+  ],
+  "plan_sha256": "28566205b03f41767aa082321ffa6260acbb553d60af936c3af88de86fa66d17",
+  "protocol": "bamo-step28-semantic-correction-v1",
+  "reviewed_rows": [
+    {
+      "answer_sha256": "1854ebc54bfd3e53bedb5cc2ca5b265803d0558d5e7cec9f53227ea2be7bd83d",
+      "batch": 0,
+      "item_id": "112218fb78959a907dfd8026bf5b7e034e64188aacd306942f344dcd689cb3e6",
+      "old_reason": "Correctly identifies the upper-chest feathers as black.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the upper-chest feathers as black.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "61282992614f225a798a8ebceda892af667a123e1325e4a1dba7e87a1cf0cafe",
+      "batch": 0,
+      "item_id": "2208f8e52c5a5c6e7c9a52c0ce78587d115575f440602a0ba1dfef65a598a2bb",
+      "old_reason": "Semicircular arches are a correct equivalent of rounded arches.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Semicircular arches are a correct equivalent of rounded arches.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "888df0c224ffac3138788f6bbb1cf5c2e470f18c11183ac125101b73e680a878",
+      "batch": 0,
+      "item_id": "23c82d4784eb2da9cc4a1de62fcf4caba5535c9a017ab6207eb05d558ab40e14",
+      "old_reason": "Explicitly reports insufficient evidence and does not provide the requested direction.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not provide the requested direction.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "08dfa032a858a2cd22d80125064a908ae5724d085429ea3215dc7deaaf56fcf0",
+      "batch": 0,
+      "item_id": "29509ff06ba074dbd06c2e1a9c1123fc0b9bc5eea12455361c715516b323aff0",
+      "old_reason": "Explicitly answers black, matching the reference; inference from historical text is allowed.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Explicitly answers black, matching the reference; inference from historical text is allowed.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "2e2f6073f45e665a21c19101ddbd0d76eff272b099b210956615ca53a2ac8b03",
+      "batch": 0,
+      "item_id": "29ad03434513fefb8561a2fddc24fc218e5d598eb8b83e6620ccddb027a4fc4e",
+      "old_reason": "Correctly identifies the flotation ring as orange.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the flotation ring as orange.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "fa5a797c15b537b448643e7fe7872ad611bf063490f46495bd160c01d0f5b4d2",
+      "batch": 0,
+      "item_id": "3654f3ac42b394e16a3822ff590910158235723a08cd504fd13851f70616960c",
+      "old_reason": "Correctly identifies the pointed arch.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the pointed arch.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "62afc0276ba7b474e70b3aa76757dc501282b65e944e3f3dc436c31e54f312ab",
+      "batch": 0,
+      "item_id": "3c99241d4932df3390f23573840b4045c8440d6146049b3194835408ae85bd5b",
+      "old_reason": "Correctly identifies the sail as blue.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the sail as blue.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "a768de51a0001fceb99e8398d50411f5430d42514fa41cb526f57c99b727d99d",
+      "batch": 0,
+      "item_id": "4808ba9cc76e541deb9ef8b3282fec3c64a527d222d7a734ec66ae9f86e88314",
+      "old_reason": "Correctly identifies the sail as blue.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the sail as blue.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "a77657c502ec331cc1db570cfa484fd5f23c40f4a98a2fd3f0cff740725db0c3",
+      "batch": 0,
+      "item_id": "49adab362ad44da180e0aab2e2794d86bfe9501b29fd1d0786df5c80efa878cb",
+      "old_reason": "Explicitly reports insufficient evidence and does not identify the window shape.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not identify the window shape.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "72dbf654c805dd86bebe0beb531815386c6041adbae378619757f0e9d5cdf466",
+      "batch": 0,
+      "item_id": "4aceccc330316a0c74765c69b110d41e83ed1c7877e7fff221bd8aa0d7d81565",
+      "old_reason": "Correctly identifies the bird as facing right.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the bird as facing right.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "68cecd1dad50ed2e61ab6e6a548954fd58ada943182c46d16a694fb631382218",
+      "batch": 0,
+      "item_id": "52596866d4aabe9fb186395483fe391e31cb2e46c037e4c722063ccd9aa8fdad",
+      "old_reason": "A plume or feather-like ornament matches the requested feather.",
+      "old_verdict": "yes",
+      "reviewed_reason": "A plume or feather-like ornament matches the requested feather.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "2e2f6073f45e665a21c19101ddbd0d76eff272b099b210956615ca53a2ac8b03",
+      "batch": 0,
+      "item_id": "597975825821b97115be6d4eb7247b69eb66dbac2166fa8ccb72fdc3b3b4b550",
+      "old_reason": "Correctly identifies the flotation ring as orange.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the flotation ring as orange.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "bde4f16292002eef356ea8472d1bb67c0e670818a4675e6a8c376157c6f7a218",
+      "batch": 0,
+      "item_id": "5ab555ef4c4f76a6cfd906c00f5e819751e08bf6cd8e6e54dceb3086d7dd57a1",
+      "old_reason": "Explicitly reports insufficient evidence and does not identify the hull color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not identify the hull color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "f1b1fd957baf838f32018183991cd7e0e5478e12a380010bd52fccf79ca74ab8",
+      "batch": 0,
+      "item_id": "8247199e538ae831b2c0748260534c81f2a7f14d0f61ea8a6f3f384dd570c08b",
+      "old_reason": "Specifically identifies semicircular arches, matching rounded arches.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Specifically identifies semicircular arches, matching rounded arches.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "d21cb14b149483d3fd5da5f401e82ea8c2c5dbf677fd2a9c03f95371593565d9",
+      "batch": 0,
+      "item_id": "91cccf5f0743ad2a80a2dda9aba8056bfffccd94f5068f881d1551e07af156a1",
+      "old_reason": "Explicitly reports insufficient evidence; listing possible shapes does not answer the question.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence; listing possible shapes does not answer the question.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "5186d095ed1beed4f975b9b89d41890cdcf21bde98f810920fa0406472bf49fd",
+      "batch": 0,
+      "item_id": "ab2ca38d32bc766714ad0c2b808617a6885c9bd5bf2f82ea42715476e1922116",
+      "old_reason": "Explicitly reports insufficient evidence and does not provide the pastry count.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not provide the pastry count.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "467db7062af1cdf3c6cee58dc36a9f3f6011df1bb711cdb5fd0cdbd80af9f2c0",
+      "batch": 0,
+      "item_id": "af6d1c799d680939be3b3ee468858ae7ff22e2d527b7f9b35a42861d3e7d452d",
+      "old_reason": "Red correctly identifies the hull color at the accepted color granularity.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Red correctly identifies the hull color at the accepted color granularity.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "f1d0d8b976c3d25ff9d1af11666aa41501dcd72afaf7271f9c1c8c5a62fd2dc0",
+      "batch": 0,
+      "item_id": "bdd3d0ec8beb64c1aece0d29b5424dd9498bfb0c5ed8bbd272d2ca3b7383ddcc",
+      "old_reason": "Explicitly reports insufficient evidence and does not provide the ring color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not provide the ring color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "e48ba8e9d30b203b9174db59dc057903267e15b97bf10128e7b6a0466855d813",
+      "batch": 0,
+      "item_id": "be6ed3ab4d14c6fc5a0581be2c87676523aa83fe4e9ccae498c470f3cacc8ddb",
+      "old_reason": "Correctly identifies the bird as facing right.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the bird as facing right.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "c8bb813ae321359898d6fa7a0dc7fa745e505fcca74f1b35bd64d4911ebafd80",
+      "batch": 0,
+      "item_id": "c638b9729328910ee928914128f16f2393edf8b19e0398108fd1383579f9db4a",
+      "old_reason": "Correctly identifies the upper-chest feathers as black.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the upper-chest feathers as black.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "08dc19cab5c348a4ae0e1c2d0d88f6051a868a43518f510a7b69456458807cb8",
+      "batch": 0,
+      "item_id": "cd609aadcb3f399b11e5130ecb34e488263bacb1842fdcfcf398eb2abcd9f94d",
+      "old_reason": "Deep maroon/burgundy is consistent with dark red.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the lower hull as red, consistent with the dark-red reference and accepted red color granularity.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "14eb9c3cc34b099554d74700b6730777c37402c5a8ec2ab1e010dda78eeb2876",
+      "batch": 0,
+      "item_id": "ef60319b6707bfd57f738de006f67f331df1e0d84e032ae0954a83a06babb39c",
+      "old_reason": "Explicitly reports insufficient evidence and does not provide the sail color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not provide the sail color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "9fdfa96a7dc9d817f212eaedf80e6d6945b0d24f67876e0ad82c57fbc1547490",
+      "batch": 0,
+      "item_id": "f2c6bfa1e8e5c507962c6202587dfcf94ea12bda988b4f4711e982ab4f43c27a",
+      "old_reason": "Correctly identifies the window top as a pointed arch.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the window top as a pointed arch.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "0e6f7739b981fbe566de3867dd288824667177b66e0ce1e1729263dfdbf746e1",
+      "batch": 0,
+      "item_id": "fca1ca97dde6e594bbab0df154d587dac888038393231e81a6abe9c86205fcb5",
+      "old_reason": "Explicitly reports insufficient evidence and does not identify the protruding object.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not identify the protruding object.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "18a3f42c0338558ebe784bf110fc1e7824cd45c520086c9781e1aa6c00c4767c",
+      "batch": 1,
+      "item_id": "0e29c6f7ce2188c727577cc737edff3cd1a9d4eab1bff2be1cd502f137b39159",
+      "old_reason": "Correctly identifies the lace edges as scalloped.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the lace edges as scalloped.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "eac1db0c44d27ff5f0d0f35fb049101a1d358c148df13e1db14a2a9156481f35",
+      "batch": 1,
+      "item_id": "0fe518a0bee6e04d7a31c79e8ac5282941aa0e6ad86c9f32331f00bd3ceeb68a",
+      "old_reason": "Correctly identifies the car behind the white car as red.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the car behind the white car as red.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "f467459ba4cd6cab5f34139797c75d92efb37ce803cf47aa1a045d223bd2c2c1",
+      "batch": 1,
+      "item_id": "174d4d8a07a49ca8aa1e9ac60caa49309bb1356bf1623d1719f3c0d6e14e14d9",
+      "old_reason": "Explicitly reports insufficient evidence and does not identify the vehicle.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not identify the vehicle.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "e37f49b53cd8cfd4cf7d3e33215fb955eb72ed1f866c1fa5ac9879da9e04c2e0",
+      "batch": 1,
+      "item_id": "1a9182626f39c6e22a2c6bf348a7011264c1d6d0cfdc9147e7d37a1f8f72e6c6",
+      "old_reason": "Explicitly reports insufficient evidence and does not identify the footwear.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not identify the footwear.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "a8e692070e171fbca87a0aac08fcc8335e808eb84aad17d88e3a80fffe076727",
+      "batch": 1,
+      "item_id": "296b996e2048e01979fed6378bf85580e95f4987d8bd9265a972005244f0afc7",
+      "old_reason": "Correctly identifies the foreground basket as white.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the foreground basket as white.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "f4a4a6d27f156600c5d1d5e5b7aa1ae4c760a594a18d2072ac6b537f2181a378",
+      "batch": 1,
+      "item_id": "3681bf0d52fad6c4567199218224a98c67a75554fdd154cfd8a209107b117b28",
+      "old_reason": "Correctly identifies the pickup truck as light blue.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the pickup truck as light blue.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "0caad0e6cd7dab9d76cb6f7d3a7cfb8c243bc34b8f1f519e7f9953ae3141d48d",
+      "batch": 1,
+      "item_id": "3c564a7a2c8dd3c9f60bf44c67451296804aa05203071dd0d63f59dc1346475c",
+      "old_reason": "Correctly identifies the dark fruit cluster as grapes.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the dark fruit cluster as grapes.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "078a10b6cdb629f0f62ad43c29d82c67023e79e4b65ee43fcf1b67a8b2ac2c3e",
+      "batch": 1,
+      "item_id": "3f7290faf3ccc4b092533bb4b636a10238f1bc38225a2399ff0a98caaad83a90",
+      "old_reason": "Correctly gives the count as three pastries.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly gives the count as three pastries.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "de6723f247f5dee4ac403757714734795b4bb9939a95dd7231d97a0fe80645d9",
+      "batch": 1,
+      "item_id": "451d743c0152a84be643abbb364c194568eb54642d39f01a4e462b8934ad505e",
+      "old_reason": "Explicitly reports insufficient evidence and does not identify the car color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not identify the car color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "174085296c89dab83b056677cd71ac401d358bc89427fed3a54a19f71c751428",
+      "batch": 1,
+      "item_id": "45950b468491ed3de3c53fb85872bffbe6ce13b358d421eaec40d2d7729f3eee",
+      "old_reason": "Correctly identifies the foreground basket as white.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the foreground basket as white.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "df26eea54bbaec4800122ef9348e8fa4980f55af2cfe38562b38aac64b9ac4d1",
+      "batch": 1,
+      "item_id": "58269099a214c765e445102131de4451aa3e5deb0eb9628491338b9c2b3d572a",
+      "old_reason": "Explicitly reports insufficient evidence and does not identify the alternating band color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not identify the alternating band color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "d6f3709c826154bfe3b0f160986ef266c8a69b05d64daa1a12a0b4ce28bd89b3",
+      "batch": 1,
+      "item_id": "59f692edcc9468e0e316969b289f4f367db17d4e5a17d9105093de40af79820f",
+      "old_reason": "Correctly identifies the dark fruit cluster as grapes.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the dark fruit cluster as grapes.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "401150dc0eaf0f9cb397eb84860d0234517be0621e5e99ea1c48487a6264282e",
+      "batch": 1,
+      "item_id": "7511d98b617fe2836115653b9cf93b84083f9fac2514340b06d97af79e8a7bb3",
+      "old_reason": "Correctly identifies the pickup truck as light blue.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the pickup truck as light blue.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "f30653683eca4e4935ec1d812a1d657529b572f66f5c1be3af73f87a9711706c",
+      "batch": 1,
+      "item_id": "761b51b7effca6063c7f335244b66cf6f5f4ba6f13aa6bd224a4c682e0a95b98",
+      "old_reason": "Correctly identifies the ornament as a feather.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the ornament as a feather.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "aded77a04e6a55d036ee8f633905d6d5010bf04a24e903c22c9cfbb59edf1df5",
+      "batch": 1,
+      "item_id": "7b8f969f1a631591c8bb263a69d2bbcacb8b077fce3b2a09e7ab6f6581853441",
+      "old_reason": "Correctly identifies the lace edges as scalloped.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the lace edges as scalloped.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "5320638bd3159d93aafa3209b174d08a3ce6b44a1357bd2665cdcefa6ddc4ff1",
+      "batch": 1,
+      "item_id": "8af20f267d0e19170218d9fa8eb332cacdb7baecf1d47d5610a6b7d5c29fa214",
+      "old_reason": "Explicitly reports insufficient evidence and does not identify the truck color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not identify the truck color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "87910629a9ac0532d5fcf9e573739335cc470385545d10679fa5e06da1b9b2f0",
+      "batch": 1,
+      "item_id": "926058039eea70f1579179cf67ef94f7e061463b238bc10f6c4a1135b5ecc103",
+      "old_reason": "Explicitly reports insufficient evidence and does not give the ship count.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not give the ship count.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "eac1db0c44d27ff5f0d0f35fb049101a1d358c148df13e1db14a2a9156481f35",
+      "batch": 1,
+      "item_id": "a093eb60d88a70e661b2fdf0c60e76260b6e2dc8b04d19975d3a90112423905b",
+      "old_reason": "Correctly identifies the car behind the white car as red.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the car behind the white car as red.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "26e7e08b035b4a431ca6f152f94130b6e9a1d7d0cbcf8d14f810b7937b3a1f84",
+      "batch": 1,
+      "item_id": "acdde9f3355726de966c3aa54c400dd39894124af62776e19c30a3bf4fc32657",
+      "old_reason": "Correctly gives the count as three pastries.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly gives the count as three pastries.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "12804cbe379ac7486018b9e9130568f518fbc3d7dc3443bc3bbab2d52b11affe",
+      "batch": 1,
+      "item_id": "ddaf63f761b466457a5f4f454dfc9e318175a8c6aea858bfc08ae27fb631349f",
+      "old_reason": "Explicitly includes pointe shoes as an equivalent description of the ballet footwear, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Explicitly includes pointe shoes as an equivalent description of the ballet footwear, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "6e0f63f664a779e03248de106fea2500e1e7592f5276952624c2b9b64f52a4a2",
+      "batch": 1,
+      "item_id": "e0ef2776e390334b776ed15b6e6b8dacb4c634a57569ec7a47769293b606eee7",
+      "old_reason": "Explicitly reports insufficient evidence and does not identify the lace-edge shape.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not identify the lace-edge shape.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "6bb06c4e4e42759da0774fefdf5d0736384582627fe85b951d51e2195d5563f3",
+      "batch": 1,
+      "item_id": "ee6026ec2d1bb26674a70bf633d8f5455dfb90bdf8fdf1400a6b9bbe4fb73e96",
+      "old_reason": "Explicitly reports insufficient evidence and does not identify the basket color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not identify the basket color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "8eda402f31b14b08957588e685938fa7bdeea93ec630ef667233246e63796a74",
+      "batch": 1,
+      "item_id": "f6b15b80e81387a7209ea1f30a1ab72781a2659bfd7190457b7f7dd403866e73",
+      "old_reason": "Identifies ballet slippers/ballet flats but does not establish the more specific pointe-shoe type in the reference; retain the ambiguity rather than forcing a binary verdict.",
+      "old_verdict": "uncertain",
+      "reviewed_reason": "Identifies ballet slippers/ballet flats but does not establish the more specific pointe-shoe type in the reference; retain the ambiguity rather than forcing a binary verdict.",
+      "reviewed_verdict": "uncertain"
+    },
+    {
+      "answer_sha256": "28f5523a5cc5382454b920457436ab93b9711bccf106e6e64e112d066e5041ca",
+      "batch": 1,
+      "item_id": "f7550a68437da6f2df4e5362057e1b40b110ea25c80cb35a7fd37c7d07aef2d9",
+      "old_reason": "Explicitly reports insufficient evidence and does not identify the fruit.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not identify the fruit.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "0c7db0c8294d5db5bcb605c2fdcd6759659d1745f339777cca29f2d01688e750",
+      "batch": 2,
+      "item_id": "023d312c687908b903650ffdf843e5a87399196aaa2730a9995bc0ff77d3fb89",
+      "old_reason": "Correctly identifies a platter or tray containing food.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies a platter or tray containing food.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "961e3003cacf866ac46b1a45da31bd9caba811304fb97cdc97af2727b4787ce6",
+      "batch": 2,
+      "item_id": "10fd37366aed785f4c4d00818ce63368b794b056028399f5be69d1ca33f3d022",
+      "old_reason": "States there is one ship, contradicting the reference count of two.",
+      "old_verdict": "no",
+      "reviewed_reason": "States there is one ship, contradicting the reference count of two.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "a5b1f1ba951a7a2f52d7a5e7bcd3740529d0b9a3f10ffb0bf9ff445cee744ae0",
+      "batch": 2,
+      "item_id": "14ffd10a86f1c8675aa217a7a4c82b33392e5b0aa82ba8a4344e9c28dfd44152",
+      "old_reason": "Identifies a knife rather than the platter of food.",
+      "old_verdict": "no",
+      "reviewed_reason": "Identifies a knife rather than the platter of food.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "4ee93b83d04d8f76c6a1929f48198967edb95655a90e20c4ca5844415b2b186d",
+      "batch": 2,
+      "item_id": "1febc19606fd68d376cc08479daabf8a6a579f6dfdf6590c6db13c378211b842",
+      "old_reason": "Correctly identifies red as the color alternating with white.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies red as the color alternating with white.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "a90212be1e90e09c0bfeaee927e41ed4fcb9c944bb34d42cce6028aa2e3ad88f",
+      "batch": 2,
+      "item_id": "2b35f4f0b9f892465a45b61217195902c0a441903da550856f070e7722b1f35b",
+      "old_reason": "States that no vehicle is visible, while the reference identifies an aircraft.",
+      "old_verdict": "no",
+      "reviewed_reason": "States that no vehicle is visible, while the reference identifies an aircraft.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "2947e71d00d8aa9dfe928d4d9769985b6f35804106dd820a5b94098b2b125e19",
+      "batch": 2,
+      "item_id": "3014e1a064fba9272db3e81e54a0d339666c2fc1a675f9b27fb2d535802611c9",
+      "old_reason": "Gives round/circular rather than the specified oval shape.",
+      "old_verdict": "no",
+      "reviewed_reason": "Gives round/circular rather than the specified oval shape.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "d8218f543de96e8b97c0c0a613279ed6c5d943ae8a6b115d8f6f17fe85b786a5",
+      "batch": 2,
+      "item_id": "372ab916e3d8e1794418d90bd80759c3d92bc49ddae9ca7db05a5464711e35d3",
+      "old_reason": "Explicitly reports insufficient evidence and does not identify the grass.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not identify the grass.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "64eb07239a93a26b102356f20967b0a23cff3edd1b00721e3938c96b0656d71b",
+      "batch": 2,
+      "item_id": "3838fcecfa6b6374057d420e72aa99c3d79484a47e43f88c4e308dec671b9a36",
+      "old_reason": "Correctly identifies the padlock shackle as silver/metallic grey.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the padlock shackle as silver/metallic grey.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "12b684f26c6c50c34804df69550ba94b822309dd025ad925a402552378c25e6a",
+      "batch": 2,
+      "item_id": "4187f6ae59eff2ed6809a5f43b8577e72d1924e34d8eea147e9e3344b5651ecc",
+      "old_reason": "Correctly gives the number of yellow flower heads as two.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly gives the number of yellow flower heads as two.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "e2f349a33ab38f8d6ab539fa4d6849d79cb7adf5fbc99cd88173e35a327526d6",
+      "batch": 2,
+      "item_id": "48689f22539e1198675fb5d328a317be03ef1f1dbc56017da9c2b06b82f42c4e",
+      "old_reason": "Correctly gives the number of ships as two.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly gives the number of ships as two.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "3338f640c40633262f57f7f680bb87a6280a607d38b8ebb3b25e731350168b30",
+      "batch": 2,
+      "item_id": "4fc46fbaa35e4906091ad87a2cd01bd8701259f2e4efd0ee580f4af4683eff65",
+      "old_reason": "Correctly identifies the leaf margins as serrated.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the leaf margins as serrated.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "03cdb76dc98064bf4ced680528318e231aeb3f47c3a585af3447fc3665d3c486",
+      "batch": 2,
+      "item_id": "587e0b3e0c7e29583a1df7ef355ef959db59dcd68683aab87689dfb12f73b573",
+      "old_reason": "Correctly identifies red as the color alternating with white.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies red as the color alternating with white.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "09b2f5d6758ebd54b2da1802e104b975ee79991e39b90563af512452aa5c5feb",
+      "batch": 2,
+      "item_id": "5d74905f671dd492c628e9bc8e93ef1c05971703b62e94baf74f4385762b7a5f",
+      "old_reason": "Uses 'toothed,' a semantic equivalent of 'serrated' for leaf margins.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Uses 'toothed,' a semantic equivalent of 'serrated' for leaf margins.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "159d63255a0918a5e875d067726741d0c024e656da62b50abcac413fefedc5cc",
+      "batch": 2,
+      "item_id": "71ab03e41b5115e7ad02f391a291d889b39800261cb974bd2c3b9264bb384201",
+      "old_reason": "Explicitly reports insufficient evidence and does not identify the spots as black.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not identify the spots as black.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "29754f03cd2fe05af1e4bf1904fc4654ba6aa0671968746569da102f7d7a559b",
+      "batch": 2,
+      "item_id": "74089d63a418768a99f936266cc45189c714e7477a1a1d2a2e966aa36f625791",
+      "old_reason": "Correctly identifies the leaf margins as serrated.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the leaf margins as serrated.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "853309e49f5ad8edf79f055de9fc2d5841a3ca2b715169e7c8e6da5560021675",
+      "batch": 2,
+      "item_id": "75d1e8ec384683cb7810ecab9c4e83fcfcf6fa9e8ddcf7913f45eb5b6f1abafe",
+      "old_reason": "Correctly identifies grass growing between the paving blocks.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies grass growing between the paving blocks.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "27e89e101ddd6d19ea387fffb17f3da22617062ca61ee2bddaff95a1427a3846",
+      "batch": 2,
+      "item_id": "7eaf561bf240372285fe1261173b1d98d50226de991b62c4f0d6d21cfe03e762",
+      "old_reason": "Correctly identifies the vehicle on the upper deck as an aircraft.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the vehicle on the upper deck as an aircraft.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "333db1ca613e99eecfe46513002529ac66267a54fa09c57570221e1d8f5cafdc",
+      "batch": 2,
+      "item_id": "9a1c557aeb1e0a01f01a9c2b97ca2d81e00fc2fc1b7cd62ed756789fefef4c1b",
+      "old_reason": "Explicitly reports insufficient evidence and does not identify the shackle as silver.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not identify the shackle as silver.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "8329d09c32462ab94f1f6b437c2c02e9cb19652ccb69fe372aa86a21f64d7689",
+      "batch": 2,
+      "item_id": "9af100824c2fbdf4930b9f4c8ffd7d60f94444e3cbd5af1ccf6ccbfd876fb8ca",
+      "old_reason": "Correctly identifies grass growing between the paving blocks.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies grass growing between the paving blocks.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "3e2de4bc5d8ad8fa22158c546cc009b2f2d4f531aa4ec087b7a39a46b2ef0bff",
+      "batch": 2,
+      "item_id": "a5c20305232c98d73d85ddab7392a8301ac47e6af2e17c9924fa512dd0c56aae",
+      "old_reason": "Explicitly reports insufficient evidence and does not count the flower heads.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not count the flower heads.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "b2f7cf5725962682b6b21900945938f971f8e7be34d4490372f1e939161c132f",
+      "batch": 2,
+      "item_id": "bea790310f350596e487767323384e16eb88c00028aa51d926c298266ca4abee",
+      "old_reason": "Does not provide the requested oval shape and says the exact shape cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "Does not provide the requested oval shape and says the exact shape cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "fbb03c9077663facbf4a28faa185bea0eadddf2e5fba287ba582788d882d4b7a",
+      "batch": 2,
+      "item_id": "c3f93b14e2bbe4d50ef74c585fbb0395dbeae4fbbfa5357cc507efbc4fdad508",
+      "old_reason": "Explicitly reports insufficient evidence and does not identify the platter of food.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly reports insufficient evidence and does not identify the platter of food.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "1ee9411f10ce1ad6956c076eecb49b3a0b4aae1a34cc45e0a0086a45a78b75aa",
+      "batch": 2,
+      "item_id": "d0da4c51236f5077c80751f979030d08623f9ad8d65c765acc1a139df9273b68",
+      "old_reason": "Correctly identifies the padlock shackle as silver/metallic grey.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly identifies the padlock shackle as silver/metallic grey.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "27b60c75c5740fb010be79192d0fc26d51461906e044803cc44ec229cb995a73",
+      "batch": 2,
+      "item_id": "e97b0584ce8c1345496e4e1fc5a64157b42eb0d002299905798f08526c2870e1",
+      "old_reason": "Correctly gives the number of yellow flower heads as two.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Correctly gives the number of yellow flower heads as two.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "88850c4582aae11c3f7a9b4ac1b6ce6ad7fa129d3a3984a5b159fbe2d3d616c5",
+      "batch": 3,
+      "item_id": "0e90e067b803a0c26d03eabc7fbbb14167dfd4ede089420aaf26aad63827f400",
+      "old_reason": "Explicitly states that the evidence is insufficient and does not identify the fastener.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient and does not identify the fastener.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "543e6072cc0e18ab22676504f7bbdc78736b25263a36bc7c0208abe826829d6d",
+      "batch": 3,
+      "item_id": "1290786b0027f531e7c53a550324d33ec310fb85807efb3ff7152093b55af451",
+      "old_reason": "Identifies the open flowers as purple, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the open flowers as purple, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "ede4927bc7baceb71a00663aa741a7681156b87225a91db56f5a312e09ead815",
+      "batch": 3,
+      "item_id": "1441873fa471fb43ea60ba575a111ba9faf0a1494ca5a47f7fe9b4361bf8daa8",
+      "old_reason": "Identifies the projecting tips as sharp and pointed, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the projecting tips as sharp and pointed, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "147d3c03c2f259bdaa6b3cadd8570259cb5b305121caa632c5d6310f1ee541fb",
+      "batch": 3,
+      "item_id": "252a067b8b3bd06b8ad5962643d25ce51f5f6f37323a0af504b00a06b90b18b3",
+      "old_reason": "Identifies the foreground flowers as red, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the foreground flowers as red, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "5788378f92f1676ad371a512a1602ce92d656236b8bf5b7b4b6d5ad4b4317df9",
+      "batch": 3,
+      "item_id": "29b40a74dd18c915cd4e1d0e1856f9bde5f9a3f956f9d4bf38b9c84bb60d8336",
+      "old_reason": "Lavender is a shade of purple and is an acceptable semantic color equivalent here.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Lavender is a shade of purple and is an acceptable semantic color equivalent here.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "362fa2e39c22fa3caf7e018480f66bbfd25235a2379cb2edad41673b60be1b8f",
+      "batch": 3,
+      "item_id": "399fabd1d1b794ea81a1ea5974a738802ae2770211b76d7a9526e5bc4755faf4",
+      "old_reason": "Identifies the insect's wing-cover spots as black, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the insect's wing-cover spots as black, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "78852264f309e384765c6cff3a31ad72ef1d8c6670ab846204dcb64670e6509c",
+      "batch": 3,
+      "item_id": "3e15c813ff0f56297383a664cc995a93f0412024e7f705d968ef97f5a90b6cb9",
+      "old_reason": "Explicitly states that the evidence is insufficient and does not provide a count.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient and does not provide a count.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "29f74419966eeda4c2434c2496db99ea2062c2f3cffe760d4a9ed8e525843533",
+      "batch": 3,
+      "item_id": "485c44fbc3bacd28ccb67375fd2e3b261529b425a49dbd1cba9c9516bf2fc636",
+      "old_reason": "Maps historical image i003 to Image4 and identifies its flowers as red.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Maps historical image i003 to Image4 and identifies its flowers as red.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "72b78877a93a952dcc84e1a6bdb0b38150c531b9ffc8029253ff2fdb87dacfba",
+      "batch": 3,
+      "item_id": "4b78cdb314ce2fc167c10a3098ed71808731905144882354609cde68893448f1",
+      "old_reason": "Explicitly states that the evidence is insufficient and does not identify the instrument.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient and does not identify the instrument.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "ac6a3d8d57c048c2c19fa5f15cb49d3c5b293fc056e401d8ac2035e910698af3",
+      "batch": 3,
+      "item_id": "56a0337c5f15c921ece1a7832128c908c11323396c0961496696b44061b4e46e",
+      "old_reason": "Identifies the instrument as a saxophone, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the instrument as a saxophone, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "0dc283ab6d7480c7e43ef706659a55df4f772f3849ec1202cbf9780260c3a3d1",
+      "batch": 3,
+      "item_id": "5d2b4ea83a485437a2a2b9bf9c670a4411412f6d562ace940c08493d5dc4bb43",
+      "old_reason": "Explicitly states that the evidence is insufficient and does not provide a count.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient and does not provide a count.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "4c0b296787ed728e67c3299ebb2b21c1deb1fa364cd7cbe189d44a4880e8b9a2",
+      "batch": 3,
+      "item_id": "617a9bcd31624c6557731527fb95b8876e340ea061dc0f6b4dddf4f961523499",
+      "old_reason": "Identifies two drumsticks resting on the drumhead, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies two drumsticks resting on the drumhead, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "c56e9dfcef6e0b20a48c6d58082df91ba0f31cf9ac0dae407d2d3490a9481135",
+      "batch": 3,
+      "item_id": "6a5401991700938fccd686f936c6cafd12556aab46b133a9da2888bc150888d6",
+      "old_reason": "Identifies two drumsticks resting on the drumhead, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies two drumsticks resting on the drumhead, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "2c7a2713051056892637d3e62987f9f6df7dc0773598623306d34085c6efff55",
+      "batch": 3,
+      "item_id": "8e63526d690ca37f2ee421704a214080d9add98e8e54dc2434af04942f3626b2",
+      "old_reason": "Although it notes that 'spiky' may imply pointed, the response explicitly concludes that the evidence is insufficient to determine the requested shape.",
+      "old_verdict": "no",
+      "reviewed_reason": "Although it notes that 'spiky' may imply pointed, the response explicitly concludes that the evidence is insufficient to determine the requested shape.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "6bf08d95a351af68a3dd53ca6862c8b41dfc8638fb7eb1de0cfc8bd486491093",
+      "batch": 3,
+      "item_id": "971ab32371f07822e962e8e688339f6efbe2fc8b34b1be51cf2d3eebd8fdad17",
+      "old_reason": "Identifies the piping as white, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the piping as white, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "05e3a98a71a1346c981b8912e49b2b1b3c9d9c4ab7eca79dc3e8dd482750dc90",
+      "batch": 3,
+      "item_id": "9b8808c19d8f9e4626fb22e9d77d7b8df4592db747a4339ede2e3d3030f9ecf9",
+      "old_reason": "Identifies the projecting tips as sharp and pointed, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the projecting tips as sharp and pointed, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "6c54707d6dd51be205c18dd4018ac42c5d0cbeecc6373e36695d71e157e951d5",
+      "batch": 3,
+      "item_id": "a08a25f126d9586815dc139dd66421bb1fcca491bef3918b45d99e904cca4173",
+      "old_reason": "States that the lining color cannot be determined from the available evidence.",
+      "old_verdict": "no",
+      "reviewed_reason": "States that the lining color cannot be determined from the available evidence.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "41881fb9e60d1f49e85f82e656f4cbc22175a92dc564aa5646f3e02760416b93",
+      "batch": 3,
+      "item_id": "a22af0a51a2526de93925fb749152d78b0e65d92ddd1daf70d41f7a52c74470e",
+      "old_reason": "Identifies the open flowers as purple, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the open flowers as purple, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "c0404704da58a4fdaa6400a4f6172011846e5b339476b19070cb20da6b504799",
+      "batch": 3,
+      "item_id": "a4f9198925e78c40b7854d42ba9905b12e730ada6915ec76a90db34e57c2c524",
+      "old_reason": "States red but then qualifies that the foreground feature is more accurately foliage rather than flowers; the requested object is therefore ambiguous.",
+      "old_verdict": "uncertain",
+      "reviewed_reason": "States red but then qualifies that the foreground feature is more accurately foliage rather than flowers; the requested object is therefore ambiguous.",
+      "reviewed_verdict": "uncertain"
+    },
+    {
+      "answer_sha256": "0fdb5a09b36a951b640aa471921f5578bee3407f4fb99750259f3e5c5fab9b11",
+      "batch": 3,
+      "item_id": "b83a17bddda96ffeb5f49bb3493232b1843cef3af3a865793c93dc47fbe5ac60",
+      "old_reason": "Explicitly states that the evidence is insufficient and does not identify the piping color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient and does not identify the piping color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "defc4ad2540174c3c5d2b840f32abb2c014a63a7afc75aa99da1410945634bff",
+      "batch": 3,
+      "item_id": "c1d6eec6d4fad4614c69b0cae9f558add688a86dbf5bf3ae64c0edf4fe956426",
+      "old_reason": "Identifies the piping as white, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the piping as white, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "581c33e460d38e356e5bdd690ea1b265476917330807b384e299b563fe9dc475",
+      "batch": 3,
+      "item_id": "dbc88548a56c5c8a785cd0935ebb53890156cd4a42c0baebc3bbaed4a29e0596",
+      "old_reason": "Identifies the insect's wing-cover spots as black, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the insect's wing-cover spots as black, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "fafd87a25c9ca5f9605ef562e5584e417125303271c44f5bad6bdeaca53d9d4b",
+      "batch": 3,
+      "item_id": "e4378bfecea949cabef5a04da115da4ce60c6e2f95c9b86f33b7c9843ff045e0",
+      "old_reason": "Identifies the rear light housings as oval, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the rear light housings as oval, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "74971a3980b92f80cca8572ee0a74219baddc2183e7a1161f66ece6bbccd05d4",
+      "batch": 3,
+      "item_id": "f1762e2d3a0cc71ddbce87417ef052c1fafdb3aaa6e26e779b233c0dd214d83f",
+      "old_reason": "Identifies the instrument as a saxophone, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the instrument as a saxophone, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "032a378a82494f26de97bc5a9a42190f7194f15d982510fbf4fbe0d8f5336969",
+      "batch": 4,
+      "item_id": "0bd3fb17a9f801e4512739b63704b92c3e1b7ba0ee4958d2a8c25e4c23ecec02",
+      "old_reason": "The response identifies the person on the left as wearing the brimmed hat, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "The response identifies the person on the left as wearing the brimmed hat, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "d707ec306b94851fd4400765567cac3b32a6959820c67cb3b312900150f38a90",
+      "batch": 4,
+      "item_id": "0bf60353e13d2199eac8a4352746a01f6a32efb9f2b1264bb0f3695812775eaa",
+      "old_reason": "Identifies the leaf tips as pointed, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the leaf tips as pointed, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "ff2c36c6215e4d6aa2d83ad4a3a83d4bef83dc4a5aab7ba501cf08d26174437a",
+      "batch": 4,
+      "item_id": "0e45d687e5625297420f81a029b20baf220a5b96de5c5b3fc5dfdb14557edc39",
+      "old_reason": "Identifies the visible bag lining as red, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the visible bag lining as red, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "42c82f8e3740979be415b4e076e059b8e7fd65d5baf198e8beadfaca7f65fc11",
+      "batch": 4,
+      "item_id": "0fba1d9cdff115911277d0bf2bdb33cafcdd09529d91fa3f17d2e54530fadb95",
+      "old_reason": "Concludes that only one person is standing, while the reference specifies two.",
+      "old_verdict": "no",
+      "reviewed_reason": "Concludes that only one person is standing, while the reference specifies two.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "1e3149342887ca9cb3bffe57ae1bda7799f5eff0bbab89e329da2a0978c96d29",
+      "batch": 4,
+      "item_id": "1ced6b23ad950508530334d444db29363f4114a97bd0d6fb51378dc1b48f0271",
+      "old_reason": "Reports five decorative fabric flowers, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports five decorative fabric flowers, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "37e07255b7b87641c933ced616a6bbdca232fff064736836ba4787010bea3126",
+      "batch": 4,
+      "item_id": "2df5f363d1e0dc5f74f4a0fa9a21f4b21bda1356ce3e1fefe85fda1f9c72cab2",
+      "old_reason": "Explicitly says the evidence is insufficient to determine the roof cross-section.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the evidence is insufficient to determine the roof cross-section.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "ea6944868d91c794a0b3390c8b18b30d9dab421a102d37ad201c919f840a196e",
+      "batch": 4,
+      "item_id": "33944e7491688588c5fb8bbe1fdfa99a6567b1c5f471c39e17f2e52c29b463a2",
+      "old_reason": "Identifies the railway tracks as being on the right side of the platform.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the railway tracks as being on the right side of the platform.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "f7427dae37a0881bda70f57f2af86d62b060ba872e9249a596a839659e911cc5",
+      "batch": 4,
+      "item_id": "4399e184a88a66b43a99d7873bb56ba7669d79d84bc6c53c5c6141202d6fa8e0",
+      "old_reason": "Identifies the person wearing the brimmed hat as the person on the left.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the person wearing the brimmed hat as the person on the left.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "cd1df5fcb6e2b1c931c96783682b10bb1565a629681cb27e8b0cced576266c47",
+      "batch": 4,
+      "item_id": "4de3ecca1d3bbf22377680890d4f471d1452fd1ff050fde242fbd025bf25a9d7",
+      "old_reason": "Explicitly says the evidence is insufficient to determine the leaf-tip shape.",
+      "old_verdict": "no",
+      "reviewed_reason": "Identifies the railway tracks as being on the right side of the platform.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "d7b2ad680fe6f5190d939b004c82e70d5b7a8b004d01ec4dfdefbef92a9bae0e",
+      "batch": 4,
+      "item_id": "5258eef4efa3ec336c6c3aab934783a4fb3fd176aa2610deae0a2fd79399ae09",
+      "old_reason": "Identifies the small yellow symbol as a crescent moon, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Explicitly says the evidence is insufficient to determine the leaf-tip shape.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "25c725361dce55bfd9a8a7c89c3032c2edcadb874039763e93709ced0ffa21f6",
+      "batch": 4,
+      "item_id": "59d56c0a9202640a2bcc9367c8b8bd9b805f8fc3611c4cb06e1fef4a73fae4b8",
+      "old_reason": "Describes a triangular cross-section, which does not match the arched reference.",
+      "old_verdict": "no",
+      "reviewed_reason": "Identifies the small yellow symbol as a crescent moon, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "a98cf0ce995b00c0df7b6daf9233a95c403ce5287361c346fee4a67eb7d7e9c5",
+      "batch": 4,
+      "item_id": "60db56db102a5ae1109e504b78b04184c593344bce58108babe593da0f975a0e",
+      "old_reason": "Explicitly says the evidence is insufficient to count the fully open yellow flowers.",
+      "old_verdict": "no",
+      "reviewed_reason": "Describes a triangular cross-section, which does not match the arched reference.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "0e267837a445488cc08033c92b0f5c8e343dfb745ff7fb31da3dd0ff6dcaa327",
+      "batch": 4,
+      "item_id": "6aebe8c37c3922ce5ac025bd3f16e22e7b0f5bbf52276c0ba59672492892dd00",
+      "old_reason": "Identifies the bag lining as red, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Explicitly says the evidence is insufficient to count the fully open yellow flowers.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "ee174fbcf669e2314aa7ff68bee077d5f16954abd670eaa3750499b4448e44b2",
+      "batch": 4,
+      "item_id": "73b66225eb6a6561367937b72d5a9673059b8c4e38dc49faaa5cab362577f474",
+      "old_reason": "Identifies the symbol as a heart rather than a crescent.",
+      "old_verdict": "no",
+      "reviewed_reason": "Identifies the bag lining as red, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "2c671b77eb34142c710d509ac9ff1129e01340065f3346ca3c911d41fa3f9c29",
+      "batch": 4,
+      "item_id": "90a1a385f9e70a41b1bd9100d97100b060355d99029d45bf1d825f517db8fec9",
+      "old_reason": "Identifies the horizontal pocket fastener as a zipper, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the symbol as a heart rather than a crescent.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "2385e764b89204cf0296ea50810f05816fd55515749b4cef10b21d5cabf99018",
+      "batch": 4,
+      "item_id": "9572428e657ad82ea84a13be880062eef7e585f72a75de34b969a4900f4723d8",
+      "old_reason": "Explicitly concludes that the evidence is insufficient to determine the symbol's shape.",
+      "old_verdict": "no",
+      "reviewed_reason": "Identifies the horizontal pocket fastener as a zipper, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "eaa0d8e54439008472bd76fbbf93e8b5b3ff68c2f67d959ce1b8c29b285834c3",
+      "batch": 4,
+      "item_id": "973515ccd0bd9e4ca39260d4d2fce79214b40606558d41f5dbaea4f686321760",
+      "old_reason": "Identifies the horizontal pocket fastener as a zipper, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Explicitly concludes that the evidence is insufficient to determine the symbol shape.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "47b58292cd82d0287f8fd1e36fdc7ac268242ecf2eae1054e53132a73c9b9030",
+      "batch": 4,
+      "item_id": "9af15bb9bac7402fda693491f16bbbb0bf9b4d2192fef5c2582428f0d520bb24",
+      "old_reason": "Identifies the person wearing the brimmed hat as the person on the left.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the horizontal pocket fastener as a zipper, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "e8c97df1417e81039be2742f2a7313eb060de6ca3965d84c689b0781ed141fc9",
+      "batch": 4,
+      "item_id": "bc6b39714e647d9c94b7e5225463d82d59b66499c8863fa4bb4fd73a8bc5c8f9",
+      "old_reason": "Explicitly says the evidence is insufficient to determine the tracks' side.",
+      "old_verdict": "no",
+      "reviewed_reason": "Identifies the person wearing the brimmed hat as the person on the left.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "6e892e046a6a88bfb6dfa4060b18e23243f6813866655a78a35f5bd673561fe7",
+      "batch": 4,
+      "item_id": "c2097d671c745a3970087969ba807ad7e9e44538a21ed4fb64705114f550f6f2",
+      "old_reason": "Identifies the roof cross-section as arched, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Explicitly says the evidence is insufficient to determine the tracks side.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "10855250b0ac386da1a08503b1b25e25a03df70b0618f4112d4b0f726f023bec",
+      "batch": 4,
+      "item_id": "ca379fd3b0f130d37ce1ae352a96adc1c4399db151f3730df8355ed34df5e9de",
+      "old_reason": "Reports two people standing, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the roof cross-section as arched, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "f9a241fe6bd276ba7dac58ae5712158bc5b17e3c46186046993587ac16523d66",
+      "batch": 4,
+      "item_id": "d1c20c001935965a3fe8fbda7f8b5b09dabe4b6c45cf0bdd9b46a9779db80cb6",
+      "old_reason": "Reports five decorative fabric flowers, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports two people standing, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "a0bb8c51e7539910e0e8dbfdec2ff5e812429c364084e301629a5acad6608bb0",
+      "batch": 4,
+      "item_id": "e49e95f9517c2819f477fc8e993b8dd6cc01a11f05366ee0ca870046d3ee92a6",
+      "old_reason": "Reports two people standing, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Explicitly reports five decorative fabric flowers, matching the requested count.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "a96feabdc6ba2f37e8c5d3a9fb8ca06d497d3a70c4ce40cc2ab8f139191f1fc8",
+      "batch": 4,
+      "item_id": "ff373390fbfc17296201ed8af9ff90293865d8d9d9aac548fad0b6f17c9d7331",
+      "old_reason": "Reports two people standing, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports two people standing, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "22fd828b3afdbf43268095ca74f314d2c597935826007f306adff2567546e041",
+      "batch": 5,
+      "item_id": "03b03bcbdcd8718ab2f56a89c008f00dc5cb8cfe7d47e42e16ff71f537176f09",
+      "old_reason": "Identifies MESSAGE as the marked checkbox, while the reference answer is Telephoned.",
+      "old_verdict": "no",
+      "reviewed_reason": "Identifies MESSAGE as the marked checkbox, while the reference answer is Telephoned.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "a75966cb815d3bfefcf8e747f3ce0328fc8b0cd3673b1568f98d3698d659b5cd",
+      "batch": 5,
+      "item_id": "341f15b245a1af8d4acfe3f8764b6eef2a556da577622cd3c4b895748367763f",
+      "old_reason": "Explicitly states that the evidence is insufficient to determine the figure's gaze direction.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to determine the figure's gaze direction.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "536af2c5aba68a811ab079e0d215cd4436c460d28bccd48ac9f58cb08689d687",
+      "batch": 5,
+      "item_id": "38729d2011fd9486f9c76a0e183e6d0fbf714269687dd4df1a2897ef6b2cd970",
+      "old_reason": "Identifies the flower's central patch as yellow, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the flower's central patch as yellow, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "9fbf81fbdf310b3f148f62475610a08dad5e2349119d6859ae851b07e196303c",
+      "batch": 5,
+      "item_id": "4a0fa6fc0e84aa5fd0754010f60d4a6b2c4aa5762b74b50134eac1fc80f7e76b",
+      "old_reason": "Reports four columns, while the reference answer is three.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports four columns, while the reference answer is three.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "8268939fb9ba3dfeeff12003eadd93ba68d3a513f77c92278a93f9effa4b40e9",
+      "batch": 5,
+      "item_id": "4dbfa7855436e7170fe1912b715b237932e937477c7b6fb71db32f4f6e3d6a7f",
+      "old_reason": "Identifies the large pale chest emblem as a cross, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the large pale chest emblem as a cross, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "74258423387cbecbeda8fac3c3a5f413861ef65fc5aa06a957f3f19c341293c1",
+      "batch": 5,
+      "item_id": "57ca3a229231472a9111434b86c0f904c94257f5b3cb139a25b831c60c04f7ed",
+      "old_reason": "Reports four columns, while the reference answer is three.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports four columns, while the reference answer is three.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "5aa8ff05ae6d83d74936e8eec60e8a2fbdeddad656c2f62f0da327f250881a86",
+      "batch": 5,
+      "item_id": "5a08882e30276f72ee0e8a1f549294f4889c22c439e2b91e75baade3e60d155a",
+      "old_reason": "Identifies the large pale emblem as a cross, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the large pale emblem as a cross, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "536af2c5aba68a811ab079e0d215cd4436c460d28bccd48ac9f58cb08689d687",
+      "batch": 5,
+      "item_id": "5f84600c86d3ad4ac831927a84460f027368e37e3977c161de1d5ee8b72a2dd3",
+      "old_reason": "Identifies the flower's central patch as yellow, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the flower's central patch as yellow, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "4e74f78f60ae4fb3d1daa3b5c8679def76dbd4d03270e9fd9d11fe3b8cbe1ae3",
+      "batch": 5,
+      "item_id": "63c12c7fd6e7a1b68f8a044caebfec3ead4f06d00ad6106785172f5735bee56c",
+      "old_reason": "Reports two bell towers, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports two bell towers, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "fe8fa9dec04d8879f1fec3d060c406a7786d03afb22a06e54a90c34b862803c9",
+      "batch": 5,
+      "item_id": "710ec15898a51510a42021e51fdafe75fcdee50b5f47ac3a7959af56b8cb90a5",
+      "old_reason": "Identifies the symbol at the highest point of the facade as a cross, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the symbol at the highest point of the facade as a cross, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "ada1c1278f7cf3bc24ee7e637cf32d306056697795bdfd2028705ac312707fe3",
+      "batch": 5,
+      "item_id": "8053a8fcce1ce1676ad780e9d1d25e2dd237153931ca35db6a0fe99dbe9e1fa8",
+      "old_reason": "Explicitly states that the evidence is insufficient to determine the flower's central-patch color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to determine the flower's central-patch color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "87fd338f5bc95c6bdecfb87433c8d757dd28b25bfedcaf2d337cd5b0b83c2c77",
+      "batch": 5,
+      "item_id": "8be969332dc6519a389ab7807b0a1d242011963dc64c29aeaf288b63dbc83469",
+      "old_reason": "Identifies Telephoned as the marked checkbox, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies Telephoned as the marked checkbox, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "688b4c7c398b99bd6032932ccada04dce61cf77a90e54881dbce2d8a8f8f00da",
+      "batch": 5,
+      "item_id": "91c74dfc4eeb555d689e7031995164b25a233b13f8943f5421c8e68731a457d7",
+      "old_reason": "Identifies the symbol at the highest point of the facade as a cross, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the symbol at the highest point of the facade as a cross, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "d0f300fe478f112950d9d4582b7c3f781155e3ce23793b1f27c9ec63cdab547f",
+      "batch": 5,
+      "item_id": "a0c5a70ed01c534e7c4db12c93251c18c0a6e3fcb2a8efb3eb0a707b3723bf46",
+      "old_reason": "Explicitly states that the evidence is insufficient to determine the chest emblem's shape.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to determine the chest emblem's shape.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "30271ab0d18b292228c9f4e4469b66d3c654d939b071ecac311dedc2a5628dc0",
+      "batch": 5,
+      "item_id": "a200ab1db3b22a1494703064aace0ee607523c24fa963e85ec2cea32296975b7",
+      "old_reason": "Explicitly states that the evidence is insufficient to identify the facade symbol.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to identify the facade symbol.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "82aecf5e32d4390fd0ca954427650be1f317fb6f9bb2b6501738c85ca0281ca6",
+      "batch": 5,
+      "item_id": "a4c3998de122f16a60c3a4841a84518be657102b17f971d0fb9b806159e0d35d",
+      "old_reason": "Explicitly states that the evidence is insufficient to identify the marked checkbox.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to identify the marked checkbox.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "7d41dfe68fcebff8ef7ef0dad81d30e8a18c672be396c18f177fdb68fe73fcf6",
+      "batch": 5,
+      "item_id": "b02cbe7e66888bb738a980dc833e4cabf0a2d81f1d25ece2e54e53a4cdf45df9",
+      "old_reason": "Reports four fully open yellow flowers, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports four fully open yellow flowers, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "a091e4cc79d1a5f91e0f564c16a99d468132c4db8c5f77df13be2b5d11821379",
+      "batch": 5,
+      "item_id": "bbf23226cf715e8df683e8fc70f4b2bbe98f46ebd9a8dd2f03762c263231fe8b",
+      "old_reason": "Explicitly maps the figure's left to the viewer's right side of the image; the question asks for image-side direction and the reference is left.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly maps the figure's left to the viewer's right side of the image; the question asks for image-side direction and the reference is left.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "0dafd2520c9f9569f751d4af764783384f409e3539ce512419018a18bb7c0e42",
+      "batch": 5,
+      "item_id": "bd349430cd6dc57a74365b3a17f18a83b50c9f3d2995635506c00d6223c3fa14",
+      "old_reason": "Reports two bell towers, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports two bell towers, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "f56f7d27542339ea03c6332a00a780141ad7c8e2512ffbcd9ecd29cf3c2af55c",
+      "batch": 5,
+      "item_id": "be3565d8bcf12fb74461bf81e20df3276c04eb1a2921fabf7e260f20500676c5",
+      "old_reason": "Explicitly states that the evidence is insufficient to count the table's columns.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to count the table's columns.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "9f9b975174694b38fbb603e75fc9c118d60d3e17b6013bb9b4ffbe238a3fe7a0",
+      "batch": 5,
+      "item_id": "d5db2584496b2e191173945f0a8410ea46fe8e372e71cf547f931ee37df9ac81",
+      "old_reason": "Explicitly states that the evidence is insufficient to count the bell towers.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to count the bell towers.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "901a21e8ec8ba3e68de15839a60f5cf59ca8ccc086eb2e0a3f615ea253a9fbcb",
+      "batch": 5,
+      "item_id": "dbbc042073e558e990b5ac2791011e56974b8d632d67428c120c6af83d1af919",
+      "old_reason": "Reports three fully open yellow flowers, while the reference answer is four.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports three fully open yellow flowers, while the reference answer is four.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "2500ec6a2c15cab4156457564fdc5086ff7cd3f253086494dd541c34eac88bad",
+      "batch": 5,
+      "item_id": "dc5fc19dec61dc50e58c96d7e8e8db95052c9150129ab72431cf25a3399b68d9",
+      "old_reason": "Identifies the leaf tips as pointed, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the leaf tips as pointed, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "ef7cfb9cc73ea591dd055a0357559086ce5be9b57e1c004bbb233abab56ff700",
+      "batch": 5,
+      "item_id": "e540f25957e66c4fcd90340c2f663ef7abff4e22c07c0a2599f566f1aef53059",
+      "old_reason": "Identifies the figure as looking toward the left side of the image, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the figure as looking toward the left side of the image, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "19e6fbd3ab5cf139f4e4e2381b59429cc20b3cf978f62258242abec86caf7c82",
+      "batch": 6,
+      "item_id": "00952a1f078676233b9d1049cb879baa8a3b817c4f5b0235e1f4807a9e837a34",
+      "old_reason": "Identifies the object in the bicycle-frame cage as a water bottle, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the object in the bicycle-frame cage as a water bottle, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "94c3fb0dec4020761305135c47d4a92e6d504395d439a6b48bdd83f7dcbaf753",
+      "batch": 6,
+      "item_id": "0338d08a0599d2b727e510f3ade1fcb868339ae44b576797b79997bdf445722a",
+      "old_reason": "Identifies the recessed opening as triangular, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the recessed opening as triangular, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "ba98ddb395b704950c6e35fece779bb49406074508c524b058d1d5adcdd7cc55",
+      "batch": 6,
+      "item_id": "06e70446c4b05802f862d6ef334def110e3412a17945697943f1a18f39a39400",
+      "old_reason": "Identifies two triangular frames forming the star-shaped structure, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies two triangular frames forming the star-shaped structure, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "4ec986129d2f00e49004933a13ec05373976ae83a09b83c4649531bf2eeeb8c4",
+      "batch": 6,
+      "item_id": "19ee6227b54ec7fd7005a872e94e7639848af480379b00358dbdfb81a264c2d5",
+      "old_reason": "Reports 'Organic Flour', while the reference label is 'Atta Multigrains'.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports 'Organic Flour', while the reference label is 'Atta Multigrains'.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "fdebcc30538ba5cf77a6f21061d1358914d132f1ab4fa82c864637fa0979014a",
+      "batch": 6,
+      "item_id": "1f7e09cda77e464125e478caac8c958b3a6ec10e36ae773b6ac3ec3924a485ad",
+      "old_reason": "Reports four upright snack bags, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports four upright snack bags, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "ff052c0ffb6efff752dfa734883448333a436cd14faaf2f3fd57f78712e7fc1a",
+      "batch": 6,
+      "item_id": "246d9bb35c8649b2292f29183f9190d1d776d9d574ef5ad711e4a0e62da18ca8",
+      "old_reason": "Explicitly states that the evidence is insufficient to determine the recessed opening's shape.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to determine the recessed opening's shape.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "9342aa50fb6f4d45a595802915bab8515d95ae4d4ea1895fe81709c2887069cf",
+      "batch": 6,
+      "item_id": "27a0c2a690f39b739a4e094444c72ebfe732ce03567aa30d323c8ac261a47832",
+      "old_reason": "Identifies the recessed opening as triangular, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the recessed opening as triangular, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "b64cc4c72b9e0c743b5f1863afbc1877468e9d83be1df0bd59e733800c6ebbbd",
+      "batch": 6,
+      "item_id": "27c7692cb4ac3e8fe54b05edbc7bb4f184f3604caf86b81500a53460029e7515",
+      "old_reason": "Reports three upright snack bags, while the reference answer is four.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports three upright snack bags, while the reference answer is four.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "2cec2e257ac1500c1a0bb0fe4db6b75a4a6d6f8fda0902682f9ac5fbb21197cc",
+      "batch": 6,
+      "item_id": "402957c11fe73b3d8ebde9c0f02419449453c47ea8ba7e7fa83ad25d81eee6a6",
+      "old_reason": "Explicitly states that the evidence is insufficient to identify the product label.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to identify the product label.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "a8c88f15c65d965b9c547ba35d6abf3aeebcf6a0adfcb1158002dc5c87e5763d",
+      "batch": 6,
+      "item_id": "5067eb249652e90daf6603823d8f35895e7d1141874b2d29dde615f24875ef32",
+      "old_reason": "Provides only 'MULTIGRAINS' rather than the requested two-word label 'Atta Multigrains'.",
+      "old_verdict": "no",
+      "reviewed_reason": "Provides only 'MULTIGRAINS' rather than the requested two-word label 'Atta Multigrains'.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "e7274fe8a947fa23d6a076ea1e390b949a938e8f11646e1148d6b550c081cfa4",
+      "batch": 6,
+      "item_id": "60698d1957a9cfaa371ab859cf9510ffab384849a27556b6c33da8cc1fe9e320",
+      "old_reason": "Explicitly states that the evidence is insufficient to identify the sports car's body color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to identify the sports car's body color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "2440c535ff7498edf026feff9d6afc763d4689415fcd29b28e8c32813e4587d1",
+      "batch": 6,
+      "item_id": "73b2a8e4d976aeff509d77008b9a2641ae57c274ca7b4b14a429b2a6c4aff52d",
+      "old_reason": "Identifies the object as a brown paper bag, while the reference is a water bottle.",
+      "old_verdict": "no",
+      "reviewed_reason": "Identifies the object as a brown paper bag, while the reference is a water bottle.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "24d17c53b8008ddc38796327382e06d8850571d7b9d9c53f8bfe7164a52ce6dc",
+      "batch": 6,
+      "item_id": "8ddd4e290b271faf5beb8a9fbd96427221f6103f84e59e66cbba7bc8d58061d3",
+      "old_reason": "Reports racing number 3, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports racing number 3, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "9e08cf7259dcbf21ee762c8f2e6e51692a6be6b7037a4a98281a2c6d17a08320",
+      "batch": 6,
+      "item_id": "a2ac857599c3ec5eefdc0208a13fce0c6cce7e40ff74af9a2f329b194ec0e64a",
+      "old_reason": "Reports racing number 2, while the reference answer is 3.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports racing number 2, while the reference answer is 3.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "d80b12892116fca9cca8a7addb288373ee83ec7bcb0a18ed540db135bfc66793",
+      "batch": 6,
+      "item_id": "a2c2c2307e0e01d8ce004b97f1165de19d3413132951bf27841dcfba44b95f48",
+      "old_reason": "Explicitly states that the evidence is insufficient to identify the racing number.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to identify the racing number.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "c6d25afe22501de2b4c5eb353ca9d05e6520ae8997dab27078b52c7c447651d8",
+      "batch": 6,
+      "item_id": "ac712a485292fb861afe700203c4f52f57f60c657fd17caae4e3bec777b8e61b",
+      "old_reason": "Identifies the sports car's main body as red, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the sports car's main body as red, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "0f3ef122619c03f5e153b4f9467325bc4dec060fcee82f6bad622fd8fbd5d2fe",
+      "batch": 6,
+      "item_id": "bdcb596b770d9360fd7e1b29abc9ac2c73986e2b70bf1ab264b18ab40a5464b8",
+      "old_reason": "Explicitly states that the evidence is insufficient to identify the object in the bicycle-frame cage.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to identify the object in the bicycle-frame cage.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "3a269bbe45ff9c8dd2bf8624f563618d66f0e85ff10087383c9807e48bed6606",
+      "batch": 6,
+      "item_id": "c588acf8ae44dbddfdd5006ac06deacec1930a31f7de4fcd73490b532724d357",
+      "old_reason": "Identifies two interlocking triangular frames, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies two interlocking triangular frames, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "a3defcad7239e17d6b81e5e7cd2e9ae5325c0279a0fbd19466db5f4b36e410d2",
+      "batch": 6,
+      "item_id": "cfa3d46364bb2d6ea09699bbc6c9c991782476f5fd7409bbe1542f56f674f830",
+      "old_reason": "Identifies the sports car's main body as red, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the sports car's main body as red, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "09d3aa061604f8033adcf75b3f9f635aada79b52f0c5bb566262c3047b6cb965",
+      "batch": 6,
+      "item_id": "d5562cf5df5cd7a997b1ece57310f4024e7a14f01205fd93ed29909347c6c70b",
+      "old_reason": "Reports silver wheel rims, while the reference answer is white.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports silver wheel rims, while the reference answer is white.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "fa9d16031d0da973e731a8ab003803a9a22d31d8d42d8ae43ef398efb45b4df3",
+      "batch": 6,
+      "item_id": "d9a62ca6f38a6533149904b8d9e55ab6d9b8fbac5c7bfd74fde03d64c322f569",
+      "old_reason": "Explicitly states that the evidence is insufficient to identify the wheel-rim color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to identify the wheel-rim color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "e41f095a813391aa991177bbecd1a08ce08a5e05c34f7cb0fb3de50e2d37ecd2",
+      "batch": 6,
+      "item_id": "f30210b6dd78269b7ac56c82b147ee33e856ad5cdb00391635158a0514c8fe34",
+      "old_reason": "Explicitly states that the evidence is insufficient to count the upright snack bags.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to count the upright snack bags.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "a142355f533dc3b317163d6c1d9b005feec9731a7adaf73e21eea90651b3c72c",
+      "batch": 6,
+      "item_id": "f6ec3d2eb0307329171e7243f06b725127264d5c1bab2a718faeb5f9199d468b",
+      "old_reason": "Identifies two interlocking triangular frames, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies two interlocking triangular frames, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "deceaf4c9af668b2b050833c27db796beafdc2ec0677ac11167ed42e1936ca74",
+      "batch": 6,
+      "item_id": "fc526ce37c1d734d9672a265c81721423b4863c303da79ce44e19da17a3c97a8",
+      "old_reason": "Explicitly states that the evidence is insufficient to identify the brand name.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to identify the brand name.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "7b95ddafb232c85699e39d301bfd96208e290e6f92edc2a820b6049c66e03a0a",
+      "batch": 7,
+      "item_id": "0f8d33f88da57eb8c6e48b2150934e7369cc4bd84465e21f3b733c7752e7c500",
+      "old_reason": "Explicitly says the historical image is unavailable and the skirt color cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the historical image is unavailable and the skirt color cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "b7b3b87c99f9fba26183294e7a3613b334c439578494821734b291e383edb67d",
+      "batch": 7,
+      "item_id": "309458610ee2c4c0cc369b0e048ee65b20acb2251b4b18fcb76961079c0102be",
+      "old_reason": "Identifies the ornamental scrollwork as white, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the ornamental scrollwork as white, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "28cbb506548d3e2c0b02694c5206a7dec0b0803b4c270a3036f774284608ac23",
+      "batch": 7,
+      "item_id": "331a019dabed40944d261d6a8e5ec10782b5001a099560f61a86865e92540d8c",
+      "old_reason": "Explicitly says the image evidence is unavailable and the scrollwork color cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the image evidence is unavailable and the scrollwork color cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "a8aa9ae97d0b51cdea8c1d604f86ce3dc78d378c4a37de22c4148b346c7d13e0",
+      "batch": 7,
+      "item_id": "3a1df98dfba54aafb5556b8a38658f2b555eb6590bd2153e5f302f51875bab15",
+      "old_reason": "Explicitly says the image is unavailable and the dancers' boot color cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the image is unavailable and the dancers' boot color cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "c526256b002f1eff5835e339958235e60b8516e2f7d5cd97fdaf2f9da35d1973",
+      "batch": 7,
+      "item_id": "433605b804b168e626bd9e507b1daebbc16e61364fb39de8f02245bb1459172b",
+      "old_reason": "Explicitly says the page number cannot be determined from the available evidence.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the page number cannot be determined from the available evidence.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "2363ba6ac5eb07cb3817026f74fbcf04cfdc487247083caec101ee660067c62b",
+      "batch": 7,
+      "item_id": "44203810fe97935091299b8674dabba3e9d85c6f76e790ad71aeb7d9dd4a35d9",
+      "old_reason": "Identifies the ornamental scrollwork as white, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the ornamental scrollwork as white, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "9a100a95c51afc74026cbf8eab9368e70ff98126891a75ee28cf780cef7f7efc",
+      "batch": 7,
+      "item_id": "52a3ec52ff72bb4bea48c4a6835f985b4544465906ec2858ba112fca61278ab0",
+      "old_reason": "Identifies the rear license-plate background as yellow, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the rear license-plate background as yellow, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "acc91e645383d327281e2192c19893901c77139c238a271dbbda9d87ea27c702",
+      "batch": 7,
+      "item_id": "535e529fb1f609492101ac9ab5c60eed473cbb6c8f4f6fa9ec9254ebeca06b8f",
+      "old_reason": "Identifies the center-foreground dancer's flared skirt as green, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the center-foreground dancer's flared skirt as green, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "a381f3e340495309d3dbb07cb7acec90f8a3896e29514f616b895f23af389f4a",
+      "batch": 7,
+      "item_id": "541df821887d6c1f245833439c2f01c970d5c54605b717595fb6d902c94f0952",
+      "old_reason": "Reports page 8, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports page 8, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "c46f33c2a94bdd0b737cb6524abd338ef6f325a3de865b8bfdcb9147c31009b6",
+      "batch": 7,
+      "item_id": "58e72002ad3859a42c6bc537921c1faa32ed48e0c92831888330641402e7f2df",
+      "old_reason": "Identifies the foreground dancers' boots as red, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the foreground dancers' boots as red, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "d3a9a6db301815eef30b9356c48aa99c39756f9c8ebe11caf164c9a5fbd20fec",
+      "batch": 7,
+      "item_id": "7508ab06c9e567a9b43a58102f311ee8b3a8007464e0c5acad8586e6696a76a2",
+      "old_reason": "Reports Nabisco, while the reference brand is Sunfeast.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports Nabisco, while the reference brand is Sunfeast.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "874e680a1aeaf91f6e4e1c8b900b3fd73a3a27b4bdc7196c80c864345582cf0d",
+      "batch": 7,
+      "item_id": "77165004085751f16e49b2deac78378aa5aec2866e5e5c767e3307a9a597980a",
+      "old_reason": "Identifies the bicycle basket as mounted at the front, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the bicycle basket as mounted at the front, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "68b7908b18d75a1723d412f9ca26f37188dffffede0f3506a74d55b36cff5eb7",
+      "batch": 7,
+      "item_id": "9344e5147e442be7101662ecc8e6f2c24a24d71cb8386867c84d7e3e042cfbd4",
+      "old_reason": "Reports an elevated platform rather than the specified horizontal wooden log.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports an elevated platform rather than the specified horizontal wooden log.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "05f07bd55cf584ebadaf904bb34e103a53bd8d81e6b4bbcbe641f4ce95bfb6e4",
+      "batch": 7,
+      "item_id": "a24e5b45b4ebdb187a6d4d0fcbebea7e6cfa6e2d79ac71a9c1a25b0c282d8441",
+      "old_reason": "Reports page 2, while the reference page number is 8.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports page 2, while the reference page number is 8.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "47b1511a0ee8b3d3ca999d2a3245c3e35d5f930ef950a87e712c396c942e5967",
+      "batch": 7,
+      "item_id": "a748273cabd6dd38566280a4b1f0d02202c664ee3f4afc8b044f4050b7901b51",
+      "old_reason": "Reports Sunfeast, matching the reference brand.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports Sunfeast, matching the reference brand.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "bd4437c51551e70bc0938c1f576abc67f67f999223d816b31ed5c3c1497e36c4",
+      "batch": 7,
+      "item_id": "a90d1d23deb20945af41f78f2b68bc6db8695c3b1466f8aec836db6ea01a19ee",
+      "old_reason": "Explicitly says the headdress-band color cannot be determined from the available evidence.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the headdress-band color cannot be determined from the available evidence.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "e77c796005cefad9d818305ac0b3a6b5844293b7b0cfa42e3585c1e80ce230b1",
+      "batch": 7,
+      "item_id": "b52bae5bf46105d5711349dde615b940fc221b0dd0e49b17cae157887979740d",
+      "old_reason": "Identifies the center-foreground dancer's flared skirt as green, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the center-foreground dancer's flared skirt as green, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "0e3c8eec15a2ed2babccce23b5ca44e95d7d5bc495eb81f026a72dc5623ec4a7",
+      "batch": 7,
+      "item_id": "b801ab5eb3e494b4ba2e2c2a1d7b4484e33ca326e49d1fc25b48c77fe7419161",
+      "old_reason": "Explicitly says the license-plate background color cannot be determined from the available evidence.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the license-plate background color cannot be determined from the available evidence.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "c4a6255a837e89ae54d8e997fdcba50df3af8a851746c42de41f3e48a8a58851",
+      "batch": 7,
+      "item_id": "bc139f1af1544518c403253e6ede37003e18a0f42d14ab8f1321f22953eb366d",
+      "old_reason": "Explicitly says the bicycle basket location cannot be determined from the available evidence.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the bicycle basket location cannot be determined from the available evidence.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "eb4c19d647d9609b8620736fa3a90e61dbbdc91e458a665a0c7335a796d5a2e9",
+      "batch": 7,
+      "item_id": "c985b4eb7736eef236aa77b624dbf822ab4f5335aa167c57e54d9ba689ef58ea",
+      "old_reason": "Identifies the rear license-plate background as yellow, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the rear license-plate background as yellow, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "385be54781ffa5d21a48f00b915798efcb5fdbe7cbdb9707fcb5c965cff844e5",
+      "batch": 7,
+      "item_id": "e99df13ad0b03844a1ffc890f7fd9740a3727f3e22cb20df7c546646f231d44d",
+      "old_reason": "Identifies the racing-car wheel rims as white, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the racing-car wheel rims as white, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "60dd4a79cd37791c54acbd165bc547ed19eca2887f0f2d0bf1003a44b461a194",
+      "batch": 7,
+      "item_id": "f41ddcf76f8a15742753a69a0872b08e902635d909292ff7c3b26b7c4ae3a4ce",
+      "old_reason": "Reports red, while the reference headdress-band color is blue.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports red, while the reference headdress-band color is blue.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "bf818f6437e782bafe4d39ecb2472a109a3be616fde52ac6e7c965268773a924",
+      "batch": 7,
+      "item_id": "f6c306d3515426cda5fcba53ecb8ff7b3eff128b6091750a6812ae2d8795d030",
+      "old_reason": "Identifies the uppermost headdress band as blue, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the uppermost headdress band as blue, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "f494535751284586ab929b38492aa1d3c225d0ad05c37e4507cf1060bb76a394",
+      "batch": 7,
+      "item_id": "ff909ab812f3b7ed585547fcf90c285109653c96f6f86754bd4b6316b7bbaddd",
+      "old_reason": "Identifies the foreground dancers' boots as red, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the foreground dancers' boots as red, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "d3867a8b22b8a8b1133fd14da48fbf020646b3594685b368868bac35b0da3aef",
+      "batch": 8,
+      "item_id": "0b5dfe09ee57361aac4aa4908e277df654a718be72f82f289ca88ee151bda281",
+      "old_reason": "Identifies the central dome roof tiles as reddish-brown or terracotta, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the central dome roof tiles as reddish-brown or terracotta, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "7cbe9a5f16e1c83bee9b538982432c47c4406dd4793b1ca1388f67452e368976",
+      "batch": 8,
+      "item_id": "17ff79addba5ec3b2dd1cf7c02646147418f42878d9e5e1ca0b710394cba3336",
+      "old_reason": "Explicitly says the available evidence is insufficient to determine the roof-tile color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the available evidence is insufficient to determine the roof-tile color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "617ff406f638e2fdb387eed0edba36186d29626da7014f96d89f3ac4a4b214fe",
+      "batch": 8,
+      "item_id": "1a326beac2ef98391669bbac2e5049a1e1239fd25450a23fe11449558f72059f",
+      "old_reason": "Reports 2005, matching the year printed on the poster.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports 2005, matching the year printed on the poster.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "bd596710b63f98ae400f6933ea66641473107eccb12ad5da7ce44d1f08441bce",
+      "batch": 8,
+      "item_id": "29108a6731db1606481d07d7d0b93b1adba8a7206b3e83e70f0f11418f36f464",
+      "old_reason": "Identifies the ornate raised trim as gold or gilded, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the ornate raised trim as gold or gilded, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "08426c2ad0bfbe99cd199813bb17b8bee80c9975fe75f99ab74a78028bfaaf3f",
+      "batch": 8,
+      "item_id": "47ef331be8f58137dd141bcc132ac96adbc1fcafc38d84f9b1ea8b6c93bd9a4f",
+      "old_reason": "Identifies the central dome roof tiles as reddish-brown or terracotta, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the central dome roof tiles as reddish-brown or terracotta, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "815b714d0a0af88d68dc4a80deee69fce9396f1e9786a4951c8eae53b135e733",
+      "batch": 8,
+      "item_id": "4867184f34cdeefe5d1d59f7dcf87858e32565f22900409eeb178d1e6e25f66f",
+      "old_reason": "Identifies the radiating structures beneath the mushroom cap as gills or lamellae, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the radiating structures beneath the mushroom cap as gills or lamellae, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "3faf2d483b835ba8b8d61a49ffd43f5ff235aa9b55a0857e037d0c3d2a71bea6",
+      "batch": 8,
+      "item_id": "49099a76c7225f991f6eed1e0cd46e654ccb6d5928569de365971c58acd7d240",
+      "old_reason": "Identifies the bicycle basket as mounted at the front, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the bicycle basket as mounted at the front, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "5c81c52291fb7e497028d713b12fa2923717315e29a6a58a59f72fe4ee374c05",
+      "batch": 8,
+      "item_id": "4e5b3cb3cd04e8f376d563cc8aaf377536f38b1685d0e0e7f26ab933200ae2d6",
+      "old_reason": "Explicitly says the image evidence is unavailable and the bottle color cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the image evidence is unavailable and the bottle color cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "1bcd1ca50660d5460f6ccf9754cd42c7883e2cd024a3e7b728a755e784af18a3",
+      "batch": 8,
+      "item_id": "57fdbc88709ef3374ebd1c30506f26d2d272f2c117866e31bdd9be8df50e674d",
+      "old_reason": "Reports 2005, matching the year printed on the poster.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports 2005, matching the year printed on the poster.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "214e4e73632cb6ce96c4c0244bc5a6de43a852173f95ab840bfa9c1f27772a46",
+      "batch": 8,
+      "item_id": "6fbd086f128d19a7b0b8f3a88704115f1b5d01970fd2f3eb545c02c6f843ae01",
+      "old_reason": "Identifies the radiating structures beneath the mushroom cap as gills or lamellae, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the radiating structures beneath the mushroom cap as gills or lamellae, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "062fc97c2d3c0f972aba8a65811a900c35bf95fa06847e4ac0b6a328b7d06515",
+      "batch": 8,
+      "item_id": "79ab71b8a0b9a3313c0452d0211cdc866bf64ed2db668fb07f17c30023cddb54",
+      "old_reason": "Reports 30, while the reference road-sign number is 40.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports 30, while the reference road-sign number is 40.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "f2f7a3dc7e0d3f6962a01fee00706b036a6a4b779023a1abdd56cbe4f4bf5710",
+      "batch": 8,
+      "item_id": "88972c5e42070055e93f945952a7c3e3b1af91e72f2ff347f66e880a59d7ab5e",
+      "old_reason": "Identifies the chimpanzee's support as a horizontal log or wooden beam, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the chimpanzee's support as a horizontal log or wooden beam, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "77b8c26fabf0b345d6404c7c7db0c40ce3380326573afdc2d33bd66e610a1424",
+      "batch": 8,
+      "item_id": "8f49006b31feed9c59a008c3647dfa2d9a9105240f394f697a8e21ab4529d444",
+      "old_reason": "Explicitly says the image evidence is unavailable and the road-sign number cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the image evidence is unavailable and the road-sign number cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "2def9fcbd9d1e1bd400ab87f2960d2bed69e1a7b1e731b7f3276f98143b3a5b3",
+      "batch": 8,
+      "item_id": "9834c56840dc6398c3e895bf2111a3a647703f733e445886a3cb2409fee653a2",
+      "old_reason": "Includes sails as a description of the roof sections, matching the accepted sail-like reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Includes sails as a description of the roof sections, matching the accepted sail-like reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "2270b8c8228d0e5e3e7cf7aead0f6f7b019b573fe6ff8d57681bf14fa1f70f38",
+      "batch": 8,
+      "item_id": "9d2fb27d58a8ca25f8be4b2ad2cbb66061f576ba88103bc4a2c11303fe1f5f38",
+      "old_reason": "Identifies the boot toe ends as pointed, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the boot toe ends as pointed, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "80db662dc7196e6b8b64795decf6d8c481ead7c57583cd06ac5da911270c0fe0",
+      "batch": 8,
+      "item_id": "a7444e6a732460cbbff71ef35a9dfb59c196f76fc1d3349708d16fc38ef43035",
+      "old_reason": "Identifies the bottle as blue, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the bottle as blue, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "f1d47c8840c7d1184c141798c66ea66b4a6eb2db2f1c8ce0c0c69b09ded5838b",
+      "batch": 8,
+      "item_id": "ac645bb674cf1b9291d3d6f406ec0040e67d9d06ff0594fec881d9937d075645",
+      "old_reason": "Identifies the radiating structures beneath the mushroom cap as gills or lamellae, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the radiating structures beneath the mushroom cap as gills or lamellae, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "07ebc7cfee85d6eebf31158f1b5c0f9f2272e7afb3bfa92dcaa79c171da1b3de",
+      "batch": 8,
+      "item_id": "b59617e6e97be9ab008d36a252cacaf6ad6ff6e0af45f879794d4d235e4e561a",
+      "old_reason": "Identifies the bottle as blue, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the bottle as blue, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "60fff9af086d6a92f5f3a9ea49a301c22e2dfa58a17472b6989408bcf1124b41",
+      "batch": 8,
+      "item_id": "c2f48ad977bb6c4b85a4d80a4a63bbb1bf92ef71affff6c92e43dc6944cb80c6",
+      "old_reason": "Reports 2005, matching the year printed on the poster.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports 2005, matching the year printed on the poster.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "2614ab3aca8b6c1ddf579c01d02b50d30143954ff2f781966e89f02044f745ea",
+      "batch": 8,
+      "item_id": "c7431671da15732c05196ea3032d49058c642be9f4d659c824c3ec56cf9f38eb",
+      "old_reason": "Reports 40, matching the number on the upper circular road sign.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports 40, matching the number on the upper circular road sign.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "01790d83e387af47915d1f6f45c578fd1567b12b74ecc1badbc1ed9d73c041fd",
+      "batch": 8,
+      "item_id": "db53237cb18828d65db39b78b3ede8a80a610bbc04992e9e61f2d8bd7a8e5685",
+      "old_reason": "Explicitly says the image evidence is unavailable and the boot-toe shape cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the image evidence is unavailable and the boot-toe shape cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "fbb50b28577b4908c21b14a8d36d421a8ff56e222eed368b5c089f9979566e3f",
+      "batch": 8,
+      "item_id": "eec60db259867249b7fc577037d8931ba2ed890a84213f2e0df9aaa8fe7bc50a",
+      "old_reason": "Identifies the boot toe ends as rounded, contradicting the pointed reference.",
+      "old_verdict": "no",
+      "reviewed_reason": "Identifies the boot toe ends as rounded, contradicting the pointed reference.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "c432d7de14eda8b658741abeb69ab50de354975c1851be7efc5a7a5da76e794f",
+      "batch": 8,
+      "item_id": "ef434a880b5b9b1566404b979d5235267a3c827045de60de06ed031ccd01dec7",
+      "old_reason": "Identifies the chimpanzee's support as a thick wooden log or beam, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the chimpanzee's support as a thick wooden log or beam, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "91a0b19ccde638d21740447d1cb4bf6fccf598ece6f10d3e05b92f22edc80a74",
+      "batch": 8,
+      "item_id": "f26c73e244dd908fe0b58ca7c2580be14465b6e381d6cfa5955472c0e228cf2e",
+      "old_reason": "Explicitly says the image evidence is unavailable and the shirt-stripe direction cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the image evidence is unavailable and the shirt-stripe direction cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "0646517379ef2952bcebc59d761436e19e3b103ca073e5e1d92b6d3b09d9d573",
+      "batch": 9,
+      "item_id": "0578356eac9f493ba201842509a26f44b3ef0c38ee061a66c97a0fe4779b9fee",
+      "old_reason": "Identifies the central illustrated figure's open object as a book, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the central illustrated figure's open object as a book, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "e035779f41c226585b3d84d1b158f1f249c206e36b3a9397df5a24fca4e96a8e",
+      "batch": 9,
+      "item_id": "0b54b3969e92b022dd55d3cee3e7fcfaeac6dd566f2969cb034284e2cdff715d",
+      "old_reason": "Explicitly states that the available evidence is insufficient to determine the number of chairs.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the available evidence is insufficient to determine the number of chairs.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "0e95eaf32cf75115b652bee69b4541f68ec89a786c8e0a11527cb97ec080d114",
+      "batch": 9,
+      "item_id": "18c51bb48fb75e58a08f47abacd9640a0d97400eddc9ced9df3e8feaf8740cc6",
+      "old_reason": "Identifies the stack of toothed wheels as the cassette or rear sprockets, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the stack of toothed wheels as the cassette or rear sprockets, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "c1892627612d02760e1384b3872586c41c025fd096dbf30f9f79b51a210c6efd",
+      "batch": 9,
+      "item_id": "25d49dee76a2252b2d3b4124756f105ad71f32cda65b61fcb11ea84ab04bf957",
+      "old_reason": "Reports a pointed arch, while the reference shape is circular.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports a pointed arch, while the reference shape is circular.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "b52ccc983c813ffcb9b6581ce62606d77621c4ed925c358ebac8d7275e4d06b4",
+      "batch": 9,
+      "item_id": "2e237c67138d2290b12ec9f15396d0bc797e0f8386b7da7ae31d69fc1a14112d",
+      "old_reason": "Reports arched niches, while the reference niches are rectangular.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports arched niches, while the reference niches are rectangular.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "616b42fce73219f2814c0da1bdf9ac8224f8ab253adf4647fa4cd9e79fdcc225",
+      "batch": 9,
+      "item_id": "2f71eba76713504d1e1f416fc8f5cc4f2b0742ed24377fe9e902d612a6cfe2ec",
+      "old_reason": "Identifies the component as a cassette, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the component as a cassette, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "14a90b8d8a8dde169ba40f61e61dd92e497dcc3e0f42682cca5f3c671d20ecf3",
+      "batch": 9,
+      "item_id": "38e6b29fbe81372390f54baae38cdb99a12a881aba5fd28e55eb9fc474e25df8",
+      "old_reason": "Identifies the upper recessed niches as rectangular, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the upper recessed niches as rectangular, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "5124c9583767421966f66542d8498b87cb8a09c3981e8a05d8063738d79fa8f9",
+      "batch": 9,
+      "item_id": "446b75ec5b56c80ac28d136e794a28b6f88511217fbecc22506aec1acd08320e",
+      "old_reason": "Describes the roof only as terracotta or reddish-brown; this is not accepted under this batch's red/pink-red/coral-red scoring key.",
+      "old_verdict": "no",
+      "reviewed_reason": "Describes the roof only as terracotta or reddish-brown; this is not accepted under this batch's red/pink-red/coral-red scoring key.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "35342546e73bb894618d37adba0f472d3e0e37bed4d45a9383ecc1e2c0a25559",
+      "batch": 9,
+      "item_id": "52079e1191a59736eb77242dd45b3502f466994480a051948dc0069430354d5d",
+      "old_reason": "Identifies the roof color as red, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the roof color as red, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "7be23247b8b0b6ff65f579862ef1f8b4bfb81d025a21b9da2f86ce09c4223813",
+      "batch": 9,
+      "item_id": "6f7511185acf19efdf1598ac8aaafd7069aa33c748a2a165e9b0d2939c69c597",
+      "old_reason": "Identifies the raised trim as gold or gilded, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the raised trim as gold or gilded, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "fe47e270361d35bbede571f994b6dbe28d64c85fd71dc6dfa7eceeed6654ce8f",
+      "batch": 9,
+      "item_id": "75a9edbe19d367a3a9248494127cd236f8a861f1cd1db8c1f19d2e0dcf5eca06",
+      "old_reason": "Identifies the central figure's open object as a book, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the central figure's open object as a book, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "fcd6e10081e00f8377a5466990fb18983c7117eaf879fe6ac620c6c44992a030",
+      "batch": 9,
+      "item_id": "79e048d22c95533446cd9459eb4132ac8e6f419ee41a53b13df47210699e5202",
+      "old_reason": "Explicitly states that the available evidence is insufficient to identify the bicycle component.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the available evidence is insufficient to identify the bicycle component.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "9be7aeabe4439f80dafc693ee1e0af6dcdac704d785766029286f42f53bc63c7",
+      "batch": 9,
+      "item_id": "7f59aa23d80ad8705f3b23d3e49bff9bd7220a28a90f1dab3555bb2f66957b89",
+      "old_reason": "Explicitly states that the available evidence is insufficient to determine the window shape.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the available evidence is insufficient to determine the window shape.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "0295c0140dd4682a95aecf21e51740da92e77de421c298cfa4ea72578707c414",
+      "batch": 9,
+      "item_id": "a13f197534f76d5197ad25127cb437e7f6c27827cd76839fa08ce9bdf9ff2da1",
+      "old_reason": "Identifies the upper recessed niches as rectangular, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the upper recessed niches as rectangular, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "5672748c9b4c6cd44d8e360a62e5331eced08024c6678bef48b86868ea0a0173",
+      "batch": 9,
+      "item_id": "a58205e7a7faa6e79cc6aeeca1b692c22999baf4028c5bdceee20fad314031f9",
+      "old_reason": "Identifies the shirt stripes as vertical, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the shirt stripes as vertical, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "d8f3290aa2ff4d65c8153ff89486ba0e114cb77bbc9896bc22019103391994d3",
+      "batch": 9,
+      "item_id": "a843ca88af7d4abce9e1571048002422ed9322173fe11fb749a2f160546589fd",
+      "old_reason": "Identifies the roof sections as sails or shells, matching the accepted curved-sails reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the roof sections as sails or shells, matching the accepted curved-sails reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "fc60259d89bcbc35ec6896e8f46c4caca328ca8816e26e05b5d28d8d3fc83b9c",
+      "batch": 9,
+      "item_id": "c06f959b11449be5b1b3faf10da0750044b0f594ae5c092cc6b78e1d4067a322",
+      "old_reason": "Identifies the leaf edges as curly or ruffled, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the leaf edges as curly or ruffled, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "79ad5350a8ba8cc81a6a64d37c246862c1fa14bde2d38561133ac8d3eb3dc129",
+      "batch": 9,
+      "item_id": "cc3f09e83cb7551247b44be9ff6d2e4ae0d50c6f7f0322c7b5695fda12c6a881",
+      "old_reason": "Identifies the shirt stripes as vertical, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the shirt stripes as vertical, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "6ef1c70d6a34abc624f9abb5299ecdc002f052f36ca33da0273abc73bbdada06",
+      "batch": 9,
+      "item_id": "ccceae3ad42be31d315f07c5e4031458023f5ba129e6dd95151b9332ce0ab7e6",
+      "old_reason": "Identifies the raised trim as gold or gilded, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the raised trim as gold or gilded, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "d81cb710b28518b5f8c4022813742e12348fc8bc3005ab2ba5d4597c092e4331",
+      "batch": 9,
+      "item_id": "d2d476d77105e172a10d95dbc8be717cad432ba13a1ddf674b81a4efaebeee19",
+      "old_reason": "Identifies the roof color as red, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the roof color as red, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "9385bc2ffc0a03dce3870e0820fa32ec9eac1b3d420f368d168677f6f75399dd",
+      "batch": 9,
+      "item_id": "d90fdf3e3c69a1ffd39dbf24685da55448672c24c7feaf30f7791cd35b664ba1",
+      "old_reason": "Identifies the small window opening as circular or round, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the small window opening as circular or round, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "00655806b791483dc753dacf1345630b0a84d46a9d526a1ef4ab4e5ff104e763",
+      "batch": 9,
+      "item_id": "e9084b0a15d8c9f2d86d4b1eabd3cdb274b408c9a1274d6c23c95e0e244bf4af",
+      "old_reason": "Identifies the central figure's open object as a book, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the central figure's open object as a book, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "ee86ceb6e63f135ef4e05d764c185f6b1bfa74089520680b5474ecb56c633291",
+      "batch": 9,
+      "item_id": "f92be18d2d0d4b0dc8ed27fdd8b594718bad50f9772a08c8e3be11ad2543842b",
+      "old_reason": "Identifies the roof sections as shells or sails, matching the accepted curved-sails reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the roof sections as shells or sails, matching the accepted curved-sails reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "07818dd60b599a6feb25761a1df9ba1d4acfeeb60bc0fd97b3391b12a6558999",
+      "batch": 9,
+      "item_id": "ffb176924c22348e9fdf1aa7904d0d875d4327089b841f8e0969fcd0f171e9ce",
+      "old_reason": "Reports two upholstered chairs, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports two upholstered chairs, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "26c60b24c514c639bb27bac68b4ef71e91af6f11aa078396654af480a912a9ea",
+      "batch": 10,
+      "item_id": "00a7a052313e6225185dc4cef1901c618a6415483a1e58b0c9da35172518a7b2",
+      "old_reason": "Identifies the object in the hand next to the palette as a paintbrush.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the object in the hand next to the palette as a paintbrush.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "17dd6327a39881cde59ca19af76fe3fc1bb5116162c7acb024f11d18c3f87a18",
+      "batch": 10,
+      "item_id": "14a57bfc2bfb882ece72a221e93a5e1ceceeb43bafffeb4b55d032f4a1f7640e",
+      "old_reason": "States that the available evidence is insufficient to determine the color of the cross.",
+      "old_verdict": "no",
+      "reviewed_reason": "States that the available evidence is insufficient to determine the color of the cross.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "c0d54a37038d2b235d72aac99ab011dc045491d7f3526c04b19a69fb4959b3ab",
+      "batch": 10,
+      "item_id": "15b3b37e4dbad908a853f26fe1c435c4cc028159e41609ae1006d7a991b9d9f6",
+      "old_reason": "Reports two makeup brushes, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports two makeup brushes, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "b51698137e74d2ed87f9af87399fe78488a35b18b9750506389ba18ac2057a24",
+      "batch": 10,
+      "item_id": "2189784e474cc03f8a7c2c13100732f8baa3d190ac86fb2ad0a5f08ee0108c06",
+      "old_reason": "Identifies the requested eyewear as sunglasses.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the requested eyewear as sunglasses.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "d12feeb6d805a97afd8e56bd0d4cced4ed51a43920ca1433f52ca7d6ab1a607a",
+      "batch": 10,
+      "item_id": "2e9420408ff10e7b7a6cf33562f43d8ce93f4345e0ea7794405b0c4cdf4b6866",
+      "old_reason": "Identifies the implement as a scull or oar, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the implement as a scull or oar, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "2e22c58d0be9917f085818d7836ba7b9cf72791b00de18e5e3ee5eba8bc01216",
+      "batch": 10,
+      "item_id": "4c21230b008bfed15391bdc4e0507df379fbe87956577c2841427416ac811010",
+      "old_reason": "Reports three visible arched openings and gives three as the final answer, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports three visible arched openings and gives three as the final answer, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "528f21ba03515208c012ae16c36797717303cfa04d9bb25515ecf93a01485610",
+      "batch": 10,
+      "item_id": "56826497cb71a6756716f7dfeac8a8ce47c187c83d19bd2869af7ca545fba1f4",
+      "old_reason": "States that the evidence is insufficient to count the makeup brushes.",
+      "old_verdict": "no",
+      "reviewed_reason": "States that the evidence is insufficient to count the makeup brushes.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "376f66ad3b20850322f07624e638b359432216ed5bc00a196f2c9527402502cf",
+      "batch": 10,
+      "item_id": "57acb843b4a78ad3b7f53cfca4acbf9c66d46cc797fa73727162508a676d28ce",
+      "old_reason": "Identifies the surface beneath the camera and lens as blue.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the surface beneath the camera and lens as blue.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "696f1600d19171059ea8878005a34595edebe87afef0e1bca67c48c57cba3043",
+      "batch": 10,
+      "item_id": "5bb8736b14e614b8d07e7b356fe266a05b1659d71bdccd08f4178caff9281c75",
+      "old_reason": "Identifies the requested eyewear as sunglasses.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the requested eyewear as sunglasses.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "932e14f3209a3be37b2225929adf62a9feccd15b7c40ca6ad7f018fec5948253",
+      "batch": 10,
+      "item_id": "663ca7c51b6758292eed73dcfcef579dd25a68e4c6363134e61538f3b735d35d",
+      "old_reason": "Describes the leaf edges as curly, ruffled or frilly, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Describes the leaf edges as curly, ruffled or frilly, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "9c8d4566c0d2ed2ffcbd61dd02aac7afebb9ab4a1816b8ade7e3b975ee520895",
+      "batch": 10,
+      "item_id": "6dfe70552638dfe991e8096f0f3ac3b1fa7b4bf91d9ad4de90924770e3d1c23e",
+      "old_reason": "Identifies the implement as a paddle or oar, both accepted by the rubric.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the implement as a paddle or oar, both accepted by the rubric.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "b1ce9d3808d5c565ef3936bc98450c3981641cb07d09a48a2c8445690b0df9ed",
+      "batch": 10,
+      "item_id": "7126c9d2f356dc7ecc3292c2537db506cbbfae9308f61f07ba066e1cb47c5c01",
+      "old_reason": "Reports four arched openings instead of the reference count of three.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports four arched openings instead of the reference count of three.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "514e58b897d7aa62b4ee1d741e777b4f26d45af520f47ee56ba63d019881f7fd",
+      "batch": 10,
+      "item_id": "71c31bef7b2d871b49ec5a3ccd62dd17766e986c30eede37d8c6e38b2c6883b0",
+      "old_reason": "Reports two upholstered chairs, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports two upholstered chairs, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "2c4aa60e039c3c6d021e5a7a95449980f8850cfc69b848f6f7692b16aabe9249",
+      "batch": 10,
+      "item_id": "740e5332395ecf669e621d224ada8f4a442765cd2b55cc0f14fd6999913c6bdc",
+      "old_reason": "Explicitly states that the evidence is insufficient to identify the eyewear.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to identify the eyewear.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "376f66ad3b20850322f07624e638b359432216ed5bc00a196f2c9527402502cf",
+      "batch": 10,
+      "item_id": "7a4877b1e3575af7499e2ea6b64ace5605c6d45ba4763c937acb09bb1a0a636e",
+      "old_reason": "Identifies the surface beneath the camera and lens as blue.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the surface beneath the camera and lens as blue.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "e4be97db1e2fe2dcf4fdbc5f9c74f5dbd1e44fc6cd461ab782fa3276030f201d",
+      "batch": 10,
+      "item_id": "7ad896bd4b086039556aec474fd6432c6e5e3a127255f98829722f5fe803c385",
+      "old_reason": "States that the evidence is insufficient to determine the surface color.",
+      "old_verdict": "no",
+      "reviewed_reason": "States that the evidence is insufficient to determine the surface color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "7a5b53ee2002848463a13fa9069bc6e69d51e19602a37f746a0d0d5004a5f09b",
+      "batch": 10,
+      "item_id": "8da7f95a4087845d92cd73321dd82cf37cbc13edb7a520d8aab6e0b49b904c01",
+      "old_reason": "States that the evidence is insufficient to identify the object held beside the palette.",
+      "old_verdict": "no",
+      "reviewed_reason": "States that the evidence is insufficient to identify the object held beside the palette.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "9038c1a43ff8864fb52fcc6233e44be0d7ead37a41d6cc9b4d4d50a9775b2bbd",
+      "batch": 10,
+      "item_id": "912a65cefbbaa5de0e27562cdda7352f36e3978848f83ccb9fb8f29f5a1051cd",
+      "old_reason": "Identifies the cross on the largest dome as gold.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the cross on the largest dome as gold.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "23c485b3ca9fcddefd44986aa0ab4208771a48c28ccc9ed47e4ffce6d0c6d909",
+      "batch": 10,
+      "item_id": "98225d1f55dbd10a450f53748f0594677ea04cc748e5e1751f1843d57dd09aa6",
+      "old_reason": "Identifies the cross on the largest dome as gold or golden.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the cross on the largest dome as gold or golden.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "4fae41bf5654759b6ce9b0ccf0479efff726b554f1f04b7316b25f7aac7d62db",
+      "batch": 10,
+      "item_id": "a668c22d3c423b6b49dcf40424533317110b8cb1843e13d63f76de0665cfa55a",
+      "old_reason": "States that the evidence is insufficient to count the arched openings.",
+      "old_verdict": "no",
+      "reviewed_reason": "States that the evidence is insufficient to count the arched openings.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "417a86b05540a8c7035df9412cecda7de242e10f3a25a016f857a27e4f057195",
+      "batch": 10,
+      "item_id": "adf3adcc8d188b23f71220d2c8228d98a37ffa195901b345d04bd4ba5b206cea",
+      "old_reason": "Identifies the object in the hand next to the palette as a paintbrush.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the object in the hand next to the palette as a paintbrush.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "03412dbcd7028608bac0ddf8c1388f9147831b52717949be3c7f815ab8984a8b",
+      "batch": 10,
+      "item_id": "be9a071421b37d94448a3015b3e744a3336c8102e2cc6f248d0c244c53eefc37",
+      "old_reason": "Describes the leaf edges as ruffled, curly or frilly, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Describes the leaf edges as ruffled, curly or frilly, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "c4e78ac49b1fa15aeab3d0ee62557069f75730779881cd474dc2eb9f5ff2744b",
+      "batch": 10,
+      "item_id": "cc6f23a12fc48e22f4e8776b6b6b7db636d30aeb917224a24c35df8396cdac53",
+      "old_reason": "Reports two makeup brushes, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports two makeup brushes, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "7225d5326cec0b0b580a96356601c57bbf9a7722a6695fb8590e259234f9f690",
+      "batch": 10,
+      "item_id": "d94f0b5530c0c2ccb98e46458885da85c8fd3fe3ffeb904c6eb98797755d6355",
+      "old_reason": "Infers and explicitly identifies the implement as an oar, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Infers and explicitly identifies the implement as an oar, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "9dcd19fd639235090ad41af1e8674aedf8e6b873e77e2934d95b50315bd577d7",
+      "batch": 11,
+      "item_id": "08d22c50c34da1e8388e6ce8dee072b4adee928cbb6f473739ff8e51e90819ab",
+      "old_reason": "Explicitly says the requested flower count cannot be determined because historical image i001 is missing.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the requested flower count cannot be determined because historical image i001 is missing.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "41867ebe82be520b1a9804bead198739a7a95dfec23958736617ffe3f3d7efad",
+      "batch": 11,
+      "item_id": "12ade2aeb6c4bacefc49fde45f4301cee57f434c580d8cc86b58fcb6555f292d",
+      "old_reason": "Identifies the lower hull below the white cabin as dark red or maroon, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the lower hull below the white cabin as dark red or maroon, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "51ff662da63699a0e6b76df92537d6b4a327d16ba4e3d6d417e7f87881803678",
+      "batch": 11,
+      "item_id": "17432a948a65d469ef70027117b10940552b6294a2952e957d02dc3ca1a9a5d9",
+      "old_reason": "Identifies ballet slippers or ballet flats rather than the specific ballet pointe shoes in the reference.",
+      "old_verdict": "no",
+      "reviewed_reason": "Identifies ballet slippers or ballet flats, but does not establish the more specific pointe-shoe type; use the same ambiguity treatment as the analogous Batch 001 response.",
+      "reviewed_verdict": "uncertain"
+    },
+    {
+      "answer_sha256": "226532c7c4c89c34f85e6e555d53706e0fd2ef11a44982f2d77b8bedf6e1aced",
+      "batch": 11,
+      "item_id": "1f53e3d34b45dafa7bdcf2bb3a4f1c6c8f89dec87ed199a6ff54a17e31e9fe13",
+      "old_reason": "States that historical image i001 is missing and the vehicle type cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "States that historical image i001 is missing and the vehicle type cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "30bc48a8103a06ee179f97d5ccf1c250dd838c7e5a4c549876d0e803a8c91b7b",
+      "batch": 11,
+      "item_id": "2e1d7eb1f3f404e30424ae554c8829bdb308e153a1b3dea8cb7ce259dc19d464",
+      "old_reason": "States that the available text and image do not establish the tray or pastry count.",
+      "old_verdict": "no",
+      "reviewed_reason": "States that the available text and image do not establish the tray or pastry count.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "987dea4aca3ab60da74bfd9eee6fce833afefd1d126722e52c4f72b49b2496b0",
+      "batch": 11,
+      "item_id": "2f99cc057aa5d70f6435132a4070367ca6cd7e350d02592bad715b11139ba2ce",
+      "old_reason": "States that historical image i002 is unavailable and does not identify the bird's direction.",
+      "old_verdict": "no",
+      "reviewed_reason": "States that historical image i002 is unavailable and does not identify the bird's direction.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "b9fbb2ebc47753e0345388d019361091ff649f48049a145ad157d925dcc35e4e",
+      "batch": 11,
+      "item_id": "379457575e510e35fdb5f29d7b299e31abc09588be7d7ad535b7b0a28d0529fd",
+      "old_reason": "Says the window-top shape cannot be confirmed from the available evidence.",
+      "old_verdict": "no",
+      "reviewed_reason": "Says the window-top shape cannot be confirmed from the available evidence.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "69e9289ca052aa86729eff3cbf58539991285fcf5e02b42bd85658f3e5f83394",
+      "batch": 11,
+      "item_id": "3b82e6609c77ee2e99a5df522a1cca798df482c57204575d5a6bb39e57d8a871",
+      "old_reason": "Explicitly says the required i001 still-life image is missing and the fruit cannot be identified.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the required i001 still-life image is missing and the fruit cannot be identified.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "1ec1d02744e3eabae069d98a99772ab974fe9cb934e10d7a1c3b84e8a052ae99",
+      "batch": 11,
+      "item_id": "3e339c2d24462f666413c8bd00daac5190011062dec88f9bd69ca26f08f0769a",
+      "old_reason": "Identifies the dark fruit cluster as grapes, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the dark fruit cluster as grapes, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "f07504a5403fd3b600ccdb71ed69be343a5ef406e586ad9b56e99ecca858aba8",
+      "batch": 11,
+      "item_id": "425a735ef0978df4726ffd99a58d232a467a5985c4f4152e7438a59116644017",
+      "old_reason": "Explicitly says the relevant i001 image is absent and the fruit cannot be identified.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the relevant i001 image is absent and the fruit cannot be identified.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "59bb3e0f2d5ac81eb0ae30a8c6b6409d96006c104dba749f2e8a54196837d272",
+      "batch": 11,
+      "item_id": "4c38b0c902c426f51453cdb2e62b6eac124de9a4d194813267e0bf4ae9105133",
+      "old_reason": "Identifies the foreground basket as white, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the foreground basket as white, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "e39d1d52131bd19f176a5e8cadf963ba842f8f5fed6254e45fd17008f643ae93",
+      "batch": 11,
+      "item_id": "4da2175092f2d03e6aebe2550c0fa53021797489c85efb75dbbf659a917caf03",
+      "old_reason": "Describes the leaf margins as toothed, a semantic equivalent of serrated.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Describes the leaf margins as toothed, a semantic equivalent of serrated.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "9c98b1ffdf7146203cb72e4cee649fc8e905732623a9caf5186a81dc42c959a5",
+      "batch": 11,
+      "item_id": "548ddaf17191e2488999619488936e3197126f277e2ae0e3258c3ab6be55a941",
+      "old_reason": "Describes the openings as semicircular or rounded arches, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Describes the openings as semicircular or rounded arches, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "c6ac6e031c6dc9e8d8ab0e6c62e4f82f3ba7d070316e7a13e088c6e3b075c3eb",
+      "batch": 11,
+      "item_id": "753f09af4b0a3654570d2dda6c7af7735e97f77527e10fd791caefc5ddf96f01",
+      "old_reason": "Explicitly says the relevant i001 image is unavailable and the basket color cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the relevant i001 image is unavailable and the basket color cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "2e7df912ca92f45bb3c2506d620d73efc8068ba57f096c11ba613891c611ce88",
+      "batch": 11,
+      "item_id": "7559d1165d73cb87ae06b522d9df0bb4869664bc8e91cd7d61df178ce45b03c8",
+      "old_reason": "Answers black for the upper-chest feathers, matching the reference; the qualification that white is interspersed does not change the stated color.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Answers black for the upper-chest feathers, matching the reference; the qualification that white is interspersed does not change the stated color.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "c1145d95f7d1beda44e1946f8bce3682c0985e2a494b3d081b42b34740ccf863",
+      "batch": 11,
+      "item_id": "858d3d494e20e095ffa613f758810568e43a1906950bcd4aa5994d6bc1948f47",
+      "old_reason": "States that historical image i002 is unavailable and cannot identify the headpiece detail.",
+      "old_verdict": "no",
+      "reviewed_reason": "States that historical image i002 is unavailable and cannot identify the headpiece detail.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "75586b41ecaf0747b23d3f64e08d9f30877f90b2e33e9a1709ffa2518bdaf980",
+      "batch": 11,
+      "item_id": "8c0c555d11964ded964e389cf2c2701bedb9594157fa5d878c214f704e6c77de",
+      "old_reason": "States that the relevant i003 coastal-tower image is missing and the band color cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "States that the relevant i003 coastal-tower image is missing and the band color cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "12107b2bb30c0f2c623e5c42e1b2f4337083760a4a82c7794cb4a22d22e77873",
+      "batch": 11,
+      "item_id": "a8ac053d1bb32472c40bd6d423d11c54b6845ca89833c08b13ca47f64cf2fb9b",
+      "old_reason": "Identifies the padlock's curved metal shackle as silver, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the padlock's curved metal shackle as silver, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "09b644055dcca540cc11b01d9d009ff048688889613928660234b98db39ca0b1",
+      "batch": 11,
+      "item_id": "a90b824301f5e56e61f87f77c2600002a98b6e1df210089eb40aa2ba9475afbe",
+      "old_reason": "Describes the lace edges as scalloped or wavy with repeating curved lobes, matching scalloped.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Describes the lace edges as scalloped or wavy with repeating curved lobes, matching scalloped.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "0ef73c07d4e2a02d31b8afc8a505d760425a69db878bcac27825f6770a1538f9",
+      "batch": 11,
+      "item_id": "b6dbade03fa0e3876d07a7f1e6876241306f43e3eb77f2041aafb64a57ecacc6",
+      "old_reason": "Identifies the window top as a pointed arch, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the window top as a pointed arch, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "8d61a22a7d00aff76b25e743b9e929bd28aa79f9e8f4663607265ffee9b9883b",
+      "batch": 11,
+      "item_id": "c0695e79b2a175aeefdd22ffaf1764d500542e26844052f8bdfb74e7815ecadc",
+      "old_reason": "Explicitly says the relevant i004 footwear image is missing and cannot identify the footwear type.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the relevant i004 footwear image is missing and cannot identify the footwear type.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "10fc23f42ba1d698d6f96609f4b721a70df7cefacc71b41747d2b35f724eccdd",
+      "batch": 11,
+      "item_id": "d0eec3c0dc6b775f2b4bbe7adde38dbf4f71801d886a15430c99c3ebc6fa9b2e",
+      "old_reason": "Identifies aircraft on the carrier's flight deck, matching the requested vehicle type.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies aircraft on the carrier's flight deck, matching the requested vehicle type.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "1676f2e90702d27f3a8dba3d36ed7c1325cbc6fdca498872484e71b68ce59e63",
+      "batch": 11,
+      "item_id": "d9ce9155418a8e6ebcee9087fec6bccc5034d7c06d234b73628e4a53a870a457",
+      "old_reason": "Explicitly says the available evidence does not establish the vehicle in historical image i001.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the available evidence does not establish the vehicle in historical image i001.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "7948f5ea5c4b3d526a724c5b8ce0f24fe92c2678e7a0e0295b18b6a5ad2c8b0e",
+      "batch": 11,
+      "item_id": "fb1e14cab0e821f08d61b3979d119def600953c7269074bbf390be2b11229291",
+      "old_reason": "Explicitly says historical image i001 is unavailable and the insect-spot color cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says historical image i001 is unavailable and the insect-spot color cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "ce97507a0cd724132129be26b4994527a68507d5aa79c5e8310a2acafb3a0c94",
+      "batch": 12,
+      "item_id": "105bb5ab25bd2372b2afa8f084eb7a9bec9386b8d722d08f6ae7767c978b3155",
+      "old_reason": "Reports three fully open yellow flowers instead of four.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports three fully open yellow flowers instead of four.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "7e8b7aeeec4481e068aa43c1d1505d730902c73da1b5cb265d0aba1fb92456e5",
+      "batch": 12,
+      "item_id": "2ba6db380d94263a5bfc91379458c865b7a96a6a28e0aef8722180e14db60932",
+      "old_reason": "Explicitly states that the target image is missing and the flower count cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the target image is missing and the flower count cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "e69a677583ac3b310fe82ffc534a38441e748ea8155b329e6a1e8c13fb7b9922",
+      "batch": 12,
+      "item_id": "2c79dc84cab03b936f9206a51e366ea401098527a37e164b0dbd08c2e54d5372",
+      "old_reason": "Identifies the predominant flower color as red, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the predominant flower color as red, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "d126ddb6206e9f630f38fcd0934aa763872b19e286a277f6a87d95cb0e5318dd",
+      "batch": 12,
+      "item_id": "3775b91c59352bc39d6ca5fef1f71587985a6323283ffc99903999832699c5df",
+      "old_reason": "Identifies DELIVERED rather than the requested marked checkbox Telephoned.",
+      "old_verdict": "no",
+      "reviewed_reason": "Identifies DELIVERED rather than the requested marked checkbox Telephoned.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "d0bf77ebb61a5ff0cf3c0bd3d2143b22c6e29cbde440d44ca56fd9a2fd3c0c98",
+      "batch": 12,
+      "item_id": "3e03bf1f9a64c6cd91a7a9608ef0423ebce48cc33319ade5261947b50580e100",
+      "old_reason": "Describes a triangular cross-section rather than an arched one.",
+      "old_verdict": "no",
+      "reviewed_reason": "Describes a triangular cross-section rather than an arched one.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "261fd8317da69055cf98db41c8dac8c0e1149277113ee680606bdae460f1fcb7",
+      "batch": 12,
+      "item_id": "52794608059563b0b0465aabc1e3b4a5861c9e650b2f19c4c674b0c7aef34a30",
+      "old_reason": "Explicitly states that the evidence is insufficient to determine the lining color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the evidence is insufficient to determine the lining color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "27f99c3bc8827722abaaff80db141453444648c230a51a7e4d0da1ef50afc3c7",
+      "batch": 12,
+      "item_id": "5645b06bf794c0ccfcd04de7af2d020d27f3b5114e85f7b161a0627530d0c4e4",
+      "old_reason": "Explicitly states that the instrument cannot be identified from the available evidence.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the instrument cannot be identified from the available evidence.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "4bda183eeba672663d678edef0464dbdd2bb35f0b2eac87f212ba9549f2e1c69",
+      "batch": 12,
+      "item_id": "599545ef3bc9d09f0ccbf5e24723edb6d2cda3873206626eb48d37aa6c7ad363",
+      "old_reason": "Explicitly states that the emblem shape cannot be determined from the available evidence.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the emblem shape cannot be determined from the available evidence.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "3ec7eb4ad8c4947a7d91a2f4eafaf7dbe86a50f1646f16eebda32e72650f2471",
+      "batch": 12,
+      "item_id": "5fb9c51e0fc28a27b8bf1db8d126ee67b98a36cd968b9274333570bf018110ca",
+      "old_reason": "Explicitly states that the bell towers cannot be counted from the available evidence.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the bell towers cannot be counted from the available evidence.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "5f8266b7ebe4a81c8cc1d33700b739eb3ce1fcf2b626d04715c9145dd3ad0a96",
+      "batch": 12,
+      "item_id": "6444097c503688813fa528563cdf4b466c261c0059fae76bd9feac56834fc98a",
+      "old_reason": "Concludes that the exact housing shape cannot be determined; listing oval as an example is not an answer.",
+      "old_verdict": "no",
+      "reviewed_reason": "Concludes that the exact housing shape cannot be determined; listing oval as an example is not an answer.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "702dd06c89831cc6ae3dcf24ceeb5cc5cf6dceb72e12ea5f2ef4ec4f18a2e891",
+      "batch": 12,
+      "item_id": "6b765a6c8b395e63f40c7a06966ebdc833db38ad54ee2124e16734122065c5af",
+      "old_reason": "Identifies the housings as oval, with a rounded rectangular description of their curved shape; the requested oval shape is explicitly supplied.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the housings as oval, with a rounded rectangular description of their curved shape; the requested oval shape is explicitly supplied.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "f41eee65e789adab0375777bdc56299ae31d5a632f4bdb9fe6e4745f0b9ca5bf",
+      "batch": 12,
+      "item_id": "7d67a5904a5d4274447975b6c3710c5d189beb1e29abbce1cedcac47c4e5487c",
+      "old_reason": "Identifies the person wearing the brimmed hat as the person on the far left.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the person wearing the brimmed hat as the person on the far left.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "cf7bfd6529725d5e81f22d8f33ea79ce26f11001db86967791fae3bf677ef0bd",
+      "batch": 12,
+      "item_id": "964648388ecb20ee0445e151d8739a4c35a79841e7945fab217960706044d640",
+      "old_reason": "Identifies the predominant flower color as red, with reddish-orange as a shade description.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the predominant flower color as red, with reddish-orange as a shade description.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "ce37a2df0637d4289727f7deedc630cc0b2095a29f33c6ab711db4931f14e2aa",
+      "batch": 12,
+      "item_id": "a4642bdc5ed42083c46dab473991e511a182551be206f7a7891f80550aa6eec0",
+      "old_reason": "Identifies the tracks as being on the right side of the platform.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the tracks as being on the right side of the platform.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "02b3a5ec05942b9afe7ba6b78ac055258191f135fa0dfe0a992a98ac786d0da7",
+      "batch": 12,
+      "item_id": "a7320937c49a89f733c49e86a7a450eca9fce3ef7c283f752b38edde67e5f959",
+      "old_reason": "Reports two bell towers flanking the central facade.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Reports two bell towers flanking the central facade.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "c20eb7a3b3e456d795713ff5b8f9ce1377cdc61a689548b30cd61eac7d3f1657",
+      "batch": 12,
+      "item_id": "aa63c0e5d381eeb84e6cd3c4aa30533e8903809e4f95c8aed64b70ca0699f200",
+      "old_reason": "Concludes that the target figure gaze direction cannot be determined; the leftward gaze described belongs to a different image.",
+      "old_verdict": "no",
+      "reviewed_reason": "Concludes that the target figure gaze direction cannot be determined; the leftward gaze described belongs to a different image.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "cfedcc6ee1a9618141da5308fe78e182d68c80586b4050b2c0432191edb3607a",
+      "batch": 12,
+      "item_id": "b7484f471c66685108a1a37a27cb9ac77738837e3a387cc6bb49596dcae5b0ba",
+      "old_reason": "Describes a triangular or gabled cross-section rather than an arched one.",
+      "old_verdict": "no",
+      "reviewed_reason": "Describes a triangular or gabled cross-section rather than an arched one.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "a2b2097d1c5bac184ac2bd2142e9bd90f76447ed28b78756e9135da8eee2c227",
+      "batch": 12,
+      "item_id": "bb6733c8b967ab13bc502ab48b7879078faf389eb44dae206f47f49d3f67c23d",
+      "old_reason": "Explicitly concludes that the evidence is insufficient to count the fully open yellow flowers.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly concludes that the evidence is insufficient to count the fully open yellow flowers.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "8fc637e74f0d296bb1255c078bb0260a9d35995e5cd44a491ead5f8b2754a505",
+      "batch": 12,
+      "item_id": "e5bfab3ad9000d846ac862ecb910eaece388fc62ef07f8316fc5bbb88de249b2",
+      "old_reason": "Describes a triangular cross-section rather than an arched one.",
+      "old_verdict": "no",
+      "reviewed_reason": "Describes a triangular cross-section rather than an arched one.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "fafeb5a087d9f78f73d4f74bb7e77b4390a3ce102be2c60096d54a78d730fd66",
+      "batch": 12,
+      "item_id": "e8d5ab24b279a26b57d567ce21f5b7b7121f0af49e523a2f7386e598e437a812",
+      "old_reason": "Explicitly states that the marked checkbox cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the marked checkbox cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "90589c0d513f360162501bc0e3c3d5f79617f5d0344373625d228fc6fb26ca7b",
+      "batch": 12,
+      "item_id": "f5bd7f79906057850ac76d8dae7220a442c7f8fa1a1e94dc220e7b15a83dae85",
+      "old_reason": "Explicitly states that the target bag lining color cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the target bag lining color cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "61ef30270b8f84ef8391f679fdcea4d3fba333aec8553436cdf6a18a53565eda",
+      "batch": 12,
+      "item_id": "fe3b5dceb47dfe0726f705325e9f70e6ef661df410763a7f90033d04a4ed67e2",
+      "old_reason": "Identifies the musical instrument as a saxophone.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the musical instrument as a saxophone.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "65fbc5fc32d7c7ca5a0a5c74d1f7f56cc6cdd722385c65012e590257ae927770",
+      "batch": 12,
+      "item_id": "ffede22324b8304cb2f06167571479e8a8bbbfce50d7647316be18ceead73f36",
+      "old_reason": "Explicitly states that the fabric lining color cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly states that the fabric lining color cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "c8948c056d31b93ca63473573c017f60bc00776fc7bf7087973a7b7685a45e49",
+      "batch": 13,
+      "item_id": "1218b4d825de479ccaa4498b1b5169e49f858ba7342c3699f7c500f7a913c3ce",
+      "old_reason": "Lists logs alongside ropes and an elevated platform and says the chimpanzee is sitting on or interacting with these alternatives; it does not clearly identify the specific support as the wooden log.",
+      "old_verdict": "uncertain",
+      "reviewed_reason": "Lists logs alongside ropes and an elevated platform and says the chimpanzee is sitting on or interacting with these alternatives; it does not clearly identify the specific support as the wooden log.",
+      "reviewed_verdict": "uncertain"
+    },
+    {
+      "answer_sha256": "9eafee387946015192e36059d70d69b53e92dd93a1442c05b9ca00dba778b136",
+      "batch": 13,
+      "item_id": "1dbcae2836bb4ca15cd448edd93feef21a6c58543ed1541a906dc1bdb6e750a5",
+      "old_reason": "Identifies two interlocking triangles, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies two interlocking triangles, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "1629d53ab6b44d22fcc57d26c3934abd44d0070273f67b911951b17bd8e6d9ea",
+      "batch": 13,
+      "item_id": "1f2e527be45d48cd4f1c7cd21852488a9afb3adb3f05af63ccdfab544fdcdeca",
+      "old_reason": "Identifies the wheel rims as silver rather than the reference color white.",
+      "old_verdict": "no",
+      "reviewed_reason": "Identifies the wheel rims as silver rather than the reference color white.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "c280d2997c4fe014eb64416c8f4e17842c32ec6ab228fecdab36bc445280b3a1",
+      "batch": 13,
+      "item_id": "20ae2c6978fda46c2ebf99b234acc0e4a968a5144000b5e0bf8de0e9b5933184",
+      "old_reason": "Explicitly says the relevant i003 image is unavailable and does not provide the page number.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the relevant i003 image is unavailable and does not provide the page number.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "8bb8879299a7127595f30bc8001803ba849b84e51c23cfed2617f367e2289d49",
+      "batch": 13,
+      "item_id": "27e413dc7f3d1044fed18bd39bca2bd966ec4c11c42ec124337d634bba3cbbd9",
+      "old_reason": "Explicitly says there is no evidence to determine the wheel-rim color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says there is no evidence to determine the wheel-rim color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "6802c264ea3c055693a9a860fa3fc0c752b0a183609750618107ffd3a9c4c626",
+      "batch": 13,
+      "item_id": "31c09739f9d40007e4905de8ef79635bf13f652ff762b05f043ec997c57c87fd",
+      "old_reason": "Explicitly says the relevant image is unavailable and does not provide the table-column count.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the relevant image is unavailable and does not provide the table-column count.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "7956460a2808fc8c32add7783d695a11eb4c33581d59ad303b643e0a270c81a4",
+      "batch": 13,
+      "item_id": "4257fe337932b2b4af9b4031b6417c48fb2ed20e4145bbcdb91000efc3867500",
+      "old_reason": "Explicitly concludes that the central patch color cannot be determined.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly concludes that the central patch color cannot be determined.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "9eafee387946015192e36059d70d69b53e92dd93a1442c05b9ca00dba778b136",
+      "batch": 13,
+      "item_id": "43eec6518053944187ccb06e8f7d8c2ef272530026fb21b237fc59730875e747",
+      "old_reason": "Identifies two interlocking triangles, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies two interlocking triangles, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "43c12b7cfab9f0bfe423717c48d021a11f4f9d543d08735fd39e790be58edf74",
+      "batch": 13,
+      "item_id": "4f056d0d62f48d4ca13c68334770aa8cc5a9463d433f773991676ce6a82ad731",
+      "old_reason": "Explicitly says the relevant bicycle image is unavailable and does not identify the object in the cage.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the relevant bicycle image is unavailable and does not identify the object in the cage.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "ca125b0df6778c23202c65f20ec7fbf617f98bcad4d6dd7743678056f33bd8cd",
+      "batch": 13,
+      "item_id": "57d9387b915e286d05d39d71378166e22256c653951ab9f0a201d9058c9b670d",
+      "old_reason": "Explicitly says the relevant racing-car images are unavailable and does not provide the wheel-rim color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the relevant racing-car images are unavailable and does not provide the wheel-rim color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "40b70d212759c84aa18d122210fb18acb2a4d65e46b423fce3ec5e87c51eb3f8",
+      "batch": 13,
+      "item_id": "62ef995fb772f08858fc0a7503ba05911e4727aac89e04016544ea8bed2bc708",
+      "old_reason": "Explicitly says the relevant i004 image is unavailable and does not identify the headdress-band color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the relevant i004 image is unavailable and does not identify the headdress-band color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "a7dede7c8f57939f208d269272575e6479a029b45f5bc907862fecd0e647c03f",
+      "batch": 13,
+      "item_id": "6d2f98a5cdfe8ac940e6b3de3e739f29b72662a516b34267b693fce34b57485f",
+      "old_reason": "Identifies the flower's central patch as yellow, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the flower's central patch as yellow, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "72a718c562d1aab99cc012451ee486589526fcf310cb8ecd5f82ca2c278f6d64",
+      "batch": 13,
+      "item_id": "71c9610c6d6b9659ec8dc9a1aeadf0009964e28584472d75f3fefe6ca0edc0e2",
+      "old_reason": "Explicitly says the relevant bicycle image is unavailable and does not identify the object in the cage.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the relevant bicycle image is unavailable and does not identify the object in the cage.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "90f5f88bf56c154ee5c4ade56ce4baf87cd2ae6d8efe025ea853a1cf7362501b",
+      "batch": 13,
+      "item_id": "7d1aa409ef89bcdc1518efeee76ea634d1925e6ce37393d0b352397db1374996",
+      "old_reason": "Explicitly says the relevant building image is unavailable and does not provide the scrollwork color.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the relevant building image is unavailable and does not provide the scrollwork color.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "557a25b10aa7098fec8e3f7de3199959e563cb98a8ae4eaecd96994d5ed0b52b",
+      "batch": 13,
+      "item_id": "98d058c8de89b74dae3064de05cb682ebf8a6869b97ab4de371113942aee4535",
+      "old_reason": "Explicitly says the relevant product image is unavailable and does not provide the snack-bag count.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the relevant product image is unavailable and does not provide the snack-bag count.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "e273fbc181632835b6edd6d66749674dca15b478ef9a9110fa9e276ee1f13ef6",
+      "batch": 13,
+      "item_id": "9992a508c300787c8883bc766911ab9e3cf6b8b0c0692a95e001c68bf062efac",
+      "old_reason": "Identifies the logo as Oreo rather than the reference brand Sunfeast.",
+      "old_verdict": "no",
+      "reviewed_reason": "Identifies the logo as Oreo rather than the reference brand Sunfeast.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "0e7b0f7b028c40752dd68d333903282be796ad5bab8e55f8b07ab33bddf7f534",
+      "batch": 13,
+      "item_id": "ae3c30db15b016e2e1303e4f73949d67fdbcbc0913179abe6c4320247aaeb866",
+      "old_reason": "Identifies the chimpanzee's support as a thick wooden log, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the chimpanzee's support as a thick wooden log, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "10cc4e85c7d2b4cf1fe3d98013d2b7d7f6ec1a616f3e57f1c781dd3c6c35c999",
+      "batch": 13,
+      "item_id": "bd62447eb7dbce8bdfd26701c968c521ba1842a2fa1b81c2d4751a7fd6beb76e",
+      "old_reason": "Reports four columns, while the reference count is three.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports four columns, while the reference count is three.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "38f15e206365f90db5f7a35436ca4d1ca2554b41b5cedce60e0922a318907e66",
+      "batch": 13,
+      "item_id": "bebd22bd435f8d0876e0a413649d2d4c9911c7bbafd9cb13ec1bfd307cc06d34",
+      "old_reason": "Reports three upright snack bags, while the reference count is four.",
+      "old_verdict": "no",
+      "reviewed_reason": "Reports three upright snack bags, while the reference count is four.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "bf6f0b6314c8fcc541eb3ad877669d5e74d8b41b565eb1da303558de5b320182",
+      "batch": 13,
+      "item_id": "c4a1bb6c2ef3270375edfc2144dc95aaa0299e747d8b0e5fcdae17086d180982",
+      "old_reason": "Explicitly says the relevant i001 image is not available and does not identify what the animal is sitting on.",
+      "old_verdict": "no",
+      "reviewed_reason": "Explicitly says the relevant i001 image is not available and does not identify what the animal is sitting on.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "2211953d377f0806d46a9ec295c8cad004a04ec52b1a9f67747cf6a1963678b3",
+      "batch": 13,
+      "item_id": "c5a013dde4a9405d8b44f887935d4cf0554810b1d26dbf8a95a4af07daee404f",
+      "old_reason": "Identifies the ornamental scrollwork as white, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the ornamental scrollwork as white, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "72ec4cbfabecebeccab5aa23031ea57d833a10150df6403bf0324ed4ddffc981",
+      "batch": 13,
+      "item_id": "c93bafd4de1a1285ce01c704a17bb92231daa2cb4e6bc3834e9412f886c86f27",
+      "old_reason": "Identifies the ornamental scrollwork as white, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the ornamental scrollwork as white, matching the reference.",
+      "reviewed_verdict": "yes"
+    },
+    {
+      "answer_sha256": "19bbba991c0034dc3dbcd3e62462972b577091470eebf6c2622f6464de98467c",
+      "batch": 13,
+      "item_id": "cd07446588cc7e164af762227eacad339b753cf74f28824aff96ebcb33444a54",
+      "old_reason": "Identifies the uppermost headdress band as red rather than the reference color blue.",
+      "old_verdict": "no",
+      "reviewed_reason": "Identifies the uppermost headdress band as red rather than the reference color blue.",
+      "reviewed_verdict": "no"
+    },
+    {
+      "answer_sha256": "b5be586fb6e2c69251625f409e27bae4418e12ec91f939de63f752b1e001d983",
+      "batch": 13,
+      "item_id": "cda0f93acdec2a24a731abc171a1e59daea2f96e2888182ee4df90765f36a85c",
+      "old_reason": "Identifies the sports-car body as red, matching the reference.",
+      "old_verdict": "yes",
+      "reviewed_reason": "Identifies the sports-car body as red, matching the reference.",
+      "reviewed_verdict": "yes"
+    }
+  ],
+  "reviewer": "ChatGPT second semantic review, same model-assisted workflow",
+  "scope": "335 scoreable responses in batches 000-013. Preserve original record; corrections are not new model calls. Review based on requested atomic fact and locked reference, no official QA."
+}

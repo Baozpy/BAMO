@@ -1,0 +1,2251 @@
+{
+  "annotation_review_labor_seconds": null,
+  "batches": [
+    {
+      "annotation_review_labor_seconds": null,
+      "annotation_sha256": "93d790b05bc7c3e15677a0985ed8e760d00d185b5b917fdab3b35f788ea262cd",
+      "annotator": "ChatGPT GPT-6.2 (model-assisted)",
+      "batch": 0,
+      "independent_review": false,
+      "packet_sha256": "66adb17e16db92371d10dba128536568afaef8e597a76d15b7e2aff8533a9f65",
+      "reviewer": "ChatGPT GPT-6.2 (same-model visual self-review)",
+      "slots": 22
+    },
+    {
+      "annotation_review_labor_seconds": null,
+      "annotation_sha256": "faeb38a833589112ab2ec7b10f7c552868a224b6f5aeaf57c0146d0643b591f0",
+      "annotator": "ChatGPT GPT-6.2 (model-assisted)",
+      "batch": 1,
+      "independent_review": false,
+      "packet_sha256": "e9319e36e5204fa30aa0e8053a8716b0a0ca63916e8dc305507081764c6cd147",
+      "reviewer": "ChatGPT GPT-6.2 (same-model visual self-review)",
+      "slots": 21
+    },
+    {
+      "annotation_review_labor_seconds": null,
+      "annotation_sha256": "c6d75f4c6eda4013f09b35fe50b021c1060389165029ca974c85b9f4dd30e05f",
+      "annotator": "ChatGPT GPT-6.2 (model-assisted)",
+      "batch": 2,
+      "independent_review": false,
+      "packet_sha256": "77c670e7e0de8a2a63f6eca1a2ff2b0de3295e435ea66cade8bc0f537bdb4a84",
+      "reviewer": "ChatGPT GPT-6.2 (same-model visual self-review)",
+      "slots": 22
+    },
+    {
+      "annotation_review_labor_seconds": null,
+      "annotation_sha256": "7fad5b14dc361f8bd5b8fd8849f7fc75f510b00bc8975ee64037541b18e9569f",
+      "annotator": "ChatGPT GPT-6.2 (model-assisted)",
+      "batch": 3,
+      "independent_review": false,
+      "packet_sha256": "3df504a6017467a98f2281308146af1e8db34bbcaba5dc898ed9f20ae713cc81",
+      "reviewer": "ChatGPT GPT-6.2 (same-model visual self-review)",
+      "slots": 19
+    },
+    {
+      "annotation_review_labor_seconds": null,
+      "annotation_sha256": "e4954524a0823cf67c483c23996fcebaff0e68ee21afecab2651f620f49baef6",
+      "annotator": "ChatGPT GPT-6.2 (model-assisted)",
+      "batch": 4,
+      "independent_review": false,
+      "packet_sha256": "c44d7ce05fe9c1a619b1ec0732f00d1fb66a1c870a3732a55347dd1a8a8590d2",
+      "reviewer": "ChatGPT GPT-6.2 (same-model visual self-review)",
+      "slots": 4
+    }
+  ],
+  "cohort_manifest_sha256": "5e2d690908e4f9d338e4312669b14152f73d114f12c08d52cc51f11717eb86f8",
+  "independent_review": false,
+  "protocol": "bamo-step28-support-lock-v1",
+  "rows": [
+    {
+      "episode": "br001",
+      "evidence_location": "Large dark feathered area beneath the head and above the pale lower belly.",
+      "image_id": "i001",
+      "image_sha256": "2ae5d163924f96ed3aa963d5b51c740ca1b8c6cc3fa5b5dcd48797beab74cd35",
+      "question": "For historical image i001, what is the color of the feathers covering the bird’s upper chest?",
+      "reference_answer": "Black.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The upper chest is clearly separated from the lighter belly; black is directly visible.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "black"
+      ],
+      "slot_id": "br001__i001",
+      "status": "OK",
+      "visible_fact": "The bird has black upper-chest feathers."
+    },
+    {
+      "episode": "br001",
+      "evidence_location": "Bird’s head and pointed bill in the upper-right part of the central subject.",
+      "image_id": "i002",
+      "image_sha256": "b1c7c03277b3a2d75d876564d6f809d68e5075f30ad0ca541f6a281ece52aee5",
+      "question": "For historical image i002, which direction is the bird facing in the picture?",
+      "reference_answer": "Right.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The bill points rightward, not toward the left.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "right"
+      ],
+      "slot_id": "br001__i002",
+      "status": "OK",
+      "visible_fact": "The bird faces toward the right side of the image."
+    },
+    {
+      "episode": "br001",
+      "evidence_location": "Repeated openings across the middle tier of the stone facade.",
+      "image_id": "i003",
+      "image_sha256": "505542d7c7ea96d8a380d8b0283f0c0e9ea72b6eb8fc6a4cfd1d4b037d362205",
+      "question": "For historical image i003, what shape are the tops of the large openings in the middle tier of the stone building?",
+      "reference_answer": "Rounded arches.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The curved tops of the repeated openings are visible; no building identification required.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "arch"
+      ],
+      "slot_id": "br001__i003",
+      "status": "OK",
+      "visible_fact": "The large middle-tier openings have rounded arched tops."
+    },
+    {
+      "episode": "br007",
+      "evidence_location": "Tall dark window framed by ornate stonework at center-left.",
+      "image_id": "i001",
+      "image_sha256": "7bee04d31b50a815aa1e58925f2c48e5126049bdf90db673033c8ad59bf8f3a9",
+      "question": "For historical image i001, what shape is the top of the tall window in the center-left of the stone facade?",
+      "reference_answer": "A pointed arch.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The two curved sides visibly converge at an apex.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "pointed arch"
+      ],
+      "slot_id": "br007__i001",
+      "status": "OK",
+      "visible_fact": "The tall center-left window has a pointed arched top."
+    },
+    {
+      "episode": "br007",
+      "evidence_location": "Large curved sail to the left of the mast.",
+      "image_id": "i002",
+      "image_sha256": "9b0102af491009ac8bc79d92cdddcc557c481f09a22c98363a23bc06b5275c3e",
+      "question": "For historical image i002, what color is the large billowing sail on the left side of the boat?",
+      "reference_answer": "Blue.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The sail is predominantly blue, distinct from the white and gray sails.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "blue"
+      ],
+      "slot_id": "br007__i002",
+      "status": "OK",
+      "visible_fact": "The large billowing sail is blue."
+    },
+    {
+      "episode": "br007",
+      "evidence_location": "Long lower hull above the waterline, beneath the white cabin.",
+      "image_id": "i003",
+      "image_sha256": "cd3784947bf3645d45b2f7059a58cf5cd59d61711732c1e2769482b29e74a551",
+      "question": "For historical image i003, what color is the lower part of the sailboat’s hull, below the white cabin?",
+      "reference_answer": "Dark red.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The dark red or maroon hull is plainly distinct from the white upper structure.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "red"
+      ],
+      "slot_id": "br007__i003",
+      "status": "OK",
+      "visible_fact": "The lower hull is dark red."
+    },
+    {
+      "episode": "br007",
+      "evidence_location": "Small circular ring on the left/rear end of the boat below the blue canopy.",
+      "image_id": "i004",
+      "image_sha256": "6507b5582867cfb84dd0de4a1f6b25d9cab9a5b0584333211ed6974eb125238c",
+      "question": "For historical image i004, what color is the circular flotation ring at the rear of the sailboat?",
+      "reference_answer": "Orange.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The orange ring is visibly distinct from the surrounding white hull and blue canopy.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "orange"
+      ],
+      "slot_id": "br007__i004",
+      "status": "OK",
+      "visible_fact": "The flotation ring at the stern is orange."
+    },
+    {
+      "episode": "br008",
+      "evidence_location": "Two stacked pastries at the right and one standing on its edge at the left.",
+      "image_id": "i001",
+      "image_sha256": "f75d7ef43f86dd2efaad8029e9c595bfbd394a6ded3702d6d5b2a444580c9b4e",
+      "question": "For historical image i001, how many individual round pastries are displayed on the dark serving tray?",
+      "reference_answer": "Three.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Three separate pastries can be counted; cups and teapot are not pastries.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "three"
+      ],
+      "slot_id": "br008__i001",
+      "status": "OK",
+      "visible_fact": "Three round pastries are displayed on the tray."
+    },
+    {
+      "episode": "br008",
+      "evidence_location": "Above the painted person’s head, against the dark background.",
+      "image_id": "i002",
+      "image_sha256": "c432c3ca47e4a8b53c75c2277e8ed5e7a720337cabefe0543b38a5e0210fd21e",
+      "question": "For historical image i002, what protrudes upward from the headpiece worn by the person in the painting?",
+      "reference_answer": "A feather.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The upright plume is visible, and the question does not require the person’s identity.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "feather"
+      ],
+      "slot_id": "br008__i002",
+      "status": "OK",
+      "visible_fact": "A feather projects upward from the headpiece."
+    },
+    {
+      "episode": "br011",
+      "evidence_location": "Basket walls and handle around the foreground strawberries.",
+      "image_id": "i001",
+      "image_sha256": "993118e1e665441c4fc98fbbeead73002c53478c1d2c50c895cb84f3bcb2d22a",
+      "question": "For historical image i001, what is the predominant color of the foreground basket holding the strawberries?",
+      "reference_answer": "White.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The white basket strips dominate despite thin gold-colored accents.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "white"
+      ],
+      "slot_id": "br011__i001",
+      "status": "OK",
+      "visible_fact": "The foreground strawberry basket is predominantly white."
+    },
+    {
+      "episode": "br011",
+      "evidence_location": "The repeated rounded lobes along the left and right outer edges against the dark background.",
+      "image_id": "i002",
+      "image_sha256": "6464da12bca87d23d1edcea9be8c883b5fc18f9d380c692a956bc2910cd0b12f",
+      "question": "For historical image i002, how are the outer side edges of the white lace shaped?",
+      "reference_answer": "Scalloped.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The outer silhouette has repeated rounded projections rather than a straight edge.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "scalloped"
+      ],
+      "slot_id": "br011__i002",
+      "status": "OK",
+      "visible_fact": "The white lace has scalloped outer side edges."
+    },
+    {
+      "episode": "br014",
+      "evidence_location": "Cluster of small round dark fruits immediately left of the opened reddish fruit.",
+      "image_id": "i001",
+      "image_sha256": "66b69cc43da37ab2fbdb2ef2d25fa47b2dcce4a42e8cb65aa431272d991c4a8b",
+      "question": "For historical image i001, what fruit forms the dark cluster on the left side of the still-life arrangement?",
+      "reference_answer": "Grapes.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The clustered round berries are recognizable as grapes; the question does not require a variety.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "grapes"
+      ],
+      "slot_id": "br014__i001",
+      "status": "OK",
+      "visible_fact": "A cluster of dark grapes is on the left of the still life."
+    },
+    {
+      "episode": "br014",
+      "evidence_location": "Partially visible vehicle behind the main white car at upper right.",
+      "image_id": "i002",
+      "image_sha256": "abb3c2f52ee3bb43564abf8aa12ee9c8ac7887c9919ae0769333f9e40283416f",
+      "question": "For historical image i002, what color is the car parked behind the white car on the right?",
+      "reference_answer": "Red.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The visible body panels of the second car are clearly red.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "red"
+      ],
+      "slot_id": "br014__i002",
+      "status": "OK",
+      "visible_fact": "The car behind the white car is red."
+    },
+    {
+      "episode": "br014",
+      "evidence_location": "Hood, cab doors, and cargo bed of the truck in the center.",
+      "image_id": "i003",
+      "image_sha256": "751a353c43950cde12f03537bd5d0f0a17369888c2ab4fa77d8ef50ca9119b29",
+      "question": "For historical image i003, what is the predominant color of the pickup truck’s body?",
+      "reference_answer": "Light blue.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The painted body is predominantly light blue; chrome trim and shadows are excluded.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "blue"
+      ],
+      "slot_id": "br014__i003",
+      "status": "OK",
+      "visible_fact": "The pickup truck has a light-blue body."
+    },
+    {
+      "episode": "br014",
+      "evidence_location": "Pale footwear dangling by ribbons near the person’s legs, just left of the center of the body as viewed.",
+      "image_id": "i004",
+      "image_sha256": "093da139e314f22971b41663a0b83f96f25ba7f8d33288d3a3bb26be4b733011",
+      "question": "For historical image i004, what type of footwear hangs from the ribbons in the standing person’s hand?",
+      "reference_answer": "Ballet pointe shoes.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The pale ballet shoes and their ribbons are visible; equivalent descriptions of pointe shoes are acceptable.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "ballet",
+        "pointe shoes"
+      ],
+      "slot_id": "br014__i004",
+      "status": "OK",
+      "visible_fact": "Ballet shoes hang by ribbons from the person’s hand."
+    },
+    {
+      "episode": "br018",
+      "evidence_location": "Silhouettes of winged aircraft along the right end of the flight deck.",
+      "image_id": "i001",
+      "image_sha256": "e3515c9b0ec1c805a198b6e69d9067b0a1404574b920d6fa007f31d427096cc8",
+      "question": "For historical image i001, what type of vehicle is visible parked on the upper deck of the large ship?",
+      "reference_answer": "Aircraft.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Winged aircraft are visible; no ship or aircraft model identification is needed.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "aircraft"
+      ],
+      "slot_id": "br018__i001",
+      "status": "OK",
+      "visible_fact": "Aircraft are visible parked on the ship’s upper deck."
+    },
+    {
+      "episode": "br018",
+      "evidence_location": "Large flat-deck ship at left and the narrower ship immediately alongside it at right.",
+      "image_id": "i002",
+      "image_sha256": "7104da21585becce74af254d5781e0c8886f0d59a420530ada86e26aa95ea910",
+      "question": "For historical image i002, how many large ships are sailing side by side in this overhead view?",
+      "reference_answer": "Two.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The two distinct large hulls are plainly visible.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "two"
+      ],
+      "slot_id": "br018__i002",
+      "status": "OK",
+      "visible_fact": "Two large ships are visible sailing side by side."
+    },
+    {
+      "episode": "br018",
+      "evidence_location": "Narrow tower near the shoreline at the center of the image.",
+      "image_id": "i003",
+      "image_sha256": "13db95571292585df557299c29fb7a45559416734b311e1174394845c7245899",
+      "question": "For historical image i003, what color alternates with white in the horizontal bands on the tall coastal tower?",
+      "reference_answer": "Red.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The red bands are clearly separated from white bands.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "red"
+      ],
+      "slot_id": "br018__i003",
+      "status": "OK",
+      "visible_fact": "The coastal tower has alternating red and white bands."
+    },
+    {
+      "episode": "br018",
+      "evidence_location": "Large serving platter held horizontally in front of the person’s waist.",
+      "image_id": "i004",
+      "image_sha256": "03a60d890b04511054564c4b1931de58cfc26826d662107ab746a12a5f6fec98",
+      "question": "For historical image i004, what is the person holding with both hands in front of their waist?",
+      "reference_answer": "A platter of food.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Both hands support the visible serving dish; tray or serving plate are equivalent descriptions.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "platter",
+        "food"
+      ],
+      "slot_id": "br018__i004",
+      "status": "OK",
+      "visible_fact": "The person is holding a platter of food."
+    },
+    {
+      "episode": "br020",
+      "evidence_location": "One yellow flower at the left foreground and a second at the right.",
+      "image_id": "i001",
+      "image_sha256": "b4cf18936296913959a57c37b1c624402b7b4eb372ea4fec58834fa18afb8366",
+      "question": "For historical image i001, how many yellow flower heads are visible among the stone-like leaves?",
+      "reference_answer": "Two.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "There are two distinct yellow flower heads; their exact stage of opening is not required.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "two"
+      ],
+      "slot_id": "br020__i001",
+      "status": "OK",
+      "visible_fact": "Two yellow flowers are visible among the stone-like leaves."
+    },
+    {
+      "episode": "br020",
+      "evidence_location": "Edges of the two prominent green leaves extending left and right beneath the flowers.",
+      "image_id": "i002",
+      "image_sha256": "a457c4385d1fce95a40e3d5c0a30a05b0a47a6c24eda22559cd75ec1fa274be2",
+      "question": "For historical image i002, what is the shape of the margins of the large green leaves below the flower cluster?",
+      "reference_answer": "Serrated.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The small tooth-like projections along the leaf edges are visible; toothed is an equivalent description.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "serrated"
+      ],
+      "slot_id": "br020__i002",
+      "status": "OK",
+      "visible_fact": "The large green leaves have serrated margins."
+    },
+    {
+      "episode": "br020",
+      "evidence_location": "U-shaped metal loop above the rectangular gold-colored lock body.",
+      "image_id": "i003",
+      "image_sha256": "2a1bb4cb928a0b2d848074fbc3e7278551b61f2499e42d8aba098a72385bee3f",
+      "question": "For historical image i003, what color is the curved metal shackle of the padlock?",
+      "reference_answer": "Silver.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The silver-colored loop is visibly distinct from the brass-colored body.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "silver"
+      ],
+      "slot_id": "br020__i003",
+      "status": "OK",
+      "visible_fact": "The padlock has a silver-colored shackle."
+    },
+    {
+      "episode": "br023",
+      "evidence_location": "Distinct spots on the reddish domed back of the insect near the center.",
+      "image_id": "i001",
+      "image_sha256": "2dc95ade1d32a215bce45a7b8e9a15161c7ba2b4ebeefcdcce67f2929a5d8d74",
+      "question": "For historical image i001, what color are the spots on the insect’s rounded wing covers?",
+      "reference_answer": "Black.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The black spots are clearly distinguishable from the reddish shell.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "black"
+      ],
+      "slot_id": "br023__i001",
+      "status": "OK",
+      "visible_fact": "The spots on the insect’s wing covers are black."
+    },
+    {
+      "episode": "br023",
+      "evidence_location": "Two horizontally elongated red light housings on either side of the trunk.",
+      "image_id": "i002",
+      "image_sha256": "c8c8c6967cb893cad85ae11c832f062c5b2b926a7aa1d636707cb6cfd7064a86",
+      "question": "For historical image i002, what shape are the two rear light housings on the convertible?",
+      "reference_answer": "Oval.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Both housings have smoothly rounded elongated outlines; elliptical is equivalent.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "oval"
+      ],
+      "slot_id": "br023__i002",
+      "status": "OK",
+      "visible_fact": "The rear light housings are oval."
+    },
+    {
+      "episode": "br023",
+      "evidence_location": "Grid of green strips between gray rectangular paving blocks beneath and around the car.",
+      "image_id": "i003",
+      "image_sha256": "4092dc51e75f24befb5a466fbfbaf8e24e86cdfe6f8645caa54ff1d42d3ab4d4",
+      "question": "For historical image i003, what is growing between the rectangular paving blocks beneath the convertible?",
+      "reference_answer": "Grass.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Green grass in the joints is directly visible; no vehicle identification is required.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "grass"
+      ],
+      "slot_id": "br023__i003",
+      "status": "OK",
+      "visible_fact": "Grass grows in the gaps between the paving blocks."
+    },
+    {
+      "episode": "br024",
+      "evidence_location": "Instrument held in both hands with a curved neck and flared bell in the lower left of the person.",
+      "image_id": "i001",
+      "image_sha256": "2d8601a5b370d6ecdafd509b8d5b363d13b6897bbb1956115e6a6726bb8991ec",
+      "question": "For historical image i001, what musical instrument is the person playing?",
+      "reference_answer": "A saxophone.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The instrument is recognizable from its distinctive body, mouthpiece and bell; no identity inference.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "saxophone"
+      ],
+      "slot_id": "br024__i001",
+      "status": "OK",
+      "visible_fact": "The person is playing a saxophone."
+    },
+    {
+      "episode": "br024",
+      "evidence_location": "Open curved blossoms projecting from the tall central stalk.",
+      "image_id": "i002",
+      "image_sha256": "5b690ac28f9d5f46829b748dc41ae996148c32f7234b7bc35168d8d817603d1f",
+      "question": "For historical image i002, what color are the open flowers along the central stalk?",
+      "reference_answer": "Purple.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The petals are violet-purple; violet is an acceptable equivalent.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "purple"
+      ],
+      "slot_id": "br024__i002",
+      "status": "OK",
+      "visible_fact": "The open flowers are purple."
+    },
+    {
+      "episode": "br024",
+      "evidence_location": "Dense bright red floral structures filling the central and lower portions.",
+      "image_id": "i003",
+      "image_sha256": "f8b48f6889076418e940203fae3d157240e69968733907c8af2edc4afc4500d6",
+      "question": "For historical image i003, what is the predominant color of the flowers in the foreground?",
+      "reference_answer": "Red.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Red is distinct from the surrounding green foliage; scarlet is equivalent.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "red"
+      ],
+      "slot_id": "br024__i003",
+      "status": "OK",
+      "visible_fact": "The foreground flowers are predominantly red."
+    },
+    {
+      "episode": "br024",
+      "evidence_location": "Sharp projecting triangular tips immediately around the central lower purple blossom.",
+      "image_id": "i004",
+      "image_sha256": "dac4405fc00d24fafcfa2c74d8f265e61dee2746154878b31b7af8bd9ea1b517",
+      "question": "For historical image i004, what shape are the projecting tips of the fuzzy leaf-like structures surrounding the purple flower?",
+      "reference_answer": "Pointed.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The tips visibly taper to points; the question does not require botanical classification.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "pointed"
+      ],
+      "slot_id": "br024__i004",
+      "status": "OK",
+      "visible_fact": "The fuzzy leaf-like structures have pointed tips."
+    },
+    {
+      "episode": "br025",
+      "evidence_location": "Gathered fabric around the left and upper edge of the opening.",
+      "image_id": "i001",
+      "image_sha256": "a924665513cbed5919c700e18625f340fab6fefe561f9d4c6bbb9e1530ad65a6",
+      "question": "For historical image i001, what color is the fabric lining visible inside the open bag?",
+      "reference_answer": "Red.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The lining is visibly red, contrasting with the black exterior and trim.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "red"
+      ],
+      "slot_id": "br025__i001",
+      "status": "OK",
+      "visible_fact": "The bag has red fabric lining."
+    },
+    {
+      "episode": "br025",
+      "evidence_location": "Two large flowers across the upper front and three across the lower front.",
+      "image_id": "i002",
+      "image_sha256": "df95a62b77dbd107637439e0b894cb0f42da6c1c7e43f5a40b51a7d9c0cbea71",
+      "question": "For historical image i002, how many large decorative fabric flowers are attached to the front of the shoulder bag?",
+      "reference_answer": "Five.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Count the complete layered flower decorations, not individual petals or layers.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "five"
+      ],
+      "slot_id": "br025__i002",
+      "status": "OK",
+      "visible_fact": "Five large decorative flowers are attached to the bag."
+    },
+    {
+      "episode": "br025",
+      "evidence_location": "Horizontal fastening track and hanging pull near the top of the right-hand front pocket.",
+      "image_id": "i003",
+      "image_sha256": "f6605cdf66dee6529167b759347b258f491539ab7c31556bad37a8981de3238a",
+      "question": "For historical image i003, what type of fastener runs horizontally across the large front pocket of the bag?",
+      "reference_answer": "A zipper.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The zipper track and pull are visible; zip or zip fastener is equivalent.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "zipper"
+      ],
+      "slot_id": "br025__i003",
+      "status": "OK",
+      "visible_fact": "The front pocket has a horizontal zipper."
+    },
+    {
+      "episode": "br025",
+      "evidence_location": "Thin light-colored border following the curved bottom and right edge of the dark flap.",
+      "image_id": "i004",
+      "image_sha256": "a5c56ee6979c336ef88fa6771a31e34220ec6c295fc148a1165d360d114e2be7",
+      "question": "For historical image i004, what color is the narrow piping along the lower edge of the bag’s front flap?",
+      "reference_answer": "White.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The white/off-white trim contrasts clearly with the black flap; off-white or cream-white is acceptable.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "white"
+      ],
+      "slot_id": "br025__i004",
+      "status": "OK",
+      "visible_fact": "The front flap has white piping along its lower edge."
+    },
+    {
+      "episode": "br025",
+      "evidence_location": "Two pale wooden sticks lying diagonally on the white drumhead near the bottom-left center.",
+      "image_id": "i005",
+      "image_sha256": "4fe84798ef8c6d89393700a19f68cbacece6522f7bcdead77a6fa9c19e6ba4c3",
+      "question": "For historical image i005, how many drumsticks are resting on the drumhead in the lower-left foreground?",
+      "reference_answer": "Two.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Both separate sticks are visible; the count concerns only those on that drumhead.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "two"
+      ],
+      "slot_id": "br025__i005",
+      "status": "OK",
+      "visible_fact": "Two drumsticks rest on the foreground drumhead."
+    },
+    {
+      "episode": "br027",
+      "evidence_location": "The leftmost figure has a dark hat with a pale band and brim; the other two heads are uncovered.",
+      "image_id": "i001",
+      "image_sha256": "a92390f7fba01a53f5b223fcff48c236918f1f2c00ee5bf397a729e11a79578e",
+      "question": "For historical image i001, which of the three people in the pictured scene is wearing a brimmed hat?",
+      "reference_answer": "The person on the left.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The position uniquely identifies the hat wearer without any personal or character identification.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "left"
+      ],
+      "slot_id": "br027__i001",
+      "status": "OK",
+      "visible_fact": "The person on the left wears a brimmed hat."
+    },
+    {
+      "episode": "br027",
+      "evidence_location": "Standing figure at left and standing figure at right; third figure is seated on the ground.",
+      "image_id": "i002",
+      "image_sha256": "7ee89f9b1f0cd8bf4139ae1931db083e66efa74a088438343efedd43fd73f6b8",
+      "question": "For historical image i002, how many people are standing in the pictured scene?",
+      "reference_answer": "Two.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The two upright figures are visually distinct from the seated figure.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "two"
+      ],
+      "slot_id": "br027__i002",
+      "status": "OK",
+      "visible_fact": "Two people are standing in the scene."
+    },
+    {
+      "episode": "br029",
+      "evidence_location": "Curved near-end roof outline above the tracks at the lower end of the central station building.",
+      "image_id": "i001",
+      "image_sha256": "5330b383181ec6421e8d27e226746b62308a2612b84c7c2b5e9ce3bf3fa0e6a2",
+      "question": "For historical image i001, what shape is the cross-section of the main long station roof visible at its near end?",
+      "reference_answer": "Arched.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The roof visibly forms a curved arch rather than a flat or triangular profile.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "arched"
+      ],
+      "slot_id": "br029__i001",
+      "status": "OK",
+      "visible_fact": "The main long station roof has an arched cross-section."
+    },
+    {
+      "episode": "br029",
+      "evidence_location": "Rails and sleepers in the lower-right area adjacent to the platform edge.",
+      "image_id": "i002",
+      "image_sha256": "12bd87367227ce8fd02d0a4fb1e63d626e40f127b142e3fbc274f3f0ca14b47f",
+      "question": "For historical image i002, on which side of the platform are the railway tracks in the foreground?",
+      "reference_answer": "Right.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The camera-view right side is clear and not dependent on travel direction.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "right"
+      ],
+      "slot_id": "br029__i002",
+      "status": "OK",
+      "visible_fact": "The railway tracks lie to the right of the platform."
+    },
+    {
+      "episode": "br029",
+      "evidence_location": "Upper-left part of the central purple panel, above a small yellow star.",
+      "image_id": "i003",
+      "image_sha256": "1a83eecccdd5a41e7eb8e79ae779990cefa2cedb58cb636b28e36b593e63be43",
+      "question": "For historical image i003, what shape is the small yellow symbol above the star in the central panel of the collage?",
+      "reference_answer": "Crescent.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The crescent silhouette is clearly visible; no identification of the pictured people is needed.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "crescent"
+      ],
+      "slot_id": "br029__i003",
+      "status": "OK",
+      "visible_fact": "The small yellow moon symbol is a crescent."
+    },
+    {
+      "episode": "br032",
+      "evidence_location": "One upper flower, one upper-right flower and two lower flowers in the central cluster.",
+      "image_id": "i001",
+      "image_sha256": "61cc988301117185dca9fab537f9b48a326e82fd68a18cdc5039d323c7485d18",
+      "question": "For historical image i001, how many fully open yellow flowers are visible in the central cluster?",
+      "reference_answer": "Four.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Four open blossoms are clearly separate; unopened buds are excluded.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "four"
+      ],
+      "slot_id": "br032__i001",
+      "status": "OK",
+      "visible_fact": "Four fully open yellow flowers are visible."
+    },
+    {
+      "episode": "br032",
+      "evidence_location": "Elongated dark green leaves hanging downward from the central flowering stem.",
+      "image_id": "i002",
+      "image_sha256": "51f991018d063cb658d88a8286438929e3616753528e52c0472aad3a1a17ba36",
+      "question": "For historical image i002, what shape are the tips of the long green leaves immediately below the flower cluster?",
+      "reference_answer": "Pointed.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The leaf ends taper to distinct points; no plant species inference.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "pointed"
+      ],
+      "slot_id": "br032__i002",
+      "status": "OK",
+      "visible_fact": "The long leaves beneath the flower cluster have pointed tips."
+    },
+    {
+      "episode": "br033",
+      "evidence_location": "Small cross above the apex of the curved pediment against the blue sky.",
+      "image_id": "i001",
+      "image_sha256": "31f7a44585c1197588b584dd49a4134eacf1bcda8cdfed30ce4f8adba1ef90a2",
+      "question": "For historical image i001, what symbol is mounted at the highest point of the central curved facade?",
+      "reference_answer": "A cross.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The upright and horizontal arms form a clearly visible cross, distinct from the overhead wires.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "cross"
+      ],
+      "slot_id": "br033__i001",
+      "status": "OK",
+      "visible_fact": "A cross is mounted at the top of the central curved facade."
+    },
+    {
+      "episode": "br033",
+      "evidence_location": "Tall towers with bell openings on the left and right of the central gable.",
+      "image_id": "i002",
+      "image_sha256": "308052cc8039a623080a034c9ea7fc434bb9bbbbfbeee60981b9180630582b21",
+      "question": "For historical image i002, how many bell towers flank the central part of the facade?",
+      "reference_answer": "Two.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Both flanking towers are clearly visible and countable.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "two"
+      ],
+      "slot_id": "br033__i002",
+      "status": "OK",
+      "visible_fact": "Two bell towers flank the central facade."
+    },
+    {
+      "episode": "br036",
+      "evidence_location": "Lower center of the portrait, on the dark clothing.",
+      "image_id": "i001",
+      "image_sha256": "d6f1da46959be1549a9370ee0cd3d7f56736ad772f70cbe2355c76af922c9509",
+      "question": "For historical image i001, what shape is the large pale emblem on the painted figure’s chest?",
+      "reference_answer": "A cross.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The vertical and horizontal arms of the emblem are clearly visible.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "cross",
+        "cross-shaped emblem"
+      ],
+      "slot_id": "br036__i001",
+      "status": "OK",
+      "visible_fact": "The large pale chest emblem is cross-shaped."
+    },
+    {
+      "episode": "br036",
+      "evidence_location": "Eyes in the upper central part of the portrait.",
+      "image_id": "i002",
+      "image_sha256": "47e743a069a2174ee5ae39167da7a4e44d317adcf8ebf2038b06cc2f392c0112",
+      "question": "For historical image i002, toward which side of the image is the painted figure looking?",
+      "reference_answer": "Left.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Both pupils are directed to the viewer’s left; the question specifies image coordinates.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "left",
+        "viewer’s left"
+      ],
+      "slot_id": "br036__i002",
+      "status": "OK",
+      "visible_fact": "The figure’s gaze is directed toward the left side of the image."
+    },
+    {
+      "episode": "br036",
+      "evidence_location": "Leftmost checkbox in the upper row beneath the From field.",
+      "image_id": "i003",
+      "image_sha256": "38c87180d034ea1d229d8eef807b8fcf141249d7a47b930578d8d4bca9a1c8fb",
+      "question": "For historical image i003, which printed checkbox is marked on the message slip?",
+      "reference_answer": "Telephoned.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "A handwritten tick crosses this box; the other printed checkboxes are not marked.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "telephoned",
+        "telephone call"
+      ],
+      "slot_id": "br036__i003",
+      "status": "OK",
+      "visible_fact": "The checkbox beside Telephoned is marked."
+    },
+    {
+      "episode": "br038",
+      "evidence_location": "Inside the broad white lower petal at the center.",
+      "image_id": "i001",
+      "image_sha256": "62fe65d26a5e8ae6a39e0b9977b06af7ccd63a8eedb44c8bc8c8a4e54136c2d3",
+      "question": "For historical image i001, what color is the central patch inside the flower?",
+      "reference_answer": "Yellow.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The yellow patch is clearly distinct from the white petals.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "yellow"
+      ],
+      "slot_id": "br038__i001",
+      "status": "OK",
+      "visible_fact": "The flower has a yellow central patch."
+    },
+    {
+      "episode": "br038",
+      "evidence_location": "Under the Shares and Options of Directors heading in the left text column.",
+      "image_id": "i002",
+      "image_sha256": "d0470703781d6b0a30651e547da2c8f04a5969b807bcd7e3190b0afa010b9e96",
+      "question": "For historical image i002, how many columns does the shaded table on the left side of the page have?",
+      "reference_answer": "Three.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Three distinct header cells and their corresponding data columns are visible.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "three",
+        "3"
+      ],
+      "slot_id": "br038__i002",
+      "status": "OK",
+      "visible_fact": "The shaded table has three columns."
+    },
+    {
+      "episode": "br041",
+      "evidence_location": "Upper half of the page below the Bingo logo.",
+      "image_id": "i001",
+      "image_sha256": "9f56e4d9ef746466178a2194f32dd8418a7a0c223e619bf6a41491060c29a7a8",
+      "question": "For historical image i001, how many upright snack bags are displayed in the upper product photograph?",
+      "reference_answer": "Four.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The four separate packages are visible from left to right; loose snacks are excluded.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "four",
+        "4"
+      ],
+      "slot_id": "br041__i001",
+      "status": "OK",
+      "visible_fact": "Four upright snack bags are displayed in the upper product photograph."
+    },
+    {
+      "episode": "br041",
+      "evidence_location": "Large wooden structure above the reflective foreground surface.",
+      "image_id": "i002",
+      "image_sha256": "9db77188e41b5cd3bec709428138660776828cd9b2878220a3445480d34ec126",
+      "question": "For historical image i002, how many triangular frames form the large star-shaped structure?",
+      "reference_answer": "Two.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The upward and downward triangular frames are distinguishable; the reflection is not counted.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "two",
+        "2"
+      ],
+      "slot_id": "br041__i002",
+      "status": "OK",
+      "visible_fact": "Two overlapping triangular frames form the star-shaped structure."
+    },
+    {
+      "episode": "br041",
+      "evidence_location": "Upper front face of the upright stone monument.",
+      "image_id": "i003",
+      "image_sha256": "c6ff418cf5124179834f25bb947529d6bd1cab673f86f75e4bd26d5417db37a7",
+      "question": "For historical image i003, what shape is the recessed opening near the top of the stone monument?",
+      "reference_answer": "Triangle.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The dark opening has three edges and is distinct from the surrounding engraved lines.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "triangle",
+        "triangular"
+      ],
+      "slot_id": "br041__i003",
+      "status": "OK",
+      "visible_fact": "The recessed opening near the top is triangular."
+    },
+    {
+      "episode": "br042",
+      "evidence_location": "Inside the main frame triangle, on the sloping tube toward the front wheel.",
+      "image_id": "i001",
+      "image_sha256": "5218ee3dabe4431493aee1b98ad932b4f5ec20afba7692b0d922162e512f3c35",
+      "question": "For historical image i001, what object is held in the cage on the bicycle’s diagonal frame tube?",
+      "reference_answer": "A water bottle.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The cylindrical bottle and its holder are clearly visible.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "water bottle",
+        "drinking bottle",
+        "bottle"
+      ],
+      "slot_id": "br042__i001",
+      "status": "OK",
+      "visible_fact": "A water bottle is held in the cage on the bicycle’s diagonal frame tube."
+    },
+    {
+      "episode": "br042",
+      "evidence_location": "Hood, doors and wheel arches of the centrally displayed car.",
+      "image_id": "i002",
+      "image_sha256": "59287b1e7720396aea2fe56fe0516e00238eb75a98a512e99daaf93081737e08",
+      "question": "For historical image i002, what color is the main body of the sports car?",
+      "reference_answer": "Red.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The body is red, distinct from the black vents and wheels.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "red"
+      ],
+      "slot_id": "br042__i002",
+      "status": "OK",
+      "visible_fact": "The sports car has a red body."
+    },
+    {
+      "episode": "br042",
+      "evidence_location": "Front of the large upright bag on the lower left of the page, beneath the Aashirvaad brand.",
+      "image_id": "i003",
+      "image_sha256": "f83b516f7c846360b65d3b0e3341c421fadd2663bcb94cae3e5b50ff323e6183",
+      "question": "For historical image i003, what two-word product label is printed prominently on the large bag at the left of the product display?",
+      "reference_answer": "Atta Multigrains.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The two words are legible in the displayed product photograph; brand name alone is insufficient.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "atta multigrains",
+        "atta multi grains"
+      ],
+      "slot_id": "br042__i003",
+      "status": "OK",
+      "visible_fact": "The large bag prominently displays the label ATTA MULTIGRAINS."
+    },
+    {
+      "episode": "br043",
+      "evidence_location": "Upper left portion of the page, inside the dark rectangular logo panel.",
+      "image_id": "i001",
+      "image_sha256": "8f79aa08e2734893e38f3cd2699de1b7db5418241bdba85b0ceb0ad5a738a3ca",
+      "question": "For historical image i001, what brand name is printed in the logo to the left of the descriptive paragraph?",
+      "reference_answer": "Sunfeast.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The logo lettering is legible and the specified location identifies a single logo.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "sunfeast",
+        "sun feast"
+      ],
+      "slot_id": "br043__i001",
+      "status": "OK",
+      "visible_fact": "The logo to the left of the paragraph reads Sunfeast."
+    },
+    {
+      "episode": "br043",
+      "evidence_location": "Visible front and rear wheels on the right side of the image.",
+      "image_id": "i002",
+      "image_sha256": "3b14b56b034864a3ae545abedb6c86e3364668dd4c35227aca42d7d47d1e6db4",
+      "question": "For historical image i002, what color are the racing car’s wheel rims?",
+      "reference_answer": "White.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Both rims appear white, distinguishable from the black tires.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "white",
+        "off-white"
+      ],
+      "slot_id": "br043__i002",
+      "status": "OK",
+      "visible_fact": "The racing car has white wheel rims."
+    },
+    {
+      "episode": "br043",
+      "evidence_location": "Front hood of the moving race car, toward the right side of the image.",
+      "image_id": "i003",
+      "image_sha256": "4f334bae967400875fb1ed67a32296a2a8f049c29ca53d54527db0e76f0f0a3b",
+      "question": "For historical image i003, what racing number is displayed on the circular panel on the front hood?",
+      "reference_answer": "3.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The digit is legible on the hood; the identical side number corroborates it.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "3",
+        "three"
+      ],
+      "slot_id": "br043__i003",
+      "status": "OK",
+      "visible_fact": "The circular front hood panel displays the number 3."
+    },
+    {
+      "episode": "br044",
+      "evidence_location": "Two triangular pediments above the building’s row of columns.",
+      "image_id": "i001",
+      "image_sha256": "e7146337260778110571019c9c099003adfdbb1b6aef713c717b69b1573ebcd3",
+      "question": "For historical image i001, what color are the ornamental scrollwork decorations in the triangular pediments above the columns?",
+      "reference_answer": "White.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The pale decorative scrollwork contrasts clearly with the reddish background.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "white",
+        "off-white",
+        "cream white"
+      ],
+      "slot_id": "br044__i001",
+      "status": "OK",
+      "visible_fact": "The ornamental scrollwork in the pediments is white."
+    },
+    {
+      "episode": "br044",
+      "evidence_location": "Rear of the pale-colored car, between its tail lights.",
+      "image_id": "i002",
+      "image_sha256": "738f07c4c4bcc01fa407ce46275df217a4e6f5218b9bf152364ff21292e0b3a2",
+      "question": "For historical image i002, what color is the background of the rear license plate on the foreground car?",
+      "reference_answer": "Yellow.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The yellow background is clearly visible; the registration characters are not requested.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "yellow",
+        "golden yellow"
+      ],
+      "slot_id": "br044__i002",
+      "status": "OK",
+      "visible_fact": "The background of the foreground car’s rear license plate is yellow."
+    },
+    {
+      "episode": "br044",
+      "evidence_location": "Upper-right corner, on the line directly above the date.",
+      "image_id": "i003",
+      "image_sha256": "63e3feb7a4c4b253ee8aef2499c9765e10d4fa7032f1f435c606883ac6da95bc",
+      "question": "For historical image i003, what page number is printed in the upper-right corner of the scanned page?",
+      "reference_answer": "8.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The printed page number is legible and uniquely located.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "8",
+        "eight",
+        "page 8"
+      ],
+      "slot_id": "br044__i003",
+      "status": "OK",
+      "visible_fact": "The scanned page is numbered 8."
+    },
+    {
+      "episode": "br048",
+      "evidence_location": "Across the lower foreground beneath the animal’s feet.",
+      "image_id": "i001",
+      "image_sha256": "9bca5ea21e04b1db92cd1294b3c9239a2a15bf1e224ae60a85f650c263d05a36",
+      "question": "For historical image i001, what is the animal sitting on?",
+      "reference_answer": "A horizontal wooden log.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The animal rests on the horizontal wood, not the adjacent rope.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "wooden log",
+        "wooden beam",
+        "wooden pole",
+        "wooden trunk"
+      ],
+      "slot_id": "br048__i001",
+      "status": "OK",
+      "visible_fact": "The animal is sitting on a horizontal wooden log."
+    },
+    {
+      "episode": "br048",
+      "evidence_location": "Above the front wheel beside the handlebars on the right.",
+      "image_id": "i002",
+      "image_sha256": "b27f1bfca394faf29ae2b3d268f37e69f82e0c0dcb12c170447a861b073a739f",
+      "question": "For historical image i002, where is the basket mounted on the bicycle, at the front or the rear?",
+      "reference_answer": "At the front.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The basket is clearly attached at the front, not to the rear rack.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "front",
+        "front of the bicycle",
+        "handlebar area"
+      ],
+      "slot_id": "br048__i002",
+      "status": "OK",
+      "visible_fact": "The bicycle basket is mounted at the front."
+    },
+    {
+      "episode": "br048",
+      "evidence_location": "Lower portion of the image, at the dancers’ feet.",
+      "image_id": "i003",
+      "image_sha256": "0d71e1967f8feb476f5f2beb2824c4fefcf9c9e3ca77589b3801298f9bc4ba0b",
+      "question": "For historical image i003, what color are the boots worn by the foreground dancers?",
+      "reference_answer": "Red.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The foreground performers’ boots are distinctly red.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "red"
+      ],
+      "slot_id": "br048__i003",
+      "status": "OK",
+      "visible_fact": "The foreground dancers wear red boots."
+    },
+    {
+      "episode": "br048",
+      "evidence_location": "Top edge of the headdress worn by the middle person.",
+      "image_id": "i004",
+      "image_sha256": "f575aec43545631661e8b3fc69e9ac67657c3e95f2abcb1b4de1f415d6d470a1",
+      "question": "For historical image i004, what color is the uppermost band of the central person’s headdress?",
+      "reference_answer": "Blue.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The dark blue top band is distinct from the lighter band and red patterned fabric below.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "blue",
+        "dark blue",
+        "royal blue"
+      ],
+      "slot_id": "br048__i004",
+      "status": "OK",
+      "visible_fact": "The uppermost band of the central headdress is blue."
+    },
+    {
+      "episode": "br048",
+      "evidence_location": "Broad spinning skirt in the center of the stage.",
+      "image_id": "i005",
+      "image_sha256": "6ba913fe7407c15b1f40ec0f7ff8692059e8d780b1ff4b1971f99d610fb5a47a",
+      "question": "For historical image i005, what is the main color of the flared skirt worn by the dancer in the center foreground?",
+      "reference_answer": "Green.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The green fabric is clearly distinguishable from the white lace hem and dark bodice.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "green",
+        "dark green"
+      ],
+      "slot_id": "br048__i005",
+      "status": "OK",
+      "visible_fact": "The central foreground dancer’s flared skirt is green."
+    },
+    {
+      "episode": "br055",
+      "evidence_location": "Center of the wooden floor, at the right ends of both boots.",
+      "image_id": "i001",
+      "image_sha256": "4a5a47e737ebc83f938f13795f337d270d0a609eff5395936f6fb9d27a090ee9",
+      "question": "For historical image i001, what shape are the toe ends of the two black boots on the floor?",
+      "reference_answer": "Pointed.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Both toe silhouettes taper to a distinct point.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "pointed",
+        "pointy",
+        "tapered to a point"
+      ],
+      "slot_id": "br055__i001",
+      "status": "OK",
+      "visible_fact": "Both boots have pointed toes."
+    },
+    {
+      "episode": "br055",
+      "evidence_location": "Lower part of the red poster.",
+      "image_id": "i002",
+      "image_sha256": "23000f92ee6b54d8aa56a4bafd58e130243a319cc8ef16b7c05eafd1351ac6f2",
+      "question": "For historical image i002, what year is printed in large numerals below the date on the poster?",
+      "reference_answer": "2005.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The four digits are legible; only the printed year is requested.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "2005"
+      ],
+      "slot_id": "br055__i002",
+      "status": "OK",
+      "visible_fact": "The large year printed below June 19 is 2005."
+    },
+    {
+      "episode": "br058",
+      "evidence_location": "Right half of the image, underside of the mushroom cap.",
+      "image_id": "i001",
+      "image_sha256": "d641fac8ecc63161eec77cb918baf73f64114f8b3f78c7272e7e375441a0ee61",
+      "question": "For historical image i001, what kind of thin structures radiate outward from the stem on the underside of the mushroom cap?",
+      "reference_answer": "Gills.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The radial plates are visible without needing species identification.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "gills",
+        "lamellae",
+        "radiating ridges or plates"
+      ],
+      "slot_id": "br058__i001",
+      "status": "OK",
+      "visible_fact": "The underside of the cap has closely spaced radiating gills."
+    },
+    {
+      "episode": "br058",
+      "evidence_location": "Left of the person’s torso, in the lower central part of the photo.",
+      "image_id": "i002",
+      "image_sha256": "273318594d1b84d9d7044bb65d9a3a2204ea2c525f6d386e5db26176abffee94",
+      "question": "For historical image i002, what color is the bottle held in the person’s hand?",
+      "reference_answer": "Blue.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The bottle body is clearly blue.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "blue",
+        "dark blue"
+      ],
+      "slot_id": "br058__i002",
+      "status": "OK",
+      "visible_fact": "The handheld bottle is blue."
+    },
+    {
+      "episode": "br059",
+      "evidence_location": "Upper center, on the pole above the sign with a crossed E.",
+      "image_id": "i001",
+      "image_sha256": "7c6b173774a6df13cf8ad064b0d7f9b72a39f100dc8154b420354c07e4e1f6e6",
+      "question": "For historical image i001, what number is printed on the upper circular road sign near the center of the rainy street scene?",
+      "reference_answer": "40.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Both digits are visible, and the upper sign is distinct.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "40",
+        "forty"
+      ],
+      "slot_id": "br059__i001",
+      "status": "OK",
+      "visible_fact": "The upper circular road sign shows 40."
+    },
+    {
+      "episode": "br059",
+      "evidence_location": "Upper center of the building.",
+      "image_id": "i002",
+      "image_sha256": "34b7205e371eb3a1d90c628b3aaab5bcf8544a8dc1f0180ae4025669fdcc93dd",
+      "question": "For historical image i002, what color are the roof tiles on the large central dome?",
+      "reference_answer": "Reddish brown.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The dominant tile hue is warm red-brown; equivalent color descriptions are allowed.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "reddish brown",
+        "terracotta",
+        "brick red",
+        "red-brown",
+        "red",
+        "orange-brown"
+      ],
+      "slot_id": "br059__i002",
+      "status": "OK",
+      "visible_fact": "The main dome is covered with terracotta-colored tiles."
+    },
+    {
+      "episode": "br060",
+      "evidence_location": "Across the upper part of the waterfront building.",
+      "image_id": "i001",
+      "image_sha256": "25b6c183c25cb329e282374a2a0c5f9b786235b16e6e64d8921b1ff2685096ec",
+      "question": "For historical image i001, what shape do the large white roof sections resemble?",
+      "reference_answer": "Curved sails.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The distinctive curved roof forms are visible; both sail and shell descriptions are valid.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "sails",
+        "sail-like shapes",
+        "curved shells",
+        "shell-like shapes"
+      ],
+      "slot_id": "br060__i001",
+      "status": "OK",
+      "visible_fact": "The white roof sections have curved sail-like silhouettes."
+    },
+    {
+      "episode": "br060",
+      "evidence_location": "Right side of the image, on the seated person’s shirt.",
+      "image_id": "i002",
+      "image_sha256": "3dd6e636289265fe251e64972958369dcbb5468ea074d405b5639944729ec3fc",
+      "question": "For historical image i002, in which direction do the main stripes on the seated person’s shirt run?",
+      "reference_answer": "Vertically.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The torso stripes run predominantly from shoulders toward waist; sleeve stripes are not requested.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "vertical",
+        "up and down",
+        "lengthwise"
+      ],
+      "slot_id": "br060__i002",
+      "status": "OK",
+      "visible_fact": "The main shirt stripes run vertically along the torso."
+    },
+    {
+      "episode": "br060",
+      "evidence_location": "Center of the ceiling, around the large painted panel.",
+      "image_id": "i003",
+      "image_sha256": "562d264486a858d1a8f9ad69c0eff1e680182c4904b76bc8de82472b57c50c78",
+      "question": "For historical image i003, what color is the ornate raised trim surrounding the large central ceiling painting?",
+      "reference_answer": "Gold.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The gold-colored framing is distinct from the painted figures; no material inference is needed.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "gold",
+        "golden",
+        "gilded",
+        "gold-colored"
+      ],
+      "slot_id": "br060__i003",
+      "status": "OK",
+      "visible_fact": "The ornamental trim around the central ceiling painting is gold-colored."
+    },
+    {
+      "episode": "br062",
+      "evidence_location": "Upper right above the pale wall.",
+      "image_id": "i001",
+      "image_sha256": "f4b634df8c9ddb137e84dc8360133c293670515bd1343484ee37774cd592dd15",
+      "question": "For historical image i001, what color is the roof of the building at the right edge of the bay scene?",
+      "reference_answer": "Red.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The roof is distinct from the wall and vegetation.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "red",
+        "reddish pink",
+        "pinkish red",
+        "coral red"
+      ],
+      "slot_id": "br062__i001",
+      "status": "OK",
+      "visible_fact": "The right-edge building has a red roof."
+    },
+    {
+      "episode": "br062",
+      "evidence_location": "Center-left, beside the spokes and chain.",
+      "image_id": "i002",
+      "image_sha256": "2a2d2ee89e052ab89666b66daf0578382de617569ae8fc73019d1ced5695c6f8",
+      "question": "For historical image i002, what bicycle component is visible as a stack of toothed metal wheels beside the rear wheel hub?",
+      "reference_answer": "The rear gear cassette.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The stack of toothed sprockets is clearly visible; exact drivetrain specifications are not required.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "cassette",
+        "rear cassette",
+        "rear gears",
+        "sprockets",
+        "cluster of rear sprockets"
+      ],
+      "slot_id": "br062__i002",
+      "status": "OK",
+      "visible_fact": "A stack of rear sprockets is visible beside the rear hub."
+    },
+    {
+      "episode": "br062",
+      "evidence_location": "Across the middle of the ruined wall, above the lower masonry.",
+      "image_id": "i003",
+      "image_sha256": "2872290057cc3ebe42ebd7ee08cfd54e04fba685e706c5797238e1862a4c3baa",
+      "question": "For historical image i003, what shape are the tall recessed niches in the upper row of the ruined brick wall?",
+      "reference_answer": "Rectangular.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The recesses have straight vertical sides and flat tops.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "rectangular",
+        "rectangles",
+        "vertical rectangles"
+      ],
+      "slot_id": "br062__i003",
+      "status": "OK",
+      "visible_fact": "The tall upper-row wall recesses are rectangular."
+    },
+    {
+      "episode": "br062",
+      "evidence_location": "Left foreground, in the stone projection in front of the taller building.",
+      "image_id": "i004",
+      "image_sha256": "6bf5dcc7f4f7de08dd73325b308a80b4ea687b81cd6b1f2f24d9c43b513d7e1d",
+      "question": "For historical image i004, what shape is the small window opening above the doorway of the projecting building section on the left?",
+      "reference_answer": "Circular.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The outer opening is round even though the window insert is subdivided.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "circular",
+        "round",
+        "circle"
+      ],
+      "slot_id": "br062__i004",
+      "status": "OK",
+      "visible_fact": "The small opening above the left doorway is circular."
+    },
+    {
+      "episode": "br063",
+      "evidence_location": "Throughout the close-up, especially the central and upper leaves.",
+      "image_id": "i001",
+      "image_sha256": "5f13efd7f22e41809a2a36a492048950cdf0510ba546827e97e08935c21fed2d",
+      "question": "For historical image i001, what is the shape of the outer edges of the green leaves?",
+      "reference_answer": "Curly or ruffled.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The frilled leaf margins are distinct; plant species is not required.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "curly",
+        "ruffled",
+        "frilly",
+        "wavy",
+        "crinkled"
+      ],
+      "slot_id": "br063__i001",
+      "status": "OK",
+      "visible_fact": "The green leaf margins are strongly curled and ruffled."
+    },
+    {
+      "episode": "br063",
+      "evidence_location": "Lower center, on either side of the small table.",
+      "image_id": "i002",
+      "image_sha256": "6590faa5269354008d555ac6ff4850d3d18f2aec356e50d1f91eac5f825bc615",
+      "question": "For historical image i002, how many upholstered chairs are positioned in front of the bookshelf?",
+      "reference_answer": "Two.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Both chairs are fully visible and countable.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "two",
+        "2"
+      ],
+      "slot_id": "br063__i002",
+      "status": "OK",
+      "visible_fact": "Two upholstered chairs stand in front of the bookshelf."
+    },
+    {
+      "episode": "br063",
+      "evidence_location": "Lower center of the blue poster, below the illustrated faces.",
+      "image_id": "i003",
+      "image_sha256": "e091e0fdd866bb50cf021d8117d5b2a7a36dd96f8979c1fa936aeed720e011d6",
+      "question": "For historical image i003, what object is the central illustrated figure holding open in front of their face?",
+      "reference_answer": "A book.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Two facing pages and the central fold are visible; no character identification is requested.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "book",
+        "open book"
+      ],
+      "slot_id": "br063__i003",
+      "status": "OK",
+      "visible_fact": "The central illustrated figure holds an open book."
+    },
+    {
+      "episode": "br066",
+      "evidence_location": "Central figure, extending diagonally toward the lower right.",
+      "image_id": "i001",
+      "image_sha256": "47d572c2f624b0c74ee858676f77f310a911990b3943112f46c7c0b6cfbf7bb6",
+      "question": "For historical image i001, what long implement is the figure in the boat using on the right side of the boat?",
+      "reference_answer": "An oar.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The rowing implement is visible from the hands to the water.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "oar",
+        "paddle",
+        "rowing oar"
+      ],
+      "slot_id": "br066__i001",
+      "status": "OK",
+      "visible_fact": "The figure holds a long oar extending into the water to the right of the boat."
+    },
+    {
+      "episode": "br066",
+      "evidence_location": "Upper center of the cover, over the person’s eyes.",
+      "image_id": "i002",
+      "image_sha256": "95d255869ea6eb5abaae9db77495aa27408efe5833e4350a7b013952ef5c5e38",
+      "question": "For historical image i002, what type of eyewear is worn by the seated person on the cover?",
+      "reference_answer": "Sunglasses.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The dark lenses and frame are visible; no identity or historical details are requested.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "sunglasses",
+        "dark glasses",
+        "dark-tinted sunglasses"
+      ],
+      "slot_id": "br066__i002",
+      "status": "OK",
+      "visible_fact": "The seated person wears sunglasses."
+    },
+    {
+      "episode": "br066",
+      "evidence_location": "Upper center, outside the drawer compartments.",
+      "image_id": "i003",
+      "image_sha256": "21b106e537e42a635f7e68bd59f8980d08890c6e0e3d00a11d43dc75ccaf4ff2",
+      "question": "For historical image i003, how many makeup brushes are lying on the white surface above the open drawer?",
+      "reference_answer": "Two.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The two yellow-handled brushes are distinct; brushes inside the drawer are excluded.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "two",
+        "2"
+      ],
+      "slot_id": "br066__i003",
+      "status": "OK",
+      "visible_fact": "Two makeup brushes lie on the white surface above the drawer."
+    },
+    {
+      "episode": "br067",
+      "evidence_location": "Lower left of the portrait, between the fingers and the palette.",
+      "image_id": "i001",
+      "image_sha256": "6e4bad6609474e66bd5e679be62c8ce15548e3d0e72456c3b67202b02e0ef62d",
+      "question": "For historical image i001, what is the person in the portrait holding in the hand next to the palette?",
+      "reference_answer": "A paintbrush.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "A slender brush extends diagonally from the hand toward the palette; the object is visually identifiable.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "paintbrush",
+        "painting brush",
+        "artist’s brush"
+      ],
+      "slot_id": "br067__i001",
+      "status": "OK",
+      "visible_fact": "The person holds a paintbrush next to the palette."
+    },
+    {
+      "episode": "br067",
+      "evidence_location": "Top center of the building, against the blue sky.",
+      "image_id": "i002",
+      "image_sha256": "04daf88606c63883e08206639f8a01791be8d0cc6f0e605bdb5f7aadc7b8ee4d",
+      "question": "For historical image i002, what color is the cross on top of the largest dome?",
+      "reference_answer": "Gold.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The largest dome has a clearly visible golden cross at its apex.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "gold",
+        "golden",
+        "yellow gold"
+      ],
+      "slot_id": "br067__i002",
+      "status": "OK",
+      "visible_fact": "The cross on the central dome is gold-colored."
+    },
+    {
+      "episode": "br067",
+      "evidence_location": "Lower right of the building, immediately right of the central entrance tower.",
+      "image_id": "i003",
+      "image_sha256": "420471f9aac557313ecd4cd8508ce2e6e2d03a63678d31537b7e0aaf360091f5",
+      "question": "For historical image i003, how many arched openings are in the ground-level arcade to the right of the central entrance tower?",
+      "reference_answer": "Three.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "Three distinct rounded arches are visible, separated by columns. The central entrance is excluded.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "three",
+        "3"
+      ],
+      "slot_id": "br067__i003",
+      "status": "OK",
+      "visible_fact": "Three arched openings appear in the right-hand ground-level arcade."
+    },
+    {
+      "episode": "br067",
+      "evidence_location": "The background surface surrounding the camera body, hands and lens.",
+      "image_id": "i004",
+      "image_sha256": "acda5d8827e05ad384096be3034beccc5087ade7cd6878d273a908f982754457",
+      "question": "For historical image i004, what color is the surface beneath the camera and lens?",
+      "reference_answer": "Blue.",
+      "review": {
+        "answer_supported": true,
+        "atomic": true,
+        "directly_visible": true,
+        "location_supported": true,
+        "no_answer_leakage": true,
+        "notes": "The surface is uniformly blue and occupies most of the image.",
+        "unambiguous": true,
+        "verdict": "pass"
+      },
+      "scoring_key": [
+        "blue",
+        "bright blue",
+        "cyan blue",
+        "cyan"
+      ],
+      "slot_id": "br067__i004",
+      "status": "OK",
+      "visible_fact": "The camera equipment rests on a blue surface."
+    }
+  ],
+  "scope": "Original image-only annotation, same-model self-review; text-only answerability not validated. No replacements.",
+  "scoring_rule": "Judge only the requested atomic visual fact. Accept semantic equivalents and correct paraphrases; incorrect, contradicted, absent or explicitly insufficient answers are no; genuinely ambiguous answers are uncertain. Keys are semantic guides, not substring matching."
+}

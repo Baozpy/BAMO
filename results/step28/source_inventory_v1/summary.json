@@ -1,0 +1,83 @@
+{
+  "cohort_selected": 0,
+  "distinct_eligible_histories": 67,
+  "duplicate_history_groups": 0,
+  "eligible_by_image_count": {
+    "2": 13,
+    "3": 25,
+    "4": 23,
+    "5": 6
+  },
+  "exclusion_reasons": {
+    "more_than_8_image_occurrences": 346,
+    "no_untimestamped_text_query": 121,
+    "non_image_media": 113,
+    "unique_image_count_outside_2_8": 187
+  },
+  "model_calls": 0,
+  "protocol": "bamo-step28-source-inventory-v1",
+  "qa_structural_metadata_used": true,
+  "qa_text_fields_used": 0,
+  "repo": "Moritze-Chenyu/BeyondRecall",
+  "revision": "b9ec71b0a22dc36f08c28b51e4cdaf9979213a68",
+  "reward_calls_authorized": 0,
+  "scope": "History inventory only, not a context fit test. No native images downloaded; no content hash overlap audit or independent cohort claim. Source JSON contains QA but question and answer strings not extracted. No Mem-Gallery, H12 or Step26D data accessed.",
+  "selection_locked": false,
+  "source_file_sha256": {
+    "benchmark/retrieval/cross_modal_semantic_matching.json": "94e7cdb2f88533ee2930eb08c30feaeeaf0bb6390338253de692b5a9b485c015",
+    "benchmark/retrieval/high_density_information_extraction.json": "6601c710c05342fc16c1e0a93ee723ce0aa72725df17d0f9bbe2cdaba944b26d",
+    "benchmark/retrieval/property_state_retrieval.json": "727b5b6ee15c9c93e62198752fea1e0748085fdffae76d7c9f40db0d2c2bfd4f",
+    "benchmark/retrieval/temporal_anchoring.json": "e4ce89845f9edbe6d862f37214ccbce4ce25243ea43805037642c538f2c28b22"
+  },
+  "status": "source_inventory_complete",
+  "structural_eligible": 67,
+  "tasks": {
+    "benchmark/retrieval/cross_modal_semantic_matching.json": 116,
+    "benchmark/retrieval/high_density_information_extraction.json": 123,
+    "benchmark/retrieval/property_state_retrieval.json": 139,
+    "benchmark/retrieval/temporal_anchoring.json": 115
+  },
+  "text_byte_screening": {
+    "16000": {
+      "by_image_count": {},
+      "distinct_history_hashes": 0,
+      "rows": 0
+    },
+    "24000": {
+      "by_image_count": {
+        "2": 1,
+        "3": 9,
+        "4": 4,
+        "5": 2
+      },
+      "distinct_history_hashes": 16,
+      "rows": 16
+    },
+    "32000": {
+      "by_image_count": {
+        "2": 6,
+        "3": 20,
+        "4": 18,
+        "5": 6
+      },
+      "distinct_history_hashes": 50,
+      "rows": 50
+    },
+    "64000": {
+      "by_image_count": {
+        "2": 13,
+        "3": 25,
+        "4": 23,
+        "5": 6
+      },
+      "distinct_history_hashes": 67,
+      "rows": 67
+    },
+    "8000": {
+      "by_image_count": {},
+      "distinct_history_hashes": 0,
+      "rows": 0
+    }
+  },
+  "trajectories": 493
+}

@@ -1,0 +1,51 @@
+{
+  "alpha": 0.1,
+  "calibration_episodes": [
+    "h12ep10",
+    "h12ep09",
+    "h12ep01",
+    "h12ep08",
+    "h12ep07",
+    "h12ep04",
+    "h12ep03",
+    "h12ep05",
+    "h12ep02"
+  ],
+  "execution_order": [
+    "h12ep01",
+    "h12ep02",
+    "h12ep03",
+    "h12ep04",
+    "h12ep05",
+    "h12ep06",
+    "h12ep07",
+    "h12ep08",
+    "h12ep09",
+    "h12ep10",
+    "h12ep11",
+    "h12ep12"
+  ],
+  "protocol": "bamo-h12-decision-calibration-v1",
+  "randomization": "OS-backed SystemRandom; uniform permutation, first 9 calibration; one draw, no outcome-based rerandomization",
+  "rank": 9,
+  "realized_order": [
+    "h12ep10",
+    "h12ep09",
+    "h12ep01",
+    "h12ep08",
+    "h12ep07",
+    "h12ep04",
+    "h12ep03",
+    "h12ep05",
+    "h12ep02",
+    "h12ep06",
+    "h12ep11",
+    "h12ep12"
+  ],
+  "scope": "Finite-cohort marginal coverage, conditional on fixed split-independent potential scores; not population or simultaneous coverage.",
+  "test_episodes": [
+    "h12ep06",
+    "h12ep11",
+    "h12ep12"
+  ]
+}

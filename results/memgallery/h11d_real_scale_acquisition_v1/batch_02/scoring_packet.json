@@ -1,0 +1,98 @@
+{
+  "answers": [
+    {
+      "answer": "The provided information does not include details about the floor covering under the central desk in historical image i001. Therefore, I cannot answer this question based on the available data.",
+      "question": "For historical image i001, what floor covering is underneath the central desk?",
+      "reference_answer": "A rug.",
+      "response_id": "R001",
+      "scoring_key": [
+        "rug"
+      ]
+    },
+    {
+      "answer": "Evidence is insufficient. The provided conversation references historical image ID i001 but does not describe its visual content, and no image for i001 is available in the current attachments (only attachment 1 = i002). Therefore, I cannot determine the position of a flying drone relative to a standing person in i001.",
+      "question": "For historical image i001, on which side of the standing person is the flying drone, as viewed in the image?",
+      "reference_answer": "Left.",
+      "response_id": "R002",
+      "scoring_key": [
+        "Left"
+      ]
+    },
+    {
+      "answer": "The large exposed rock face in historical image i001 is located on the right side of the image.",
+      "question": "For historical image i001, on which side of the image is the large exposed rock face?",
+      "reference_answer": "Right.",
+      "response_id": "R003",
+      "scoring_key": [
+        "Right"
+      ]
+    },
+    {
+      "answer": "The large exposed rock face in historical image i001 is on the left side of the image.",
+      "question": "For historical image i001, on which side of the image is the large exposed rock face?",
+      "reference_answer": "Right.",
+      "response_id": "R004",
+      "scoring_key": [
+        "Right"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation, there is no description of the visual details within the depression between grassy slopes for historical image i002. The text only mentions that from Arthur’s Seat (associated with i001), the user saw the city framed by the sea and shimmering water (i002). Therefore, specific foreground elements like a depression are not described.",
+      "question": "For historical image i002, what is visible in the depression between the grassy slopes in the foreground?",
+      "reference_answer": "A body of water.",
+      "response_id": "R005",
+      "scoring_key": [
+        "water"
+      ]
+    },
+    {
+      "answer": "Based on the provided images, historical image ID **i002** shows a mounted apparatus against a clear, bright blue sky.",
+      "question": "For historical image i002, what color is the sky behind the mounted apparatus?",
+      "reference_answer": "Blue.",
+      "response_id": "R006",
+      "scoring_key": [
+        "Blue"
+      ]
+    },
+    {
+      "answer": "The flower-like structures above the leaves in historical image i005 are white. These structures are known as spathes, which are characteristic of peace lilies. They contrast beautifully with the plant's dark green leaves, adding to its aesthetic appeal.",
+      "question": "For historical image i005, what color are the flower-like structures above the leaves?",
+      "reference_answer": "White.",
+      "response_id": "R007",
+      "scoring_key": [
+        "White"
+      ]
+    },
+    {
+      "answer": "In image i004, the planter is a light gray or off-white color, making it significantly brighter than the dark green foliage of the ZZ plant. The contrast between the pale pot and the deep green leaves is quite distinct.",
+      "question": "For historical image i004, how does the brightness of the planter compare with that of the foliage?",
+      "reference_answer": "Lighter.",
+      "response_id": "R008",
+      "scoring_key": [
+        "Lighter"
+      ]
+    },
+    {
+      "answer": "Based on the provided images and conversation history, here is the answer:\n\nIn **image i001**, the flying drone is located to the **left** of the standing person (from the viewer's perspective). The soldier is positioned on the right side of the frame, looking towards the left where the drone is hovering above the landscape.",
+      "question": "For historical image i001, on which side of the standing person is the flying drone, as viewed in the image?",
+      "reference_answer": "Left.",
+      "response_id": "R009",
+      "scoring_key": [
+        "Left"
+      ]
+    },
+    {
+      "answer": "For historical image i006, most of the open ground in the courtyard is covered by a perfectly green lawn. This detail highlights the serene and well-maintained nature of the space within Holyrood Palace.",
+      "question": "For historical image i006, what covers most of the open ground in the courtyard?",
+      "reference_answer": "Grass.",
+      "response_id": "R010",
+      "scoring_key": [
+        "Grass"
+      ]
+    }
+  ],
+  "batch": 2,
+  "packet_id": "4e9e82c84855330078a62efe71c1162dd3a47406a7d2af6ca401b245769afc1e",
+  "protocol": "bamo-h11d-real-scale-acquisition-v1",
+  "scoring_rule": "Judge the single requested visual fact using the fixed reference and scoring key. yes: correct fact, including semantic paraphrases; no: wrong, absent, contradicted or explicitly insufficient answer; uncertain: genuinely ambiguous answer. Do not infer allocation or method. A single atomic fact is binary, with uncertain represented by [0,1]."
+}

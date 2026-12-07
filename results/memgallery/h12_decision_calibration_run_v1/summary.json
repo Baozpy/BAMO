@@ -1,0 +1,96 @@
+{
+  "alpha": 0.1,
+  "annotation_review_labor_seconds": null,
+  "calibration_count": 9,
+  "context_certified": false,
+  "cost": {
+    "generated_tokens": {
+      "known_sum": 10470,
+      "missing_or_unknown": 0
+    },
+    "prompt_tokens": {
+      "known_sum": 405628,
+      "missing_or_unknown": 0
+    },
+    "seconds": {
+      "known_sum": 4582.204446833581,
+      "missing_or_unknown": 0
+    }
+  },
+  "decision_locked": true,
+  "decomposed_threshold": 0.75,
+  "independent_review": false,
+  "physical_attempts": 240,
+  "physical_records": 240,
+  "plan_id": "872bc7e79113a569ec2b77fbcb5c7838db1072eee48efa0f4b96380c0975f195",
+  "protocol": "bamo-h12-decision-calibration-v1",
+  "rank": 9,
+  "record_statuses": {
+    "context_flagged": 1,
+    "scored": 239
+  },
+  "scope": "90% marginal over randomized finite cohort split and uniformly selected test member under fixed split-independent potential scores; not simultaneous, population, or full-lattice coverage. Test counts descriptive.",
+  "scoring_labor_seconds": null,
+  "stages": [
+    {
+      "cells": 72,
+      "name": "anchor",
+      "number": 0,
+      "status": "closed"
+    },
+    {
+      "cells": 72,
+      "name": "support",
+      "number": 1,
+      "status": "closed"
+    },
+    {
+      "cells": 96,
+      "name": "heldout",
+      "number": 2,
+      "status": "closed"
+    }
+  ],
+  "status": "calibration_complete",
+  "target_qa_fields_used": 0,
+  "test_count": 3,
+  "test_metrics": {
+    "all_L": {
+      "heldout_exact": 2,
+      "mean_C_S": 0.3333333333333333,
+      "mean_C_T": 0.0,
+      "mean_C_pred": 1.0,
+      "raw_covered": 3,
+      "test_episodes": 3
+    },
+    "box": {
+      "heldout_exact": 2,
+      "mean_C_S": 0.9166666666666666,
+      "mean_C_T": 0.8333333333333334,
+      "mean_C_pred": 0.9166666666666666,
+      "raw_covered": 2,
+      "test_episodes": 3
+    },
+    "quality_residual": {
+      "calibrated_covered": 2,
+      "heldout_exact": 2,
+      "mean_C_S": 0.9166666666666666,
+      "mean_C_T": 0.8333333333333334,
+      "mean_C_pred": 0.9166666666666666,
+      "mean_calibrated": 0.9166666666666666,
+      "nonvacuous": 1,
+      "raw_covered": 2,
+      "test_episodes": 3
+    },
+    "target_only": {
+      "heldout_exact": 2,
+      "mean_C_S": 0.3333333333333333,
+      "mean_C_T": 0.0,
+      "mean_C_pred": 0.0,
+      "raw_covered": 3,
+      "test_episodes": 3
+    }
+  },
+  "threshold": 0.0,
+  "validation_test_dialogue_files_opened": 0
+}

@@ -1,0 +1,357 @@
+{
+  "context_certified": false,
+  "edge_groups": {
+    "context/DL": {
+      "certain_decreases": 5,
+      "certain_increases": 2,
+      "edges": 69,
+      "max_delta": 1.0,
+      "min_delta": -1.0
+    },
+    "context/LM": {
+      "certain_decreases": 2,
+      "certain_increases": 3,
+      "edges": 69,
+      "max_delta": 1.0,
+      "min_delta": -1.0
+    },
+    "target/DL": {
+      "certain_decreases": 0,
+      "certain_increases": 32,
+      "edges": 51,
+      "max_delta": 1.0,
+      "min_delta": 0.0
+    },
+    "target/LM": {
+      "certain_decreases": 1,
+      "certain_increases": 15,
+      "edges": 51,
+      "max_delta": 1.0,
+      "min_delta": -1.0
+    }
+  },
+  "h11_cross_cohort": {
+    "box": {
+      "cells": 72,
+      "disjoint": 0,
+      "episode_macro_noncontainment": 0.0,
+      "episodes": {
+        "h11dep03": {
+          "cells": 23,
+          "disjoint": 0,
+          "mean_width": 1.0,
+          "noncontainment": 0
+        },
+        "h11dep05": {
+          "cells": 25,
+          "disjoint": 0,
+          "mean_width": 1.0,
+          "noncontainment": 0
+        },
+        "h11dep07": {
+          "cells": 24,
+          "disjoint": 0,
+          "mean_width": 1.0,
+          "noncontainment": 0
+        }
+      },
+      "mean_width": 1.0,
+      "noncontainment": 0
+    },
+    "quality_anchor_residual": {
+      "cells": 72,
+      "disjoint": 6,
+      "episode_macro_noncontainment": 0.08171497584541063,
+      "episodes": {
+        "h11dep03": {
+          "cells": 23,
+          "disjoint": 1,
+          "mean_width": 0.6086956521739131,
+          "noncontainment": 1
+        },
+        "h11dep05": {
+          "cells": 25,
+          "disjoint": 4,
+          "mean_width": 0.48,
+          "noncontainment": 4
+        },
+        "h11dep07": {
+          "cells": 24,
+          "disjoint": 1,
+          "mean_width": 0.5833333333333334,
+          "noncontainment": 1
+        }
+      },
+      "mean_width": 0.5555555555555556,
+      "noncontainment": 6
+    },
+    "quality_residual": {
+      "cells": 72,
+      "disjoint": 6,
+      "episode_macro_noncontainment": 0.08171497584541063,
+      "episodes": {
+        "h11dep03": {
+          "cells": 23,
+          "disjoint": 1,
+          "mean_width": 0.6086956521739131,
+          "noncontainment": 1
+        },
+        "h11dep05": {
+          "cells": 25,
+          "disjoint": 4,
+          "mean_width": 0.28,
+          "noncontainment": 4
+        },
+        "h11dep07": {
+          "cells": 24,
+          "disjoint": 1,
+          "mean_width": 0.3333333333333333,
+          "noncontainment": 1
+        }
+      },
+      "mean_width": 0.4027777777777778,
+      "noncontainment": 6
+    },
+    "target_only": {
+      "cells": 72,
+      "disjoint": 8,
+      "episode_macro_noncontainment": 0.11070048309178744,
+      "episodes": {
+        "h11dep03": {
+          "cells": 23,
+          "disjoint": 3,
+          "mean_width": 0,
+          "noncontainment": 3
+        },
+        "h11dep05": {
+          "cells": 25,
+          "disjoint": 4,
+          "mean_width": 0,
+          "noncontainment": 4
+        },
+        "h11dep07": {
+          "cells": 24,
+          "disjoint": 1,
+          "mean_width": 0,
+          "noncontainment": 1
+        }
+      },
+      "mean_width": 0,
+      "noncontainment": 8
+    }
+  },
+  "h9_conditional_certificate": {
+    "box": {
+      "box_contains_all_archived_intervals": 1.0,
+      "budget_nodes_with_any_containment_failure": 0,
+      "conditional_certificate": 0.5398883157311558,
+      "lower_label_breach_nodes": 0,
+      "lower_label_certificate_breach": 0.0,
+      "lower_label_excess": 0.2249810048470105,
+      "midpoint_breach_nodes": 0,
+      "midpoint_certificate_breach": 0.0,
+      "midpoint_excess": 0.2249810048470105
+    },
+    "quality_anchor_residual": {
+      "box_contains_all_archived_intervals": 0.7293087664167318,
+      "budget_nodes_with_any_containment_failure": 10,
+      "conditional_certificate": 0.43693825544818715,
+      "lower_label_breach_nodes": 2,
+      "lower_label_certificate_breach": 0.10262423227247348,
+      "lower_label_excess": 0.1723047021099397,
+      "midpoint_breach_nodes": 2,
+      "midpoint_certificate_breach": 0.10262423227247348,
+      "midpoint_excess": 0.1723047021099397
+    },
+    "quality_residual": {
+      "box_contains_all_archived_intervals": 0.7293087664167318,
+      "budget_nodes_with_any_containment_failure": 10,
+      "conditional_certificate": 0.43693825544818715,
+      "lower_label_breach_nodes": 2,
+      "lower_label_certificate_breach": 0.10262423227247348,
+      "lower_label_excess": 0.1723047021099397,
+      "midpoint_breach_nodes": 2,
+      "midpoint_certificate_breach": 0.10262423227247348,
+      "midpoint_excess": 0.1723047021099397
+    },
+    "target_only": {
+      "box_contains_all_archived_intervals": 0.2845486940400924,
+      "budget_nodes_with_any_containment_failure": 41,
+      "conditional_certificate": 0.018855432195041866,
+      "lower_label_breach_nodes": 2,
+      "lower_label_certificate_breach": 0.07363268204837714,
+      "lower_label_excess": 0.04602042628023571,
+      "midpoint_breach_nodes": 2,
+      "midpoint_certificate_breach": 0.07363268204837714,
+      "midpoint_excess": 0.04602042628023571
+    }
+  },
+  "h9_loeo": {
+    "box": {
+      "cells": 114,
+      "disjoint": 0,
+      "episode_macro_noncontainment": 0.0,
+      "episodes": {
+        "h9ep01": {
+          "cells": 24,
+          "disjoint": 0,
+          "mean_width": 1.0,
+          "noncontainment": 0
+        },
+        "h9ep02": {
+          "cells": 48,
+          "disjoint": 0,
+          "mean_width": 1.0,
+          "noncontainment": 0
+        },
+        "h9ep03": {
+          "cells": 18,
+          "disjoint": 0,
+          "mean_width": 1.0,
+          "noncontainment": 0
+        },
+        "h9ep04": {
+          "cells": 6,
+          "disjoint": 0,
+          "mean_width": 1.0,
+          "noncontainment": 0
+        },
+        "h9ep05": {
+          "cells": 18,
+          "disjoint": 0,
+          "mean_width": 1.0,
+          "noncontainment": 0
+        }
+      },
+      "mean_width": 1.0,
+      "noncontainment": 0
+    },
+    "quality_anchor_residual": {
+      "cells": 114,
+      "disjoint": 3,
+      "episode_macro_noncontainment": 0.027777777777777776,
+      "episodes": {
+        "h9ep01": {
+          "cells": 24,
+          "disjoint": 2,
+          "mean_width": 0.4166666666666667,
+          "noncontainment": 2
+        },
+        "h9ep02": {
+          "cells": 48,
+          "disjoint": 0,
+          "mean_width": 0.6666666666666666,
+          "noncontainment": 0
+        },
+        "h9ep03": {
+          "cells": 18,
+          "disjoint": 0,
+          "mean_width": 0.6666666666666666,
+          "noncontainment": 0
+        },
+        "h9ep04": {
+          "cells": 6,
+          "disjoint": 0,
+          "mean_width": 0.6666666666666666,
+          "noncontainment": 0
+        },
+        "h9ep05": {
+          "cells": 18,
+          "disjoint": 1,
+          "mean_width": 0.5555555555555556,
+          "noncontainment": 1
+        }
+      },
+      "mean_width": 0.5964912280701754,
+      "noncontainment": 3
+    },
+    "quality_residual": {
+      "cells": 114,
+      "disjoint": 3,
+      "episode_macro_noncontainment": 0.027777777777777776,
+      "episodes": {
+        "h9ep01": {
+          "cells": 24,
+          "disjoint": 2,
+          "mean_width": 0.3333333333333333,
+          "noncontainment": 2
+        },
+        "h9ep02": {
+          "cells": 48,
+          "disjoint": 0,
+          "mean_width": 0.6666666666666666,
+          "noncontainment": 0
+        },
+        "h9ep03": {
+          "cells": 18,
+          "disjoint": 0,
+          "mean_width": 0.6666666666666666,
+          "noncontainment": 0
+        },
+        "h9ep04": {
+          "cells": 6,
+          "disjoint": 0,
+          "mean_width": 0.5,
+          "noncontainment": 0
+        },
+        "h9ep05": {
+          "cells": 18,
+          "disjoint": 1,
+          "mean_width": 0.5555555555555556,
+          "noncontainment": 1
+        }
+      },
+      "mean_width": 0.5701754385964912,
+      "noncontainment": 3
+    },
+    "target_only": {
+      "cells": 114,
+      "disjoint": 8,
+      "episode_macro_noncontainment": 0.06666666666666667,
+      "episodes": {
+        "h9ep01": {
+          "cells": 24,
+          "disjoint": 3,
+          "mean_width": 0.0,
+          "noncontainment": 3
+        },
+        "h9ep02": {
+          "cells": 48,
+          "disjoint": 2,
+          "mean_width": 0.0,
+          "noncontainment": 2
+        },
+        "h9ep03": {
+          "cells": 18,
+          "disjoint": 2,
+          "mean_width": 0.05555555555555555,
+          "noncontainment": 2
+        },
+        "h9ep04": {
+          "cells": 6,
+          "disjoint": 0,
+          "mean_width": 0.0,
+          "noncontainment": 0
+        },
+        "h9ep05": {
+          "cells": 18,
+          "disjoint": 1,
+          "mean_width": 0.0,
+          "noncontainment": 1
+        }
+      },
+      "mean_width": 0.008771929824561403,
+      "noncontainment": 8
+    }
+  },
+  "model_calls": 0,
+  "reward_calls": 0,
+  "scope": "Retrospective development falsification only. H11 observed extra cells are adaptively sampled; no independent future tasks, no statistical coverage guarantee. H9 and H11 scoring rubrics differ. Conditional certificates require true box containment.",
+  "script_sha256": "e757b8f948960eddb3b684f6cb380e43d1ca37292487266e73f9a79b4005601e",
+  "source_manifest_sha256": {
+    "h11d_real_scale_acquisition_v1": "8e9dd2f234c29da464ae91166d75cf61f9083bce98138230782a357cc0a5c829",
+    "h12_box_identifiability_v1": "d93e44d4c8512f86436d130fd89a5cc25d37a8d5f4d21ed3c2f2052d41376804",
+    "h9_full_allocation_matrix_audit_v1": "790788086e6d8254bcd7d2390824572e125a8679adadce8fa18a2fcb9ef53668"
+  },
+  "status": "structured_uncertainty_development_audit_complete"
+}

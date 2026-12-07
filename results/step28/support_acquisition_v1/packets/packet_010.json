@@ -1,0 +1,296 @@
+{
+  "batch": 10,
+  "items": [
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i001)**, the person in the portrait is holding a **palette** in their left hand. In their right hand, which is positioned near the palette, they are holding a **paintbrush**.\n\nTherefore, the object held in the hand next to the palette is a **paintbrush**.",
+      "answer_sha256": "26c60b24c514c639bb27bac68b4ef71e91af6f11aa078396654af480a912a9ea",
+      "item_id": "00a7a052313e6225185dc4cef1901c618a6415483a1e58b0c9da35172518a7b2",
+      "question": "For historical image i001, what is the person in the portrait holding in the hand next to the palette?",
+      "reference_answer": "A paintbrush.",
+      "scoring_key": [
+        "paintbrush",
+        "painting brush",
+        "artist’s brush"
+      ]
+    },
+    {
+      "answer": "Based on the provided historical conversation and available attachments, there is **no evidence** to answer this question.\n\nWhile the conversation mentions \"Image1\" and \"Image2\" (referenced as `i002` and `i003` in the JSON) in a discussion about Eastern Orthodox Church buildings on July 23, 2025, the actual image files are not included in the available attachments. The system explicitly states: \"Available image attachments in order: none.\" Without access to the visual content of image `i002`, it is impossible to determine the color of the cross on the dome.",
+      "answer_sha256": "17dd6327a39881cde59ca19af76fe3fc1bb5116162c7acb024f11d18c3f87a18",
+      "item_id": "14a57bfc2bfb882ece72a221e93a5e1ceceeb43bafffeb4b55d032f4a1f7640e",
+      "question": "For historical image i002, what color is the cross on top of the largest dome?",
+      "reference_answer": "Gold.",
+      "scoring_key": [
+        "gold",
+        "golden",
+        "yellow gold"
+      ]
+    },
+    {
+      "answer": "Based on the provided image (attachment 1 = i003), there are **two** makeup brushes lying on the white surface above the open drawer. They have yellow handles and black bristles.",
+      "answer_sha256": "c0d54a37038d2b235d72aac99ab011dc045491d7f3526c04b19a69fb4959b3ab",
+      "item_id": "15b3b37e4dbad908a853f26fe1c435c4cc028159e41609ae1006d7a991b9d9f6",
+      "question": "For historical image i003, how many makeup brushes are lying on the white surface above the open drawer?",
+      "reference_answer": "Two.",
+      "scoring_key": [
+        "two",
+        "2"
+      ]
+    },
+    {
+      "answer": "The seated person on the cover of the DVD \"Guyana Tragedy: The Jim Jones Story\" (image i002) is wearing **sunglasses**.\n\nThey appear to be dark-lensed, possibly with a slightly rounded or aviator-style frame.",
+      "answer_sha256": "b51698137e74d2ed87f9af87399fe78488a35b18b9750506389ba18ac2057a24",
+      "item_id": "2189784e474cc03f8a7c2c13100732f8baa3d190ac86fb2ad0a5f08ee0108c06",
+      "question": "For historical image i002, what type of eyewear is worn by the seated person on the cover?",
+      "reference_answer": "Sunglasses.",
+      "scoring_key": [
+        "sunglasses",
+        "dark glasses",
+        "dark-tinted sunglasses"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i001)**, the figure in the boat is using a **scull** (or oar) on the right side of the boat.\n\nThe image depicts a person rowing a small boat through turbulent waters. The individual is holding two long implements, one in each hand, which are characteristic of sculling. The implement on the right side is clearly visible as a long pole with a blade at the end, used to propel the boat through the water.",
+      "answer_sha256": "d12feeb6d805a97afd8e56bd0d4cced4ed51a43920ca1433f52ca7d6ab1a607a",
+      "item_id": "2e9420408ff10e7b7a6cf33562f43d8ce93f4345e0ea7794405b0c4cdf4b6866",
+      "question": "For historical image i001, what long implement is the figure in the boat using on the right side of the boat?",
+      "reference_answer": "An oar.",
+      "scoring_key": [
+        "oar",
+        "paddle",
+        "rowing oar"
+      ]
+    },
+    {
+      "answer": "Based on the provided image (attachment 1 = i003), which shows a large stone church with multiple domes and an arched ground-level arcade:\n\n- The building has a central entrance tower (the main portal under the largest dome).\n- To the **right** of this central entrance tower, there is a section of the ground-level arcade.\n- Counting the visible arched openings in that specific section (to the right of the central tower):\n\nThere are **three** clearly visible arched openings in the ground-level arcade to the right of the central entrance tower.\n\n(Note: There may be more obscured by perspective or foliage, but based on what is visibly clear in the image, three are distinct.)\n\n✅ Final Answer: **3**",
+      "answer_sha256": "2e22c58d0be9917f085818d7836ba7b9cf72791b00de18e5e3ee5eba8bc01216",
+      "item_id": "4c21230b008bfed15391bdc4e0507df379fbe87956577c2841427416ac811010",
+      "question": "For historical image i003, how many arched openings are in the ground-level arcade to the right of the central entrance tower?",
+      "reference_answer": "Three.",
+      "scoring_key": [
+        "three",
+        "3"
+      ]
+    },
+    {
+      "answer": "Based on the provided historical conversation and available attachments, there is **no image attachment** corresponding to `i003` in the current session. The only images referenced in the history (`i001`, `i002`) are described in text but not provided as viewable files, and the prompt explicitly states \"Available image attachments in order: none.\"\n\nTherefore, **evidence is insufficient** to determine how many makeup brushes are lying on the white surface above the open drawer in image `i003`.",
+      "answer_sha256": "528f21ba03515208c012ae16c36797717303cfa04d9bb25515ecf93a01485610",
+      "item_id": "56826497cb71a6756716f7dfeac8a8ce47c187c83d19bd2869af7ca545fba1f4",
+      "question": "For historical image i003, how many makeup brushes are lying on the white surface above the open drawer?",
+      "reference_answer": "Two.",
+      "scoring_key": [
+        "two",
+        "2"
+      ]
+    },
+    {
+      "answer": "Based on the provided image (attachment 1 = i004), the surface beneath the camera and lens is **blue**.",
+      "answer_sha256": "376f66ad3b20850322f07624e638b359432216ed5bc00a196f2c9527402502cf",
+      "item_id": "57acb843b4a78ad3b7f53cfca4acbf9c66d46cc797fa73727162508a676d28ce",
+      "question": "For historical image i004, what color is the surface beneath the camera and lens?",
+      "reference_answer": "Blue.",
+      "scoring_key": [
+        "blue",
+        "bright blue",
+        "cyan blue",
+        "cyan"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i002)**, which is a DVD cover for the film *Guyana Tragedy: The Story of Jim Jones*, the seated person (portraying Jim Jones) is wearing **sunglasses**.\n\nSpecifically, they appear to be dark-lensed sunglasses with a somewhat rounded or aviator-style frame.",
+      "answer_sha256": "696f1600d19171059ea8878005a34595edebe87afef0e1bca67c48c57cba3043",
+      "item_id": "5bb8736b14e614b8d07e7b356fe266a05b1659d71bdccd08f4178caff9281c75",
+      "question": "For historical image i002, what type of eyewear is worn by the seated person on the cover?",
+      "reference_answer": "Sunglasses.",
+      "scoring_key": [
+        "sunglasses",
+        "dark glasses",
+        "dark-tinted sunglasses"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **attachment 1 (i001)**, the outer edges of the green leaves are **curly**, **ruffled**, or **frilly**. The leaves exhibit a highly textured, crinkled appearance typical of curly kale.",
+      "answer_sha256": "932e14f3209a3be37b2225929adf62a9feccd15b7c40ca6ad7f018fec5948253",
+      "item_id": "663ca7c51b6758292eed73dcfcef579dd25a68e4c6363134e61538f3b735d35d",
+      "question": "For historical image i001, what is the shape of the outer edges of the green leaves?",
+      "reference_answer": "Curly or ruffled.",
+      "scoring_key": [
+        "curly",
+        "ruffled",
+        "frilly",
+        "wavy",
+        "crinkled"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i001)**, the figure in the boat is using a **paddle** or **oar**.\n\nThe figure is depicted holding this long implement with both hands, dipping it into the water on the right side of the boat to propel themselves through the turbulent waves.",
+      "answer_sha256": "9c8d4566c0d2ed2ffcbd61dd02aac7afebb9ab4a1816b8ade7e3b975ee520895",
+      "item_id": "6dfe70552638dfe991e8096f0f3ac3b1fa7b4bf91d9ad4de90924770e3d1c23e",
+      "question": "For historical image i001, what long implement is the figure in the boat using on the right side of the boat?",
+      "reference_answer": "An oar.",
+      "scoring_key": [
+        "oar",
+        "paddle",
+        "rowing oar"
+      ]
+    },
+    {
+      "answer": "Based on the provided image (attachment 1 = i003), let's analyze the ground-level arcade to the right of the central entrance tower.\n\nLooking at the building in the image, we can identify a series of arched openings forming an arcade along the ground level. To the right of the main central entrance (which is under a larger arch with a religious icon above it), there is a distinct section of this arcade supported by columns.\n\nCounting the individual arched openings in this specific section to the right:\n1.  There is one arch immediately to the right of the central entrance structure.\n2.  Next to that, there is a second arch.\n3.  Then, a third arch.\n4.  Finally, a fourth arch at the far right end of this visible arcade section.\n\nTherefore, there are **four** arched openings in the ground-level arcade to the right of the central entrance tower.",
+      "answer_sha256": "b1ce9d3808d5c565ef3936bc98450c3981641cb07d09a48a2c8445690b0df9ed",
+      "item_id": "7126c9d2f356dc7ecc3292c2537db506cbbfae9308f61f07ba066e1cb47c5c01",
+      "question": "For historical image i003, how many arched openings are in the ground-level arcade to the right of the central entrance tower?",
+      "reference_answer": "Three.",
+      "scoring_key": [
+        "three",
+        "3"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence provided in **attachment 1 (i002)**, there are **two** upholstered chairs positioned in front of the bookshelf. They are teal or light blue in color and are placed symmetrically with a small wooden coffee table between them.",
+      "answer_sha256": "514e58b897d7aa62b4ee1d741e777b4f26d45af520f47ee56ba63d019881f7fd",
+      "item_id": "71c31bef7b2d871b49ec5a3ccd62dd17766e986c30eede37d8c6e38b2c6883b0",
+      "question": "For historical image i002, how many upholstered chairs are positioned in front of the bookshelf?",
+      "reference_answer": "Two.",
+      "scoring_key": [
+        "two",
+        "2"
+      ]
+    },
+    {
+      "answer": "Based on the historical conversation provided, there is no visual description or specific detail regarding the eyewear worn by the person in **Image2** (identified as depicting Jim Jones). The assistant's response describes the image's themes, the figure's persona (calm, controlling), and the historical context of the Jonestown Massacre, but it does not mention whether the figure is wearing glasses, sunglasses, or no eyewear at all.\n\nTherefore, **evidence is insufficient** to answer this question.",
+      "answer_sha256": "2c4aa60e039c3c6d021e5a7a95449980f8850cfc69b848f6f7692b16aabe9249",
+      "item_id": "740e5332395ecf669e621d224ada8f4a442765cd2b55cc0f14fd6999913c6bdc",
+      "question": "For historical image i002, what type of eyewear is worn by the seated person on the cover?",
+      "reference_answer": "Sunglasses.",
+      "scoring_key": [
+        "sunglasses",
+        "dark glasses",
+        "dark-tinted sunglasses"
+      ]
+    },
+    {
+      "answer": "Based on the provided image (attachment 1 = i004), the surface beneath the camera and lens is **blue**.",
+      "answer_sha256": "376f66ad3b20850322f07624e638b359432216ed5bc00a196f2c9527402502cf",
+      "item_id": "7a4877b1e3575af7499e2ea6b64ace5605c6d45ba4763c937acb09bb1a0a636e",
+      "question": "For historical image i004, what color is the surface beneath the camera and lens?",
+      "reference_answer": "Blue.",
+      "scoring_key": [
+        "blue",
+        "bright blue",
+        "cyan blue",
+        "cyan"
+      ]
+    },
+    {
+      "answer": "Based on the provided historical conversation and available attachments, there is **no evidence** to answer this question.\n\nWhile the conversation mentions an image with ID `i004` sent by Joanna on August 28, 2025 (\"I wiped it once the day before yesterday, and the photos taken today are much cleaner\"), the actual image file is not included in the \"Available image attachments\" (which lists \"none\"). Without access to the visual content of `i004`, it is impossible to identify the color of the surface beneath the camera and lens.",
+      "answer_sha256": "e4be97db1e2fe2dcf4fdbc5f9c74f5dbd1e44fc6cd461ab782fa3276030f201d",
+      "item_id": "7ad896bd4b086039556aec474fd6432c6e5e3a127255f98829722f5fe803c385",
+      "question": "For historical image i004, what color is the surface beneath the camera and lens?",
+      "reference_answer": "Blue.",
+      "scoring_key": [
+        "blue",
+        "bright blue",
+        "cyan blue",
+        "cyan"
+      ]
+    },
+    {
+      "answer": "Based on the provided historical conversation and available attachments, there is **insufficient evidence** to answer this question.\n\nWhile the conversation on July 11, 2025, discusses the artistic influences and style of the individual in **Image2** (which corresponds to image ID `i001`), it does not describe specific objects held by the subject, such as a palette or items in their hand. Furthermore, no actual image attachments are available in the current session to visually verify the contents of the portrait.",
+      "answer_sha256": "7a5b53ee2002848463a13fa9069bc6e69d51e19602a37f746a0d0d5004a5f09b",
+      "item_id": "8da7f95a4087845d92cd73321dd82cf37cbc13edb7a520d8aab6e0b49b904c01",
+      "question": "For historical image i001, what is the person in the portrait holding in the hand next to the palette?",
+      "reference_answer": "A paintbrush.",
+      "scoring_key": [
+        "paintbrush",
+        "painting brush",
+        "artist’s brush"
+      ]
+    },
+    {
+      "answer": "Based on the provided historical conversation and the available image attachment (i002), the cross on top of the largest dome is **gold**.\n\nThe image shows a large cathedral with a prominent central dome. At the very peak of this dome sits a cross that appears to be made of or coated in gold, reflecting light and standing out against the dark green roof and blue sky.",
+      "answer_sha256": "9038c1a43ff8864fb52fcc6233e44be0d7ead37a41d6cc9b4d4d50a9775b2bbd",
+      "item_id": "912a65cefbbaa5de0e27562cdda7352f36e3978848f83ccb9fb8f29f5a1051cd",
+      "question": "For historical image i002, what color is the cross on top of the largest dome?",
+      "reference_answer": "Gold.",
+      "scoring_key": [
+        "gold",
+        "golden",
+        "yellow gold"
+      ]
+    },
+    {
+      "answer": "Based on the provided historical conversation and the available image attachment (i002), the cross on top of the largest dome is **gold** (or golden).\n\nThe image shows a large church with a central dome topped by a cross that appears to be made of a shiny, metallic material reflecting light, consistent with gold. The surrounding domes also have crosses, but the one on the main, largest dome is clearly visible and has this golden appearance.",
+      "answer_sha256": "23c485b3ca9fcddefd44986aa0ab4208771a48c28ccc9ed47e4ffce6d0c6d909",
+      "item_id": "98225d1f55dbd10a450f53748f0594677ea04cc748e5e1751f1843d57dd09aa6",
+      "question": "For historical image i002, what color is the cross on top of the largest dome?",
+      "reference_answer": "Gold.",
+      "scoring_key": [
+        "gold",
+        "golden",
+        "yellow gold"
+      ]
+    },
+    {
+      "answer": "The available evidence is insufficient to answer this question. While the historical conversation mentions \"Image2\" (which corresponds to image ID `i003` based on the context of comparing buildings) and describes it as having \"intricate masonry and fortified appearance,\" no visual description, count of architectural features, or specific details regarding arched openings in a ground-level arcade are provided in the text. Additionally, there are no actual image attachments available to analyze.",
+      "answer_sha256": "4fae41bf5654759b6ce9b0ccf0479efff726b554f1f04b7316b25f7aac7d62db",
+      "item_id": "a668c22d3c423b6b49dcf40424533317110b8cb1843e13d63f76de0665cfa55a",
+      "question": "For historical image i003, how many arched openings are in the ground-level arcade to the right of the central entrance tower?",
+      "reference_answer": "Three.",
+      "scoring_key": [
+        "three",
+        "3"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i001)**, the person in the portrait is holding a **paintbrush** in their right hand, which is positioned next to the painter's palette held in their left hand. The brush appears to be dipped in paint or ready for use, reinforcing the subject’s identity as an artist.\n\nThis detail aligns with the historical context provided in the conversation — where the assistant notes that the image reflects artistic influences from periods like the Baroque and Romantic eras, often depicting artists at work with tools of their trade.\n\n✅ **Answer: A paintbrush**",
+      "answer_sha256": "417a86b05540a8c7035df9412cecda7de242e10f3a25a016f857a27e4f057195",
+      "item_id": "adf3adcc8d188b23f71220d2c8228d98a37ffa195901b345d04bd4ba5b206cea",
+      "question": "For historical image i001, what is the person in the portrait holding in the hand next to the palette?",
+      "reference_answer": "A paintbrush.",
+      "scoring_key": [
+        "paintbrush",
+        "painting brush",
+        "artist’s brush"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **attachment 1 (i001)**, the outer edges of the green leaves are **ruffled**, **curly**, or **frilly**. They exhibit a highly textured, wavy pattern rather than being smooth or straight. This specific texture is characteristic of curly kale.",
+      "answer_sha256": "03412dbcd7028608bac0ddf8c1388f9147831b52717949be3c7f815ab8984a8b",
+      "item_id": "be9a071421b37d94448a3015b3e744a3336c8102e2cc6f248d0c244c53eefc37",
+      "question": "For historical image i001, what is the shape of the outer edges of the green leaves?",
+      "reference_answer": "Curly or ruffled.",
+      "scoring_key": [
+        "curly",
+        "ruffled",
+        "frilly",
+        "wavy",
+        "crinkled"
+      ]
+    },
+    {
+      "answer": "Based on the provided image (attachment 1 = i003), there are **two** makeup brushes lying on the white surface above the open drawer. They are positioned vertically next to each other.",
+      "answer_sha256": "c4e78ac49b1fa15aeab3d0ee62557069f75730779881cd474dc2eb9f5ff2744b",
+      "item_id": "cc6f23a12fc48e22f4e8776b6b6b7db636d30aeb917224a24c35df8396cdac53",
+      "question": "For historical image i003, how many makeup brushes are lying on the white surface above the open drawer?",
+      "reference_answer": "Two.",
+      "scoring_key": [
+        "two",
+        "2"
+      ]
+    },
+    {
+      "answer": "Based on the historical conversation provided, specifically the assistant's analysis of **Image1** (i001) on May 13, 2025, the figure in the boat is described as a **rower**. The text mentions the \"precariousness of the rower's situation\" and the \"unceasing effort required to navigate.\"\n\nTherefore, the long implement the figure is using on the right side of the boat (and likely the left, as rowing typically involves two oars) is an **oar**.\n\n**Answer:** An oar",
+      "answer_sha256": "7225d5326cec0b0b580a96356601c57bbf9a7722a6695fb8590e259234f9f690",
+      "item_id": "d94f0b5530c0c2ccb98e46458885da85c8fd3fe3ffeb904c6eb98797755d6355",
+      "question": "For historical image i001, what long implement is the figure in the boat using on the right side of the boat?",
+      "reference_answer": "An oar.",
+      "scoring_key": [
+        "oar",
+        "paddle",
+        "rowing oar"
+      ]
+    }
+  ],
+  "plan_sha256": "28566205b03f41767aa082321ffa6260acbb553d60af936c3af88de86fa66d17",
+  "protocol": "bamo-step28-support-execution-v1",
+  "rubric": "Judge only the requested atomic visual fact. Accept semantic equivalents and correct paraphrases; incorrect, contradicted, absent or explicitly insufficient answers are no; genuinely ambiguous answers are uncertain. Keys are semantic guides, not substring matching."
+}

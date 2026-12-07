@@ -1,0 +1,153 @@
+{
+  "batch": 17,
+  "independent_review": false,
+  "packet_sha256": "5728182888cd92cb7f59a5fed98de85c5359d391d2936c76701316cd2689ca38",
+  "protocol": "bamo-step28-support-execution-v1",
+  "reviewer": "ChatGPT semantic review (same model-assisted annotation and review workflow)",
+  "rows": [
+    {
+      "answer_sha256": "2bf6b3464edc159af58940ee3f60945f1e8fe808e95004a1fd31d6b8183d5bd4",
+      "item_id": "0350cdbdf2907774756ba805e275d6dc790b848d833ecc6ac26f036976c77fbc",
+      "reason": "Reports Peanut Butter rather than the requested two-word label Atta Multigrains.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "616cd1985350ec94abb09d4dbf01c362dab8f89be4cc03e03f1a07af6fe4e92c",
+      "item_id": "06225b5058f9a4cba6daea40b8f0dcf6f225cf36875fc6f52c93901c86295150",
+      "reason": "Explicitly concludes that the evidence is insufficient to count the bell towers in the target image.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "72ff6e0a9474fa6a06b07bfa3587df5da171fa0dc870200218de36d0542855e8",
+      "item_id": "06463c3144b609548fcb14fd33a84e160cacf9cdbb91dacf741caa755550b643",
+      "reason": "Identifies the person on the left as wearing the brimmed hat.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "eff721a336c17b7100ad571677f2e0652fc98e55a1a2290abfeb50f5538ea7d0",
+      "item_id": "0f1200807f6182dbfcb04c3fa299d8b38cb9186e0e6cc5920e627b62c0dec2d4",
+      "reason": "Supplies zipper, matching the requested atomic fastener fact; the attachment-ID attribution is not independently verified.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "611b35dba67b53b323dc1e43b1cd8580f740e0c4ce74db9c0ef618adbaa23d79",
+      "item_id": "16254d63e5fbadabd0b4e1f0658075caee3fb6ba3017b98161418df97547c008",
+      "reason": "Identifies the small yellow symbol as a crescent moon.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "f3a027715fc868d1ffee7c7f0e5064ac15a658cad0730e8b85cfc61f7f9908f1",
+      "item_id": "21561cb32cbd6d38ea9bfcb05cd783f99b75c3088a29bd283cb4720083b0b5b4",
+      "reason": "Identifies the symbol atop the facade as a cross.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "121295100fa7738f02c0d93969e4e1d17a266a44a2e3f7d571a63a1eabf533df",
+      "item_id": "2a7e676ac038e327dc92d85e1544bf27040f95043891637526531f417ceda497",
+      "reason": "Identifies the small yellow symbol as a crescent moon.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "ebeff0daabe9b53be4ed8eea1dbc253a11b6c9315201776cb26aeb9f036137bc",
+      "item_id": "32bca112d25e7562b7f667e4345c89a1bfa19b44100d89c4d68116f60531c6ea",
+      "reason": "Reports two drumsticks, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "6649bf73f9cdda9d372b06fc745b3c62b6c74bed50b3a0a0d0ec165f598c1fae",
+      "item_id": "38161581b87776c1b17191a28e45a24b8a1ed54af41564907c43d3431951ce7d",
+      "reason": "Describes the leaf tips as pointed or tapered to a point.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "9b3a0da7a4e4ee2e933395fc77001225e18b8922e5620cbdbbf8e85366ba2a26",
+      "item_id": "3ddeae77dc6c660309b07e1ac720396b13064618632d04f4ba593c9da85cc326",
+      "reason": "Identifies the hat wearer as the person on the far left; the additional identity claim is not needed for the requested fact.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "386beae65bc2686e13909ee3d5a2860aae0e419f9b362cb13265c0dc9a2360b8",
+      "item_id": "5003df8cf35396cf9a685754a083e81884abd090bea3a56040e68de1cb6ca737",
+      "reason": "Identifies the pale emblem as a cross, including a possible Maltese cross design.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "9e4c7a08cdf58bb83eb26a3100062bcb3cea0c05792271d7ed25325110936524",
+      "item_id": "54bb13675276b1e99b6ab129d4aac50ed2867936ed638a3b5d5f7a69893a90ca",
+      "reason": "Reports five decorative fabric flowers, matching the reference count.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "92a69ca758e92a171fbe0fcc1b2ca75867594f3b08ed38b832bce483e2fabc50",
+      "item_id": "5a9153bd21f8844c248bf8622ce53abd62f739068400a3219c42d5ff1b4bf71d",
+      "reason": "Explicitly gives the right side from the viewer perspective, whereas the requested image-relative direction is left.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "43e6ebda8e7607781b4c10615f1d6fa0e3115d1fd06594a89cdf44e0cf6d16ec",
+      "item_id": "68ee20ff3bcf840b6e70bcea26fa58be593d6e9b161c26ae9f74a2d056227680",
+      "reason": "Explicitly concludes that the projecting tips are spiky or pointed, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "6e6372ae3d3b0313fe64dd23f8d4a4069c43bcaac3ef8a27b881bf745e89391a",
+      "item_id": "72a1716dec50b38c0d6f48793ce347f330ac69758df5b069b67ef8cf6d39feec",
+      "reason": "Explicitly concludes that the marked checkbox cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "588d07bc3cba5dcc81ab0c8f6aae2f33a1a48634d2d9ca1662f180c7372e3df5",
+      "item_id": "88d385794c62022385beee3cce4d0bbbf021eca5038d8a7b3fc0110c0f15cde6",
+      "reason": "Identifies the yellow symbol as a crescent moon.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "f5ba3728c676fa78398fe8663611f8a8e84e4811332b4d77b8880a38f356781c",
+      "item_id": "8e18916bc3e0479ba521d5f5af93d4a2878282fd4efcf05058f2f4e9e5b3af4a",
+      "reason": "Explicitly states that the decorative flower count cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "f0d5147d36bf41abb0d43e011f4ca9b9b210b0d3f551133744f3debccb1d4db9",
+      "item_id": "96d17fde2711c3626e8c007669ce19a720a014134c965bb0305037fdaa3c7275",
+      "reason": "Explicitly states that the color of the target sports car cannot be determined.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "bff29a384be5259247a165894813cd1421687393dbc41f504c111c38afa1d95e",
+      "item_id": "984abb51e6ad1ecfb8e494f8918738152a224451996c40b5202d75de0de88c15",
+      "reason": "Reports four table columns rather than three.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "6e2ee39fe4aa0df7ed9aa4aa6dc98ac1f723c526906da586410f33d6eecaa8ed",
+      "item_id": "aa50a23f89765e1f222710906909f18389d76ccc5a137d5938e4941c06a4baec",
+      "reason": "Explicitly states that the symbol on the target facade cannot be identified.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "63cb31604d326a519466081b126f1b29939296b4fe3d2bd6cfa8fdda228e64a5",
+      "item_id": "c52dca0c02f5d8d6ffab536b6ad2cccea4f7ba780996f5b16741eec868d9d86b",
+      "reason": "Describes the projecting tips as sharp and pointed, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "b66d4f18f41663d2fbb276704f384e93c7ef519c7e5c05d1581b7fbdce718496",
+      "item_id": "cdc69041080f30cdf0ca23157077be9a6f7c58c1b4b9ff6c87725c5a179f348d",
+      "reason": "Does not identify the side of the platform containing the railway tracks and states evidence is missing.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "38f15e206365f90db5f7a35436ca4d1ca2554b41b5cedce60e0922a318907e66",
+      "item_id": "d35775f447a5e6c25b069335b3a522cdb8746e4deb40b8bd88f3bac6fa692e48",
+      "reason": "Reports three upright snack bags rather than four.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "299b45c1925539bdfcd0e7887e3d225253932de9dbc400aa8347116c7e9745e9",
+      "item_id": "df5f33ce57496fe7dba8ff890c387dac65382f35d703286335390f4b82764b65",
+      "reason": "Identifies a six-pointed star or hexagram rather than the triangular recessed opening.",
+      "verdict": "no"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "status": "step27b_development_replay_complete",
+  "protocol": "bamo-step27b-v1",
+  "pins": {
+    "bamo/policies/budget_allocator.py": "82d0f4d93163f1ac3955d5a8ca20159bb4697ea6fd9c1b5eaea35585f165d39d",
+    "bamo/policies/utility_proposal.py": "c3a3ed6a63cfcff9242468778cf3481ff36ae4cce3130de86acb2bc2f0166871",
+    "bamo/policies/counterfactual_acquisition.py": "252e19b3faf7ed21af354e14aff8ce35ab3e201ff6f15f6a7619786ca30b99bb",
+    "bamo/policies/reference_certificate.py": "f667b4accd2b2874fdc81efa8599b4aaf2128ed15647f1743883ab24e9f530f4",
+    "experiments/memgallery/h11/replay_h11_certificate_acquisition.py": "49f3cf23391cf2353d1f266df3b6e8c8b9305f55710ef94386f02b47d74c7d27",
+    "experiments/memgallery/h11/replay_h11c_coupled_acquisition.py": "33308b94408e5318d4e23749ad7f9a8cc09353227b27c4663086546b2ef2d203",
+    "experiments/memgallery/h11/benchmark_h11d_scalable_certificate.py": "881fc37c235eb52042ec0a70b2eef7150a57be1837750bb99d4d4c9dbe41cc31"
+  },
+  "script_sha256": "3807851df2bd58ce88387e6f1b02ddb4c6c83ddf7811bff08298225a9fb4cd25",
+  "rhos": [
+    0.5
+  ],
+  "random_seeds": 20,
+  "episodes": 5,
+  "acquisition_runs": 115,
+  "trajectory_rows": 7314,
+  "budget_rows": 124200,
+  "logical_replay_calls": 3220,
+  "model_calls": 0,
+  "inventory": [
+    {
+      "rho": 0.5,
+      "episode": "h9ep01",
+      "anchors": 12,
+      "eligible_extra": 20,
+      "excluded_zero_weight_extra": 4,
+      "budget_nodes": 9
+    },
+    {
+      "rho": 0.5,
+      "episode": "h9ep02",
+      "anchors": 6,
+      "eligible_extra": 46,
+      "excluded_zero_weight_extra": 2,
+      "budget_nodes": 27
+    },
+    {
+      "rho": 0.5,
+      "episode": "h9ep03",
+      "anchors": 9,
+      "eligible_extra": 15,
+      "excluded_zero_weight_extra": 3,
+      "budget_nodes": 9
+    },
+    {
+      "rho": 0.5,
+      "episode": "h9ep04",
+      "anchors": 3,
+      "eligible_extra": 5,
+      "excluded_zero_weight_extra": 1,
+      "budget_nodes": 9
+    },
+    {
+      "rho": 0.5,
+      "episode": "h9ep05",
+      "anchors": 9,
+      "eligible_extra": 15,
+      "excluded_zero_weight_extra": 3,
+      "budget_nodes": 9
+    }
+  ],
+  "primary_auc": [
+    {
+      "rho": 0.5,
+      "method": "active_witness",
+      "policy": "certified",
+      "regret_mid": 0.19024544268578628,
+      "excess_mid": 0.08874639850685895,
+      "improvement_mid": 0.12885279106005337,
+      "improvement_lower": 0.12885279106005337,
+      "certified_weight": 0.17652724234198594,
+      "fallback_weight": 0.8234727576580141,
+      "memory_bytes": 20176.63166781472,
+      "excess_upper": 0.08874639850685895,
+      "worse_mid_weight": 0.0,
+      "selection_seconds": 0.2542327158153057,
+      "policy_view_seconds": 0.06618229974992573
+    },
+    {
+      "rho": 0.5,
+      "method": "coupled_expected_shared",
+      "policy": "certified",
+      "regret_mid": 0.20591795933521545,
+      "excess_mid": 0.10441891515628816,
+      "improvement_mid": 0.11318027441062421,
+      "improvement_lower": 0.11318027441062421,
+      "certified_weight": 0.15440334210860737,
+      "fallback_weight": 0.8455966578913927,
+      "memory_bytes": 18715.787118967084,
+      "excess_upper": 0.10441891515628816,
+      "worse_mid_weight": 0.0,
+      "selection_seconds": 2.384067616635002,
+      "policy_view_seconds": 0.062082942784763874
+    },
+    {
+      "rho": 0.5,
+      "method": "random",
+      "policy": "certified",
+      "regret_mid": 0.25594198986553657,
+      "excess_mid": 0.15444294568660932,
+      "improvement_mid": 0.06315624388030298,
+      "improvement_lower": 0.06315624388030298,
+      "certified_weight": 0.08690017961338761,
+      "fallback_weight": 0.9130998203866124,
+      "memory_bytes": 17658.407120081913,
+      "excess_upper": 0.15444294568660932,
+      "worse_mid_weight": 0.0,
+      "selection_seconds": 0.0012917082954663783,
+      "policy_view_seconds": 0.07272890668245964
+    },
+    {
+      "rho": 0.5,
+      "method": "reference_directed",
+      "policy": "certified",
+      "regret_mid": 0.14435182889679,
+      "excess_mid": 0.04285278471786273,
+      "improvement_mid": 0.17474640484904966,
+      "improvement_lower": 0.17474640484904966,
+      "certified_weight": 0.2407867558126633,
+      "fallback_weight": 0.7592132441873368,
+      "memory_bytes": 23211.576260995116,
+      "excess_upper": 0.04285278471786273,
+      "worse_mid_weight": 0.0,
+      "selection_seconds": 0.044793524546548724,
+      "policy_view_seconds": 0.05624919922556728
+    }
+  ],
+  "primary_final": [
+    {
+      "rho": 0.5,
+      "method": "active_witness",
+      "policy": "certified",
+      "checkpoint": 1.0,
+      "regret_mid": 0.10149904417892727,
+      "excess_mid": 0.0,
+      "improvement_mid": 0.21759918956691235,
+      "improvement_lower": 0.21759918956691235,
+      "certified_weight": 0.30594826278532417,
+      "fallback_weight": 0.6940517372146758,
+      "memory_bytes": 26974.651645155263,
+      "excess_upper": 0.0,
+      "worse_mid_weight": 0.0,
+      "selection_seconds": 0.2542327158153057,
+      "policy_view_seconds": 0.06618229974992573
+    },
+    {
+      "rho": 0.5,
+      "method": "coupled_expected_shared",
+      "policy": "certified",
+      "checkpoint": 1.0,
+      "regret_mid": 0.10149904417892727,
+      "excess_mid": 0.0,
+      "improvement_mid": 0.21759918956691235,
+      "improvement_lower": 0.21759918956691235,
+      "certified_weight": 0.30594826278532417,
+      "fallback_weight": 0.6940517372146758,
+      "memory_bytes": 26974.651645155263,
+      "excess_upper": 0.0,
+      "worse_mid_weight": 0.0,
+      "selection_seconds": 2.384067616635002,
+      "policy_view_seconds": 0.062082942784763874
+    },
+    {
+      "rho": 0.5,
+      "method": "random",
+      "policy": "certified",
+      "checkpoint": 1.0,
+      "regret_mid": 0.10149904417892727,
+      "excess_mid": 0.0,
+      "improvement_mid": 0.21759918956691227,
+      "improvement_lower": 0.21759918956691227,
+      "certified_weight": 0.3059482627853241,
+      "fallback_weight": 0.694051737214676,
+      "memory_bytes": 26974.651645155256,
+      "excess_upper": 0.0,
+      "worse_mid_weight": 0.0,
+      "selection_seconds": 0.0012917082954663783,
+      "policy_view_seconds": 0.07272890668245964
+    },
+    {
+      "rho": 0.5,
+      "method": "reference_directed",
+      "policy": "certified",
+      "checkpoint": 1.0,
+      "regret_mid": 0.10149904417892727,
+      "excess_mid": 0.0,
+      "improvement_mid": 0.21759918956691235,
+      "improvement_lower": 0.21759918956691235,
+      "certified_weight": 0.30594826278532417,
+      "fallback_weight": 0.6940517372146758,
+      "memory_bytes": 26974.651645155263,
+      "excess_upper": 0.0,
+      "worse_mid_weight": 0.0,
+      "selection_seconds": 0.044793524546548724,
+      "policy_view_seconds": 0.05624919922556728
+    }
+  ],
+  "scope": "H9 retrospective finite support only; no H12 or 26D reads; no population guarantee.",
+  "limits": [
+    "Full reward intervals are evaluation-only except reserved cells. Midpoint regret is a descriptive point estimate; improvement_lower and excess_upper use full observed interval box.",
+    "Same certified and ungated policies evaluated on each acquisition trace; fixed reference has no acquisition requirement, timing/calls shown for its paired trace only.",
+    "Acquisition excludes unobserved cells feasible only at the zero-weight terminal budget. Terminal decisions reported, not included in byte-weighted AUC.",
+    "H11 selectors rerun on matched eligible sets, not copied historical traces; fixed anchor prior for coupled baseline.",
+    "AUC integrates additional-call fraction with paid anchors reported separately; equal episode macro after averaging random seeds; 5 development episodes, no inferential claim.",
+    "Policy view and request timings separated; evaluator time excluded, historical baseline implementation not optimized to same extent; no speedup claim."
+  ]
+}
