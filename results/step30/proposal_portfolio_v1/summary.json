@@ -1,0 +1,204 @@
+{
+  "status": "step30a_portfolio_replay_complete",
+  "script_sha256": "1cc2d103d6ff5a41e4016bc70da71b91195941c9415d9eb7790a45fb9bd49767",
+  "factorial_sha256": "b993d7e219d38bc13932c6f9813e135649c95c5455b64159e06560b13339a59d",
+  "two_step_sha256": "39d9e1523688488e5dfce9aea3d09164681bdb1a31206547ab3eb31ca811eed8",
+  "baseline_manifest_sha256": "6b44ce90ff833ef0aa2ed0e9bd2e0e84e1574b479c8091be0f44558638bc15cd",
+  "synthetic": {
+    "matrices": 40,
+    "multi_budget_gain_checks": 162,
+    "max_gain_error": 2.220446049250313e-16
+  },
+  "episodes": 5,
+  "acquisition_runs": 15,
+  "logical_replay_calls": 420,
+  "budget_policy_rows": 21600,
+  "stats": {
+    "lattice_greedy": {
+      "candidate_certificate_checks": 20421,
+      "strict_set_superset_checks": 1800,
+      "additional_lattice_certified_rows": 0,
+      "nodes_with_additional_lattice_rows": 0,
+      "gate_choice_differences": 0,
+      "lattice_kernel_calls": 986,
+      "lattice_directed_calls": 15,
+      "lattice_zero_gain_calls": 0,
+      "no_active_pair_steps": 86,
+      "directed_without_active_pair": 0,
+      "directed_calls": 15,
+      "exploration_calls": 86
+    },
+    "portfolio_deficit": {
+      "candidate_certificate_checks": 20421,
+      "strict_set_superset_checks": 1800,
+      "additional_lattice_certified_rows": 0,
+      "nodes_with_additional_lattice_rows": 0,
+      "gate_choice_differences": 0,
+      "lattice_kernel_calls": 0,
+      "lattice_directed_calls": 50,
+      "lattice_zero_gain_calls": 0,
+      "base_kernels": 1535,
+      "hypothetical_kernels": 6921,
+      "no_active_pair_steps": 67,
+      "directed_without_active_pair": 22,
+      "directed_calls": 50,
+      "exploration_calls": 51
+    },
+    "portfolio_signed": {
+      "candidate_certificate_checks": 20421,
+      "strict_set_superset_checks": 1800,
+      "additional_lattice_certified_rows": 0,
+      "nodes_with_additional_lattice_rows": 0,
+      "gate_choice_differences": 0,
+      "lattice_kernel_calls": 0,
+      "lattice_directed_calls": 54,
+      "lattice_zero_gain_calls": 0,
+      "base_kernels": 1535,
+      "hypothetical_kernels": 31488,
+      "no_active_pair_steps": 67,
+      "directed_without_active_pair": 26,
+      "directed_calls": 54,
+      "exploration_calls": 47
+    }
+  },
+  "baseline_parity": {
+    "acquisition_trace": 140,
+    "budget_decisions": 7200
+  },
+  "macro_auc": [
+    {
+      "method": "lattice_greedy",
+      "policy": "continuous_gate",
+      "excess_mid": 0.04285278471786273,
+      "improvement_mid": 0.17474640484904966,
+      "improvement_lower_lattice": 0.17474640484904966,
+      "certified_weight": 0.2407867558126633,
+      "fallback_weight": 0.7592132441873368,
+      "memory_bytes": 23211.576260995116,
+      "worse_mid_weight": 0.0
+    },
+    {
+      "method": "lattice_greedy",
+      "policy": "fixed_reference",
+      "excess_mid": 0.21759918956691235,
+      "improvement_mid": 0.0,
+      "improvement_lower_lattice": 0.0,
+      "certified_weight": 0.0,
+      "fallback_weight": 1.0,
+      "memory_bytes": 14818.397161748766,
+      "worse_mid_weight": 0.0
+    },
+    {
+      "method": "lattice_greedy",
+      "policy": "lattice_gate",
+      "excess_mid": 0.04285278471786273,
+      "improvement_mid": 0.17474640484904966,
+      "improvement_lower_lattice": 0.17474640484904966,
+      "certified_weight": 0.2407867558126633,
+      "fallback_weight": 0.7592132441873368,
+      "memory_bytes": 23211.576260995116,
+      "worse_mid_weight": 0.0
+    },
+    {
+      "method": "lattice_greedy",
+      "policy": "ungated",
+      "excess_mid": 0.022574869687244096,
+      "improvement_mid": 0.19502431987966834,
+      "improvement_lower_lattice": 0.19502431987966834,
+      "certified_weight": 0.2407867558126633,
+      "fallback_weight": 0.7012402644228805,
+      "memory_bytes": 25976.541547681732,
+      "worse_mid_weight": 0.0
+    },
+    {
+      "method": "portfolio_deficit",
+      "policy": "continuous_gate",
+      "excess_mid": 0.08415403277595093,
+      "improvement_mid": 0.13344515679096147,
+      "improvement_lower_lattice": 0.13344515679096147,
+      "certified_weight": 0.1813280116951845,
+      "fallback_weight": 0.8186719883048156,
+      "memory_bytes": 19852.441999917857,
+      "worse_mid_weight": 0.0
+    },
+    {
+      "method": "portfolio_deficit",
+      "policy": "fixed_reference",
+      "excess_mid": 0.21759918956691235,
+      "improvement_mid": 0.0,
+      "improvement_lower_lattice": 0.0,
+      "certified_weight": 0.0,
+      "fallback_weight": 1.0,
+      "memory_bytes": 14818.397161748766,
+      "worse_mid_weight": 0.0
+    },
+    {
+      "method": "portfolio_deficit",
+      "policy": "lattice_gate",
+      "excess_mid": 0.08415403277595093,
+      "improvement_mid": 0.13344515679096147,
+      "improvement_lower_lattice": 0.13344515679096147,
+      "certified_weight": 0.1813280116951845,
+      "fallback_weight": 0.8186719883048156,
+      "memory_bytes": 19852.441999917857,
+      "worse_mid_weight": 0.0
+    },
+    {
+      "method": "portfolio_deficit",
+      "policy": "ungated",
+      "excess_mid": 0.02513595180275847,
+      "improvement_mid": 0.19246323776415394,
+      "improvement_lower_lattice": 0.19246323776415394,
+      "certified_weight": 0.1813280116951845,
+      "fallback_weight": 0.6534692682383308,
+      "memory_bytes": 27722.11682424578,
+      "worse_mid_weight": 0.0
+    },
+    {
+      "method": "portfolio_signed",
+      "policy": "continuous_gate",
+      "excess_mid": 0.08402400237519962,
+      "improvement_mid": 0.13357518719171274,
+      "improvement_lower_lattice": 0.13357518719171274,
+      "certified_weight": 0.18150138556285292,
+      "fallback_weight": 0.8184986144371471,
+      "memory_bytes": 19851.659563653073,
+      "worse_mid_weight": 0.0
+    },
+    {
+      "method": "portfolio_signed",
+      "policy": "fixed_reference",
+      "excess_mid": 0.21759918956691235,
+      "improvement_mid": 0.0,
+      "improvement_lower_lattice": 0.0,
+      "certified_weight": 0.0,
+      "fallback_weight": 1.0,
+      "memory_bytes": 14818.397161748766,
+      "worse_mid_weight": 0.0
+    },
+    {
+      "method": "portfolio_signed",
+      "policy": "lattice_gate",
+      "excess_mid": 0.08402400237519962,
+      "improvement_mid": 0.13357518719171274,
+      "improvement_lower_lattice": 0.13357518719171274,
+      "certified_weight": 0.18150138556285292,
+      "fallback_weight": 0.8184986144371471,
+      "memory_bytes": 19851.659563653073,
+      "worse_mid_weight": 0.0
+    },
+    {
+      "method": "portfolio_signed",
+      "policy": "ungated",
+      "excess_mid": 0.025005921402007174,
+      "improvement_mid": 0.19259326816490524,
+      "improvement_lower_lattice": 0.19259326816490524,
+      "certified_weight": 0.18150138556285292,
+      "fallback_weight": 0.6532958943706625,
+      "memory_bytes": 27721.33438798099,
+      "worse_mid_weight": 0.0
+    }
+  ],
+  "model_calls": 0,
+  "scope": "H9 retrospective development. Portfolio minimum of individual signed certificates over all nonreference feasible rows; clipped variant uses positive deficit. Same prior, anchors, logical cap, eligibility, proposal and deployment. Dense one-step exact score conditional on resolved ternary observation; fallback on zero gain; row-major ties. Baseline retains original tie rules. No claim of global optimality, downstream transfer or speed. No Step28 or Step26D access."
+}

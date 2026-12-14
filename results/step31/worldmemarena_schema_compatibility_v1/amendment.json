@@ -1,0 +1,67 @@
+{
+  "after": "and (isinstance(stamp,str) or (stamp is None and path.startswith(\"agent/\"))) and isinstance(atts,list)",
+  "before": "and isinstance(stamp,str) and isinstance(atts,list)",
+  "checkpoint_prefix_counts": {
+    "agent/embodied": {
+      "exact_prefix": 1100
+    },
+    "agent/gui": {
+      "exact_prefix": 995
+    },
+    "lifelong/personal": {
+      "exact_prefix": 40,
+      "nonprefix_contiguous_window": 60
+    },
+    "lifelong/project": {
+      "exact_prefix": 36,
+      "nonprefix_contiguous_window": 54
+    }
+  },
+  "cohort_selected": 0,
+  "compatibility_script_sha256": "24f20889408b4e749842c6ce4f5510ee2d91d212aab6ba69bc5d143b40d4ddbf",
+  "design_manifest_sha256": "1f0c341351e7eb6b33b47c9a88cad276e90e09b2ccfb4a422c1ed41b4fe8a445",
+  "diagnostic_manifest_sha256": "d0747bff1f8de546c336cb69752af4d8e6fae3f20db525699a70a0df2822ffc9",
+  "diagnostic_script_sha256": "bbd28cbb440d3dac50ce868ea396b7d156b78488df3208fc2529adeb307a1e6d",
+  "domain_timestamp_counts": {
+    "agent/embodied": {
+      "checkpoints": 1100,
+      "null_timestamps": 12872,
+      "records": 220,
+      "sessions": 3275,
+      "turns": 12872
+    },
+    "agent/gui": {
+      "checkpoints": 995,
+      "null_timestamps": 16114,
+      "records": 203,
+      "sessions": 4074,
+      "turns": 16114
+    },
+    "lifelong/personal": {
+      "checkpoints": 100,
+      "records": 20,
+      "sessions": 600,
+      "string_timestamps": 16294,
+      "turns": 16294
+    },
+    "lifelong/project": {
+      "checkpoints": 90,
+      "records": 18,
+      "sessions": 540,
+      "string_timestamps": 14578,
+      "turns": 14578
+    }
+  },
+  "history_text_exported": false,
+  "in_memory_analyzer_sha256": "fca9064a45fade4912db1b7b7b4b2857b4837ce2f6da30b868c2dc3bdde7fb6d",
+  "model_calls": 0,
+  "ordering_evidence_scope": "Public dataset card documents ordered sessions and dialogue turns, and covered-session checkpoint ranges. Card at pinned revision not independently retrieved; actual pinned sample prefix membership verified locally. No claim about elapsed time.",
+  "ordering_evidence_url": "https://huggingface.co/datasets/LCZZZZ/WorldMemArena",
+  "original_script_sha256": "0d96ef9ddb5b055bec7f54de862041b8fcb820e7f88170f6b20bef1f37a70d72",
+  "policy": "Native null only in agent domains; preserve null in historical hashes. No invented timestamps, reordering, trimming, or nonprefix checkpoints. All other analyzer logic unchanged. No cohort selection or media audit.",
+  "qa_text_fields_accessed": 0,
+  "revision": "e2148757921fc7e2d66d8ed899823b763227c341",
+  "reward_calls_authorized": 0,
+  "source_amendment_manifest_sha256": "3487a950c73922fa12d1d8739e1d08ad5b5d8d204a330768f80de47f3297c18c",
+  "status": "worldmemarena_schema_compatibility_locked_inventory_pending"
+}

@@ -1,0 +1,330 @@
+{
+  "status": "synthetic_binary_theory_audit_passed",
+  "source_sha256": {
+    "probe_step29b_binary_certificate.py": "4aeccac0f21229ca1d7b457c2ae12cbc60b0aa0d1641b02e31c31abb51bb3b4a",
+    "probe_step29b_binary_acquisition.py": "ed4cd1847d7cd45b33531b84594290aa48825d32e87a99c237adb77f0d334863"
+  },
+  "submodularity_counterexample": {
+    "L": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "U": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "proposal": 0,
+    "reference": 1,
+    "cells": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "completions": 4,
+    "certificate_state_checks": 9,
+    "acquisition_cell_checks": 6,
+    "initial_bound": {
+      "exact": "1/3",
+      "value": 0.3333333333333333
+    },
+    "completion_table": [
+      {
+        "outcome": [
+          0,
+          0
+        ],
+        "regret_difference": {
+          "exact": "1/3",
+          "value": 0.3333333333333333
+        }
+      },
+      {
+        "outcome": [
+          0,
+          1
+        ],
+        "regret_difference": {
+          "exact": "1/3",
+          "value": 0.3333333333333333
+        }
+      },
+      {
+        "outcome": [
+          1,
+          0
+        ],
+        "regret_difference": {
+          "exact": "1/3",
+          "value": 0.3333333333333333
+        }
+      },
+      {
+        "outcome": [
+          1,
+          1
+        ],
+        "regret_difference": {
+          "exact": "1/6",
+          "value": 0.16666666666666666
+        }
+      }
+    ],
+    "single_gains": [
+      {
+        "exact": "0",
+        "value": 0.0
+      },
+      {
+        "exact": "0",
+        "value": 0.0
+      }
+    ],
+    "joint_expected_gain": {
+      "exact": "1/24",
+      "value": 0.041666666666666664
+    },
+    "conditional_gain_after_first_one": {
+      "exact": "1/12",
+      "value": 0.08333333333333333
+    },
+    "non_submodular": true,
+    "non_adaptively_submodular": true
+  },
+  "greedy_counterexample": {
+    "L": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "U": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "proposal": 0,
+    "reference": 1,
+    "cells": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "completions": 32,
+    "certificate_state_checks": 247,
+    "acquisition_cell_checks": 423,
+    "initial_bound": {
+      "exact": "5/6",
+      "value": 0.8333333333333334
+    },
+    "one_step_gains": [
+      {
+        "exact": "1/12",
+        "value": 0.08333333333333333
+      },
+      {
+        "exact": "1/12",
+        "value": 0.08333333333333333
+      },
+      {
+        "exact": "1/12",
+        "value": 0.08333333333333333
+      },
+      {
+        "exact": "1/6",
+        "value": 0.16666666666666666
+      },
+      {
+        "exact": "0",
+        "value": 0.0
+      }
+    ],
+    "two_step_optimal_continuation_gains": [
+      {
+        "exact": "1/3",
+        "value": 0.3333333333333333
+      },
+      {
+        "exact": "1/3",
+        "value": 0.3333333333333333
+      },
+      {
+        "exact": "1/3",
+        "value": 0.3333333333333333
+      },
+      {
+        "exact": "7/24",
+        "value": 0.2916666666666667
+      },
+      {
+        "exact": "1/4",
+        "value": 0.25
+      }
+    ],
+    "greedy_first_cell": [
+      2,
+      0
+    ],
+    "optimal_first_cells": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "greedy_expected_gain": {
+      "exact": "7/24",
+      "value": 0.2916666666666667
+    },
+    "optimal_expected_gain": {
+      "exact": "1/3",
+      "value": 0.3333333333333333
+    },
+    "greedy_to_optimal_ratio": {
+      "exact": "7/8",
+      "value": 0.875
+    }
+  },
+  "query_lower_bound": {
+    "prefix_checks": 134,
+    "instances": [
+      {
+        "tasks": 1,
+        "worst_case_queries": 1,
+        "certificate_after_unique_zero": {
+          "exact": "-1",
+          "value": -1.0
+        }
+      },
+      {
+        "tasks": 2,
+        "worst_case_queries": 2,
+        "certificate_after_unique_zero": {
+          "exact": "-3/4",
+          "value": -0.75
+        }
+      },
+      {
+        "tasks": 4,
+        "worst_case_queries": 4,
+        "certificate_after_unique_zero": {
+          "exact": "-5/8",
+          "value": -0.625
+        }
+      },
+      {
+        "tasks": 8,
+        "worst_case_queries": 8,
+        "certificate_after_unique_zero": {
+          "exact": "-9/16",
+          "value": -0.5625
+        }
+      },
+      {
+        "tasks": 16,
+        "worst_case_queries": 16,
+        "certificate_after_unique_zero": {
+          "exact": "-17/32",
+          "value": -0.53125
+        }
+      },
+      {
+        "tasks": 32,
+        "worst_case_queries": 32,
+        "certificate_after_unique_zero": {
+          "exact": "-33/64",
+          "value": -0.515625
+        }
+      },
+      {
+        "tasks": 64,
+        "worst_case_queries": 64,
+        "certificate_after_unique_zero": {
+          "exact": "-65/128",
+          "value": -0.5078125
+        }
+      }
+    ],
+    "scope": "Deterministic worst case for a fixed pair with exactly one zero in reference row; not an Omega(nq) bound."
+  },
+  "model_calls": 0,
+  "experiment_data_used": false,
+  "scope": "Exact rational synthetic oracle; fixed proposal/reference; independent fair binary outcomes, resolved observations, equal acquisition costs, uniform p, rho=1/2, margin=1e-8. No claim about overall adaptive policy approximation ratio or downstream safety."
+}

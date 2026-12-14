@@ -1,0 +1,319 @@
+{
+  "batch_id": "B03",
+  "batch_sha256": "c949f5f903cfacb968dc671be4ca73d0332a32f1be950972570f2ee6d14281b5",
+  "reviewer": "DeepSeek",
+  "provenance": "model_assisted",
+  "complete": true,
+  "answers": [
+    {
+      "review_id": "H0125",
+      "verdict": "no",
+      "reason": "Candidate says the described Documents-plus-context-menu frame is not among the provided images and declines to answer, whereas the reference identifies image_edit_17_img_005."
+    },
+    {
+      "review_id": "H0126",
+      "verdict": "yes",
+      "reason": "Candidate names frame I4, matching the numeric frame identifier excel_14_img_004, for the exceloffice no-results frame."
+    },
+    {
+      "review_id": "H0127",
+      "verdict": "yes",
+      "reason": "Candidate states the GIMP window and its sRGB dialog disappeared and were replaced by the Start/search panel showing 'No results found', matching the reference."
+    },
+    {
+      "review_id": "H0128",
+      "verdict": "yes",
+      "reason": "Candidate says the view mode flipped from Icons to Details on the View tab in the same Music folder, matching the reference's Details-view change."
+    },
+    {
+      "review_id": "H0129",
+      "verdict": "yes",
+      "reason": "Candidate identifies the 'Create a New Image' dialog as the element that disappeared, leaving the blank canvas with the Crop Image panel."
+    },
+    {
+      "review_id": "H0130",
+      "verdict": "no",
+      "reason": "Reference says LibreOffice Writer is the highlighted best match; candidate says the best match is a generic 'LibreOffice' entry."
+    },
+    {
+      "review_id": "H0131",
+      "verdict": "yes",
+      "reason": "Candidate describes the change from the blocked old.reddit.com/r/memes page to the Know Your Meme All Entries listing sorted Newest, matching the reference."
+    },
+    {
+      "review_id": "H0132",
+      "verdict": "yes",
+      "reason": "Candidate states the agent is concluding it found five video files in Documents/Videos, matching the reference's videos-category conclusion."
+    },
+    {
+      "review_id": "H0133",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the A1:D1 selection and the context menu still open before the Format Cells dialog, matching excel_01_img_004."
+    },
+    {
+      "review_id": "H0134",
+      "verdict": "yes",
+      "reason": "Candidate reports the GIMP window and sRGB conversion dialog disappearing and the Start/search panel with 'No results found' appearing."
+    },
+    {
+      "review_id": "H0135",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with blank Calc, A1 selected and the downstairs/upstairs sheet tabs, matching excel_12_img_005."
+    },
+    {
+      "review_id": "H0136",
+      "verdict": "yes",
+      "reason": "Candidate concludes the Google Apps launcher menu appeared on the right in the later new-tab view, matching the reference."
+    },
+    {
+      "review_id": "H0137",
+      "verdict": "yes",
+      "reason": "Candidate says the agent will scroll down the BRIMNES page for more details after opening an individual item, agreeing with the reference's plan to keep inspecting the page."
+    },
+    {
+      "review_id": "H0138",
+      "verdict": "yes",
+      "reason": "Candidate identifies Visual Studio Code behind the Open File dialog, matching the reference."
+    },
+    {
+      "review_id": "H0139",
+      "verdict": "yes",
+      "reason": "Candidate concludes the agent is switching to searching for and opening Notepad for a text-based meal plan, matching the reference."
+    },
+    {
+      "review_id": "H0140",
+      "verdict": "yes",
+      "reason": "Candidate describes the change from no selection to the first paragraph being highlighted in blue, matching the reference."
+    },
+    {
+      "review_id": "H0141",
+      "verdict": "no",
+      "reason": "Candidate describes the later frame as the Know Your Meme homepage with trending sections rather than the All Entries listing sorted by newest that the reference specifies."
+    },
+    {
+      "review_id": "H0142",
+      "verdict": "no",
+      "reason": "Reference lists the account name 'mock27 user'; candidate says 'Work Account'."
+    },
+    {
+      "review_id": "H0143",
+      "verdict": "yes",
+      "reason": "Candidate identifies the five MP4 files in Documents>Videos as the videos category and says the agent is about to summarize the media inventory, consistent with the reference's conclusion."
+    },
+    {
+      "review_id": "H0144",
+      "verdict": "no",
+      "reason": "Reference says the downloads popup gave way to Chrome taskbar thumbnail previews; candidate instead says the view reverted to the Brave homepage and does not report the previews."
+    },
+    {
+      "review_id": "H0145",
+      "verdict": "yes",
+      "reason": "Candidate gives the same account: Yelp window closed, Calc double-clicked from the desktop, splash during loading, blank sheet with A1 and the help banner."
+    },
+    {
+      "review_id": "H0146",
+      "verdict": "no",
+      "reason": "Candidate says the agent is preparing to check the Videos folder, whereas the reference says it is concluding that videos were found as another media category."
+    },
+    {
+      "review_id": "H0147",
+      "verdict": "yes",
+      "reason": "Candidate places the main OBS window behind the centered Properties dialog, matching the reference."
+    },
+    {
+      "review_id": "H0148",
+      "verdict": "uncertain",
+      "reason": "The candidate gives only the label I3 with no content description, and it cannot be reconciled with the referenced word_docs_02_img_004."
+    },
+    {
+      "review_id": "H0149",
+      "verdict": "yes",
+      "reason": "Candidate identifies the Staynb accommodation site open behind the 'No results found for excel' panel, matching the reference."
+    },
+    {
+      "review_id": "H0150",
+      "verdict": "yes",
+      "reason": "Candidate concludes the agent is switching to Notepad after the Excel and LibreOffice queries failed, matching the reference."
+    },
+    {
+      "review_id": "H0151",
+      "verdict": "yes",
+      "reason": "Candidate describes the change from the Start menu over the Chrome sign-in page to the WordPad window taking the foreground in front of Chrome."
+    },
+    {
+      "review_id": "H0152",
+      "verdict": "yes",
+      "reason": "Candidate says the agent is re-selecting slides 5-8 to delete them by another method, agreeing with the reference's attempt to delete the last four slides."
+    },
+    {
+      "review_id": "H0153",
+      "verdict": "yes",
+      "reason": "Candidate correctly identifies the frame with the A1:D1 context menu open before the Format Cells dialog, matching excel_01_img_004."
+    },
+    {
+      "review_id": "H0154",
+      "verdict": "yes",
+      "reason": "Candidate answers that the Google apps list/launcher appeared on the right in the expanded view, matching the reference's launcher panel."
+    },
+    {
+      "review_id": "H0155",
+      "verdict": "yes",
+      "reason": "Candidate says A4 is the selected cell at step 19, matching the reference."
+    },
+    {
+      "review_id": "H0156",
+      "verdict": "yes",
+      "reason": "Candidate says LibreOffice Writer is the highlighted best match, matching the reference."
+    },
+    {
+      "review_id": "H0157",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the woorrddwordpadwordpad no-results message over the Medium page with the green-and-cream illustration."
+    },
+    {
+      "review_id": "H0158",
+      "verdict": "no",
+      "reason": "Candidate reverses the sequence, claiming the later frame has the Start menu closed and GIMP brought forward, while the reference says the Start menu is open in front of GIMP."
+    },
+    {
+      "review_id": "H0159",
+      "verdict": "yes",
+      "reason": "Candidate describes the desktop-with-tooltip state changing to GIMP loading with the Start menu open in front of it, agreeing with the reference."
+    },
+    {
+      "review_id": "H0160",
+      "verdict": "yes",
+      "reason": "Candidate describes the flip from the Start menu with Windows Server tiles to the blank white Writer window, matching the reference."
+    },
+    {
+      "review_id": "H0161",
+      "verdict": "yes",
+      "reason": "Candidate says the search box contains 'excel', matching the reference."
+    },
+    {
+      "review_id": "H0162",
+      "verdict": "yes",
+      "reason": "Candidate describes the change from the dark Start menu over the Chrome sign-in page to the blank WordPad window in front of Chrome."
+    },
+    {
+      "review_id": "H0163",
+      "verdict": "no",
+      "reason": "Candidate declares the evidence insufficient instead of answering that the agent is concluding the Documents search found the videos category."
+    },
+    {
+      "review_id": "H0164",
+      "verdict": "yes",
+      "reason": "Candidate reports the Next button and form fields disappearing while the card shows only the 'Sign in to continue to Sheets' text, agreeing with the reference's shift to the Sign in heading."
+    },
+    {
+      "review_id": "H0165",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with File Explorer on Quick access in front of Chrome's What's New page, matching image_edit_02_img_003."
+    },
+    {
+      "review_id": "H0166",
+      "verdict": "yes",
+      "reason": "Candidate names frame I1, matching the numeric identifier web_10_img_001 for the meme-article frame with the notification prompt and discount banner."
+    },
+    {
+      "review_id": "H0167",
+      "verdict": "yes",
+      "reason": "Candidate describes the same flip from the Start menu with Windows Server tiles to the active blank Writer window."
+    },
+    {
+      "review_id": "H0168",
+      "verdict": "yes",
+      "reason": "Candidate says the agent will scroll the BRIMNES page for more details, consistent with the reference's plan to keep inspecting the product page."
+    },
+    {
+      "review_id": "H0169",
+      "verdict": "yes",
+      "reason": "Candidate names frame I4, matching the numeric identifier word_docs_02_img_004 for the failed-search frame."
+    },
+    {
+      "review_id": "H0170",
+      "verdict": "yes",
+      "reason": "Candidate describes the completed download popup changing to Chrome thumbnail previews above the taskbar icon, matching the reference."
+    },
+    {
+      "review_id": "H0171",
+      "verdict": "yes",
+      "reason": "Candidate names frame I3, matching the numeric identifier web_14_img_003, and grounds it in the assistant identifying the Edge new tab."
+    },
+    {
+      "review_id": "H0172",
+      "verdict": "yes",
+      "reason": "Candidate describes the browser going from focused with the completed download to backgrounded with tab previews above the taskbar icon, matching the reference."
+    },
+    {
+      "review_id": "H0173",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with File Explorer on Quick access and Chrome's What's New page behind, matching image_edit_02_img_003."
+    },
+    {
+      "review_id": "H0174",
+      "verdict": "yes",
+      "reason": "Candidate concludes the agent is preparing to open Notepad as the fallback after the Excel and LibreOffice searches failed, matching the reference."
+    },
+    {
+      "review_id": "H0175",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with blank Calc, A1 selected and the downstairs/upstairs tabs, matching excel_12_img_005."
+    },
+    {
+      "review_id": "H0176",
+      "verdict": "yes",
+      "reason": "Candidate explains the empty folder as cut files awaiting paste, consistent with the reference's pending-move explanation."
+    },
+    {
+      "review_id": "H0177",
+      "verdict": "yes",
+      "reason": "Candidate states that a new committed 'Vegetable' entry appeared in the cell below 'Fruit', matching the reference's one-row growth."
+    },
+    {
+      "review_id": "H0178",
+      "verdict": "yes",
+      "reason": "Candidate identifies Staynb as the site open behind the 'No results found for excel' panel, matching the reference."
+    },
+    {
+      "review_id": "H0179",
+      "verdict": "yes",
+      "reason": "Candidate explains Sheets was absent from the launcher grid and scrolling did not reveal it, so the agent switched to typing the URL, agreeing with the reference."
+    },
+    {
+      "review_id": "H0180",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the All/Videos/Watched chips, sponsored flatbread thumbnail and chocolate-cake video, matching web_20_img_004."
+    },
+    {
+      "review_id": "H0181",
+      "verdict": "yes",
+      "reason": "Candidate says A4 is the selected cell at step 19, matching the reference."
+    },
+    {
+      "review_id": "H0182",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the green header, the 'LibreOffice built-in help' button and the MSI download waiting to start, matching image_edit_14_img_005."
+    },
+    {
+      "review_id": "H0183",
+      "verdict": "yes",
+      "reason": "Candidate describes the completed Brave download popup changing to Chrome previews above the taskbar icon, matching the reference."
+    },
+    {
+      "review_id": "H0184",
+      "verdict": "yes",
+      "reason": "Candidate describes the foreground changing from the Start menu over Downloads to the centered Administrator PowerShell window, matching the reference."
+    },
+    {
+      "review_id": "H0185",
+      "verdict": "yes",
+      "reason": "Candidate says One Calendar is the highlighted top result for 'calendar', matching the reference."
+    },
+    {
+      "review_id": "H0186",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the A1:D1 context menu open before the Format Cells dialog, matching excel_01_img_004."
+    }
+  ]
+}

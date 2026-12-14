@@ -1,0 +1,26 @@
+{
+  "cohort_selected": 0,
+  "context_diagnostic_calls_authorized": 0,
+  "context_fit_audited": false,
+  "cost_rule": "Exact serialized history bytes plus one encoded payload per retained distinct image. All repeated references remain in history. Prompt framing and base64 transport bytes reported separately, not counted as memory. All source content retained; opaque aliases replace structured path/ID references, not free-text content.",
+  "endpoint": "local Ollama /api/chat",
+  "execution": "One All-M request per candidate checkpoint per model, no retries. Sequential model runs, no scored QA. Separate authorization and runner required. Record model identity, runtime errors, completion reason, prompt_eval_count, eval_count and output marker; marker is not a reward or proof of vision understanding. No silent truncation, no settings changes. Runtime token counts are not proof of no truncation; investigate truncation observability before finalizing compatibility classification. Reserve 512 output tokens (prompt budget 32256). No selection based on task answer quality.",
+  "history_text_exported": false,
+  "keep_alive": "5m",
+  "model_calls": 0,
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 512,
+    "seed": 2026,
+    "temperature": 0
+  },
+  "pillow_version": "13.0.0",
+  "proposed_max_diagnostic_calls": 164,
+  "qa_text_fields_accessed": 0,
+  "question": "This is an input compatibility diagnostic, not a historical question. Return exactly BAMO_CONTEXT_OK.",
+  "request_hash_rule": "SHA256(canonical JSON body; UTF-8 sorted keys compact separators)",
+  "reward_calls_authorized": 0,
+  "status": "proposal_only_not_authorized",
+  "stream": false,
+  "think": false
+}

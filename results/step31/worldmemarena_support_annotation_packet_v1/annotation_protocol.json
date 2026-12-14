@@ -1,0 +1,15 @@
+{
+  "annotation_gate_passed": false,
+  "batch_size": 30,
+  "blinding_rule": "Rank SHA256(canonical JSON [BAMO-STEP31-SUPPORT-BLIND-v1,cohort manifest,episode_id,image_alias]); assign opaque A001..A179",
+  "cohort_manifest_sha256": "428e079450dcef40ed9614f6652b055d4b658aaae6f93e5b71ad8c92c3328781",
+  "history_text_exported": false,
+  "image_rule": "EXIF-transposed RGB PNG, original dimensions and identical decoded pixel fingerprint, strip source metadata",
+  "model_calls": 0,
+  "official_qa_calls_authorized": 0,
+  "qa_text_fields_accessed": 0,
+  "review_rule": "Every fixed slot must pass separate semantic review before support inference; ABSTAIN or review failure blocks gate; no sample replacement; document actual annotator and reviewer provenance. No official QA or history text in annotation packet.",
+  "reward_calls_authorized": 0,
+  "slots": 179,
+  "support_calls_authorized": 0
+}

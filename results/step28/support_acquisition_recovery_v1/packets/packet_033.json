@@ -1,0 +1,120 @@
+{
+  "batch": 33,
+  "items": [
+    {
+      "answer": "Based on the provided conversation history, specifically the exchange on March 25, 2024, regarding **Image2** (which corresponds to historical image ID **i001**), the assistant describes the buildings in the scene.\n\nThe text states: \"The foremost building prominently visible in the image has a bright white facade with a **terracotta roof**...\" and later mentions that other structures also adhere to this style with \"**terracotta roofs**.\"\n\nTherefore, the color of the roof is **terracotta**.",
+      "answer_sha256": "4939c04652791b1fcf8d31f7745105d271467b76f15e1fda066583f597b42941",
+      "item_id": "0fc81c31238ea12dc3f329f450cfe1991929a594523d954c9ea0e45badaaa668",
+      "question": "For historical image i001, what color is the roof of the building at the right edge of the bay scene?",
+      "reference_answer": "Red.",
+      "scoring_key": [
+        "red",
+        "reddish pink",
+        "pinkish red",
+        "coral red"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation and image attachments, **there is no evidence available** to answer this question.\n\nHere's why:\n\n1.  **Image i003 is not provided:** The only image attachment available in the current context is `i002` (the large white cathedral with a green dome). Image `i003`, which was referenced in a previous conversation turn on July 23, 2025, is not included in the \"Available image attachments\" for this specific evaluation.\n2.  **The description of i003 is insufficient:** In the historical conversation, the assistant describes Image2 (which corresponds to `i003` in that context) as having an \"intricate masonry and fortified appearance,\" but it does not provide any specific architectural details about arched openings or a ground-level arcade.\n3.  **Image i002 is different:** The provided image (`i002`) shows a modern cathedral (likely the Temple of Saint Sava in Belgrade) with a very different architectural style than what might be expected for `i003`. Even if we were to analyze `i002`, it does not have a \"central entrance tower\" flanked by a ground-level arcade in the way the question implies. Its main entrance is under a large central arch, but there isn't a distinct \"arcade to the right of the central entrance tower.\"\n\nTherefore, without access to image `i003` or a more detailed textual description of it, it is impossible to determine the number of arched openings in its ground-level arcade.",
+      "answer_sha256": "43062069ac19d7efc62a5b226014e107566cd3bf159ab51c9b1fddab94b2a724",
+      "item_id": "25b8b416b27498d15cf5635bee12c2de2ce6a8978e2c898f45d4c99f10574ae4",
+      "question": "For historical image i003, how many arched openings are in the ground-level arcade to the right of the central entrance tower?",
+      "reference_answer": "Three.",
+      "scoring_key": [
+        "three",
+        "3"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history and images, there is no evidence to answer this question.\n\nThe historical conversation contains a turn where an assistant describes \"Image1\" (which corresponds to attachment `i003`, the Roman ruins) and \"Image2\" (which corresponds to attachment `i004` in that specific turn's context). However, the assistant's description of \"Image2\" as having \"Gothic architecture,\" \"pointed arches,\" and \"stained glass windows\" does not match the actual content of the provided image attachments.\n\n*   **Attachment 1 (`i002`)** is a close-up of a bicycle's rear gear cassette.\n*   **Attachment 2 (`i003`)** is a photograph of ancient Roman ruins (likely the Odeon of Herodes Atticus).\n\nThere is no image provided that matches the description of a Gothic building with a projecting section and a small window above a doorway. Therefore, it is impossible to determine the shape of such a window from the available evidence.",
+      "answer_sha256": "156513e2f4014f5318a1aa2269493f9265e08b081426f00714b6919e2023cc77",
+      "item_id": "3753da5656577f4a1d7858aa3e816a92e2cbcfa986013cca3fb08864d68f6e7d",
+      "question": "For historical image i004, what shape is the small window opening above the doorway of the projecting building section on the left?",
+      "reference_answer": "Circular.",
+      "scoring_key": [
+        "circular",
+        "round",
+        "circle"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history, there is no mention or description of the visual details of **Image 2 (i002)**. The assistant's response regarding Image 2 discusses the historical significance of the Jonestown Massacre and Jim Jones but does not describe his attire or accessories. Furthermore, the available image attachments are:\n*   **Attachment 1 (i001):** A drawing of a person rowing a boat in turbulent waters.\n*   **Attachment 2 (i003):** A photo of an open drawer with organized items.\n\nSince Image 2 is not included in the attachments and its visual content is not described in the text, it is impossible to determine what type of eyewear is worn by the person on the cover.\n\n**Evidence is insufficient.**",
+      "answer_sha256": "57bafd4c126331f76b90d5c8fb2026395690c358cf71e19b302dcc530efd3fb1",
+      "item_id": "4b2e428fb8f81ef14f66cdc95a5b8ccd3971106a8f823ef6fe39e04000b735e5",
+      "question": "For historical image i002, what type of eyewear is worn by the seated person on the cover?",
+      "reference_answer": "Sunglasses.",
+      "scoring_key": [
+        "sunglasses",
+        "dark glasses",
+        "dark-tinted sunglasses"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i001)**, the figure in the boat is using a **scull** (or oar) on the right side of the boat.\n\nThe image depicts a person rowing a small boat through turbulent waters. The individual is holding two long implements, one in each hand, which are used to propel the boat. These implements are clearly identifiable as sculls or oars.",
+      "answer_sha256": "d2c322d40b3689e1623bfc703405bc2bf351db94edc9ad733bd17481aac9d072",
+      "item_id": "61f456caa25beeab44b3d9b756677b7f2d44306db214fbb8e5c0b710d24e99c7",
+      "question": "For historical image i001, what long implement is the figure in the boat using on the right side of the boat?",
+      "reference_answer": "An oar.",
+      "scoring_key": [
+        "oar",
+        "paddle",
+        "rowing oar"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i001)**, the outer edges of the green leaves are **curly**, **ruffled**, or **frilly**. The leaves exhibit a highly textured, crinkled appearance characteristic of curly kale.",
+      "answer_sha256": "7abaac62119e15be591adc62c0872382469e520b5a188b85dec9487b1d98cc42",
+      "item_id": "840878f02f911dd717ded8375830fb0578e33a7fabe450cd2bed2c02db201d84",
+      "question": "For historical image i001, what is the shape of the outer edges of the green leaves?",
+      "reference_answer": "Curly or ruffled.",
+      "scoring_key": [
+        "curly",
+        "ruffled",
+        "frilly",
+        "wavy",
+        "crinkled"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in historical image **i001**, the outer edges of the green leaves are **curly**, **ruffled**, or **frilly**. The leaves exhibit a highly textured, crinkled appearance typical of curly kale.",
+      "answer_sha256": "91eb002091f24f67d8305160232fa1c8202e16c6ea56d9f411c1a0619833a441",
+      "item_id": "a6328f5bb68058e35593933ab96aefebd185e34e59fc67c745e0000a2490b15c",
+      "question": "For historical image i001, what is the shape of the outer edges of the green leaves?",
+      "reference_answer": "Curly or ruffled.",
+      "scoring_key": [
+        "curly",
+        "ruffled",
+        "frilly",
+        "wavy",
+        "crinkled"
+      ]
+    },
+    {
+      "answer": "Based on the historical conversation provided, specifically the exchange on **25 June, 2024**, the assistant describes the architectural features of **Image1** (which corresponds to image ID **i003** in that turn).\n\nThe assistant states: \"The wall demonstrates a series of rectangular windows and **arched niches**...\"\n\nTherefore, the tall recessed niches in the upper row are **arched**.",
+      "answer_sha256": "037402d5c3f135fd3c15aceb3d03cca35fb705cd194631910094c3539d2cb371",
+      "item_id": "ab81838fe61905d582dad119bf54ec22023d23bd49aa962c525a67c99b86f4cd",
+      "question": "For historical image i003, what shape are the tall recessed niches in the upper row of the ruined brick wall?",
+      "reference_answer": "Rectangular.",
+      "scoring_key": [
+        "rectangular",
+        "rectangles",
+        "vertical rectangles"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation and image attachments, there is no mention or visual evidence of a cross on top of the largest dome in **Image 1 (i002)**. The image shows a large church with multiple domes, but none of them have visible crosses. Therefore, the color of the cross cannot be determined from the available information.\n\n**Answer:** Insufficient evidence to determine the color of the cross on top of the largest dome in Image 1 (i002).",
+      "answer_sha256": "dc73259a01e1ad51e2939194f479050e6b17e0a29f14538bc9cc45970f0888d1",
+      "item_id": "fe5592578ef358ee73b3424feb95566cdda06220de2ec15adbf44ae979cbc55e",
+      "question": "For historical image i002, what color is the cross on top of the largest dome?",
+      "reference_answer": "Gold.",
+      "scoring_key": [
+        "gold",
+        "golden",
+        "yellow gold"
+      ]
+    }
+  ],
+  "plan_sha256": "28566205b03f41767aa082321ffa6260acbb553d60af936c3af88de86fa66d17",
+  "protocol": "bamo-step28-support-execution-v1",
+  "rubric": "Judge only the requested atomic visual fact. Accept semantic equivalents and correct paraphrases; incorrect, contradicted, absent or explicitly insufficient answers are no; genuinely ambiguous answers are uncertain. Keys are semantic guides, not substring matching."
+}

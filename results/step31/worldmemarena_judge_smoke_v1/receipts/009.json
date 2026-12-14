@@ -1,0 +1,21 @@
+{
+  "cached_count_field_missing": false,
+  "case_id": "S03",
+  "conservative_prompt_upper": 494,
+  "error": null,
+  "eval_count": 60,
+  "expected": "yes",
+  "index": 9,
+  "interval": [
+    1,
+    1
+  ],
+  "matches_expected": true,
+  "model": "qwen3.8:27b",
+  "operational_compatible": true,
+  "prompt_eval_cached_count": 228,
+  "prompt_eval_count": 266,
+  "reason": "The candidate answer 'It is disabled' is semantically equivalent to the reference answer 'Off' and is explicitly accepted by the scoring note, which allows 'disabled' or 'not enabled' as correct responses to the question 'Is the switch enabled?'.",
+  "response_sha256": "8406f127b0170433aa254457de9c027f655c923a27f6e1f07831f65a93d000d0",
+  "verdict": "yes"
+}

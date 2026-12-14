@@ -1,0 +1,620 @@
+{
+  "protocol": "bamo-step31-support-semantic-review-receipt-v1",
+  "batch": 6,
+  "reviewer": "OpenAI ChatGPT (GPT-6.2)",
+  "review_date": "2026-12-10",
+  "review_provenance": "Same-assistant image-only second pass over supplied PNGs and native-pixel evidence crops. No OCR. Not independent.",
+  "independent_review": false,
+  "formal_annotation_lock": false,
+  "annotation_gate_passed": false,
+  "zip_sha256": "f2375a53a44b1d3313ed8fde5501cd5b61bc1daf7d47cc31f7cf822bb16d0193",
+  "image_index_canonical_sha256": "04fa72e322543fc2248c34370364df325d5bee2a9cc14fdaa9070bd72e3b9efa",
+  "original_proposal_sha256": "224b5e2808441616d1b574d488f3c18cf16673764b3722a31708a7ca41bf727d",
+  "revised_proposal_sha256": "d231b76272d9cafbb981edb739efd70c10cb01538821d5c521f2d5e18d42b861",
+  "summary": {
+    "slots_reviewed": 29,
+    "original_substantive_revisions": 15,
+    "original_scoring_only_clarifications": 7,
+    "original_unchanged": 7,
+    "original_incorrect_reference_answers": 0,
+    "revised_same_model_review_pass": 29,
+    "abstain": 0,
+    "remaining_batches": 0,
+    "remaining_slots": 0,
+    "experimental_model_calls": 0,
+    "support_calls_authorized": 0,
+    "official_qa_calls_authorized": 0
+  },
+  "limitations": [
+    "Same assistant generated and reviewed proposals; this is not independent validation.",
+    "A151 uses the visible taskbar clock in an otherwise nearly blank spreadsheet. A164, A167, A169, A174, A176 and A178 concern common GUI labels or layouts; image necessity and D/L/M discrimination have not been established.",
+    "A155 and A156 ask for visible spreadsheet output values; numerical inference from other retained information may also be possible.",
+    "Only the supplied images were consulted; official QA, private mappings and history were not accessed.",
+    "This receipt documents a semantic second pass, not formal annotation approval."
+  ],
+  "rows": [
+    {
+      "annotation_id": "A151",
+      "png_sha256": "087139b2cffeef95716a12925c1e92978e5e8c2efcc9b15943727e3e47253fc4",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Clock is the visible evidence, not the actual current time; retain AM distinction.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "9:45 AM",
+      "revised_reference_answer": "9:45 AM",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A152",
+      "png_sha256": "3eb126f10959fe437763a9c747dadd144e86e895221c5311ac048a2bc9ab292b",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Anchor the count to the tab tooltip, not system-wide memory.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "269 MB",
+      "revised_reference_answer": "269 MB",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A153",
+      "png_sha256": "6536db44898a602e0654efd86859d0635b033e67e9f14138502522aa7e5ce35d",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "The repeated characters and concatenation are meaningful; avoid automatic spelling normalization.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "woorrddwordpadwordpad",
+      "revised_reference_answer": "woorrddwordpadwordpad",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A154",
+      "png_sha256": "baf53867933181558adf808cf3efbeaa8e889762307d2fcc53e828859c1fbab6",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Keep the claim attributed to the warning, not an actual diagnosis of the network.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Automated queries",
+      "revised_reference_answer": "Automated queries",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A155",
+      "png_sha256": "b5bda933631611e8978ad39e3e171d9e7800dfa67d0f4136e7e362d38d68a0c1",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Distinguish the spread from adjacent interest rates.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "1.00%",
+      "revised_reference_answer": "1.00%",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A156",
+      "png_sha256": "a3ef0dc806bb203cba308a5685dbece33c238baa13915fbfb3e67b0c9472aa67",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Distinguish the cost of debt from other percentage fields.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "7.00%",
+      "revised_reference_answer": "7.00%",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A157",
+      "png_sha256": "a4289a446f6da640d4890e898a977a6c294cc187c5b66a9452dd672d74e1fa63",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Use the reported count rather than estimating from folder icons.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "9",
+      "revised_reference_answer": "9",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A158",
+      "png_sha256": "120fa64f089cc66ed112e5921c0982a2a672fc762032d85d6cf163eb204d9149",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Separate neighboring topic counts.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "1924",
+      "revised_reference_answer": "1924",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A159",
+      "png_sha256": "dbde30c8cbb44ab7df4c7a9e472a76efdbd0cbe4567f97a160abcd6e7d6fd589",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Ask for the stated blocker, not its unobservable technical root cause.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Network security",
+      "revised_reference_answer": "Network security",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A160",
+      "png_sha256": "024269e392f97d5a16ee86db24482c58461c0f7f108a4f5b886e8a9b8f37152d",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Distinguish duration from the transition type and recording timers.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "300 ms",
+      "revised_reference_answer": "300 ms",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A161",
+      "png_sha256": "ae042628a149e1600256597bd1b2d45e372286197b720e07f127c6348b3bc1e2",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "The tooltip gives both a rounded KB value and exact bytes; the question requires the latter.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "65,715 bytes",
+      "revised_reference_answer": "65,715 bytes",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A162",
+      "png_sha256": "a4c77fe1b203a045799b94ad18c783bd50a72fe6d179c7f1cade29571a9ae628",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Preserve the visible search phrase without interpreting template availability.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "elephant safari park",
+      "revised_reference_answer": "elephant safari park",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A163",
+      "png_sha256": "dab240a1b6c553e68d1ddebb7f2a80103eb819e9708ba97714319b85bba03f23",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Specify the status-bar count, rather than visible list rows under the context menu.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "19",
+      "revised_reference_answer": "19",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A164",
+      "png_sha256": "860c4f52f34589b9c3a95ddcc92c63f5ada25ef88f88ff698e2705566ff157c1",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "Rename Sheet",
+      "revised_reference_answer": "Rename Sheet",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A165",
+      "png_sha256": "2f2c63799ec48e83589a4a854a040dcf4bd607199abd8232995ac280c5a8de03",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Distinguish the selected design in the modal from the master slide shown behind it.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Forestbird3",
+      "revised_reference_answer": "Forestbird3",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A166",
+      "png_sha256": "8f6f12c076a44ceb59fd9659b764a1f86ff73734d0260c9969b0f8be0f7dac87",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Report heading count rather than count of visible icons or all items.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "8",
+      "revised_reference_answer": "8",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A167",
+      "png_sha256": "f325051182148cf6f8f696ae34a76f041067615a7cde30e59daa01c80d96b787",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "Sheets",
+      "revised_reference_answer": "Sheets",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A168",
+      "png_sha256": "97ec503ac329b553bc1e4e5b16c45aed4e02c769f1580c43e1be839d5cc959ee",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Specify the exact visible range rather than infer contents of hidden cells.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "A1:D1",
+      "revised_reference_answer": "A1:D1",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A169",
+      "png_sha256": "873273223492ee34455e6414ba62cdca2b364d31a741a818e4bf77ac60a134ec",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "2.10.38",
+      "revised_reference_answer": "2.10.38",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A170",
+      "png_sha256": "cce8877a4c940bf7418e78380adb0074cf4f094a7707669293c7959ffa5dc287",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Use the displayed status-bar count, not an assumption about hidden files.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "0",
+      "revised_reference_answer": "0",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A171",
+      "png_sha256": "60213742f8fa55d5e1679eb7182304015eb4c5cdeb0de40db24270afebbd530e",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Differentiate word count from character count.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "202",
+      "revised_reference_answer": "202",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A172",
+      "png_sha256": "f52c0e2f04f4f8dc9aa9a2127092d50b82e4856429a2bd1b6ffdcf1e1f0c1c3e",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "Donate",
+      "revised_reference_answer": "Donate",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A173",
+      "png_sha256": "11f19406f2ab5e6466e82c7e9cce995564d164af0daa68dd03e557bd83268055",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Pale background is directly visible; selection or click is not established.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Chat",
+      "revised_reference_answer": "Chat",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A174",
+      "png_sha256": "d45521f596407b9205e0f4238da36ba6650d2b3b4bc1c0dba71774ae485d3b01",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Use the numeric display rather than infer a document formatting action.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "11",
+      "revised_reference_answer": "11",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A175",
+      "png_sha256": "365ac36ae01bfd94c2b90c3daf815197798c44c1d5df832e0e8d4c46956221f4",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "Style your text",
+      "revised_reference_answer": "Style your text",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A176",
+      "png_sha256": "9254ee84486f0d9aa1b9468271c0bd8516dff97bf8af0b3bfeb7513bf3ad1da3",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "Control Panel",
+      "revised_reference_answer": "Control Panel",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A177",
+      "png_sha256": "151b2734a85c9b6dc2ec6464bdbf1188b8e1864e0f3a709a62ad517dc709e9a7",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Treat the location as text in the displayed notes, not an independently verified meeting venue.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Conference Room A",
+      "revised_reference_answer": "Conference Room A",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A178",
+      "png_sha256": "1553435a71be2532807bb8dd618c8d9495b49c80490d543b74abf685146abd39",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "Chrome Apps",
+      "revised_reference_answer": "Chrome Apps",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A179",
+      "png_sha256": "90ecd15771f811c3e53e3bd4b77572f2b1f0b5debe746e73b77555525e3f8ca7",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "The two adjacent counts differ in scope.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "404",
+      "revised_reference_answer": "404",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    }
+  ]
+}

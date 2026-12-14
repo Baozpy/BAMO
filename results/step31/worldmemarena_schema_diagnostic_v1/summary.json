@@ -1,0 +1,124 @@
+{
+  "cohort_selected": 0,
+  "design_manifest_sha256": "1f0c341351e7eb6b33b47c9a88cad276e90e09b2ccfb4a422c1ed41b4fe8a445",
+  "diagnostic_script_sha256": "bbd28cbb440d3dac50ce868ea396b7d156b78488df3208fc2529adeb307a1e6d",
+  "domain_counts": {
+    "agent/embodied": {
+      "attachments": 6436,
+      "checkpoints": 1100,
+      "question_metadata_rows": 11786,
+      "records": 220,
+      "sessions": 3275,
+      "turns": 12872
+    },
+    "agent/gui": {
+      "attachments": 5755,
+      "checkpoints": 995,
+      "question_metadata_rows": 10382,
+      "records": 203,
+      "sessions": 4074,
+      "turns": 16114
+    },
+    "lifelong/personal": {
+      "attachments": 1803,
+      "checkpoints": 100,
+      "question_metadata_rows": 1100,
+      "records": 20,
+      "sessions": 600,
+      "turns": 16294
+    },
+    "lifelong/project": {
+      "attachments": 1601,
+      "checkpoints": 90,
+      "question_metadata_rows": 990,
+      "records": 18,
+      "sessions": 540,
+      "turns": 14578
+    }
+  },
+  "example_indices": {
+    "turn.timestamp:NoneType": [
+      {
+        "path": "agent/embodied/eb_alfred_base/eb_alfred_base_01.json",
+        "session_index": 0,
+        "turn_index": 0
+      },
+      {
+        "path": "agent/embodied/eb_alfred_base/eb_alfred_base_01.json",
+        "session_index": 0,
+        "turn_index": 1
+      },
+      {
+        "path": "agent/embodied/eb_alfred_base/eb_alfred_base_01.json",
+        "session_index": 0,
+        "turn_index": 2
+      }
+    ]
+  },
+  "field_type_counts": {
+    "attachment.file_path:str": 15595,
+    "checkpoint.checkpoint_id:str": 2285,
+    "checkpoint.covered_sessions:list": 2285,
+    "checkpoint.questions:list": 2285,
+    "question.question_type_abbrev:str": 24258,
+    "record.qa_checkpoints:list": 461,
+    "record.sample_id:str": 461,
+    "record.sessions:list": 461,
+    "session._v2_session_id:str": 8489,
+    "session.dialogue:list": 8489,
+    "turn.attachments:list": 59858,
+    "turn.content:str": 59858,
+    "turn.role:str": 59858,
+    "turn.timestamp:NoneType": 28986,
+    "turn.timestamp:str": 30872
+  },
+  "history_text_exported": false,
+  "model_calls": 0,
+  "original_script_sha256": "0d96ef9ddb5b055bec7f54de862041b8fcb820e7f88170f6b20bef1f37a70d72",
+  "qa_text_fields_accessed": 0,
+  "records_with_schema_violations": 423,
+  "revision": "e2148757921fc7e2d66d8ed899823b763227c341",
+  "reward_calls_authorized": 0,
+  "role_counts": {
+    "assistant": 29929,
+    "user": 29929
+  },
+  "scope": "Offline cached source diagnostics only; parser loads full JSON but does not access official QA text, evidence, captions, or memory annotations; no inventory eligibility decision.",
+  "source_amendment_manifest_sha256": "3487a950c73922fa12d1d8739e1d08ad5b5d8d204a330768f80de47f3297c18c",
+  "source_json_bytes": 83660156,
+  "source_samples": 461,
+  "status": "worldmemarena_schema_diagnostic_complete",
+  "turn_signatures": [
+    {
+      "attachments_type": "list",
+      "content_type": "str",
+      "count": 14493,
+      "role": "assistant",
+      "timestamp_type": "NoneType"
+    },
+    {
+      "attachments_type": "list",
+      "content_type": "str",
+      "count": 15436,
+      "role": "assistant",
+      "timestamp_type": "str"
+    },
+    {
+      "attachments_type": "list",
+      "content_type": "str",
+      "count": 14493,
+      "role": "user",
+      "timestamp_type": "NoneType"
+    },
+    {
+      "attachments_type": "list",
+      "content_type": "str",
+      "count": 15436,
+      "role": "user",
+      "timestamp_type": "str"
+    }
+  ],
+  "violations": {
+    "turn.timestamp:NoneType": 28986
+  }
+}

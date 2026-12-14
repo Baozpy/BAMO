@@ -1,0 +1,283 @@
+{
+  "batch": 32,
+  "items": [
+    {
+      "answer": "Based on the provided conversation history and images, there is no mention or visual evidence of a cage on the bicycle's diagonal frame tube holding any object. The available information does not support answering this question. Therefore, the answer cannot be determined from the given context.",
+      "answer_sha256": "14dca84b50fedcf361bb6a93620bb07193b802b4590802025c2adc0d0ac66c45",
+      "item_id": "17384009a045ddf6ad92ecbf86ac1568e9d6edc5cf7dd2a6554656938c815f0b",
+      "question": "For historical image i001, what object is held in the cage on the bicycle’s diagonal frame tube?",
+      "reference_answer": "A water bottle.",
+      "scoring_key": [
+        "water bottle",
+        "drinking bottle",
+        "bottle"
+      ]
+    },
+    {
+      "answer": "Based on the historical conversation and the provided image **i001** (attachment 1), the brand name printed in the logo to the left of the descriptive paragraph is **Nabisco**.\n\nThe text in the image reads \"NABISCO\" inside a red oval logo.",
+      "answer_sha256": "8c3a3ad35ea0432280e0a9b5cedeb915acf58846f005a3f9251c394460c27dba",
+      "item_id": "1b633a11e7638de55feb9515d9e1f11ecd27bda23fac607286308fce443e1509",
+      "question": "For historical image i001, what brand name is printed in the logo to the left of the descriptive paragraph?",
+      "reference_answer": "Sunfeast.",
+      "scoring_key": [
+        "sunfeast",
+        "sun feast"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history and the available image attachments, there is **insufficient evidence** to answer this question.\n\nHere is the reasoning:\n1.  **Missing Image:** The evaluation question asks for details about **Image i003**. However, the only image attachment provided in the prompt is **attachment 1 = i004**. There is no image file corresponding to ID `i003`.\n2.  **Contradictory Description:** In the conversation dated June 25, 2024, the assistant describes Image i003 as \"ancient Roman ruins\" with a wall demonstrating \"a series of rectangular windows and arched niches.\" While this text mentions \"arched niches,\" it does not explicitly state the shape of the *tall recessed niches in the upper row* specifically, nor can we verify this description against an actual image since `i003` is missing.\n3.  **Irrelevant Image:** The provided image (`i004`) shows a Gothic cathedral (likely Wells Cathedral), which does not match the description of \"ancient Roman ruins\" given for `i003` in the text, nor does it appear to be the subject of the question regarding a ruined brick wall.\n\nTherefore, without access to the actual image `i003`, the specific shape of the niches cannot be determined.",
+      "answer_sha256": "827c30182128f8f4f614d790ec2edd72ade5ae05765b2e5fa34988db90d9dc3d",
+      "item_id": "2e0283b3e7a8aaafbd2a3c5b13a7f10507b21de0d6526dd897e590ec07f31450",
+      "question": "For historical image i003, what shape are the tall recessed niches in the upper row of the ruined brick wall?",
+      "reference_answer": "Rectangular.",
+      "scoring_key": [
+        "rectangular",
+        "rectangles",
+        "vertical rectangles"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 2 (i001)**, the ornamental scrollwork decorations located within the triangular pediments above the columns are **white**.\n\nThis white color contrasts with the salmon-pink or terracotta-colored facade of the building, making the intricate details stand out.",
+      "answer_sha256": "5f5c753b5bd8236717c70f9726f5520e92d9de0d9b4f1c4fc2eccda90aa50281",
+      "item_id": "3009f963956a8115bbdfa17c4b06a4929c15184b5449acadb5cec62de503b502",
+      "question": "For historical image i001, what color are the ornamental scrollwork decorations in the triangular pediments above the columns?",
+      "reference_answer": "White.",
+      "scoring_key": [
+        "white",
+        "off-white",
+        "cream white"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history and available attachments, there is no evidence to answer this question.\n\nThe historical conversation mentions \"Image2\" (which corresponds to attachment `i001` based on the context of the High Court of Karnataka discussion) in a turn dated March 26, 2026. However, the assistant's response describes the building's history and significance without mentioning specific architectural details like the color of ornamental scrollwork or pediments. Furthermore, the actual image file for `i001` is not included in the provided attachments (only `i002` and `i003` are available). Therefore, it is impossible to determine the color of the decorations from the given information.",
+      "answer_sha256": "de1e467b95414fa2894c8b52e5a167c04e9a427c5e143e46e3d10c9efb9a4030",
+      "item_id": "3b4a5351844423b342794d0f92b89f4726146cfaa6e7cf33dde4993ff4cc6709",
+      "question": "For historical image i001, what color are the ornamental scrollwork decorations in the triangular pediments above the columns?",
+      "reference_answer": "White.",
+      "scoring_key": [
+        "white",
+        "off-white",
+        "cream white"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1** (which corresponds to historical image ID **i002**), the painted figure is a woman whose head and gaze are turned slightly towards her left. From the viewer's perspective, she is looking toward the **left** side of the image.",
+      "answer_sha256": "10b0ae0e2b2bb7434198baa38b9ef11b2b20e4eb4d8d0c092df26424076cba89",
+      "item_id": "49554e0f1c1c1518f364e561e2d862132f24a15313334f3863a6154ab6ba4dc8",
+      "question": "For historical image i002, toward which side of the image is the painted figure looking?",
+      "reference_answer": "Left.",
+      "scoring_key": [
+        "left",
+        "viewer’s left"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i001)**, the main long station roof has a **triangular** cross-section.\n\nThe roof structure is an A-frame or gable design, characterized by two sloping sides that meet at a central ridge, forming a triangle when viewed from the end.",
+      "answer_sha256": "cfedcc6ee1a9618141da5308fe78e182d68c80586b4050b2c0432191edb3607a",
+      "item_id": "5debb3baee813c24837a023d44cfa98f4efe074b7bf1add4290e99b3324764c3",
+      "question": "For historical image i001, what shape is the cross-section of the main long station roof visible at its near end?",
+      "reference_answer": "Arched.",
+      "scoring_key": [
+        "arched"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence provided in **attachment 1 (i001)**, the brand name printed in the logo to the left of the descriptive paragraph is **Sunfeast**.\n\nThe image displays a page from an ITC Limited report featuring the \"Sunfeast\" logo prominently next to a text block describing the biscuit brand.",
+      "answer_sha256": "649aea6b024717c3222732306aff0063b52d65113cdc1506332aad42fd2da654",
+      "item_id": "6c80fc9ce44b287e1dd8292af2e47e0f9b15ea743b5818a0f6b3bd78096d8efa",
+      "question": "For historical image i001, what brand name is printed in the logo to the left of the descriptive paragraph?",
+      "reference_answer": "Sunfeast.",
+      "scoring_key": [
+        "sunfeast",
+        "sun feast"
+      ]
+    },
+    {
+      "answer": "Based on the conversation history provided, specifically the exchange on April 9, 2025, regarding **Image 3** (which corresponds to historical image ID **i001**), the animal (a chimpanzee) is described as being in an environment with specific enrichment items.\n\nThe assistant's response states: \"Firstly, the sturdy **logs and ropes** present in the image provide structural enrichment.\" It further mentions that the chimpanzee can engage in climbing these elements and that there is an \"**elevated platform**\" which offers a higher vantage point.\n\nTherefore, the animal is sitting on or interacting with **logs**, **ropes**, or an **elevated platform**.",
+      "answer_sha256": "d26fe7bd092994d881eff19f49e926c37b633cfc33944a6e88a542b740991d2e",
+      "item_id": "7003187541943b7f2202767ff5f1a8ae6dcb705a97cd4fd742e4026d386ad301",
+      "question": "For historical image i001, what is the animal sitting on?",
+      "reference_answer": "A horizontal wooden log.",
+      "scoring_key": [
+        "wooden log",
+        "wooden beam",
+        "wooden pole",
+        "wooden trunk"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history and available attachments, there is no evidence to answer this question.\n\nThe historical conversation mentions that Caroline took a picture of a bicycle parked by an old stone wall (image ID `i002`) on May 15, 2025. However, the actual image file for `i002` is not included in the available attachments. The only images provided are:\n-   **attachment 1 (`i004`):** A photo of three women in traditional attire.\n-   **attachment 2 (`i005`):** A photo of a group of people dancing outdoors.\n\nWithout access to image `i002`, it is impossible to determine the location of the basket on the bicycle.",
+      "answer_sha256": "22615c839d28da7ad83e606d081c02e38596840e223475bfae7210ead39f342b",
+      "item_id": "76ade127349b662f71a586482a2229fb25a8638b928278ed6ae4ea0adf882c1e",
+      "question": "For historical image i002, where is the basket mounted on the bicycle, at the front or the rear?",
+      "reference_answer": "At the front.",
+      "scoring_key": [
+        "front",
+        "front of the bicycle",
+        "handlebar area"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in historical image **i003**, the ornate raised trim (stucco work) surrounding the large central ceiling painting is **gold**.\n\nThe gilded details are clearly visible, creating a shimmering frame that contrasts with the painted frescoes within.",
+      "answer_sha256": "88f0747771eb6cabcbfc732a10e8f136cfd7505faf2c656609cee3b77804bdfc",
+      "item_id": "83803dcfa4a83c78963cf864096584efafac08b8d18abed44579502d26ea956b",
+      "question": "For historical image i003, what color is the ornate raised trim surrounding the large central ceiling painting?",
+      "reference_answer": "Gold.",
+      "scoring_key": [
+        "gold",
+        "golden",
+        "gilded",
+        "gold-colored"
+      ]
+    },
+    {
+      "answer": "Based on the conversation history and the provided images:\n\n1.  **Identify the Image:** The user is asking about \"historical image i002\". In the conversation dated **May 17, 2026**, Deborah asks a question referencing `image_ids` `[\"i002\", \"i003\"]`. The assistant's response describes the content of these images.\n    *   The assistant states: \"In Image1 [referring to i002 based on the order in the prompt], the primary symbol is the **Star of David**... It is constructed from **two interlocking triangles**...\"\n    *   Looking at the provided image attachments, **attachment 2 (i002)** shows a large sculpture of a Star of David.\n\n2.  **Analyze the Structure:** The Star of David (Magen David) is geometrically formed by two overlapping equilateral triangles. One triangle points upwards, and the other points downwards.\n\n3.  **Conclusion:** Therefore, there are **two** triangular frames that form the large star-shaped structure in image i002.\n\nAnswer: **2**",
+      "answer_sha256": "d083a7cf800015f26f614233e736bd7a1f9b124b10c7079f6b12c478f38ba4ec",
+      "item_id": "84cd995bd16d07fa7ddc68549bede17dfd208955e7aa3560292051fb826ca2be",
+      "question": "For historical image i002, how many triangular frames form the large star-shaped structure?",
+      "reference_answer": "Two.",
+      "scoring_key": [
+        "two",
+        "2"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history and the available image attachments, there is **insufficient evidence** to answer your question.\n\nHere is why:\n*   The historical conversation mentions \"Image2\" (which corresponds to `i001` in the JSON data) in a discussion about the **High Court of Karnataka**.\n*   However, the actual image file for `i001` is not included in the list of available attachments. The only attachment provided is `i003`, which is a document titled \"Missouri Food Donation Program.\"\n*   Without access to the visual content of `i001`, it is impossible to describe the color of any architectural details, such as ornamental scrollwork or pediments.",
+      "answer_sha256": "399fef569c24270efcb3277c1a34e486b7823591b7ce27bafabc94b3a951382b",
+      "item_id": "88bbe1321ed669a5556cf190eda963855bebdb25f8b5131f212bdd524f35f744",
+      "question": "For historical image i001, what color are the ornamental scrollwork decorations in the triangular pediments above the columns?",
+      "reference_answer": "White.",
+      "scoring_key": [
+        "white",
+        "off-white",
+        "cream white"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history, specifically the first turn where Caroline asks about \"Image1 and Image2,\" the assistant describes **Image2** as featuring a **\"woman\"** with **\"soft features\"** and an **\"elegant garment.\"** The assistant notes that the background creates an intimate atmosphere directing attention to her.\n\nHowever, the provided text **does not contain a description of the direction in which the figure in Image2 is looking.** The conversation focuses on the atmosphere, lighting, and general subject matter (a woman vs. a man in Image1), but does not specify the gaze or head orientation of the figure in Image2.\n\nTherefore, based strictly on the available evidence in the historical conversation, it is **insufficient** to determine which side the painted figure in Image2 is looking toward.",
+      "answer_sha256": "65a6341dc14bf64606db5d74ba425e5fed3c6baa043e98bb4f9315c27898a99a",
+      "item_id": "8a0c2cb25f09fde6715988d945383215cc4ae615394c2cac8fbb3942cf3c1a95",
+      "question": "For historical image i002, toward which side of the image is the painted figure looking?",
+      "reference_answer": "Left.",
+      "scoring_key": [
+        "left",
+        "viewer’s left"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence provided for historical image **i005**, there are **two** drumsticks resting on the drumhead in the lower-left foreground. They are crossed over each other.",
+      "answer_sha256": "4d76a36b04caf22408f8dc8bea52970def486982f3deaa686938cb472c4d09a1",
+      "item_id": "900a364745a5012b6aee3f2a46a8e7617943dea4182405a0bf391697f8f172f9",
+      "question": "For historical image i005, how many drumsticks are resting on the drumhead in the lower-left foreground?",
+      "reference_answer": "Two.",
+      "scoring_key": [
+        "two"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history and available attachments, there is no evidence to answer this question.\n\nThe conversation mentions an \"admission material\" associated with image ID `i003` in a message dated April 2, 2026. However, the only image attachments provided for analysis are:\n*   **attachment 1 (i001):** A portrait of a man in historical attire.\n*   **attachment 2 (i002):** A portrait of a woman in historical attire.\n\nThe image corresponding to `i003` is not included in the available attachments, so it is impossible to see or identify any printed checkboxes on it.",
+      "answer_sha256": "7dffa20205a9d3edf58e32e155890cab190ff6d07fc0c8444c2df6a7583f0cee",
+      "item_id": "9e7432410037cd7b1f44ab29650ecc9e0c3affb296f3c238920740bebc76c1c8",
+      "question": "For historical image i003, which printed checkbox is marked on the message slip?",
+      "reference_answer": "Telephoned.",
+      "scoring_key": [
+        "telephoned",
+        "telephone call"
+      ]
+    },
+    {
+      "answer": "Based on the provided images and conversation history, here is the answer:\n\nIn historical image **i001**, the chimpanzee is sitting on a thick, horizontal **wooden log** or beam. This log appears to be part of an enrichment structure in its enclosure, which also includes ropes and other wooden elements for climbing.",
+      "answer_sha256": "04b73b6919ad909a513974314217f313cde38b2ef4bf4723a7bab46814204aea",
+      "item_id": "a339f09822ede18d20baada14682ba36dab0d4e0cf9432ba401a136a09276e33",
+      "question": "For historical image i001, what is the animal sitting on?",
+      "reference_answer": "A horizontal wooden log.",
+      "scoring_key": [
+        "wooden log",
+        "wooden beam",
+        "wooden pole",
+        "wooden trunk"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence provided in **Image 2** (which corresponds to historical image ID **i003**), the page number printed in the upper-right corner is **14**.",
+      "answer_sha256": "6ba7f378345dfdd8d14900dd62b07be936ec32df6b8f9bab4705e820c7b5f622",
+      "item_id": "bcb309bb8f5b22700136573a73cb0dc3d43278d6da15455e49004931b7e73300",
+      "question": "For historical image i003, what page number is printed in the upper-right corner of the scanned page?",
+      "reference_answer": "8.",
+      "scoring_key": [
+        "8",
+        "eight",
+        "page 8"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence provided in **attachment 1 (i001)**, which corresponds to the item described as a red shoulder bag with floral details:\n\nThere is **one** large decorative fabric flower attached to the front of the bag. It is positioned prominently on the left side of the bag's flap.",
+      "answer_sha256": "2a4dc594de270ac1a49b0a2971d936d19b6dabe3fd8997ff634435852e3859d7",
+      "item_id": "cdbb7490c914674ebe88e50a0ce5a8716c8dd639a637352cf2e188dda66e8881",
+      "question": "For historical image i002, how many large decorative fabric flowers are attached to the front of the shoulder bag?",
+      "reference_answer": "Five.",
+      "scoring_key": [
+        "five"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence from historical image **i002**, the main stripes on the seated person's shirt run **vertically**.\n\nThe individual is wearing a dark-colored shirt with thin, light-colored (likely white or silver) vertical stripes.",
+      "answer_sha256": "32745ce4e4213ce6cd5a70a9f34c104e8926bdffbc9ab09161380f708bfd5123",
+      "item_id": "d7a3d08cbde3c553dd9517d29f3dbaa6dbb70b703ffb945dbe62a110c613421a",
+      "question": "For historical image i002, in which direction do the main stripes on the seated person’s shirt run?",
+      "reference_answer": "Vertically.",
+      "scoring_key": [
+        "vertical",
+        "up and down",
+        "lengthwise"
+      ]
+    },
+    {
+      "answer": "Based on the historical image **i001** (attachment 1), there are **3** upright snack bags displayed in the upper product photograph. They are arranged side-by-side with different colored packaging (red, green, and blue).",
+      "answer_sha256": "e90ca1f437126606ea25b1e2f3ce5ca87f2edd287b0a2fc79f6cfa0cc9500d11",
+      "item_id": "de2d550ffaba4d417be7e739cef88c145325a011fb69921e8a5d6172aeaf2d11",
+      "question": "For historical image i001, how many upright snack bags are displayed in the upper product photograph?",
+      "reference_answer": "Four.",
+      "scoring_key": [
+        "four",
+        "4"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in Image 1 (i001), the large pale emblem on the painted figure's chest is shaped like a **cross** (specifically resembling a Maltese cross or a similar heraldic cross). It appears to be part of a sash or order of chivalry worn over the armor.",
+      "answer_sha256": "904cb79bf2f3283d569e511ef5b5bf990272700a4361c0c39012593fe26a8a9e",
+      "item_id": "e144dbca1bb69ed93c3c4e9a3e7e99c6ddfb2f2b47f731ff2f218c439ca06e01",
+      "question": "For historical image i001, what shape is the large pale emblem on the painted figure’s chest?",
+      "reference_answer": "A cross.",
+      "scoring_key": [
+        "cross",
+        "cross-shaped emblem"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history and images, there is no mention or visual evidence of a \"cage\" on the bicycle's diagonal frame tube in historical image `i001`. The available information does not contain details about such an object. Therefore, it is not possible to answer what object is held in the cage based on the given context.",
+      "answer_sha256": "c7c18366739eda33caf50c4a4d7b0ca8f8e09ecfcc4170634d0c6715f246506d",
+      "item_id": "e58bebd072f4840a099d39111135562ff1268668c49c8d6254be73cb38207351",
+      "question": "For historical image i001, what object is held in the cage on the bicycle’s diagonal frame tube?",
+      "reference_answer": "A water bottle.",
+      "scoring_key": [
+        "water bottle",
+        "drinking bottle",
+        "bottle"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence provided in **attachment 2 (i003)**, which corresponds to the historical image ID **i002** mentioned in your question:\n\nThere is **1** large decorative fabric flower attached to the front of the shoulder bag. It is a prominent red flower located on the left side of the bag's flap.",
+      "answer_sha256": "9de725d96e64f4df4c10b73f0a4622a32bcdd71f0aa38143e03532f2ba2574d3",
+      "item_id": "f018323592699ca02e4667e59b4d58db6c5be3694ade75f81b8db3b8d86d841d",
+      "question": "For historical image i002, how many large decorative fabric flowers are attached to the front of the shoulder bag?",
+      "reference_answer": "Five.",
+      "scoring_key": [
+        "five"
+      ]
+    }
+  ],
+  "plan_sha256": "28566205b03f41767aa082321ffa6260acbb553d60af936c3af88de86fa66d17",
+  "protocol": "bamo-step28-support-execution-v1",
+  "rubric": "Judge only the requested atomic visual fact. Accept semantic equivalents and correct paraphrases; incorrect, contradicted, absent or explicitly insufficient answers are no; genuinely ambiguous answers are uncertain. Keys are semantic guides, not substring matching."
+}

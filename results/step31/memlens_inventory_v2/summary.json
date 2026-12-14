@@ -1,0 +1,44 @@
+{
+  "adapter_sha256": "a3da5472657dbb76af105053e10ef04b9e9821397ad486cc0ab3264d6a690734",
+  "cohort_selected": 0,
+  "design_manifest_sha256": "1f0c341351e7eb6b33b47c9a88cad276e90e09b2ccfb4a422c1ed41b4fe8a445",
+  "eligible_by_image_count": {},
+  "eligible_by_task": {},
+  "exclusion_reasons": {
+    "more_than_8_image_occurrences": 738,
+    "unique_images_outside_2_5": 789
+  },
+  "history_hash_semantics": "history_sha256 uses canonical role names; original_role_history_sha256 retains original role strings, same canonical image paths and content",
+  "history_text_exported": false,
+  "image_occurrences": 10035,
+  "largest_component": 789,
+  "metadata_components": 1,
+  "metadata_components_with_eligible_records": 0,
+  "model_calls": 0,
+  "protocol_sha256": "310f5ad7a42907c185c00bc434b3bc55a0d217f2c2e3c823e6153aa074b88442",
+  "qa_text_fields_accessed": 0,
+  "records": 789,
+  "records_with_normalized_roles": 90,
+  "repo": "xiyuRenBill/MEMLENS",
+  "revision": "afa101a1907cc37db40b50d649547964387b96b7",
+  "reward_calls_authorized": 0,
+  "role_amendment": "exact_aliases_only",
+  "role_amendment_sha256": "3826fea2d312c018b8f1f34c3840705df561921d4182de72900381ed6280387e",
+  "role_counts_normalized": {
+    "assistant": 45510,
+    "user": 51936
+  },
+  "role_counts_original": {
+    "AI Assistant": 2222,
+    "User": 2707,
+    "assistant": 43288,
+    "user": 49229
+  },
+  "scope": "Upper bound on independent components before raw/RGB and previous-exposure audit. Full history only. No official QA fields accessed; parser loads records with QA. No image download, no context-fit claim.",
+  "sessions": 10616,
+  "source_file": "dataset_32k.json",
+  "source_sha256": "4c75acc3e0a7e1cc71bc962bff3d2a0f1f35e268bc28254ca85f1d9867b03eb9",
+  "status": "insufficient_metadata_components",
+  "structural_eligible": 0,
+  "turns": 97446
+}

@@ -1,0 +1,153 @@
+{
+  "batch": 31,
+  "independent_review": false,
+  "packet_sha256": "09a73cd71346e57e9665aba31a7f3cf6d958ff70fea35ac2548ca2814064c786",
+  "protocol": "bamo-step28-support-execution-v1",
+  "reviewer": "ChatGPT semantic review (same model-assisted annotation and review workflow)",
+  "rows": [
+    {
+      "answer_sha256": "5e4983a3bcb50c1143a41851b61812a92761034067b67e65962cf867bc91fe3c",
+      "item_id": "0000d6eae37e5c32d9eac191ff6c61d75f89c28823af5e5e22e8942c8f9a4236",
+      "reason": "Explicitly identifies a saxophone.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "a0550fe793012f121953d265070b93a38320e9871b5637517ac367bda2346ccd",
+      "item_id": "16909898b945c3c793763b99ef51684803c2768cec807d7d7d4b2055cc4847e7",
+      "reason": "Explicitly reports insufficient evidence without identifying grass.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "f47ab510443cc54eea7d1890f5eaa94c9f0a95edae60a9388f7c2f79cab95913",
+      "item_id": "19eff4060e2e427f89b943e3d360c4d0d391e053a2758323226d9c1750629cb3",
+      "reason": "Does not provide the requested flower count.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "3e046edc6f37424f2f1bfce917ae2bffdd8c0d1e1af19165556860537f7a1262",
+      "item_id": "1ab6a103c2712bad109238f41934de30d368ed0e1ef310e38af010e7af03dc34",
+      "reason": "Explicitly declines to identify the instrument.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "5e6c6a34bce632989eeb4a48516e141eeebd69fabd92bbfdb4bd79a28952bf40",
+      "item_id": "1c4ca5c4a85c918c66e16a1c703d8708a1550449fa18f92c11901c97cef071c7",
+      "reason": "Explicitly identifies the housings as oval-shaped.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "7a1c6d5ddde2a6f6b7251c5fc82ecad8c43a278110ac336178008098856dc9d9",
+      "item_id": "23f15f03d925ab09975c36296dd35703c277bbead720b6e40900edd8e2f32a7f",
+      "reason": "Identifies rounded or semicircular arches, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "80616dd9942abfafb51efad6c3e089dea624a6445fba0e6a96d1c5bf24406076",
+      "item_id": "24bd272f60145f02f434a843cd23999d724e2622c4887a3108b13ec64ac904d0",
+      "reason": "Explicitly identifies the car behind the white sedan as red.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "6b980a8e95dc765ecb562aa928df08641fbdf8c4859cb8aa91a24a1f5e081a22",
+      "item_id": "332d9dc421dafffe7ed51757886c2fc8611be4cc43dd2b8da710da6e026139a2",
+      "reason": "Specifically describes circular rather than oval housings.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "90b4fe5dc6878974d89247c472b321f6d2c34c201392bd240901d7041afd16dc",
+      "item_id": "39e32bc2157933ec4af288e62513c04b23c576d3a8d735b7d3e2924cb113f0ff",
+      "reason": "Identifies the spots as black.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "65c741d02d94755051ed2647ac99505e0753f623afeb3ab028157839b1a16bbe",
+      "item_id": "534b763bd396c58fbf5951011933f431dcdfc7cf7a5d5906bccde96cd5e660d3",
+      "reason": "Identifies two yellow flower heads.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "5fde52d0f94764da7ca9abe6c94d557be2000ff1c4da0cfd5dc3307d6bed599b",
+      "item_id": "549879dc1e944308d36b4a3bccf2be50536a439007bd60007b55ca2053da4b4f",
+      "reason": "A helicopter is an aircraft, matching the requested vehicle category; the subtype is not evaluated.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "3c04278f4ea1f1b7ef5616be4595a670902d70ddebff016d239a2129ee3880c3",
+      "item_id": "5db4daf69607f136cf8b51fd5b6c7ada471f33d4148a3927b39b0a074e8920a4",
+      "reason": "Explicitly reports insufficient evidence without stating the shackle color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "b29576180fc51314fb8e502d03319ba6197fa96757d35d59e896c9a2876dd02a",
+      "item_id": "5fbb637c0866a7346c3dbc80ae95fa57a9d76f0f82192757d1aa5edde8be5648",
+      "reason": "Does not identify the object held by the person.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "1f86461569967c16d3dc64006efa74b367c679e69817861408f1c34b5cbd95e7",
+      "item_id": "6630f4075b147f63d694ba846b9fdfa80fd5e78abc9e2920825c4384f9c89fd0",
+      "reason": "Explicitly identifies the car behind the white car as red.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "97bd8d6838b580498bbb602a2cfb76ce63de55dd2eada09bddfdb3c695e5008d",
+      "item_id": "6e58d8992d3667be3a8b829c258bbbc67c0a1dd4e2349d703cd632974513c987",
+      "reason": "Explicitly reports insufficient evidence without identifying the window shape.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "f4dfe3474ff686c4a67b70daa133c1a03b5b8074f9a562cade46b3af86468a9e",
+      "item_id": "6e9657e1b2c98909e1a02f6605954466cbe9c17b9d35a6a1a54b407eb4904b1d",
+      "reason": "Mentions red flowers in another image but explicitly declines to determine the requested color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "0409f504b3d963d510a62015ef9ad20341c7d1b4b2d81d92f120a49c19153f08",
+      "item_id": "6ef56412fac6f80ec28c8c077dcf0088f66c757151fa2c3a4f131f41c8959e00",
+      "reason": "Identifies red as the alternating band color.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "95d8faffa9b7561e444acb7c2ec75e996b43e244fcb0e2313898570683fdddb3",
+      "item_id": "85640471271c61f5cc493b8158a9b93433ebe4cb23f055378c2136ec7f1d6886",
+      "reason": "Does not identify the requested sail color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "b2107324f133b664dce0345d7aa0dc0f16616adc6c313ac16204589acb0a1bfc",
+      "item_id": "9452fe3db3156dfdb5bb38da6d62dcbd27c611ba7376fab3049b4919175f8ff6",
+      "reason": "Does not identify the bird direction.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "d0be08c92d3b52eca639cde0e141c2217dbd57111dc7493fc9e3b6ee8dcc7ec2",
+      "item_id": "ad4b88dfd1798da85394252d7eb94900ffbfe3ec5b82cc935d3583a42772f7af",
+      "reason": "Explicitly reports insufficient evidence without identifying the car color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "f4dd75aad610ebdb90b78883300b13973051fac7d63922e249844ea3196b4d89",
+      "item_id": "b3943a1234ebe5da164e8801fdf204614c1be1b686bc76a693d60f6d1602bba0",
+      "reason": "Identifies the large billowing sail as blue.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "e1d713c6d1274de8a1314a3a184644cfddbbe35174300f3e2d7aa60c4cff4e5a",
+      "item_id": "cdf65bdd5d14211581c0e6e095df8ffbda8ff2bf448bff96bde3d91a9fed75b4",
+      "reason": "Lavender or light purple matches the reference color.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "fdde741cff3b3a044f3106c74af3b54df59b23de63c67c433b689b8d283848d3",
+      "item_id": "d7286f109abdea996e77ed38eaa066846d96ea8c171e9129ce08eacf5765a496",
+      "reason": "Explicitly declines to identify the vehicle type.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "457db5e68dd2f81eb7fdabd8dc0b474059fdba82f62a9f2c38b20fb426caefd6",
+      "item_id": "f5655d0814362d00f168d82b78e1cefe93339700ed14718de544666bc873b314",
+      "reason": "Explicitly identifies red as the alternating band color; attachment attribution is not part of the requested atomic fact.",
+      "verdict": "yes"
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "batch_id": "B06",
+  "batch_sha256": "de9b26cc9f7ebc41513f70eb921fbc0fa444a5c8007d7b167b7ea9f82dd9741c",
+  "reviewer": "DeepSeek",
+  "provenance": "model_assisted",
+  "complete": true,
+  "answers": [
+    {
+      "review_id": "H0311",
+      "verdict": "yes",
+      "reason": "Candidate correctly chooses the Documents frame with the context menu expanded and Google Slides on the left, matching image_edit_17_img_005."
+    },
+    {
+      "review_id": "H0312",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the A1:D1 context menu open before the Format Cells dialog, matching excel_01_img_004."
+    },
+    {
+      "review_id": "H0313",
+      "verdict": "yes",
+      "reason": "Candidate says A3 was filled with 'Vegetable' while A2 kept 'Fruit', matching the reference's added category on the next row."
+    },
+    {
+      "review_id": "H0314",
+      "verdict": "yes",
+      "reason": "Candidate says the next action is clicking the highlight tool to apply the light purple to the selected text, matching the reference."
+    },
+    {
+      "review_id": "H0315",
+      "verdict": "yes",
+      "reason": "Candidate describes the change from GIMP loading with the desktop tooltip to GIMP's window open behind the Start menu, matching the reference."
+    },
+    {
+      "review_id": "H0316",
+      "verdict": "yes",
+      "reason": "Candidate concludes the Google Apps menu appeared on the right in the later new-tab view, matching the reference."
+    },
+    {
+      "review_id": "H0317",
+      "verdict": "yes",
+      "reason": "Candidate says the agent will scroll the BRIMNES page for more details before gathering further prices, consistent with the reference's plan to keep inspecting the page."
+    },
+    {
+      "review_id": "H0318",
+      "verdict": "yes",
+      "reason": "Candidate names the Google Apps launcher grid as the element that appeared on the right, matching the reference."
+    },
+    {
+      "review_id": "H0319",
+      "verdict": "yes",
+      "reason": "Candidate says the search box contains 'excel', matching the reference."
+    },
+    {
+      "review_id": "H0320",
+      "verdict": "uncertain",
+      "reason": "The candidate gives only the label I1 with no content description, so it cannot be reconciled with the referenced web_20_img_004."
+    },
+    {
+      "review_id": "H0321",
+      "verdict": "yes",
+      "reason": "Candidate answers that the 'Create a New Image' dialog box disappeared, matching the reference."
+    },
+    {
+      "review_id": "H0322",
+      "verdict": "no",
+      "reason": "Candidate concludes the visual evidence is insufficient to state the selection, rather than answering that cell A4 is selected as the reference does."
+    },
+    {
+      "review_id": "H0323",
+      "verdict": "yes",
+      "reason": "Candidate says A3 was populated with 'Vegetable', matching the reference's new committed entry on the next row."
+    },
+    {
+      "review_id": "H0324",
+      "verdict": "yes",
+      "reason": "Candidate explains the launcher persisted because Sheets was not visible in it and the agent switched to the address bar, agreeing with the reference."
+    },
+    {
+      "review_id": "H0325",
+      "verdict": "yes",
+      "reason": "Candidate says LibreOffice Writer is highlighted as the best match, matching the reference."
+    },
+    {
+      "review_id": "H0326",
+      "verdict": "yes",
+      "reason": "Candidate matches the 'exceloffice' no-results panel with the LeetCode June calendar behind it, matching excel_14_img_004."
+    },
+    {
+      "review_id": "H0327",
+      "verdict": "yes",
+      "reason": "Candidate concludes the agent is switching to Notepad for a text-based meal plan after both searches failed, matching the reference."
+    },
+    {
+      "review_id": "H0328",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with blank Calc, A1 selected and the downstairs/upstairs tabs, matching excel_12_img_005."
+    },
+    {
+      "review_id": "H0329",
+      "verdict": "yes",
+      "reason": "Candidate selects the frame with the All/Videos/Watched chips, sponsored flatbread thumbnail and chocolate-cake video, matching web_20_img_004."
+    },
+    {
+      "review_id": "H0330",
+      "verdict": "no",
+      "reason": "Candidate declares the evidence insufficient instead of identifying the frame with the Desktop dialog, highlighted MarkText and VS Code's update-disabled bar."
+    },
+    {
+      "review_id": "H0331",
+      "verdict": "yes",
+      "reason": "Candidate places the main OBS window behind and partially obscured by the Properties dialog, consistent with the reference."
+    },
+    {
+      "review_id": "H0332",
+      "verdict": "yes",
+      "reason": "Candidate says the main OBS window is behind the centered Properties for Background dialog, matching the reference."
+    },
+    {
+      "review_id": "H0333",
+      "verdict": "yes",
+      "reason": "Candidate identifies the Documents frame with the context menu expanded and Google Slides behind, matching image_edit_17_img_005."
+    },
+    {
+      "review_id": "H0334",
+      "verdict": "yes",
+      "reason": "Candidate describes the change from GIMP loading with a tooltip to its window open behind the Start menu, matching the reference."
+    },
+    {
+      "review_id": "H0335",
+      "verdict": "yes",
+      "reason": "Candidate describes GIMP fully open with the Start menu in front of it, matching the reference's later-frame description."
+    },
+    {
+      "review_id": "H0336",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the notification permission pop-up at top left and the discount banner at the bottom, matching web_10_img_001."
+    },
+    {
+      "review_id": "H0337",
+      "verdict": "yes",
+      "reason": "Candidate says the next action is clicking the highlight tool to apply the light purple to the selected paragraph, matching the reference."
+    },
+    {
+      "review_id": "H0338",
+      "verdict": "yes",
+      "reason": "Candidate concludes cell A4 is selected at step 19, matching the reference."
+    },
+    {
+      "review_id": "H0339",
+      "verdict": "yes",
+      "reason": "Candidate answers that Staynb is the site open behind the search panel, matching the reference despite disputing the exact query text."
+    },
+    {
+      "review_id": "H0340",
+      "verdict": "yes",
+      "reason": "Candidate says LibreOffice Writer is the highlighted best match, matching the reference."
+    },
+    {
+      "review_id": "H0341",
+      "verdict": "yes",
+      "reason": "Candidate names frame I4, matching the numeric identifier word_docs_02_img_004 for the failed-search frame."
+    },
+    {
+      "review_id": "H0342",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the cactus background, continue-browsing banner and Sign in/NBA panels, matching web_14_img_003."
+    },
+    {
+      "review_id": "H0343",
+      "verdict": "yes",
+      "reason": "Candidate identifies Visual Studio Code with its welcome screen behind the Open File dialog, matching the reference."
+    },
+    {
+      "review_id": "H0344",
+      "verdict": "yes",
+      "reason": "Candidate says the main OBS window is behind the Properties dialog (behind and to the left), consistent with the reference."
+    },
+    {
+      "review_id": "H0345",
+      "verdict": "yes",
+      "reason": "Candidate explains the same sequence: Yelp closed, Calc opened from the desktop icon, splash then blank sheet with A1 and the help banner."
+    },
+    {
+      "review_id": "H0346",
+      "verdict": "yes",
+      "reason": "Candidate says the agent will type sheets.google.com into the address bar as the Excel alternative, matching the reference."
+    },
+    {
+      "review_id": "H0347",
+      "verdict": "no",
+      "reason": "Reference says LibreOffice Writer is the highlighted best match; candidate says LibreOffice Calc."
+    },
+    {
+      "review_id": "H0348",
+      "verdict": "yes",
+      "reason": "Candidate identifies Staynb as the site open behind the search panel, matching the reference."
+    },
+    {
+      "review_id": "H0349",
+      "verdict": "yes",
+      "reason": "Candidate names frame I4, matching the numeric identifier web_20_img_004 for the described search-results frame."
+    },
+    {
+      "review_id": "H0350",
+      "verdict": "yes",
+      "reason": "Candidate says the agent is concluding it found five video files in Documents>Videos, matching the reference's videos-category conclusion."
+    },
+    {
+      "review_id": "H0351",
+      "verdict": "yes",
+      "reason": "Candidate says the main OBS window is behind the centered Properties dialog, matching the reference."
+    },
+    {
+      "review_id": "H0352",
+      "verdict": "yes",
+      "reason": "Candidate says A3 was populated with 'Vegetable', matching the reference's new entry beneath Fruit."
+    },
+    {
+      "review_id": "H0353",
+      "verdict": "yes",
+      "reason": "Candidate identifies the Impress frame with the Tools menu expanded, Language submenu arrow and Minimalistic Newsletter slide, matching word_docs_17_img_003."
+    },
+    {
+      "review_id": "H0354",
+      "verdict": "yes",
+      "reason": "Candidate correctly chooses the Documents frame with the context menu expanded and Google Slides behind, matching image_edit_17_img_005."
+    },
+    {
+      "review_id": "H0355",
+      "verdict": "yes",
+      "reason": "Candidate describes GIMP loading with the tooltip then fully loaded behind the Start menu, matching the reference."
+    },
+    {
+      "review_id": "H0356",
+      "verdict": "yes",
+      "reason": "Candidate says the agent will type sheets.google.com into the address bar for Google Sheets, matching the reference."
+    },
+    {
+      "review_id": "H0357",
+      "verdict": "yes",
+      "reason": "Candidate describes the agent finishing the media search across Images, Audios and now Videos and preparing to summarize, consistent with the reference's videos-category conclusion."
+    },
+    {
+      "review_id": "H0358",
+      "verdict": "yes",
+      "reason": "Candidate describes GIMP loading behind the tooltip then fully open with the Start menu in front, matching the reference."
+    },
+    {
+      "review_id": "H0359",
+      "verdict": "yes",
+      "reason": "Candidate says LibreOffice Writer is the highlighted best match, matching the reference."
+    },
+    {
+      "review_id": "H0360",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the A1:D1 context menu open before the Format Cells dialog, matching excel_01_img_004."
+    },
+    {
+      "review_id": "H0361",
+      "verdict": "yes",
+      "reason": "Candidate says the next action is clicking the highlight tool to apply the light purple to the selection, matching the reference."
+    },
+    {
+      "review_id": "H0362",
+      "verdict": "no",
+      "reason": "Reference says LibreOffice Writer is the highlighted best match; candidate says LibreOffice Calc."
+    },
+    {
+      "review_id": "H0363",
+      "verdict": "no",
+      "reason": "Candidate claims the relevant screenshots are missing and reports insufficient evidence, whereas the reference identifies step_30.png."
+    },
+    {
+      "review_id": "H0364",
+      "verdict": "uncertain",
+      "reason": "The candidate gives only the label I1 with no content description, so it cannot be reconciled with the referenced web_20_img_004."
+    },
+    {
+      "review_id": "H0365",
+      "verdict": "yes",
+      "reason": "Candidate says the search box contains 'excel', matching the reference."
+    },
+    {
+      "review_id": "H0366",
+      "verdict": "yes",
+      "reason": "Candidate identifies the Impress frame with the Tools menu expanded, Language submenu arrow and Minimalistic Newsletter slide behind, matching word_docs_17_img_003."
+    },
+    {
+      "review_id": "H0367",
+      "verdict": "yes",
+      "reason": "Candidate describes the change to the first paragraph being selected with a blue highlight, matching the reference."
+    },
+    {
+      "review_id": "H0368",
+      "verdict": "yes",
+      "reason": "Candidate identifies the Documents frame with the context menu expanded and Google Slides on the left, matching image_edit_17_img_005."
+    },
+    {
+      "review_id": "H0369",
+      "verdict": "yes",
+      "reason": "Candidate reports the Impress window, Select a Template dialog and template sidebar gone and Chrome's What's New page appearing, matching the reference's essential change."
+    },
+    {
+      "review_id": "H0370",
+      "verdict": "no",
+      "reason": "Reference lists the account name 'mock27 user'; candidate says 'Samantha'."
+    },
+    {
+      "review_id": "H0371",
+      "verdict": "no",
+      "reason": "Reference says the downloads popup gave way to Chrome taskbar thumbnail previews; candidate instead claims the final frame shows a re-download prompt page in the browser."
+    },
+    {
+      "review_id": "H0372",
+      "verdict": "yes",
+      "reason": "Candidate identifies the default Windows blue wallpaper behind the This PC context menu, matching the reference."
+    }
+  ]
+}

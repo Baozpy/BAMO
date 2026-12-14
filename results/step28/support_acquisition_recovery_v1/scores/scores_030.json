@@ -1,0 +1,135 @@
+{
+  "batch": 30,
+  "independent_review": false,
+  "packet_sha256": "0c1ae7759319d03b14c34d5a10fb31f9763d6308caeb1ee522b611218cd74fb0",
+  "protocol": "bamo-step28-support-execution-v1",
+  "reviewer": "ChatGPT semantic review (same model-assisted annotation and review workflow)",
+  "rows": [
+    {
+      "answer_sha256": "3ade98cfcf3f780a7b015a389ffbdf725190ceab2fa0d63f6400cd8833603f70",
+      "item_id": "022da07891a6fc8189aa4577edd233c8714455e7962dcee55909341a52b17dce",
+      "reason": "Correctly identifies two upholstered chairs.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "386beae65bc2686e13909ee3d5a2860aae0e419f9b362cb13265c0dc9a2360b8",
+      "item_id": "03f634bc4a882247eb02f70a49fffe417ec7136b55e5a712fe88a415b42f360d",
+      "reason": "Correctly identifies the emblem as a cross.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "43d57dfa449b19b0a74e41631fda28c8939bd16b3e8aa5c058499195afd62070",
+      "item_id": "0d901ca3c4f4ea32ae4f2e7b55f7afa0b6edddf93084960d4d184f608be72cde",
+      "reason": "States red rather than green.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "af7950d24db8fbd2c64b387e007983757a892876203b9db6945ce4393d70c838",
+      "item_id": "15dd3e18f6e4c73067a1fbca1e60e76801a45e035fa82e361cc6a1efdf847a92",
+      "reason": "Sails and shells are accepted equivalent shapes.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "412c8c39bfacf2794f7cf7d37315f497352f2b97950b096a3548055c86628005",
+      "item_id": "22e8e3911aa297b792690f522ff58c41abb84103be2b279172a4d36cc5f32f8d",
+      "reason": "Correctly identifies the bottle color as blue.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "9c9d09c93752eaff477555bc6e28886d99f767b2571b3da6c4b9653f21b9bba0",
+      "item_id": "2ead6d6567de2adfb914f3470e869b1ec79eab47da4c078b76e8cc9732b3c013",
+      "reason": "Pointed or acute tips match the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "eb15b26a70945be11acb5504a5a167a62a3c342474f35b8934afae7c5fd58ca1",
+      "item_id": "4e4fcafaed298447c5e301a519012c41ad01c16a5e0ad5acc854b7eba18010de",
+      "reason": "Explicitly insufficient evidence; does not provide the requested count.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "ecf41d308a464cca0a7543a4f8999cb86116e87e2aaabb47a38aaa149999264a",
+      "item_id": "4f6c496ae25bcf16afa32a7358cd5aee9e1303d8a05865dcde4067240719b62f",
+      "reason": "Correctly identifies rectangular niches.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "913b108e71c10a07ab84dd4358e2fcfaf115b0c08c1397986e9d227b3a59bf3d",
+      "item_id": "57e8f60635481384d9b1756a611080612cb2ed08b2215cf512caee69c8948b13",
+      "reason": "Explicitly insufficient evidence; does not identify the marked checkbox.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "0e3664c50f9a3bd1bd952d646f431bcee207330c8e23431cdfc27165b7abb385",
+      "item_id": "77c1829ce751f2ff1962d5bec1c648e1add83006453d7923bfa1633a6c8889ae",
+      "reason": "The explicit final answer is logs, which identifies the requested wooden support; the question does not require its orientation.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "e557b87af5cf2f0bd4db46216ec1fd10fb04061c617e389f0f770400e2575c1d",
+      "item_id": "82a86140420ad59db4d7d65acf9a3700c82a0a1a1d4995ab00465c1e2f30576d",
+      "reason": "Gold or golden-yellow matches the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "e1455a4772fef668c10aa24b564f023d2ecd43bc636aad8553541e277e949b09",
+      "item_id": "8fb2aea5da46631bfbd726938a2bd82cfcc9c7840bfe3b3afc7d2ecab893d433",
+      "reason": "Explicitly insufficient evidence; does not identify the boot color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "7340cae7c46b981964b7679613b2e1a6305f790b280b8ba1298f165f11eb91ec",
+      "item_id": "96e32204220d2e3e127a67b46b7b5004e06d2366f31d55449dfb6d7e25ac35e7",
+      "reason": "Lists logs, ropes, and an elevated platform as unresolved alternatives without identifying which supports the animal; consistent with the analogous Batch 013 judgment.",
+      "verdict": "uncertain"
+    },
+    {
+      "answer_sha256": "b73528821ef4551c23ca10efde9409651a22d1144bc7e7f5d0863f637b2520d3",
+      "item_id": "a49c05f06d62745392c97bff5466d3f60517c1c84319e0843e19f2239671f7b6",
+      "reason": "Identifies a six-pointed star rather than a triangular opening.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "73985720931f8706d3b23787e4e78c16ccf53420450a7f642e9185b5d8963bf5",
+      "item_id": "a7eb22f16243ea58afa5e0c96ae7c6de901b8f46d2ed51d4ada343bb534cc85f",
+      "reason": "States white rather than yellow.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "67ab87eabab14bab6932ef0bff36ae7587047683e8b8a66bbff9ce1271ccd22e",
+      "item_id": "cd603f44159cc4a47907cda96e6a07e2fde3a2a18eb4fb300de5b6af9ebd962d",
+      "reason": "Explicitly identifies the left side of the image.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "5d53e379ed691ffdc26cc023d53c3b274af67413983807bf04ebe02d782a3941",
+      "item_id": "da640a436a84dfa1ca8bb8cf1451929e151930a975b806e02689987f323a6fba",
+      "reason": "Does not provide the stripe direction.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "5d918a5ba4573b494f64f13ddce15ba7eb295e25aa929d56a39b9a4a6b5a1bb1",
+      "item_id": "deb95e4ccd117a9559256d29807a46fe72ca6b67f9ff4ee8850d4015bbcacdc7",
+      "reason": "Does not identify the requested product label.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "3c258277a65eb14213fbfc84634455305adab75a5bcd508b62ee799c9babfd14",
+      "item_id": "e7e2e39006b421fdb7dd41850328a80ac84e54c23bc364bbdb7da4f3618ab76d",
+      "reason": "Organic Flour is not the requested Atta Multigrains label.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "7c6e3913c84d3d65c72053256020b1750d672eabed5fc615fb530bf4613606a5",
+      "item_id": "f29029d3ce2627c4e31213d5ca1037041ada1a54f0186fae16a68a3a6a587b97",
+      "reason": "Explicitly insufficient evidence; does not provide the requested count.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "f17b2cd101b4f4e71f242c917b03ef473b2a9a678ec54515749b0daf448febdf",
+      "item_id": "f495af4e2f0de010a6e029f4c85caeebed23f919a3af54c00c22c00d9978ad18",
+      "reason": "Correctly identifies an oar; paddle is also accepted.",
+      "verdict": "yes"
+    }
+  ]
+}

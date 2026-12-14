@@ -1,0 +1,319 @@
+{
+  "batch_id": "B02",
+  "batch_sha256": "262c6abd10647660d8e59cf91b24e80b8bd63c6bbb7f2ac7d23572d516de0a0a",
+  "reviewer": "DeepSeek",
+  "provenance": "model_assisted",
+  "complete": true,
+  "answers": [
+    {
+      "review_id": "H0063",
+      "verdict": "yes",
+      "reason": "Candidate says the next step is to click the highlight tool/dropdown to apply the light purple to the already selected paragraph, agreeing with the reference's application click."
+    },
+    {
+      "review_id": "H0064",
+      "verdict": "yes",
+      "reason": "Candidate says the agent is concluding it found five video files in Documents/Videos, which matches the reference's conclusion that the videos category was found."
+    },
+    {
+      "review_id": "H0065",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with fully loaded Calc, A1 selected and the 'Help us make LibreOffice even better!' banner, matching excel_06_img_003."
+    },
+    {
+      "review_id": "H0066",
+      "verdict": "yes",
+      "reason": "Candidate describes the change from no selection to the first paragraph being selected with a blue highlight, matching the reference."
+    },
+    {
+      "review_id": "H0067",
+      "verdict": "uncertain",
+      "reason": "The candidate gives only the label I3 with no content description, and it cannot be mapped reliably to the referenced step_30.png."
+    },
+    {
+      "review_id": "H0068",
+      "verdict": "yes",
+      "reason": "Candidate selects the frame with the Tools menu expanded, Language showing a submenu arrow and the Minimalistic Newsletter slide behind, matching word_docs_17_img_003."
+    },
+    {
+      "review_id": "H0069",
+      "verdict": "yes",
+      "reason": "Candidate gives the same account: Yelp closed, Calc opened from the desktop icon, splash during loading, then blank sheet with A1 and the standard help banner."
+    },
+    {
+      "review_id": "H0070",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame whose dialog shows the Desktop with MarkText highlighted and the VS Code update-disabled notification bar behind, matching file_mgmt_04_img_003."
+    },
+    {
+      "review_id": "H0071",
+      "verdict": "yes",
+      "reason": "Candidate correctly identifies the disappeared element as the 'Create a New Image' dialog box."
+    },
+    {
+      "review_id": "H0072",
+      "verdict": "no",
+      "reason": "Reference says Visual Studio Code is behind the dialog; candidate says a web browser showing the CodeSandbox site."
+    },
+    {
+      "review_id": "H0073",
+      "verdict": "yes",
+      "reason": "Candidate concludes the Google Apps launcher/menu appeared on the right in the new-tab view, matching the reference."
+    },
+    {
+      "review_id": "H0074",
+      "verdict": "no",
+      "reason": "Reference lists the account name 'mock27 user'; candidate gives a different name, 'hi.mock27'."
+    },
+    {
+      "review_id": "H0075",
+      "verdict": "yes",
+      "reason": "Candidate identifies Visual Studio Code with its dark welcome screen behind the Open File dialog, matching the reference."
+    },
+    {
+      "review_id": "H0076",
+      "verdict": "yes",
+      "reason": "Candidate answers that the 'Create a New Image' dialog box disappeared between the two frames, matching the reference."
+    },
+    {
+      "review_id": "H0077",
+      "verdict": "yes",
+      "reason": "Candidate identifies the Edge new-tab frame with the cactus background, continue-browsing prompt and Sign in/NBA panels, matching web_14_img_003."
+    },
+    {
+      "review_id": "H0078",
+      "verdict": "yes",
+      "reason": "Candidate says One Calendar is the highlighted top result for the 'calendar' query, matching the reference."
+    },
+    {
+      "review_id": "H0079",
+      "verdict": "yes",
+      "reason": "Candidate states the 'Create a New Image' dialog box disappeared when OK was clicked, matching the reference."
+    },
+    {
+      "review_id": "H0080",
+      "verdict": "yes",
+      "reason": "Candidate names the frame with the meme article, top-left notification pop-up and bottom discount banner, matching web_10_img_001."
+    },
+    {
+      "review_id": "H0081",
+      "verdict": "no",
+      "reason": "Reference says LibreOffice Writer was the highlighted best match; candidate instead claims no such screenshot exists and the evidence is insufficient."
+    },
+    {
+      "review_id": "H0082",
+      "verdict": "yes",
+      "reason": "Candidate describes the flip from the Start menu over the Chrome error page to the blank white LibreOffice Writer window, matching the reference."
+    },
+    {
+      "review_id": "H0083",
+      "verdict": "yes",
+      "reason": "Candidate agrees the agent is about to type sheets.google.com into the address bar as the Excel alternative."
+    },
+    {
+      "review_id": "H0084",
+      "verdict": "no",
+      "reason": "Reference says One Calendar was the highlighted top result; candidate claims no image shows the result and declines to answer."
+    },
+    {
+      "review_id": "H0085",
+      "verdict": "yes",
+      "reason": "Candidate selects the frame with the All/Videos/Watched chips, yellow flatbread sponsored thumbnail and chocolate-cake video, matching the referenced frame."
+    },
+    {
+      "review_id": "H0086",
+      "verdict": "yes",
+      "reason": "Candidate describes the completed Brave download popup changing to a taskbar hover preview of Chrome after focus shifted, matching the reference."
+    },
+    {
+      "review_id": "H0087",
+      "verdict": "yes",
+      "reason": "Candidate explains the Work Docs folder is empty because the cut PDFs have not been pasted yet, matching the reference."
+    },
+    {
+      "review_id": "H0088",
+      "verdict": "no",
+      "reason": "Reference identifies step_30.png; candidate claims the evidence is insufficient and no screenshot depicts that state."
+    },
+    {
+      "review_id": "H0089",
+      "verdict": "yes",
+      "reason": "Candidate identifies the Impress frame with the expanded Tools menu, Language submenu arrow and Minimalistic Newsletter slide behind, matching word_docs_17_img_003."
+    },
+    {
+      "review_id": "H0090",
+      "verdict": "yes",
+      "reason": "Candidate explains the launcher stayed open because Sheets was not found in the menu and the agent typed sheets.google.com instead, agreeing with the reference."
+    },
+    {
+      "review_id": "H0091",
+      "verdict": "yes",
+      "reason": "Candidate reports the Impress window and Select a Template dialog disappearing and Chrome's 'What's New in Chrome' page with banner and QR code appearing, matching the reference."
+    },
+    {
+      "review_id": "H0092",
+      "verdict": "yes",
+      "reason": "Candidate likewise reports the Impress interface and template dialog replaced by Chrome's 'What's New in Chrome' page, consistent with the reference."
+    },
+    {
+      "review_id": "H0093",
+      "verdict": "no",
+      "reason": "Candidate disputes the premise and says the frame shows Audios with MP3 files and a music-files conclusion, contradicting the reference's videos-category conclusion."
+    },
+    {
+      "review_id": "H0094",
+      "verdict": "yes",
+      "reason": "Candidate names frame I3, matching the numeric frame identifier file_mgmt_04_img_003."
+    },
+    {
+      "review_id": "H0095",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the green LibreOffice header, the 'LibreOffice built-in help' button and the completed MSI in the download bar awaiting launch, matching the referenced frame."
+    },
+    {
+      "review_id": "H0096",
+      "verdict": "yes",
+      "reason": "Candidate explains the remaining VLC, Zoom and Outlook shortcuts were never covered by the selection drags, so they await later deletion passes, agreeing with the reference's unfinished-cleanup explanation."
+    },
+    {
+      "review_id": "H0097",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with 'No results found for woorrddwordpadwordpad' over the Medium page with the green-and-cream illustration, matching word_docs_02_img_004."
+    },
+    {
+      "review_id": "H0098",
+      "verdict": "yes",
+      "reason": "Candidate concludes the Google Apps menu appeared on the right in the later view, matching the reference."
+    },
+    {
+      "review_id": "H0099",
+      "verdict": "yes",
+      "reason": "Candidate selects the frame with the All/Videos/Watched chips, sponsored flatbread thumbnail and chocolate-cake video, matching web_20_img_004."
+    },
+    {
+      "review_id": "H0100",
+      "verdict": "yes",
+      "reason": "Candidate identifies the standard blue Windows wallpaper behind the shortcuts in the This PC context-menu frame, matching the reference."
+    },
+    {
+      "review_id": "H0101",
+      "verdict": "yes",
+      "reason": "Candidate picks the frame with the Tools menu expanded, Language submenu arrow and the Minimalistic Newsletter slide, matching word_docs_17_img_003."
+    },
+    {
+      "review_id": "H0102",
+      "verdict": "yes",
+      "reason": "Candidate describes the flip from the Start menu with Windows Server tiles to the blank white LibreOffice Writer window, matching the reference."
+    },
+    {
+      "review_id": "H0103",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with File Explorer in the foreground on Quick access and Chrome's What's New page behind, matching image_edit_02_img_003."
+    },
+    {
+      "review_id": "H0104",
+      "verdict": "yes",
+      "reason": "Candidate agrees the agent shifted from scrolling listings to opening individual product pages to collect the $199.99 price details."
+    },
+    {
+      "review_id": "H0105",
+      "verdict": "uncertain",
+      "reason": "The candidate provides only the label I4 without any content description, so it cannot be verified against the referenced step_30.png."
+    },
+    {
+      "review_id": "H0106",
+      "verdict": "yes",
+      "reason": "Candidate reports the Impress window and Select a Template dialog gone and the Chrome What's New page appearing, agreeing with the reference's essential change."
+    },
+    {
+      "review_id": "H0107",
+      "verdict": "yes",
+      "reason": "Candidate describes the transition from the Start menu over the Chrome error page to the blank white Writer window filling the screen, matching the reference."
+    },
+    {
+      "review_id": "H0108",
+      "verdict": "yes",
+      "reason": "Candidate gives the same explanation: Yelp window closed, Calc launched from the desktop icon, splash then blank sheet with A1 and the help banner."
+    },
+    {
+      "review_id": "H0109",
+      "verdict": "yes",
+      "reason": "Candidate describes the same flip from the Start menu with Windows Server tiles to the full-screen blank Writer window."
+    },
+    {
+      "review_id": "H0110",
+      "verdict": "no",
+      "reason": "Reference says Visual Studio Code is behind the dialog; candidate says a web browser showing the Dumitru's Cafe site."
+    },
+    {
+      "review_id": "H0111",
+      "verdict": "yes",
+      "reason": "Candidate describes the shift from the blocked old.reddit.com 'whoa there, pardner!' page to Know Your Meme's All Entries listing sorted Newest, matching the reference."
+    },
+    {
+      "review_id": "H0112",
+      "verdict": "yes",
+      "reason": "Candidate explains the empty folder as cut files not yet pasted, consistent with the reference's pending-move explanation."
+    },
+    {
+      "review_id": "H0113",
+      "verdict": "yes",
+      "reason": "Candidate correctly chooses the frame with Documents open, the context menu expanded and Google Slides behind, matching image_edit_17_img_005."
+    },
+    {
+      "review_id": "H0114",
+      "verdict": "yes",
+      "reason": "Candidate explains the same sequence: Yelp closed, Calc icon double-clicked, splash waited out, blank sheet with A1, and the standard blue help banner."
+    },
+    {
+      "review_id": "H0115",
+      "verdict": "no",
+      "reason": "Reference lists the account name 'mock27 user'; candidate gives a different name, 'm1ac37'."
+    },
+    {
+      "review_id": "H0116",
+      "verdict": "yes",
+      "reason": "Candidate says One Calendar is highlighted as the top best match for 'calendar', matching the reference."
+    },
+    {
+      "review_id": "H0117",
+      "verdict": "yes",
+      "reason": "Candidate agrees the agent will type sheets.google.com into the focused address bar as the Excel alternative."
+    },
+    {
+      "review_id": "H0118",
+      "verdict": "yes",
+      "reason": "Candidate states the next action is clicking the highlight tool to apply the light purple to the selected paragraph, matching the reference."
+    },
+    {
+      "review_id": "H0119",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with 'Real Purchasing Power (£)' in A8 and empty B8 active, matching the referenced step_30.png state."
+    },
+    {
+      "review_id": "H0120",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame whose dialog browses the Desktop with MarkText highlighted and VS Code's welcome screen plus update bar behind, matching file_mgmt_04_img_003."
+    },
+    {
+      "review_id": "H0121",
+      "verdict": "yes",
+      "reason": "Candidate identifies the Staynb vacation-rental site open behind the 'No results found for excel' panel, matching the reference."
+    },
+    {
+      "review_id": "H0122",
+      "verdict": "yes",
+      "reason": "Candidate identifies the Edge new-tab frame with cactus background, continue-browsing prompt and Sign in/NBA scores panels, matching web_14_img_003."
+    },
+    {
+      "review_id": "H0123",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the rsync script test run in the terminal and the CodeSandbox docs page with Accept all/Reject all cookie buttons behind."
+    },
+    {
+      "review_id": "H0124",
+      "verdict": "yes",
+      "reason": "Candidate concludes the agent is switching to Notepad for a text-based meal plan after both Excel and LibreOffice searches failed, matching the reference."
+    }
+  ]
+}

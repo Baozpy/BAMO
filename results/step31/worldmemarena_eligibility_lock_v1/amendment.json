@@ -1,0 +1,27 @@
+{
+  "alias_policy": "Exclude checkpoint when distinct source paths differ from distinct RGB content. Preserve repeated occurrences of same path. Do not remove whole component solely for alias mismatch. No eligibility change in original inventory.",
+  "cohort_selected": 0,
+  "history_text_exported": false,
+  "inventory_manifest_sha256": "e0f7c802f5ba6f112a76aee5e6a182864955e49c512b3e9a18e2fac8d00398e9",
+  "lock_script_sha256": "7e6dd78c85a846dc0bd38c477596ebb1a2e0f863f4238b52387db76f74f0351c",
+  "media_manifest_sha256": "9105f57a89928e12ef8a8eddeef5094c91c6f086b48a789a7bf4f3735aeaa0a0",
+  "model_calls": 0,
+  "next_gate": "Separate authorization for all-M nonreward model compatibility and context diagnostics; no final cohort selection before compatibility gate.",
+  "parent_protocol_manifest_sha256": "1f0c341351e7eb6b33b47c9a88cad276e90e09b2ccfb4a422c1ed41b4fe8a445",
+  "prior_coverage_manifest_sha256": "667e4372e738eb2518afef5934ff923b7ef46cc4a137474cf878329d0fddd370",
+  "prior_coverage_script_sha256": "0a212201eaa65f9c80882061639abd2df9a6671566eec2eeff746b65597366ca",
+  "prior_policy": "Exclude known prior development/test history and image hashes, report exact prior coverage and limitations; no access to Step26D. Exclude an entire connected component when a prior overlap is detected. No claim of semantic or training-set independence.",
+  "prior_scope_manifest_sha256": "5290f8370e99578169c2d173654c7367abf1bcdb7e3b91da41e6bd37a9279ca9",
+  "protocol": "bamo-step31-worldmemarena-bounded-eligibility-lock-v1",
+  "qa_text_fields_accessed": 0,
+  "revision": "e2148757921fc7e2d66d8ed899823b763227c341",
+  "reward_calls_authorized": 0,
+  "selection_rule": {
+    "cross_model_target_components": 24,
+    "primary_min_components": 30,
+    "primary_target_components": 48,
+    "rule": "After structural, overlap and model-compatibility gates, select the minimum SHA256(seed|question_id) within each component; rank component representatives by same hash, take up to 48. If fewer than 30, halt. Cross-model subset is first 24 from a separate seed suffix |cross-model on primary cohort, locked before any QA rewards. All selected image support slots must pass annotation gate; no replacement after annotation lock. Halt and document if gate fails. No outcome-based exclusions.",
+    "seed": "BAMO-STEP31-2026-12-09-v1"
+  },
+  "unchanged": "All budgets, policies, resource caps, primary endpoint, scoring and model constraints unchanged. Original inventory and prior receipts preserved. No official QA text or reward read; no model diagnostic authorized."
+}

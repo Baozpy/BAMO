@@ -1,0 +1,153 @@
+{
+  "batch": 29,
+  "independent_review": false,
+  "packet_sha256": "a700684fdb037d0a4115268b7eac472a497ff69895a67484a97ad56d2a1858ce",
+  "protocol": "bamo-step28-support-execution-v1",
+  "reviewer": "ChatGPT semantic review (same model-assisted annotation and review workflow)",
+  "rows": [
+    {
+      "answer_sha256": "8021021c5caf35bd91902de81610f998c0d44600a76473b9016f0faf53487029",
+      "item_id": "14f37120a5ec31bf77d751e5288c12c27382ff57e2a5cd05ededf013eec41652",
+      "reason": "Explicitly insufficient; does not identify the lining as red.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "ffbefac7ea7f3b0f55a8a608ba7b17b6b086a49ec59086ee93ed8433a980ea59",
+      "item_id": "1893d1f0f444a45968821de9ec9e93810dc8f8ac1d7feb5ddab140c33605b92d",
+      "reason": "Explicitly identifies the piping as white.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "23781f83be97e33687f7018962e2245cc8fbd2d2f17fe0bf76dc35d2238d8b66",
+      "item_id": "1aee0861695ac796677a8136ea7d35675f1d5954303469efde35d70eb17010dd",
+      "reason": "Explicitly insufficient; does not identify the target hull color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "bbb04a178f52d55eb57f647cd24b50edb4772cf044b827ad5364e70442b57950",
+      "item_id": "2f5b298fa5ddd1e535272efd1808ce681954acbdb623f4663715c6b1aa0dc80c",
+      "reason": "Identifies grapes, matching the requested fruit.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "638b938d36f8d8791ba243fc976991f9cf199817ddb7d15a50bfc0c88322a46c",
+      "item_id": "40f8169e09ff5ba5ed73cdd5bf9ce1ebdf1d932356c3aaab577884c255848be2",
+      "reason": "Does not provide the requested lining color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "c84fdd6751661d44d66ce82d062ec96cd79724fcf6d7031cee1d168d11bc6c6f",
+      "item_id": "4c499e653adeb190c507966dbd761eb40f4add1c6189a5611e3172b5b1406f9a",
+      "reason": "Declines to determine the target ship count.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "f2b2460746a3df9467f00663a703a06c23d5690e2cc375c57ae6bc26b17c7831",
+      "item_id": "4d45c3863aff409f19e71e0b71421837f25b39967a39489c55e085944c79733f",
+      "reason": "Identifies the tracks as on the right side.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "bf1c336617bf652c4a108beb7a066fc8ef3ba6f7c1bb3dd0557ca746d2ad3a8c",
+      "item_id": "61181e9cfe00f767ee9dc0c2bc8539a39347bbed43c2cc24c053d2b3615c7135",
+      "reason": "Does not answer the target hull color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "eaad7693646504bb2485ca9e80e35db68a095290fc2fec581a94d5353d606948",
+      "item_id": "7140f55835a0e07394d93371249332e66d86c36ea14c49e192b5a64b51db70c4",
+      "reason": "Explicitly counts two yellow flower heads.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "9494dccc77c3113a443d9a60734aee472503fc4a8ff4c205caa00757f6c6470d",
+      "item_id": "74ab8820b7fbd60dc92bdd7e1cb37beef7024ce077b84b5b4e444ddf4234094f",
+      "reason": "Identifies red as the predominant flower color.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "2aa42ed1fa7cb49808537eff1f156af947d7639bc4ce30e8281b2aa9c1d780c2",
+      "item_id": "806e5f26b49c3b13ef85a9588486cd4f91ae7d58f1718aee755034e46d93fa0a",
+      "reason": "Identifies grass in the paving gaps.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "d0eb282990af85d4f6f4966af54af15cbc410940f45772d12481afc384fdcae5",
+      "item_id": "87c947841aa30679f640064fa9216a5e90d19a07ffe5d150d202866c2740bacc",
+      "reason": "Explicitly counts two large ships in the target image.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "efd663659835b091416530e8351b7ca63fa121c3e0d5b8c42a820f42638aee87",
+      "item_id": "956463c73ba55137dbd5a08c7a1f54d000489c23456330370ff1066f60dd41f7",
+      "reason": "Semicircles or rounded arches matches the requested shape.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "cfedcc6ee1a9618141da5308fe78e182d68c80586b4050b2c0432191edb3607a",
+      "item_id": "98d78b34c584357bacd7b6c492175b4933bd8c28f759e7431d59e0601a973f03",
+      "reason": "Triangular cross-section contradicts the arched reference.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "af8c9b72c92382980b81c54cc71dcbb0351fe0f463cc3a3da1782bd86f60fa77",
+      "item_id": "9cbca1114918bf020113a57fa6f1d6f8b3f94d3bdc4d55a5e7a3d2cb870586a1",
+      "reason": "Denies anyone is holding an object instead of identifying a platter of food.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "ef478f0d73524627806fe22387cd65c19d215639a8a712c2888f0aa53bcceef3",
+      "item_id": "a04ef276a89a30276d04fb946ff5bb5c41b296d7fe9d5429c0371a30e87f518b",
+      "reason": "Does not identify the requested flower color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "e6ad0f3de865afd73b9796b8274021c3e4570100be6421d87c0406db62577b85",
+      "item_id": "a31b2c5eeb08cb972afe81441f82dc0cc83f39fae86a9bcaf0379ff9559d2d22",
+      "reason": "Declines to identify the rear light housing shape.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "6cc86d0998c31dafa35b473352d82d30e1fcc4de65d5c8273453d586cf7e0a5a",
+      "item_id": "a3b61f3a419023042fcb61dd1ae786fd17cad67230ee5fcfdce25ec6e8029f7f",
+      "reason": "Does not identify the target hull color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "2b83d08a079cdfc3547ff9c5f04f0219345af63486454085223b3b9a574c12d5",
+      "item_id": "c900b6f404d97af4f12303010bd2a06c6caaabd071b61b6bed92880d2fb7275e",
+      "reason": "Does not identify the requested sail color.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "7140fa37c2fda30dfcac89ae8981ed1f01e728cd72425491d3421e778ce7528d",
+      "item_id": "d777057d6f84a2dbc966ae2a04f1aaaa8fa42349da55b2a7f4f15f11c8834283",
+      "reason": "Counts one ship rather than two.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "1ed83679687a094014f7e086dd8e001b46ee560c24c0f55ee5b34f478adf3bd3",
+      "item_id": "e3679537dbf1479e5ccd107c0d473a6f48c09dd4316a2fa44d641bdfa99714da",
+      "reason": "Counts two standing people, matching the reference.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "1a1d6acbaf46492fbd20a13d9301f490e0212c875b7580d8e65255bff544ca4f",
+      "item_id": "f1eb8258113330e08c9b3b571ba1d3daa3d7d4efa3729068bd300ed72fafbffc",
+      "reason": "Explicitly identifies black upper-chest feathers.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "99a32b98022b784b668f48e52862dea510e6b39589f91b0cede93ea0e9119800",
+      "item_id": "f6be4bef07c2a715f66c001da762da564a43c1caf8c635899fa52e2374e5dd84",
+      "reason": "Counts zero decorative flowers rather than five.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "9f41b9d6121db2444f9d13805897267405ad7b5e777b3c367321626831737449",
+      "item_id": "fc275e8fd7effdb2274bc8f032e738677e1dd120475e6350dac23e44390609a6",
+      "reason": "Identifies the car behind the white car as red.",
+      "verdict": "yes"
+    }
+  ]
+}

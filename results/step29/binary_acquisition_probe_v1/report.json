@@ -1,0 +1,47 @@
+{
+  "status": "synthetic_binary_acquisition_probe_passed",
+  "seed": 20261209,
+  "synthetic_cases": 300,
+  "exhaustive_completion_matrices_across_cases": 59867,
+  "exhaustive_outcome_budget_checks": 1668,
+  "eligible_cell_score_checks": 518,
+  "choice_matches": 300,
+  "selected_cases": 137,
+  "positive_gain_cases": 107,
+  "zero_or_tiny_gain_cases": 30,
+  "no_selection_cases": 163,
+  "max_gain_error": 1.1102230246251565e-16,
+  "max_certification_gain_error": 0.0,
+  "max_objective_or_weight_error": 2.220446049250313e-16,
+  "invalid_input_rejections": 2,
+  "small_case_stats": {
+    "kernel_calls": 1840,
+    "logical_outcome_budget_evaluations": 1668
+  },
+  "large_synthetic_smoke": {
+    "rows": 6561,
+    "tasks": 16,
+    "budgets": 3,
+    "cell": [
+      1,
+      15
+    ],
+    "eligible_cells": 43118,
+    "seconds": 0.11925491702277213,
+    "stats": {
+      "certificate_requests": 375,
+      "kernel_calls": 125,
+      "kernel_rows_sum": 1217,
+      "kernel_rows_max": 10,
+      "logical_outcome_budget_evaluations": 124572,
+      "cache_hits": 250,
+      "original_classes": 9,
+      "interned_classes": 133,
+      "cached_values": 125
+    }
+  },
+  "certificate_source_sha256": "4aeccac0f21229ca1d7b457c2ae12cbc60b0aa0d1641b02e31c31abb51bb3b4a",
+  "model_calls": 0,
+  "experiment_data_used": false,
+  "scope": "Synthetic exhaustive oracle comparison; large case is a compressed-class smoke test only, not a dense timing comparison. No statistical, downstream, or acquisition-optimality guarantee. Conditional on resolved binary observation; prior is heuristic."
+}

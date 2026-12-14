@@ -1,0 +1,118 @@
+{
+  "batch": 36,
+  "items": [
+    {
+      "answer": "Based on the visual evidence in historical image **i001**, the outer edges of the green leaves are **curly** and **ruffled**. The leaves exhibit a highly textured surface with deep, irregular waves along their margins, which is characteristic of curly kale.",
+      "answer_sha256": "e2bdbab69012d9860d0926b52ab45fdf8ea0721770740c68fbf87df8c47e202b",
+      "item_id": "14f2bc3550a1ff862750581f0848f9498a70aefad5584b4c04983e28dd19be5c",
+      "question": "For historical image i001, what is the shape of the outer edges of the green leaves?",
+      "reference_answer": "Curly or ruffled.",
+      "scoring_key": [
+        "curly",
+        "ruffled",
+        "frilly",
+        "wavy",
+        "crinkled"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 2** (which corresponds to attachment `i004`), the surface beneath the camera body and the lens being held by the hands is a solid, bright **blue**.",
+      "answer_sha256": "fcc77371726e0ffc81c6b0f671021c8df3965cdb43eeb3613452c4146e99a044",
+      "item_id": "277522fc966c93bc72f7ee4d3043d5c2a9ed71a6bbcb4051e714aa39840262f6",
+      "question": "For historical image i004, what color is the surface beneath the camera and lens?",
+      "reference_answer": "Blue.",
+      "scoring_key": [
+        "blue",
+        "bright blue",
+        "cyan blue",
+        "cyan"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1** (which corresponds to historical image ID **i002**), the cross situated on top of the largest central dome is **gold** or **golden-yellow** in color. It stands out against the dark green or black surface of the dome and the blue sky.",
+      "answer_sha256": "d04dbde19ed65cce83f3707174c7953d958194218c2730324e0babae8df074ef",
+      "item_id": "3658abf61861dcfb482698b7218a907bb53e0ae385da76887b275ba7eeb497d5",
+      "question": "For historical image i002, what color is the cross on top of the largest dome?",
+      "reference_answer": "Gold.",
+      "scoring_key": [
+        "gold",
+        "golden",
+        "yellow gold"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history and images, there is no evidence to answer this question.\n\nThe available attachments are:\n*   **attachment 1 (i001):** A coastal landscape with buildings.\n*   **attachment 2 (i003):** An ancient stone ruin (likely Roman).\n\nThe historical conversation mentions an image ID **i004** in a turn dated June 25, 2024, where the assistant describes it as having \"Gothic architecture.\" However, the actual image file for **i004** is not included in the provided attachments. Without access to the visual content of image i004, it is impossible to identify specific architectural details such as the shape of a window opening.",
+      "answer_sha256": "a1ba9c4116f1fbbc13428e6de5d38b869c1eb8ec21e8dfffd26245b1cda876ab",
+      "item_id": "3d2f0d32e06de69a2c734ded0978939d395f7640394c3b2a1c3fc46407b36c14",
+      "question": "For historical image i004, what shape is the small window opening above the doorway of the projecting building section on the left?",
+      "reference_answer": "Circular.",
+      "scoring_key": [
+        "circular",
+        "round",
+        "circle"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 3** (attachment 3), the tall recessed niches located in the upper row of the ruined brick wall are **rectangular** in shape. They appear as vertical, rectangular openings or indentations set into the masonry.",
+      "answer_sha256": "8450b0468ac707659b6fe5e6dfc577eb88a2150568c3a9dc56d6934371dd0788",
+      "item_id": "427a90d2c1159ff0e97e9f0daca7f04fae06d1a11ce4bcb70e5241325c11465f",
+      "question": "For historical image i003, what shape are the tall recessed niches in the upper row of the ruined brick wall?",
+      "reference_answer": "Rectangular.",
+      "scoring_key": [
+        "rectangular",
+        "rectangles",
+        "vertical rectangles"
+      ]
+    },
+    {
+      "answer": "Based on the historical conversation and the provided images:\n\nThe first turn in the conversation (dated 25 March, 2024) discusses **Image2** (which corresponds to attachment `i001`, the coastal scene). The assistant's response describes the buildings in this image, stating: \"The foremost building prominently visible in the image has a bright white facade with a **terracotta roof**...\"\n\nLooking at the image `i001` itself, the building on the right edge of the frame clearly has a reddish-brown or orange-colored roof.\n\nTherefore, the color of the roof is **terracotta** (or reddish-brown).",
+      "answer_sha256": "aa2f44ee5e2cc86963854207b5215c62331752505cbd2362965108cd330a5f4e",
+      "item_id": "7f2b66232167a0cd45a45a714a3e21105980a71168e48724d1748ae7cb293581",
+      "question": "For historical image i001, what color is the roof of the building at the right edge of the bay scene?",
+      "reference_answer": "Red.",
+      "scoring_key": [
+        "red",
+        "reddish pink",
+        "pinkish red",
+        "coral red"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1** (which corresponds to historical image ID **i002**), the seated person on the cover is wearing **sunglasses**. They appear to be dark-lensed and have a classic, possibly aviator or wayfarer style.",
+      "answer_sha256": "72e415baadccb6aeaf5709b78055bcf7da9a103340d6a307f13263f0ea838557",
+      "item_id": "b6483dc0d3db96a85af8374dbdc4d04eeb9f77aeedacee1eb70c6b6ab96b2481",
+      "question": "For historical image i002, what type of eyewear is worn by the seated person on the cover?",
+      "reference_answer": "Sunglasses.",
+      "scoring_key": [
+        "sunglasses",
+        "dark glasses",
+        "dark-tinted sunglasses"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence provided in **attachment 1 (i002)**, there are **two** upholstered chairs positioned in front of the bookshelf. They are light blue armchairs placed symmetrically on either side of a small coffee table.",
+      "answer_sha256": "20f9edcf25ed3ee5eb754cfe1f32d49eb4384986abd7bf5e6b3ab8c4e172afae",
+      "item_id": "bd1980135c7850ffd1b90694605c6818d6a4f2a2ed8e64c6a3f30ff65535aecd",
+      "question": "For historical image i002, how many upholstered chairs are positioned in front of the bookshelf?",
+      "reference_answer": "Two.",
+      "scoring_key": [
+        "two",
+        "2"
+      ]
+    },
+    {
+      "answer": "Based on the historical conversation and the provided image attachments:\n\n1.  **Identify the Image:** The user is asking about **historical image i002**. According to the available attachments, `attachment 2 = i002`. This corresponds to the second image provided in the prompt, which shows a room with a bookshelf and chairs.\n2.  **Analyze the Image Content:** Looking at the image labeled `i002`, there is a large wooden bookshelf filled with books. In front of this bookshelf, there are two distinct pieces of furniture that fit the description of \"upholstered chairs\". They are teal or light blue in color and have a rounded back design.\n3.  **Count the Chairs:** There is one chair on the left side and one chair on the right side, positioned symmetrically in front of the bookshelf.\n\nTherefore, there are **2** upholstered chairs positioned in front of the bookshelf.",
+      "answer_sha256": "ac36b1f36597693dbda4c8a856c488a7b78e81a6ea3c52c8ba2735f793142959",
+      "item_id": "c91ee7f3387c1061244ad164285a4901cd7262192c548bd760767c5fba4cefa5",
+      "question": "For historical image i002, how many upholstered chairs are positioned in front of the bookshelf?",
+      "reference_answer": "Two.",
+      "scoring_key": [
+        "two",
+        "2"
+      ]
+    }
+  ],
+  "plan_sha256": "28566205b03f41767aa082321ffa6260acbb553d60af936c3af88de86fa66d17",
+  "protocol": "bamo-step28-support-execution-v1",
+  "rubric": "Judge only the requested atomic visual fact. Accept semantic equivalents and correct paraphrases; incorrect, contradicted, absent or explicitly insufficient answers are no; genuinely ambiguous answers are uncertain. Keys are semantic guides, not substring matching."
+}

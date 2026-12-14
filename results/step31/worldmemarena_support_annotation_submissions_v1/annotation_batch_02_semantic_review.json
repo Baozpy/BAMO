@@ -1,0 +1,627 @@
+{
+  "protocol": "bamo-step31-support-semantic-review-receipt-v1",
+  "batch": 2,
+  "reviewer": "OpenAI ChatGPT (GPT-6.2)",
+  "review_date": "2026-12-10",
+  "review_provenance": "Same-assistant image-only second pass over the displayed original PNGs, including targeted native-pixel crops; no OCR. Not independent.",
+  "independent_review": false,
+  "formal_annotation_lock": false,
+  "annotation_gate_passed": false,
+  "zip_sha256": "d32addbc2d64a9abaf0848920c55cd8bda7ca6a3ce0c31415117c26a6f6186d9",
+  "image_index_canonical_sha256": "9941ed260e4ebb1e4320e55a1c91d15295eb48db929d0b74593354c70a8c9fbf",
+  "original_proposal_sha256": "0f956c1bd9cb0551d3d967fc254c1beee2f96b3b6f36706618abb23cffea2959",
+  "revised_proposal_sha256": "d3a9ec20cb1736d8d0a3f5ae0b97961ef83a853e30b7594e33db838a55104139",
+  "summary": {
+    "slots_reviewed": 30,
+    "original_substantive_revisions": 11,
+    "original_scoring_only_clarifications": 7,
+    "original_unchanged": 12,
+    "original_incorrect_reference_answers": 0,
+    "revised_same_model_review_pass": 30,
+    "abstain": 0,
+    "remaining_batches": 4,
+    "remaining_slots": 119,
+    "experimental_model_calls": 0,
+    "support_calls_authorized": 0,
+    "official_qa_calls_authorized": 0
+  },
+  "limitations": [
+    "Same assistant generated and reviewed proposals; this is not independent validation.",
+    "Some visible GUI labels, default values or layouts may be predictable without images; image necessity and fidelity sensitivity have not been tested.",
+    "Clock readings and UI states describe the depicted screenshot only, not current time or real application behavior.",
+    "No official QA, private mapping or historical text consulted. No final annotation gate or support inference authorization."
+  ],
+  "rows": [
+    {
+      "annotation_id": "A031",
+      "png_sha256": "a3703f0727c83151e0568fc21c87c80b6a350476051f4610dcf150dcb5e94fdb",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Specify the tooltip field rather than implying the length of any particular file. Native crop confirms the duration.",
+      "changed_fields": [
+        "question",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "00:02:05",
+      "revised_reference_answer": "00:02:05",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A032",
+      "png_sha256": "a3591e5447842a5a354231140f45edb99e2437f4a029e720de3d78ac6b9c838d",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "Visible product count is 478, distinct from 404 content results.",
+      "changed_fields": [],
+      "original_reference_answer": "478",
+      "revised_reference_answer": "478",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A033",
+      "png_sha256": "a717f3f3de5cacbd0f7c1ce4b7d91ddad4dc4a5a743a339dd2d023d15da978ab",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "Status bar explicitly reports 19 items; no manual counting or inference required.",
+      "changed_fields": [],
+      "original_reference_answer": "19",
+      "revised_reference_answer": "19",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A034",
+      "png_sha256": "5538dc81b5929f44d066e9599a6048c1ef902e7cf570d5337714a1ce8ae1867c",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "The application body is blank. The clock is directly visible; explicitly require the time of day rather than the date or an ambiguous bare time.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "9:45 AM",
+      "revised_reference_answer": "9:45 AM",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A035",
+      "png_sha256": "60def564166c7b29c9bf3e3d820eef3798d86d17629590f5552dc9a9f395967f",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Native crop confirms the highlighted .ipython label; preserve the leading dot and do not confuse adjacent folders.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": ".ipython",
+      "revised_reference_answer": ".ipython",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A036",
+      "png_sha256": "61e98bfbc4574bcf6d19f14015317795d1d76897c979f095ef9589e2e4908684",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The question concerns displayed promotional text, not an actual installation time.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "60",
+      "revised_reference_answer": "60",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A037",
+      "png_sha256": "c20956de59d79e3f0025fbc2bec7fd44127b090f03ee28481b5248b87874a4f3",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Require AM/PM or unambiguous equivalent rather than relying on a bare time.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "12:19 PM",
+      "revised_reference_answer": "12:19 PM",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A038",
+      "png_sha256": "f5b755ecfd7238f14b6a3e53c4540a372d36a7fd89fbfd0f947b102fa8862a6c",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Native crop confirms the literal 3 guests label, not attendance.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "3",
+      "revised_reference_answer": "3",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A039",
+      "png_sha256": "d80f897b78f1812bc8ee65d2496db35292fbb79920491b44d53cc4785ef0cf9a",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "Native crop confirms Selected: 26 words, 166 characters; question specifies words.",
+      "changed_fields": [],
+      "original_reference_answer": "26",
+      "revised_reference_answer": "26",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A040",
+      "png_sha256": "944ae6ec14a7b321c127a1a8b418dc5c1be3f3bee776c140d9dab458fbd4394e",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "The center tile is uniquely defined by the visible three-by-three grid; label reads Task Manager. Common layout may be guessable.",
+      "changed_fields": [],
+      "original_reference_answer": "Task Manager",
+      "revised_reference_answer": "Task Manager",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A041",
+      "png_sha256": "e18f5a778ee3b0916e15a2586f10a2acf4f77190425674b61dacf63ef44e8b8f",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The full query is visible in the result message, whereas the search box is truncated. Require the complete query, not an interpretation of its topic.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "The Rise and Future Trends of the Online Education Industry",
+      "revised_reference_answer": "The Rise and Future Trends of the Online Education Industry",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A042",
+      "png_sha256": "b786e815e8a8c88cdb8e85635b2fa9d2dd6ae2f9996c4234f6c2750703d37597",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "The menu has Map network drive immediately followed by Disconnect network drive; ellipsis is not required.",
+      "changed_fields": [],
+      "original_reference_answer": "Disconnect network drive",
+      "revised_reference_answer": "Disconnect network drive",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A043",
+      "png_sha256": "c8f3cdaeac14a40b3e9fe298fa0b19fa58c142d250b984e636ebbade7f6e74d3",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "Native crop confirms Relative colorimetric in the Rendering Intent dropdown; no conversion outcome inferred.",
+      "changed_fields": [],
+      "original_reference_answer": "Relative colorimetric",
+      "revised_reference_answer": "Relative colorimetric",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A044",
+      "png_sha256": "19b8bfb7b6b5b26840993cee9d0cc1ae82297c2fb4451cf71ff616d7f755ad77",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Native crop verifies the selection rectangle; distinguish selection from inherently colored icon artwork.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "GIMP 2.10.38",
+      "revised_reference_answer": "GIMP 2.10.38",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A045",
+      "png_sha256": "c6cdf0ca19a87ccaec4048409578d27b824f6a6b552c80a194aeb742d10b43a3",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "Two visible preview thumbnails are in the taskbar preview strip; count is unambiguous.",
+      "changed_fields": [],
+      "original_reference_answer": "2",
+      "revised_reference_answer": "2",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A046",
+      "png_sha256": "5e55c390c53ba6537e202032b4685e49ab8aeb2bfa9a71a7e914b7dc91dc78e3",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Restrict the atomic fact to the visible selected shortcut, without implying what process the splash screen is loading.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "LibreOffice Calc",
+      "revised_reference_answer": "LibreOffice Calc",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A047",
+      "png_sha256": "eff5d444c33a9e99bf09791eb0356484b9ed2c0da5060490482e2e14658c4d39",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Use visual location and color instead of the card title; native crop confirms the badge and avoids ambiguity with the adjacent card.",
+      "changed_fields": [
+        "question",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "28",
+      "revised_reference_answer": "28",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A048",
+      "png_sha256": "6ab48b17f8a228ce149a28e63c9df898f057775de1cbe9b8a9aa503c77b5d11b",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The price line explicitly states USD night. Do not infer the total for the date range.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "$268.00 USD",
+      "revised_reference_answer": "$268.00 USD",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A049",
+      "png_sha256": "22713cb45216299e051bbc8939842c2556bf43161ec5ee0d9f60d7aaf14ccaab",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Native crop confirms the nested submenu rather than the parent menu. Both contain highlighted rows, so specify the submenu.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "For All Text",
+      "revised_reference_answer": "For All Text",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A050",
+      "png_sha256": "5df3568fb6e105578892e9ec17775025f77cd46158b6afddc7b5108117bdb6e4",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Remove potential AM/PM ambiguity.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "4:31 AM",
+      "revised_reference_answer": "4:31 AM",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A051",
+      "png_sha256": "27e81a081f0740c270eefed281e151156f0cbb96260acc61c362a3772c82c073",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "The headline is fully visible; scoring already accepts ampersand and spelled-out and.",
+      "changed_fields": [],
+      "original_reference_answer": "Human stories & ideas",
+      "revised_reference_answer": "Human stories & ideas",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A052",
+      "png_sha256": "8e65878490c0ed9c6a22e3184cb90ea4c15055430708967bdf19e1d86f3e1f72",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Native crop confirms the selected row size even though its filename is obscured. Identify the row by visible position only.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "392,227 KB",
+      "revised_reference_answer": "392,227 KB",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A053",
+      "png_sha256": "8b31538ba6c294dc84ca182c0c3a69bc3de09361095ff5b88e23732043594535",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Native crop confirms the exact concatenated query; avoid autocorrecting it.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "exceloffice",
+      "revised_reference_answer": "exceloffice",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A054",
+      "png_sha256": "a1820e648175160b9b99e3500a41d62e40605b57a4383de36a7151f6ec3986fb",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "The visible MOBILE heading explicitly names Google Lens, and the question does not supply that name.",
+      "changed_fields": [],
+      "original_reference_answer": "Google Lens",
+      "revised_reference_answer": "Google Lens",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A055",
+      "png_sha256": "c8a4a1b7fa7f0165f781a3c80d23c881945b724e60402e7c6b00af68f6efa78c",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "Two visible tabs, before the plus button; not a claim about all browser windows.",
+      "changed_fields": [],
+      "original_reference_answer": "2",
+      "revised_reference_answer": "2",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A056",
+      "png_sha256": "e8247917ba7022500bef203286ec725ecf355265db1c8f061f0403c34e0b033a",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Native crop verifies both values; specify left-hand field without inferring an unlabeled coordinate.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "996",
+      "revised_reference_answer": "996",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A057",
+      "png_sha256": "b8c635671c6b19cb553e3d3f9583d4d38e853b0b79a9c92bb92b201e0874791e",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Remove time-of-day ambiguity.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "10:43 AM",
+      "revised_reference_answer": "10:43 AM",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A058",
+      "png_sha256": "68782e1b605f29deb0ab90546ce589dec03b110091ee5f975d8f6ccfebe36f5d",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "Native crop confirms Forestbird3 in Master Slide dropdown, distinct from slide title.",
+      "changed_fields": [],
+      "original_reference_answer": "Forestbird3",
+      "revised_reference_answer": "Forestbird3",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A059",
+      "png_sha256": "dcb414775ce118f32d0db3b072f4bca02856d721718e93b2a20307c6422f91a3",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Native crop confirms the field and value. The value could be a common default; image necessity is not established.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "50.0",
+      "revised_reference_answer": "50.0",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A060",
+      "png_sha256": "9f31b42bc0a214c8c531877620d74e16bb464bc30c4e6ae418f259fd1f7d008a",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "Native crop confirms Math 585, distinct from Programming 590.",
+      "changed_fields": [],
+      "original_reference_answer": "585",
+      "revised_reference_answer": "585",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    }
+  ]
+}

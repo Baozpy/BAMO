@@ -1,0 +1,43 @@
+{
+  "cohort_selected": 0,
+  "context_fit_audited": false,
+  "cross_parent_duplicate_hash_groups": {
+    "raw_sha256": 161,
+    "rgb_sha256": 161
+  },
+  "eligible_checkpoint_rgb_count_histogram": {
+    "2": 8,
+    "3": 31,
+    "4": 33,
+    "5": 13
+  },
+  "eligible_checkpoints_with_path_rgb_count_mismatch": 3,
+  "eligible_component_loss": 1,
+  "eligible_media_components": 54,
+  "eligible_metadata_components": 55,
+  "hash_rule": "SHA256(raw file bytes); SHA256(b\"RGBv1\\0\" + uint64be(width) + uint64be(height) + EXIF-transposed RGB row-major bytes), single-frame only",
+  "history_text_exported": false,
+  "inventory_manifest_sha256": "e0f7c802f5ba6f112a76aee5e6a182864955e49c512b3e9a18e2fac8d00398e9",
+  "largest_media_component": 79,
+  "media_components": 232,
+  "media_gate_passed": true,
+  "media_paths_expected": 15595,
+  "media_paths_hashed": 15595,
+  "metadata_components": 254,
+  "model_calls": 0,
+  "pillow_version": "13.0.0",
+  "plan_manifest_sha256": "8511eb5e667711eb48ac21c0b6e5ed2335f4ce50f744becd6d88a4aa20cb897f",
+  "prior_exposure_audited": false,
+  "qa_text_fields_accessed": 0,
+  "repo": "LCZZZZ/WorldMemArena",
+  "revision": "e2148757921fc7e2d66d8ed899823b763227c341",
+  "reward_calls_authorized": 0,
+  "scope": "Exact-content grouping only; no previous exposure, semantic similarity, context fit or statistical independence certification. Candidate eligibility not silently redefined.",
+  "script_sha256": "aac1ec236ce99645cb8a960dddd41393126aecd334173dc6b6ee29451c4d0323",
+  "source_byte_ceiling": 9875989838,
+  "source_bytes_hashed": 9875989838,
+  "source_parents": 461,
+  "status": "worldmemarena_media_components_ready_prior_exposure_pending",
+  "unique_raw_hashes": 13088,
+  "unique_rgb_hashes": 13088
+}

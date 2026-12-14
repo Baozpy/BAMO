@@ -1,0 +1,74 @@
+{
+  "annotation_gate_passed": false,
+  "candidate_checkpoints": 82,
+  "candidate_components": 52,
+  "candidate_visual_question_indices": 320,
+  "cohort_selected": 48,
+  "combined_inference_calls_upper": 4689,
+  "complete_prior_exposure_certified": false,
+  "context_fit_audited": true,
+  "context_truncation_certified": false,
+  "cross_model_components": 24,
+  "cross_model_image_count_histogram": {
+    "2": 1,
+    "3": 10,
+    "4": 9,
+    "5": 4
+  },
+  "cross_model_shared_annotation_slots": 88,
+  "domain": "agent/gui",
+  "history_text_exported": false,
+  "model_calls": 0,
+  "official_qa_calls_authorized": 0,
+  "original_inference_ceiling_excluding_preflight": 4968,
+  "pins": {
+    "results/step30/prospective_protocol_v1": "1f0c341351e7eb6b33b47c9a88cad276e90e09b2ccfb4a422c1ed41b4fe8a445",
+    "results/step31/worldmemarena_context_diagnostic_lock_v1": "0d70683f5d1b4a080c851e5c2eaa447dd0eb8190cd9709319fa1e7a58da85552",
+    "results/step31/worldmemarena_context_diagnostic_run_v1": "c8cf08de8e525e97d27216205fdfca5fed627af41ac62d779e33b043fcefeb8a",
+    "results/step31/worldmemarena_context_plan_v1": "736a5745b329e7b423e1f69062180ea88e653358a9bf09225f88f6d8691de5dd",
+    "results/step31/worldmemarena_eligibility_lock_v1": "2dcbcb3d7d619e1374c1f04d8adfe8af64f273e5701b549af65ce096f708c29c",
+    "results/step31/worldmemarena_model_identity_v2": "af247c0c6c3e800fb15937e841de5b9dd1c36adc49e00697b43528439d02e5c0",
+    "results/step31/worldmemarena_source_amendment_v1": "3487a950c73922fa12d1d8739e1d08ad5b5d8d204a330768f80de47f3297c18c"
+  },
+  "primary": {
+    "episodes": 48,
+    "inference_calls_upper": 3129,
+    "official_qa_triples_upper": 1440,
+    "support_calls_upper": 1689,
+    "support_slots": 179
+  },
+  "primary_components": 48,
+  "primary_image_count_histogram": {
+    "2": 3,
+    "3": 16,
+    "4": 20,
+    "5": 9
+  },
+  "primary_support_annotation_slots": 179,
+  "prior_nonreward_diagnostic_calls": 164,
+  "qa_text_fields_accessed": 0,
+  "reward_calls_authorized": 0,
+  "script_sha256": "b357c8c743fde51943715f8fd90b10f4b704f36b0652894c5cccad9c4f2470ba",
+  "secondary": {
+    "episodes": 24,
+    "inference_calls_upper": 1560,
+    "official_qa_triples_upper": 720,
+    "support_calls_upper": 840,
+    "support_slots": 88
+  },
+  "status": "worldmemarena_prospective_cohort_locked_support_annotation_pending",
+  "support_calls_authorized": 0,
+  "task_counts_cross_model": {
+    "CMR": 7,
+    "VFR": 3,
+    "VS": 8,
+    "VU": 6
+  },
+  "task_counts_primary": {
+    "CMR": 10,
+    "VFR": 9,
+    "VS": 15,
+    "VU": 14
+  },
+  "unselected_compatible_components": 4
+}

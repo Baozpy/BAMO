@@ -1,0 +1,23 @@
+{
+  "adapter_sha256": "a3da5472657dbb76af105053e10ef04b9e9821397ad486cc0ab3264d6a690734",
+  "alias_sha256": {
+    "AI Assistant": "0ad1b06f64f2d3ba35c04017a7f57f7fb63bdb3f355cd98c0862af015a62a94f",
+    "User": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d"
+  },
+  "design_manifest_sha256": "1f0c341351e7eb6b33b47c9a88cad276e90e09b2ccfb4a422c1ed41b4fe8a445",
+  "diagnostic_script_sha256": "19998133be64efd7de9eed91faabb34b8ce95354c29f0a05397ab70d056d78f9",
+  "model_calls": 0,
+  "original_script_sha256": "93f847f13265032fa347f76d1d28c6c3afa2cea3792d51c655728466a338e74e",
+  "protocol": "bamo-step31-role-schema-amendment-v1",
+  "protocol_sha256": "310f5ad7a42907c185c00bc434b3bc55a0d217f2c2e3c823e6153aa074b88442",
+  "reason": "Two confirmed source role aliases; canonicalize only role labels before original structural rules and overlap grouping. Retain all records, turns, image occurrences and both history hashes. No changes to selection gates, budgets, models, reward or primary endpoint.",
+  "revision": "afa101a1907cc37db40b50d649547964387b96b7",
+  "reward_calls_authorized": 0,
+  "role_map": {
+    "AI Assistant": "assistant",
+    "User": "user",
+    "assistant": "assistant",
+    "user": "user"
+  },
+  "source_sha256": "4c75acc3e0a7e1cc71bc962bff3d2a0f1f35e268bc28254ca85f1d9867b03eb9"
+}

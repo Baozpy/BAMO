@@ -1,0 +1,319 @@
+{
+  "batch_id": "B01",
+  "batch_sha256": "413a6b876b86e14f1c9ee0d1a6e722db1ac23fcd5a9c5cd8e645a9f341c34f8f",
+  "reviewer": "DeepSeek",
+  "provenance": "model_assisted",
+  "complete": true,
+  "answers": [
+    {
+      "review_id": "H0001",
+      "verdict": "yes",
+      "reason": "Candidate identifies the Google Apps menu appearing on the right in the later new-tab frame, matching the reference's launcher panel."
+    },
+    {
+      "review_id": "H0002",
+      "verdict": "yes",
+      "reason": "Candidate describes the same transition: Start menu overlay over Chrome replaced by a blank WordPad window in front, Chrome in background."
+    },
+    {
+      "review_id": "H0003",
+      "verdict": "no",
+      "reason": "Reference states the agent is concluding the Documents search found the videos category; candidate instead claims the evidence is insufficient."
+    },
+    {
+      "review_id": "H0004",
+      "verdict": "yes",
+      "reason": "Candidate correctly identifies the disappeared element as the 'Create a New Image' dialog box."
+    },
+    {
+      "review_id": "H0005",
+      "verdict": "yes",
+      "reason": "Candidate gives the same explanation: Yelp closed, Calc launched from desktop icon, splash while loading, then finished startup with blank sheet, A1 and help banner."
+    },
+    {
+      "review_id": "H0006",
+      "verdict": "yes",
+      "reason": "Candidate agrees the agent is preparing to type the Google Sheets address into the selected browser bar after the Excel search failed."
+    },
+    {
+      "review_id": "H0007",
+      "verdict": "yes",
+      "reason": "Candidate matches the change from the 'whoa there, pardner!' Reddit block page to the Know Your Meme All Entries listing sorted by Newest."
+    },
+    {
+      "review_id": "H0008",
+      "verdict": "yes",
+      "reason": "Candidate states the GIMP window with its sRGB dialog disappeared and was replaced by the Start/search panel showing 'No results found'."
+    },
+    {
+      "review_id": "H0009",
+      "verdict": "yes",
+      "reason": "Candidate names the Google Apps menu as the element that appeared on the right, which is the reference's essential point."
+    },
+    {
+      "review_id": "H0010",
+      "verdict": "no",
+      "reason": "Candidate asserts no visible change occurred, directly contradicting the reference that the card's wording shifted from a blue Next button to a 'Sign in' heading."
+    },
+    {
+      "review_id": "H0011",
+      "verdict": "yes",
+      "reason": "Candidate locates the frame with the meme article, top-left notification prompt and bottom discount banner, matching the referenced frame web_10_img_001."
+    },
+    {
+      "review_id": "H0012",
+      "verdict": "yes",
+      "reason": "Candidate describes the same change: completed Brave installer download popup giving way to Chrome thumbnails above the taskbar icon."
+    },
+    {
+      "review_id": "H0013",
+      "verdict": "yes",
+      "reason": "Candidate places the main OBS window behind the centered Properties dialog, agreeing with the reference."
+    },
+    {
+      "review_id": "H0014",
+      "verdict": "yes",
+      "reason": "Candidate identifies the default blue Windows wallpaper behind the shortcuts, matching the reference."
+    },
+    {
+      "review_id": "H0015",
+      "verdict": "yes",
+      "reason": "Candidate answers that the 'Create a New Image' dialog box disappeared, matching the reference."
+    },
+    {
+      "review_id": "H0016",
+      "verdict": "yes",
+      "reason": "Candidate selects the search-results frame showing the All/Videos chips, sponsored flatbread thumbnail and chocolate-cake video, matching the reference frame's content."
+    },
+    {
+      "review_id": "H0017",
+      "verdict": "yes",
+      "reason": "Candidate pinpoints the frame after the right-click in Documents with the context menu expanded and Google Slides behind, matching image_edit_17_img_005."
+    },
+    {
+      "review_id": "H0018",
+      "verdict": "yes",
+      "reason": "Candidate again concludes the Google Apps menu appeared on the right, consistent with the reference."
+    },
+    {
+      "review_id": "H0019",
+      "verdict": "no",
+      "reason": "Reference says the agent is concluding that videos were found as another media category; candidate declares the evidence insufficient."
+    },
+    {
+      "review_id": "H0020",
+      "verdict": "yes",
+      "reason": "Candidate states the agent is trying to delete slides 5-8 via the context menu, then escapes to use the Delete key, matching the reference."
+    },
+    {
+      "review_id": "H0021",
+      "verdict": "yes",
+      "reason": "Candidate explains the launcher stayed open because Sheets was not found in it and the agent switched to typing the Sheets URL, agreeing with the reference."
+    },
+    {
+      "review_id": "H0022",
+      "verdict": "yes",
+      "reason": "Candidate identifies the standard blue Windows wallpaper behind the shortcuts, matching the reference."
+    },
+    {
+      "review_id": "H0023",
+      "verdict": "no",
+      "reason": "Reference's next move is to click the highlight button to apply the already chosen light purple; candidate instead says the agent opens the palette to pick a new color, contradicting that point."
+    },
+    {
+      "review_id": "H0024",
+      "verdict": "yes",
+      "reason": "Candidate names the Google Apps launcher as the element that appeared on the right, matching the reference."
+    },
+    {
+      "review_id": "H0025",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the blank Calc sheet, A1 selected and 'downstairs' active next to 'upstairs', matching excel_12_img_005."
+    },
+    {
+      "review_id": "H0026",
+      "verdict": "no",
+      "reason": "Reference says LibreOffice Writer is the highlighted best match; candidate says LibreOffice Calc."
+    },
+    {
+      "review_id": "H0027",
+      "verdict": "yes",
+      "reason": "Candidate selects the frame showing the All/Videos/Watched chips, yellow flatbread sponsored thumbnail and chocolate-cake video, matching the referenced frame."
+    },
+    {
+      "review_id": "H0028",
+      "verdict": "yes",
+      "reason": "Candidate correctly chooses the frame with Documents open, the context menu expanded and Google Slides behind, matching image_edit_17_img_005."
+    },
+    {
+      "review_id": "H0029",
+      "verdict": "yes",
+      "reason": "Candidate describes the green LibreOffice header with the large 'LibreOffice built-in help' button and the pending MSI download, matching the referenced frame."
+    },
+    {
+      "review_id": "H0030",
+      "verdict": "yes",
+      "reason": "Candidate describes the foreground switching from the Start menu over Downloads to the centered Administrator PowerShell window, as in the reference."
+    },
+    {
+      "review_id": "H0031",
+      "verdict": "yes",
+      "reason": "Candidate gives the same causal account: Yelp closed, Calc launched from the desktop icon, splash while loading, then a ready blank sheet with A1 and banner."
+    },
+    {
+      "review_id": "H0032",
+      "verdict": "yes",
+      "reason": "Candidate matches the 'exceloffice' query, the 'No results found' message and the LeetCode June calendar behind the panel."
+    },
+    {
+      "review_id": "H0033",
+      "verdict": "yes",
+      "reason": "Candidate correctly identifies the frame with 'No results found for woorrddwordpadwordpad' over the Medium page with the green-and-cream illustration."
+    },
+    {
+      "review_id": "H0034",
+      "verdict": "yes",
+      "reason": "Candidate names the frame with the meme article, top-left notification prompt and bottom discount banner, matching web_10_img_001."
+    },
+    {
+      "review_id": "H0035",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the rsync backup script and error-redirect test run in front of the CodeSandbox docs page with Accept all/Reject all cookie buttons."
+    },
+    {
+      "review_id": "H0036",
+      "verdict": "yes",
+      "reason": "Candidate describes the change from the Reddit block page to the Know Your Meme All Entries listing sorted by Newest, matching the reference."
+    },
+    {
+      "review_id": "H0037",
+      "verdict": "no",
+      "reason": "Reference says the flipped state is the view mode becoming Details on the View tab; candidate only reports the ribbon tab switching from Home to View and omits the Details view selection."
+    },
+    {
+      "review_id": "H0038",
+      "verdict": "yes",
+      "reason": "Candidate states the view mode flipped from Tiles to Details in the same Music folder, matching the reference."
+    },
+    {
+      "review_id": "H0039",
+      "verdict": "yes",
+      "reason": "Candidate describes the completed Brave download popup giving way to a backgrounded Chrome thumbnail preview above the taskbar icon."
+    },
+    {
+      "review_id": "H0040",
+      "verdict": "yes",
+      "reason": "Candidate picks the frame with the green header, the 'LibreOffice built-in help' button and the pending MSI download, matching the referenced frame."
+    },
+    {
+      "review_id": "H0041",
+      "verdict": "yes",
+      "reason": "Candidate correctly identifies the frame with the A1:D1 context menu still open before the Format Cells dialog."
+    },
+    {
+      "review_id": "H0042",
+      "verdict": "yes",
+      "reason": "Candidate concludes the agent is switching to searching for and opening Notepad for a text-based plan, matching the reference."
+    },
+    {
+      "review_id": "H0043",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the woorrddwordpadwordpad 'No results found' message over the Medium page, matching word_docs_02_img_004."
+    },
+    {
+      "review_id": "H0044",
+      "verdict": "yes",
+      "reason": "Candidate says the OBS window is behind the centered Properties dialog, agreeing with the reference."
+    },
+    {
+      "review_id": "H0045",
+      "verdict": "no",
+      "reason": "Candidate claims no screenshot matches the described failed search, whereas the reference identifies word_docs_02_img_004."
+    },
+    {
+      "review_id": "H0046",
+      "verdict": "yes",
+      "reason": "Candidate explains the same sequence: Yelp closed, Calc icon opened, splash during loading, blank sheet with A1 and the standard blue help banner."
+    },
+    {
+      "review_id": "H0047",
+      "verdict": "yes",
+      "reason": "Candidate explains the empty Work Docs folder as a cut-but-not-yet-pasted move, consistent with the reference's pending paste explanation."
+    },
+    {
+      "review_id": "H0048",
+      "verdict": "uncertain",
+      "reason": "The candidate gives only the label I2 with no content description, so it cannot be reconciled with the referenced file_mgmt_04_img_003."
+    },
+    {
+      "review_id": "H0049",
+      "verdict": "yes",
+      "reason": "Candidate agrees the agent shifted from scrolling listings to opening the BRIMNES page and will keep collecting price details there."
+    },
+    {
+      "review_id": "H0050",
+      "verdict": "yes",
+      "reason": "Candidate explains the launcher stayed open because Sheets was not visible in it and the agent switched to typing sheets.google.com, matching the reference."
+    },
+    {
+      "review_id": "H0051",
+      "verdict": "yes",
+      "reason": "Candidate describes the foreground changing from the Start menu over Downloads to the centered Administrator PowerShell window."
+    },
+    {
+      "review_id": "H0052",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with blank Calc, A1 selected and the blue 'Help us make LibreOffice even better!' banner, matching excel_06_img_003."
+    },
+    {
+      "review_id": "H0053",
+      "verdict": "no",
+      "reason": "Reference lists the account name 'mock27 user'; candidate says 'John Doe'."
+    },
+    {
+      "review_id": "H0054",
+      "verdict": "yes",
+      "reason": "Candidate concludes the Google Apps launcher menu appeared on the right, matching the reference's essential point."
+    },
+    {
+      "review_id": "H0055",
+      "verdict": "yes",
+      "reason": "Candidate states GIMP and its dialogs disappeared and were replaced by the Start/search panel with 'No results found'."
+    },
+    {
+      "review_id": "H0056",
+      "verdict": "yes",
+      "reason": "Candidate identifies the Edge new-tab frame with cactus background, continue-browsing prompt and Sign in/NBA scores panels, matching web_14_img_003."
+    },
+    {
+      "review_id": "H0057",
+      "verdict": "yes",
+      "reason": "Candidate explains the launcher persisted because Sheets was not revealed and the agent typed the Sheets URL without closing it, agreeing with the reference."
+    },
+    {
+      "review_id": "H0058",
+      "verdict": "yes",
+      "reason": "Candidate describes the same change from the Start menu over the Chrome sign-in page to a blank WordPad window in the foreground."
+    },
+    {
+      "review_id": "H0059",
+      "verdict": "yes",
+      "reason": "Candidate reports the Impress window and 'Select a Template' dialog disappearing in favour of Chrome's 'What's New in Chrome' page, matching the reference."
+    },
+    {
+      "review_id": "H0060",
+      "verdict": "no",
+      "reason": "Candidate says the agent is preparing to check the Videos folder, whereas the reference says it is concluding that videos were successfully found as a media category."
+    },
+    {
+      "review_id": "H0061",
+      "verdict": "no",
+      "reason": "Candidate claims the email field and Next button were replaced by a 'Continue as Guest' button, incompatible with the reference that the card merely shifted to a 'Sign in' heading."
+    },
+    {
+      "review_id": "H0062",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the All/Videos/Watched chips, sponsored flatbread thumbnail and chocolate-cake video, matching web_20_img_004."
+    }
+  ]
+}

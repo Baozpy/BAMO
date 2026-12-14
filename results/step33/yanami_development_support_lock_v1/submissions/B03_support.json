@@ -1,0 +1,755 @@
+{
+  "batch_id": "B03",
+  "batch_sha256": "8ac4629cea07d3a3f0bf669b2582b693aed17cc28d01742f0e134ccf02111a51",
+  "episodes": [
+    {
+      "episode_id": "D011",
+      "probes": [
+        {
+          "slot_id": "A01",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What is the outline shape of the belt buckle in I1?",
+          "answer": "A hexagon.",
+          "evidence": "The silver-colored buckle at the waist has six angular sides.",
+          "scoring_note": "Accept hexagonal or six-sided polygon; not circular or rectangular.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A02",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "What color is the main body of the handheld device in I2?",
+          "answer": "Dark gray or black.",
+          "evidence": "The device has a charcoal metallic-looking body and a dark handle.",
+          "scoring_note": "Accept black, charcoal or dark gray.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A03",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "On which side of the pitcher in I3 is its handle, in image coordinates?",
+          "answer": "The right side.",
+          "evidence": "The transparent loop handle extends to the right of the orange drink.",
+          "scoring_note": "Require image-right.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A04",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "What cooking appliance is visible behind the woman on the right in I4?",
+          "answer": "A stove or range.",
+          "evidence": "The background on the right shows burner grates and a row of control knobs.",
+          "scoring_note": "Accept stove, range, cooker or gas cooktop with oven.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C1",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What is the background color behind the woman in I1?",
+          "answer": "Light gray.",
+          "evidence": "A plain pale gray studio background surrounds the figure.",
+          "scoring_note": "Accept light gray, pale gray or off-white gray.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C2",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "What shape is the footprint of the device at its bottom in I2?",
+          "answer": "Circular.",
+          "evidence": "The bottom flares into a round disk seen in perspective.",
+          "scoring_note": "Accept round, circular disk or oval in perspective.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C3",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "What color is the surface directly beneath the pitcher in I3?",
+          "answer": "Pale gray or white.",
+          "evidence": "The bottom of the image shows a light reflective surface below the glass.",
+          "scoring_note": "Accept pale gray, white or light neutral gray.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C4",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "On which side of the pitcher are the cut oranges on the board in I4?",
+          "answer": "To its left.",
+          "evidence": "The halved and cut oranges lie on the left end of the wooden board, to the left of the pitcher.",
+          "scoring_note": "Require left in image coordinates.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S1",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "How many circular button-like markings are stacked vertically on the inset control panel in I2?",
+          "answer": "Two.",
+          "evidence": "The upper inset on the handle contains two small round markings, one above the other. The separate lower logo is outside that panel.",
+          "scoring_note": "Require two; do not count the logo below the inset.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S2",
+          "status": "accepted",
+          "images": [
+            2,
+            3
+          ],
+          "text_turns": [],
+          "question": "Compare the highest visible herb leaves in the pitchers of I3 and I4. Where are they relative to each pitcher rim?",
+          "answer": "In I3 a sprig projects above the rim; in I4 the visible leaves are inside the pitcher below the rim.",
+          "evidence": "I3 has a tall needle-leaved sprig above the glass opening. I4 has green leaves visible in the liquid beneath the upper glass rim.",
+          "scoring_note": "Require both above-rim sprig in I3 and below-rim leaves in I4.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S3",
+          "status": "accepted",
+          "images": [
+            1,
+            3
+          ],
+          "text_turns": [],
+          "question": "How does the angle of the handheld device change from I2 to I4 relative to the vertical direction in the image?",
+          "answer": "It is upright in I2 and tilts toward the upper left in I4.",
+          "evidence": "The device is vertical in its product view; in the composite its top is left of its lower end.",
+          "scoring_note": "Require vertical first, diagonal with top leaning left later.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S4",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [
+            "R04_user"
+          ],
+          "question": "In I4, what does the woman hold with the hand that is not operating the tool specified in R04_user?",
+          "answer": "The pitcher handle.",
+          "evidence": "R04_user specifies a handheld tool used in the pitcher. In I4 one hand grips that device and the other grips the clear pitcher handle.",
+          "scoring_note": "Accept pitcher handle or jug handle, not the board or fruit.",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "episode_id": "D012",
+      "probes": [
+        {
+          "slot_id": "A01",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What transparent protective piece lies in front of the eyes in I1?",
+          "answer": "A clear visor.",
+          "evidence": "The clear curved shield is attached to the white helmet and crosses the eye area.",
+          "scoring_note": "Accept visor, transparent face shield or clear eye shield.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A02",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "What two main colors form the bands on the abdomen of the bee in I2?",
+          "answer": "Yellow-orange and black.",
+          "evidence": "Alternating golden yellow and dark black bands are visible on the abdomen.",
+          "scoring_note": "Require both yellow/gold/orange and black/dark brown.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A03",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "Which end of the instrument in I3 is wider in the image, the left or the right end?",
+          "answer": "The left end.",
+          "evidence": "The open bell occupies the lower-left side; the narrow mouthpiece is at upper right.",
+          "scoring_note": "Require left or lower left.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A04",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "On which side of the seated man is the large foreground bee in I4?",
+          "answer": "On his image-left.",
+          "evidence": "The bee and purple flower appear left of the man and his hands.",
+          "scoring_note": "Require left in image coordinates.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C1",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What piece of photographic equipment is visible behind the helmet on the left in I1?",
+          "answer": "A camera.",
+          "evidence": "A person behind the glass holds a large black camera with a prominent lens.",
+          "scoring_note": "Accept camera, camera lens or photographic camera.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C2",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "Toward which side of I2 does the bee face?",
+          "answer": "Right.",
+          "evidence": "The head, black eye and antennae are on the right, and the abdomen extends left.",
+          "scoring_note": "Require right.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C3",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "What visible texture runs along the brown instrument in I3?",
+          "answer": "Wood grain.",
+          "evidence": "Long curved brown grain lines and darker bands are visible on its surface.",
+          "scoring_note": "Accept wood grain or streaked wooden texture.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C4",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "What color is the exposed wooden backrest directly behind the man in I4?",
+          "answer": "Weathered gray-brown.",
+          "evidence": "The backrest slats at image-right are dark weathered grayish wood.",
+          "scoring_note": "Accept gray, gray-brown or dark weathered brown.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S1",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "What small dark feature is visible on the instrument just below the lower hand in I4?",
+          "answer": "A round hole.",
+          "evidence": "A single small dark opening is visible in the shaft below the fingers, above the bend.",
+          "scoring_note": "Accept finger hole or small round/oval opening.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S2",
+          "status": "accepted",
+          "images": [
+            1,
+            3
+          ],
+          "text_turns": [],
+          "question": "Compare the orientation of the bee wings relative to the horizontal in I2 and I4. Which view shows them pointing more steeply upward?",
+          "answer": "I2; in I4 the wings extend more nearly horizontally to the left.",
+          "evidence": "I2 wings slope sharply up-left from the thorax; in I4 the wings extend left at a shallower angle.",
+          "scoring_note": "Require I2 steeper and I4 more horizontal.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S3",
+          "status": "accepted",
+          "images": [
+            0,
+            3
+          ],
+          "text_turns": [],
+          "question": "How does the visible direction of the man’s gaze change from I1 to I4?",
+          "answer": "From looking up or ahead toward image-left to looking down toward image-left.",
+          "evidence": "I1 eyes are directed toward the left and slightly upward; I4 eyes and head are lowered toward his hands and instrument.",
+          "scoring_note": "Require earlier forward/upward versus later downward gaze; left direction may be stated as supporting detail.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S4",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [
+            "R03_user"
+          ],
+          "question": "In I4, is the object whose position was corrected in R03_user visually above or below the open end of the instrument?",
+          "answer": "Above it.",
+          "evidence": "R03_user relocates the bee to a flower. The bee in I4 is on the purple flower at a higher screen position than the bell opening.",
+          "scoring_note": "Require above/higher in the image.",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "episode_id": "D013",
+      "probes": [
+        {
+          "slot_id": "A01",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What color is the pale ground directly behind the painted flowers on the vessel in I1?",
+          "answer": "White or cream.",
+          "evidence": "The floral design sits on a pale white central patch surrounded by the blue body.",
+          "scoring_note": "Accept white, off-white or cream.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A02",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "What repeated decorative pattern is visible along the exposed outer metal rim in I2?",
+          "answer": "Rows of small raised beads or dots.",
+          "evidence": "The narrow gold-toned edge shows regular rounded bead-like studs.",
+          "scoring_note": "Accept beading, dotted trim or small raised studs.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C1",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What color are the visible leaves within the floral decoration in I1?",
+          "answer": "Green.",
+          "evidence": "Green leaf shapes are visible around the pink and blue blossoms.",
+          "scoring_note": "Require green.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C2",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "Where does the large dark ring overlap the floral design in I1?",
+          "answer": "Across its lower portion.",
+          "evidence": "The ring arcs across the lower central floral patch and hangs below the vessel.",
+          "scoring_note": "Accept lower half, lower edge or bottom portion.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C3",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "On which image side does the large hanging ring project beyond the vessel in I2?",
+          "answer": "The right side.",
+          "evidence": "The narrow loop extends outside the right contour of the blue vessel.",
+          "scoring_note": "Require image-right.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C4",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "What color is the narrow recessed stripe separating the metal edge bands in I2?",
+          "answer": "Dark brown or black.",
+          "evidence": "A dark vertical groove separates the gold-toned edge bands on the left side.",
+          "scoring_note": "Accept black, dark brown or very dark stripe.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S1",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What small shape sits at the very top of the stopper in I1?",
+          "answer": "A rounded ball or knob.",
+          "evidence": "Above the bulbous stopper is a smaller rounded bead-like protrusion.",
+          "scoring_note": "Accept ball, bead, spherical knob or rounded nub.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S2",
+          "status": "accepted",
+          "images": [
+            0,
+            1
+          ],
+          "text_turns": [],
+          "question": "Compare the apparent shape of the large hanging ring in I1 and I2. How does its visible opening differ?",
+          "answer": "It appears broad and nearly circular in I1, and narrow and elliptical in I2.",
+          "evidence": "I1 exposes a wide loop opening; I2 shows an edge-on, vertically elongated loop.",
+          "scoring_note": "Require broad/round first and narrow/oval second; no claim that the ring itself physically changed.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S3",
+          "status": "accepted",
+          "images": [
+            0,
+            1
+          ],
+          "text_turns": [],
+          "question": "From I1 to I2, how does the apparent width of the blue decorated face change relative to the exposed gold-toned side edge?",
+          "answer": "The decorated face becomes narrower while the side edge becomes more exposed.",
+          "evidence": "The first view shows a broad blue face with a thin visible edge; the second shows a compressed face and a broader edge.",
+          "scoring_note": "Require both narrower visible face and more prominent edge; describe viewpoint change, not object deformation.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S4",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [
+            "R03_user"
+          ],
+          "question": "Using the interpretation corrected in R03_user, what colors of blossoms remain visible on the body decoration in I2?",
+          "answer": "Pink and blue.",
+          "evidence": "R03_user identifies the decoration as painted on the body. The visible narrow face shows pink and blue floral marks on the pale patch.",
+          "scoring_note": "Require pink and blue (purple-blue acceptable); green leaves are not blossoms.",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "episode_id": "D014",
+      "probes": [
+        {
+          "slot_id": "A01",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What color is the flag on top of the school illustration in I1?",
+          "answer": "Orange.",
+          "evidence": "An orange flag flies above the central clock tower.",
+          "scoring_note": "Accept orange or orange-red.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A02",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "What color are the digits in I2?",
+          "answer": "Green.",
+          "evidence": "The number is printed in bright green on a pale background.",
+          "scoring_note": "Accept green or light green.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C1",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What shape are the windows in the two front doors of the school illustration in I1?",
+          "answer": "Circular.",
+          "evidence": "Each dark entrance door has a small round pale window.",
+          "scoring_note": "Accept round or circular.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C2",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What is written on the small brown sign to the right of the school illustration in I1?",
+          "answer": "RENT.",
+          "evidence": "The sign on the green hill to the right bears white RENT lettering.",
+          "scoring_note": "Accept RENT, case insensitive.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C3",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What number appears in the rightmost summary circle at the top of I1?",
+          "answer": "15,099.",
+          "evidence": "The fourth circle contains 15,099, above the label for students with SEND.",
+          "scoring_note": "Require 15099; comma optional.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C4",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What color are the building silhouettes behind the school in I1?",
+          "answer": "Light blue.",
+          "evidence": "The skyline consists of pale blue building silhouettes against the sky.",
+          "scoring_note": "Accept light blue or pale cyan-blue.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S1",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What month and year are printed in parentheses below the leftmost summary circle in I1?",
+          "answer": "October 2017.",
+          "evidence": "The label beneath 195 ends with (as of Oct. 2017).",
+          "scoring_note": "Require October 2017; abbreviations accepted.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S2",
+          "status": "accepted",
+          "images": [
+            0,
+            1
+          ],
+          "text_turns": [],
+          "question": "What background shape and shading are shared by the number in I2 and its matching summary circle in I1?",
+          "answer": "A pale gray shaded circular area.",
+          "evidence": "The matching badge in I1 has a gray-white shaded inner circle; I2 retains the pale shaded curved background around its number.",
+          "scoring_note": "Require circular/curved badge background and pale gray shading in both.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S3",
+          "status": "accepted",
+          "images": [
+            0,
+            1
+          ],
+          "text_turns": [],
+          "question": "How does the visibility of the statistic’s explanatory label change from I1 to I2?",
+          "answer": "The label is visible beneath the circle in I1 but is absent from I2.",
+          "evidence": "The full infographic shows the caption below the second badge; the crop shows the number and part of the badge but no caption.",
+          "scoring_note": "Require visible caption earlier and no caption in crop later.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S4",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [
+            "R00_user"
+          ],
+          "question": "In I1, what figure is in the circle immediately to the right of the statistic requested in R00_user?",
+          "answer": "32,103.",
+          "evidence": "R00_user requests total enrollment. The corresponding second badge is followed on the right by the Emirati students badge reading 32,103.",
+          "scoring_note": "Require 32103; comma optional.",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "episode_id": "D015",
+      "probes": [
+        {
+          "slot_id": "A01",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What are the two main background colors on the left and right halves of I1, respectively?",
+          "answer": "Teal and yellow-green.",
+          "evidence": "The infographic is split vertically into a turquoise/teal left panel and a yellow-green right panel.",
+          "scoring_note": "Require both in correct order; accept turquoise and mustard/lime yellow.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A02",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "What color is the lettering in I2?",
+          "answer": "White.",
+          "evidence": "All visible lines are white text against the yellow-green field.",
+          "scoring_note": "Accept white or off-white.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C1",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What accessory is worn by the illustrated person between the two Skills sections in I1?",
+          "answer": "Glasses.",
+          "evidence": "The central Skills icon depicts a person with dark rectangular eyeglasses.",
+          "scoring_note": "Accept glasses or spectacles.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C2",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "Which currency symbol appears in the coin graphic at the bottom of I1?",
+          "answer": "The pound sign (£).",
+          "evidence": "A large pound sterling symbol appears inside the split circular coin icon.",
+          "scoring_note": "Require £ or pound sign; not dollar or euro.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C3",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What is the last item in the Market Research Techniques list in I1?",
+          "answer": "Communities & panels.",
+          "evidence": "The left Techniques block ends with Communities & panels.",
+          "scoring_note": "Require both communities and panels.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C4",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What section heading appears immediately below Techniques on both sides of I1?",
+          "answer": "Technology.",
+          "evidence": "The next dark heading bars below the Techniques row both read Technology.",
+          "scoring_note": "Require Technology.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S1",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "Which skill is listed immediately above Machine learning on the Data Science side of I1?",
+          "answer": "Software engineering.",
+          "evidence": "The right Skills block lists Data analysis, Software engineering, Machine learning and Data visualization.",
+          "scoring_note": "Require software engineering.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S2",
+          "status": "accepted",
+          "images": [
+            0,
+            1
+          ],
+          "text_turns": [],
+          "question": "Which additional Data Science technique appears below the last line represented in I2 when the complete Techniques list is examined in I1?",
+          "answer": "Clustering.",
+          "evidence": "I2 ends with the third technique; I1 shows Clustering on the fourth line immediately underneath it.",
+          "scoring_note": "Require Clustering, not a technique present within the crop.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S3",
+          "status": "accepted",
+          "images": [
+            0,
+            1
+          ],
+          "text_turns": [],
+          "question": "How does the beginning of the third Data Science technique change from I1 to I2?",
+          "answer": "The initial F in Forecasting is visible in I1 but cropped off in I2.",
+          "evidence": "The full list reads Forecasting/ modelling; the third crop line begins with orecasting/ modelling at the left edge.",
+          "scoring_note": "Require the leading F is lost/clipped in the later crop.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S4",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [
+            "R01_user"
+          ],
+          "question": "In I1, what graphic sits immediately to the left of the Techniques list in the section selected by the correction in R01_user?",
+          "answer": "A group of gears or cogs.",
+          "evidence": "R01_user selects the right Data Science section. The central icon beside that Techniques list contains one large and two small gears.",
+          "scoring_note": "Accept gears, cogs or a gear cluster.",
+          "reason": ""
+        }
+      ]
+    }
+  ],
+  "provenance": "model_assisted",
+  "reviewer": "ChatGPT (GPT-6.2)"
+}

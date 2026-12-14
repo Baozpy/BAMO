@@ -1,0 +1,3485 @@
+[
+  {
+    "checkpoint_id": "a6346d2f",
+    "component_id": "039c32c93a3a9b3d83288866283c0a72914a96b8cbe32902b0a71c95d994461e",
+    "costs": {
+      "C_D": 7933,
+      "C_L": 25810,
+      "C_M": 188180,
+      "budget_caps": [
+        16871,
+        25810,
+        106995
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 7933,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 10,
+    "cross_model": true,
+    "cross_model_sha256": "084f260dc1bb193478ca5887b45afa596147745e55e2ff7aa4b986b8471e1abe",
+    "episode_id": "WMA001",
+    "history_sha256": "12b00aa9e7f385326160d2dc2975bfb7b3b888c991291c5d4d6a118d155ba279",
+    "image_occurrences": 5,
+    "image_paths": [
+      "agent/gui/excel/images/excel_01/excel_01_img_001.png",
+      "agent/gui/excel/images/excel_01/excel_01_img_002.png",
+      "agent/gui/excel/images/excel_01/excel_01_img_003.png",
+      "agent/gui/excel/images/excel_01/excel_01_img_004.png",
+      "agent/gui/excel/images/excel_01/excel_01_img_005.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3285,
+        "L_sha256": "3d3beb5a6ef928909ae6d07619395b6635cb16b8ccd10a3792e6156e9af87e16",
+        "M_bytes": 26126,
+        "M_sha256": "aac9f0d95ab295d538068acffd35bef19f6870da138312f98d9eeb886c4e6ac5",
+        "alias": "I1",
+        "raw_sha256": "98810e7da618f7bfbd2d958052ea46451f8b05909ee8391f082648aae1fc2835"
+      },
+      {
+        "L_bytes": 4095,
+        "L_sha256": "6ebe8fa70ebc5b357dea8b6e9fa107f68d93c67ce849ca5d19715440bf17dd45",
+        "M_bytes": 33338,
+        "M_sha256": "64f252110c5753c10093673a54df57db62e860e70947340f7aa65b85c38e47d9",
+        "alias": "I2",
+        "raw_sha256": "65797df3850a87320001f1f76885c2a342b79b48ee845fa92b6303fdaa7caa89"
+      },
+      {
+        "L_bytes": 3237,
+        "L_sha256": "b471fc94ed1a4b6574cc3cd64c99010ae29820ac510b2d4de246180c8fb549e4",
+        "M_bytes": 38813,
+        "M_sha256": "cc28a87d03e894ee1e55442c7a0325d1544b8bb52956dc6dedd515c644d57cf3",
+        "alias": "I3",
+        "raw_sha256": "9cf67dd60e88e64b9fa5acf02ec7984e8a6644d84d059716c37bf07571857b4d"
+      },
+      {
+        "L_bytes": 3558,
+        "L_sha256": "9018124c37ea7c62c096608fb0ecf0220aa4f150e89f19db8e9112dd0dee32da",
+        "M_bytes": 41506,
+        "M_sha256": "0ad3757f70bffa4543b29310e6dc482e0d9be88222d9e30c0fae1e53a6e716e0",
+        "alias": "I4",
+        "raw_sha256": "a3a6c36957ba80cf15b7f721a56d3e8acdb2d188449ef0577172051b63887f3b"
+      },
+      {
+        "L_bytes": 3702,
+        "L_sha256": "92e71de631689ad22c2cb0cbda0810caa8f27b6b6ccef07d5c451baa7aa5bdce",
+        "M_bytes": 40464,
+        "M_sha256": "69ec10aa1abc7b53c2b93f8bef910321296e9715a33f60dca8abc5a4223fa388",
+        "alias": "I5",
+        "raw_sha256": "dbad9d4c490b44b7d233d0d162258a86d6170635fe2b96d0db8a7c9dafce7e46"
+      }
+    ],
+    "question_id": "[\"excel_01\",\"a6346d2f\",8]",
+    "question_index": 8,
+    "sample_id": "excel_01",
+    "selection_sha256": "003db26b5fc43aa18860973ba94cffcca0f644f40140b84a2da8268144f0ed39",
+    "serialized_history_sha256": "5d5baf2a230a2c6e407fb32357c8cacd94d4725f952394ec14bdc5e6b3550ebf",
+    "sessions": 10,
+    "source_path": "agent/gui/excel/excel_01.json",
+    "task": "VS",
+    "turns": 40,
+    "unique_images": 5
+  },
+  {
+    "checkpoint_id": "1a591c91",
+    "component_id": "831e80df5f670bbf135c299ac37f70159261c10f40235fc1fb5e8ab47f1db658",
+    "costs": {
+      "C_D": 5237,
+      "C_L": 17629,
+      "C_M": 101424,
+      "budget_caps": [
+        11433,
+        17629,
+        59526
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 5237,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": false,
+    "cross_model_sha256": "99a851d47439a76c7635f19edf0b6e21caee983adf7b2252723ffcf84ae6d559",
+    "episode_id": "WMA002",
+    "history_sha256": "5cb0c121a3fd99a2eaf984d3e37075a5ef58a25ca6bd453da76689bdbd76fc59",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/file_mgmt/images/file_mgmt_11/file_mgmt_11_img_001.png",
+      "agent/gui/file_mgmt/images/file_mgmt_11/file_mgmt_11_img_002.png",
+      "agent/gui/file_mgmt/images/file_mgmt_11/file_mgmt_11_img_003.png",
+      "agent/gui/file_mgmt/images/file_mgmt_11/file_mgmt_11_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 2791,
+        "L_sha256": "50cae937c97568afb2bb5a0f22a0f9e56f328147b2ea143d35f419d1b8ca5ad5",
+        "M_bytes": 21870,
+        "M_sha256": "66cc53a299d04125f288f2a3fcbcf60f3a7e4caad603b91daf6de3e28fed3745",
+        "alias": "I1",
+        "raw_sha256": "5266425c2de6bc1f6dd90593ce4493363d849a24ba81cd33dc3ab74dbd985efa"
+      },
+      {
+        "L_bytes": 3207,
+        "L_sha256": "6247b5b2e5621da49be2aaee03da4c9f1f7892101e55a4857110ed8b07b5fc69",
+        "M_bytes": 25247,
+        "M_sha256": "dcd7978244447c1a60f1b566f58c2b7783e7783b401392914afb5112f5a468a1",
+        "alias": "I2",
+        "raw_sha256": "9541fd4411d9364de6d9f564e2b3dd621a16b761b1fa12cd4ea35215c0233489"
+      },
+      {
+        "L_bytes": 3207,
+        "L_sha256": "ceaa264fad409e2256bb9e1b5263eb4f2b3dce6411803ee9eae83a759ce009ab",
+        "M_bytes": 25246,
+        "M_sha256": "1b41fc233608411dd4ea7b8ab927b261c9ae276ea2200425f7f5945982a999e9",
+        "alias": "I3",
+        "raw_sha256": "0ddb2d89f432f439454d6d9a6c917aee6c05ba23248de7cc14fdf44f2c8e7ef2"
+      },
+      {
+        "L_bytes": 3187,
+        "L_sha256": "dd0dc844046331605ed83294ab9cb57f81a5525f2bc67cca1d22323bf6b47aa3",
+        "M_bytes": 23824,
+        "M_sha256": "7c5b9ee1a1e4207e65f2067205815f94bb2bd634500971cead1fe1a3a08f2ecf",
+        "alias": "I4",
+        "raw_sha256": "55a132649bf88e543b6f270c955697873f1596693cfb1f299a8dcb475ab72e2f"
+      }
+    ],
+    "question_id": "[\"file_mgmt_11\",\"1a591c91\",7]",
+    "question_index": 7,
+    "sample_id": "file_mgmt_11",
+    "selection_sha256": "00fdb3c3c270d28845ea67b23bb130fd6ce29044c7859acf53886d65a2c02320",
+    "serialized_history_sha256": "d7cebdeb6f431e2d88668c449b90eb9aa398042db18dfd652cb86caaecf06e8d",
+    "sessions": 5,
+    "source_path": "agent/gui/file_mgmt/file_mgmt_11.json",
+    "task": "VFR",
+    "turns": 20,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "34f47da9",
+    "component_id": "13a279c114d35a9bddd7c9d37a5512a8d8825edc57762039131c24b69e0e3a13",
+    "costs": {
+      "C_D": 13003,
+      "C_L": 24112,
+      "C_M": 110166,
+      "budget_caps": [
+        18557,
+        24112,
+        67139
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 13003,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 19,
+    "cross_model": true,
+    "cross_model_sha256": "6bad229ecf292a29be8012f7c9e27ba6ab49bb3b05889c721b476ed01aca911d",
+    "episode_id": "WMA003",
+    "history_sha256": "51927f0f3a42ea297a7ae8b9b8cf47638417c8704cbd116952e8d101ef32fe54",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/excel/images/excel_07/excel_07_img_001.png",
+      "agent/gui/excel/images/excel_07/excel_07_img_002.png",
+      "agent/gui/excel/images/excel_07/excel_07_img_003.png",
+      "agent/gui/excel/images/excel_07/excel_07_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3206,
+        "L_sha256": "2413e228df9b2a874747233efc9136b93537565aad00a090b0e0a6d447c63e0c",
+        "M_bytes": 25245,
+        "M_sha256": "7671325e842cd715738c6f844733a80a773eff7bee06328208b443ddbf19d677",
+        "alias": "I1",
+        "raw_sha256": "dfa1eeae12aaf589aeb56957cec055df3637df35fb4a1d364afb7792600a3727"
+      },
+      {
+        "L_bytes": 3338,
+        "L_sha256": "69795739598cba8a2ed65d3eb505d155b46343824c89cf440ac89f6f37a627a4",
+        "M_bytes": 26529,
+        "M_sha256": "a66298a29bcde126f97e8e47e7049789b716d8d338975b030823cdd87ee86a9a",
+        "alias": "I2",
+        "raw_sha256": "e0945fcc5fe6c8078ceb4fc34eb706b33d40ddf9054b2dd1d5549a55e6521861"
+      },
+      {
+        "L_bytes": 1345,
+        "L_sha256": "7db5f79fca880bd36fee166f103764fd22845b46615db3eb5d706d026350be7c",
+        "M_bytes": 6714,
+        "M_sha256": "fbfb1628d556f83c0b26578cca78edccf7e8502d634a6e0bd0117e192ea33e77",
+        "alias": "I3",
+        "raw_sha256": "38ea5ef535cc4c2160661702d4f894a46b79fef4afae42f1141777131ed32b0a"
+      },
+      {
+        "L_bytes": 3220,
+        "L_sha256": "b9fb39421420e5edb9b014b01c7f93840e5c47a63265f0044fb10ab2c9d57349",
+        "M_bytes": 38675,
+        "M_sha256": "faf587bdbd26baaf5e2d59a2c26fc91b6e6e3399ab8764ba5b4f74d87974d78b",
+        "alias": "I4",
+        "raw_sha256": "a99c0fd210df183233ca9b3d75f0e8093b782b583b49ae4705e11843d8e01c42"
+      }
+    ],
+    "question_id": "[\"excel_07\",\"34f47da9\",8]",
+    "question_index": 8,
+    "sample_id": "excel_07",
+    "selection_sha256": "02c261b6ee772a2a0b4b49ff59c5c7b509c3d83c0dc0125f81bac5b6b4a8d9b5",
+    "serialized_history_sha256": "340680670f4adcefae9135742e37a7482008162d8820a54709df5a958bfd5599",
+    "sessions": 19,
+    "source_path": "agent/gui/excel/excel_07.json",
+    "task": "VS",
+    "turns": 76,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "ef619ce5",
+    "component_id": "2c990eae738977b028045678b39d1c206893a42cceed935c1850de35a288bef3",
+    "costs": {
+      "C_D": 7901,
+      "C_L": 19017,
+      "C_M": 105064,
+      "budget_caps": [
+        13459,
+        19017,
+        62040
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 7901,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 10,
+    "cross_model": false,
+    "cross_model_sha256": "eb64656ac74aa070bbbc43ccb058ed642add5d2c847ea65babbcc6f292ac52d2",
+    "episode_id": "WMA004",
+    "history_sha256": "c01cfcb78c6380f1a39f705c68d7e7709cc8c0752d2ca85ea5904e3b6a45b483",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/excel/images/excel_19/excel_19_img_001.png",
+      "agent/gui/excel/images/excel_19/excel_19_img_002.png",
+      "agent/gui/excel/images/excel_19/excel_19_img_003.png",
+      "agent/gui/excel/images/excel_19/excel_19_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3205,
+        "L_sha256": "8eac2483b9a9dc4bab9fef995059b10e7d8abfb392e8413fe1290209bff35553",
+        "M_bytes": 25227,
+        "M_sha256": "432126f27344cca5b080c6f1df25b456c080bc35023c2cef6eafbfccaebe1cfb",
+        "alias": "I1",
+        "raw_sha256": "dc55e5d24028a82865d642c4ae5b5e9a142de8e4403aa305e1d0ebbc08834163"
+      },
+      {
+        "L_bytes": 3342,
+        "L_sha256": "bd85510dc1f60438b9877554f1b1633f320244859d0de73243ac1f490705ea61",
+        "M_bytes": 26556,
+        "M_sha256": "20dcdb21ec036d3b884361d10373532913f0a8ce6fe351a6ba66429c5ff913cd",
+        "alias": "I2",
+        "raw_sha256": "1d32d632a59355ca40e1acce7edc2bb55e46ae75c401b9789784cac793c2eba9"
+      },
+      {
+        "L_bytes": 1347,
+        "L_sha256": "33660ff124d3bcb64d478a016ec4c130bde0b5ffaaf347a700153ec3bbc5fa58",
+        "M_bytes": 6709,
+        "M_sha256": "0e482a1662642ce51ee8ded1a40fab1d4cd71a01df1c57ba37aca6ef29d4dba0",
+        "alias": "I3",
+        "raw_sha256": "75bd385012f62bf9c6e390c1d4ccd0e1c8cff3fdef94096e600920d261e8f379"
+      },
+      {
+        "L_bytes": 3222,
+        "L_sha256": "1fa0aaa13c5220fd25e890d64b0d562433c2517e9a80469a9ebbe054f0b8b05b",
+        "M_bytes": 38671,
+        "M_sha256": "10d9d5ab39698454131c268cd1947c240ccd88b23aa8b54b51b272dcb8e892a3",
+        "alias": "I4",
+        "raw_sha256": "e5d25f5873bde1ddd4bf1b4d7ece0599b6a66ef05ee2c5727a6f10134a08df92"
+      }
+    ],
+    "question_id": "[\"excel_19\",\"ef619ce5\",7]",
+    "question_index": 7,
+    "sample_id": "excel_19",
+    "selection_sha256": "03135bfd5e44e36673a5074763d26b5862898b0c3e067130f562c24ececbff73",
+    "serialized_history_sha256": "91ccbdb1a5d835af32e17f1467b4b0a4b1332b5099d3cc91422ef3abfe159cfb",
+    "sessions": 10,
+    "source_path": "agent/gui/excel/excel_19.json",
+    "task": "VFR",
+    "turns": 40,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "dfaeae33",
+    "component_id": "669d24a235306b35857b8434e88b947c7d17ea1c9c664a1cb556e91b66c2ab1c",
+    "costs": {
+      "C_D": 3852,
+      "C_L": 15370,
+      "C_M": 93950,
+      "budget_caps": [
+        9611,
+        15370,
+        54660
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 3852,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": false,
+    "cross_model_sha256": "7ff60cbd46fc6c4b1a1dd6c55717e29fe2a3da1c26625f335fccbc8ec6f713dc",
+    "episode_id": "WMA005",
+    "history_sha256": "6a87290f1d211ea576ece12b36cd23f57fd4324eb9a743979c6e42600bb6f12c",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/image_edit/images/image_edit_02/image_edit_02_img_001.png",
+      "agent/gui/image_edit/images/image_edit_02/image_edit_02_img_002.png",
+      "agent/gui/image_edit/images/image_edit_02/image_edit_02_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3834,
+        "L_sha256": "faf6a2b3810acfdae58caff355de0511f72e912c072351279f70f5cafdf85fe5",
+        "M_bytes": 28292,
+        "M_sha256": "dae1653547946e3dc9bc0184e289d5099734f543eaa0e196d953415d7f6e16ec",
+        "alias": "I1",
+        "raw_sha256": "87669401986720d486cda9f34c5fd27e57316e09e2307e414187433b2b1e6795"
+      },
+      {
+        "L_bytes": 3821,
+        "L_sha256": "88c8151bdd7f3083554f8eb94e079204a33ba671ccdd0ae0dba2dabb6ed1b7f5",
+        "M_bytes": 28330,
+        "M_sha256": "2bb34275ad4221cad946fa32dce785fca760d61bf89162d470c3d2c516c5981b",
+        "alias": "I2",
+        "raw_sha256": "f4e26b47169bd2844d05afe440b7303e8c7b565d494472cd71a411b9f40b6bc1"
+      },
+      {
+        "L_bytes": 3863,
+        "L_sha256": "e88e0fabb936a530134eddfc6c434f4700845b0090cfc5bc795e8036ef2e7298",
+        "M_bytes": 33476,
+        "M_sha256": "75f19b8eb73f736c9a30b7cbc289e3551921b8d572875a6d861c62996698b329",
+        "alias": "I3",
+        "raw_sha256": "0d491627428fdb54720ce4bf753ec2c0402f05238bad885903f3d38a6e4fa813"
+      }
+    ],
+    "question_id": "[\"image_edit_02\",\"dfaeae33\",8]",
+    "question_index": 8,
+    "sample_id": "image_edit_02",
+    "selection_sha256": "03fd49c3572bba550bf2ef83284e6151c430eecca7954d77a270c10d6df1b8b8",
+    "serialized_history_sha256": "5804e860544ff96ed570a870ec3293d601ec1cc8b86520805575546d89512bb4",
+    "sessions": 5,
+    "source_path": "agent/gui/image_edit/image_edit_02.json",
+    "task": "VS",
+    "turns": 20,
+    "unique_images": 3
+  },
+  {
+    "checkpoint_id": "596fa8cf",
+    "component_id": "c21c4fada11349b6802bf566ca0b8e3d21d6324b530aa234bb1fae31d0329e92",
+    "costs": {
+      "C_D": 15208,
+      "C_L": 31600,
+      "C_M": 203913,
+      "budget_caps": [
+        23404,
+        31600,
+        117756
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 15208,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 19,
+    "cross_model": true,
+    "cross_model_sha256": "555b2c7d4d3368f030e537fc84c22aeed9d7127c2f81bf4e33a08a507ad62e34",
+    "episode_id": "WMA006",
+    "history_sha256": "2e2e29ffc3c6dc01964283c36d531176b455b8c0b10169136ba479bee9055cf2",
+    "image_occurrences": 5,
+    "image_paths": [
+      "agent/gui/excel/images/excel_12/excel_12_img_001.png",
+      "agent/gui/excel/images/excel_12/excel_12_img_002.png",
+      "agent/gui/excel/images/excel_12/excel_12_img_003.png",
+      "agent/gui/excel/images/excel_12/excel_12_img_004.png",
+      "agent/gui/excel/images/excel_12/excel_12_img_005.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3278,
+        "L_sha256": "f128673eada70444628aac99e7252f03a1109e856faefc36d5ae292ce109ebad",
+        "M_bytes": 38866,
+        "M_sha256": "4536307df003d18527661df4a5400ebcc81e8c91a454ea878afadac2824081cd",
+        "alias": "I1",
+        "raw_sha256": "aa9c9895a6de1515164740ddece72e2f838765004fe2146f5344f9e7d51db9b5"
+      },
+      {
+        "L_bytes": 3316,
+        "L_sha256": "493599781444acaef7b08b2d4fe629471a46b2eddea61b592d1e99b5fc9ecb44",
+        "M_bytes": 38092,
+        "M_sha256": "48f2552bb3a7baa04f2cd8c562d7e41407ba2787de72150a3e17bcd31e364bcc",
+        "alias": "I2",
+        "raw_sha256": "b46d4747c74294fd6a8ce3e69c01e668dfa5de88c920a32d0f30c42f5225fa9f"
+      },
+      {
+        "L_bytes": 3300,
+        "L_sha256": "b31130fd1443c4f196ca200108231ae932ffbb2836e058784749fee3c36e8f89",
+        "M_bytes": 38856,
+        "M_sha256": "20356d20a2d0454d872479df62f161e84f35fceb6ee666b75da1fdbf7fb52531",
+        "alias": "I3",
+        "raw_sha256": "7c356057b0f2d716b1b3f28f1cb7fb5cf77ba39f25c3fa86730fb308adcd95bb"
+      },
+      {
+        "L_bytes": 3322,
+        "L_sha256": "3d6bf9d3560fdb3fde89a93c934eda97a646663db2b729569c61c340a36abc24",
+        "M_bytes": 35587,
+        "M_sha256": "8a2e4ae509379976d744ac302c2c793ad95c253d0c651ef46b6c11e52b1cc604",
+        "alias": "I4",
+        "raw_sha256": "e9cc237daa0611cec9cf9e4c19032f20f2e127336f4c09d0134171263998f960"
+      },
+      {
+        "L_bytes": 3176,
+        "L_sha256": "aaf1fdadda1c5b9e830e4b2996b925d77c0d06c4ea0c62e09bd5b35ea849aa46",
+        "M_bytes": 37304,
+        "M_sha256": "a1da9a23112da7f2680094daa1a55fb8a52e177f433e9d05fee8eacca2a17891",
+        "alias": "I5",
+        "raw_sha256": "4873698424b248b1275ba37903e5a3b3bdfb4db8b13e1d5f262bf60bdf2f4750"
+      }
+    ],
+    "question_id": "[\"excel_12\",\"596fa8cf\",8]",
+    "question_index": 8,
+    "sample_id": "excel_12",
+    "selection_sha256": "046a8ad0abcb54ec6cb58527b4af086dcd6aede34f3c872e9b8726310035016d",
+    "serialized_history_sha256": "4b3cf3ec1e43374c9bfb43d5087d7d65b9d26746b9c0ac2090b585558264cd05",
+    "sessions": 19,
+    "source_path": "agent/gui/excel/excel_12.json",
+    "task": "VS",
+    "turns": 76,
+    "unique_images": 5
+  },
+  {
+    "checkpoint_id": "57e472bd",
+    "component_id": "88985dfc35e1c705fd075ca08ebad0db1dce28c5f6a5b35f6abff9b328def3f7",
+    "costs": {
+      "C_D": 4042,
+      "C_L": 11897,
+      "C_M": 75475,
+      "budget_caps": [
+        7969,
+        11897,
+        43686
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 4042,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": false,
+    "cross_model_sha256": "9105f4a561e9e3d9455a6b84d04cfa2214fbd88d605209e356d0d62238dc4c9b",
+    "episode_id": "WMA007",
+    "history_sha256": "50c43bb678f0597b649e4308afcc9b433939b31016aea2a78d6d5a5fcfc2cfb1",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/excel/images/excel_06/excel_06_img_001.png",
+      "agent/gui/excel/images/excel_06/excel_06_img_002.png",
+      "agent/gui/excel/images/excel_06/excel_06_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3287,
+        "L_sha256": "d56dc906dce4d4bdf9992834bd7d5455e4b1637ad5a6201a37aa5fb920cdff9e",
+        "M_bytes": 26119,
+        "M_sha256": "556930b5659de04a9d9a431ff0f629bf08ce8922c856118bce41ef14ce4b8c0a",
+        "alias": "I1",
+        "raw_sha256": "29d8a046584a0dcd62a14a6e1661787920d20c0450e88ebb559e5accef055847"
+      },
+      {
+        "L_bytes": 1329,
+        "L_sha256": "3ac9891c40fece6c5364c56568395cfe543692cff55bbb423e0027e12db261d0",
+        "M_bytes": 6511,
+        "M_sha256": "2d6af72f01d27936b805bd23f7dd03840cd352b7b2021701664b1642da28e157",
+        "alias": "I2",
+        "raw_sha256": "b58c7baf3c5c173f8385d43155fb96ba4f0f79d8bbe0c0ab47fc25ed094ce774"
+      },
+      {
+        "L_bytes": 3239,
+        "L_sha256": "47ab643c15f7ea9a035417d5eb27c492c3af4f0657bf8f177fc3ac902b5f2ed9",
+        "M_bytes": 38803,
+        "M_sha256": "9d0440f7deceaa5e0bfee6f2423908d6eee2fbec172d637248c759fa79543da5",
+        "alias": "I3",
+        "raw_sha256": "cbff9ce522f672d387c63918dff85218ed874fc12f4ecdbc0c7f0ff9c7c9a573"
+      }
+    ],
+    "question_id": "[\"excel_06\",\"57e472bd\",8]",
+    "question_index": 8,
+    "sample_id": "excel_06",
+    "selection_sha256": "04ba6d40b7cb960d99110754a5a50cbe048472dace47a9175c4e1a21a42350b9",
+    "serialized_history_sha256": "1f78090c9a6f7f4c3b173f454cd70522b0bd3f5d72f1a1c5b2e913297906dca0",
+    "sessions": 5,
+    "source_path": "agent/gui/excel/excel_06.json",
+    "task": "VS",
+    "turns": 20,
+    "unique_images": 3
+  },
+  {
+    "checkpoint_id": "018635c8",
+    "component_id": "63e3c8a1450b7df59a714178c16f8960476312eccd4c3931451e9d6da1326105",
+    "costs": {
+      "C_D": 4297,
+      "C_L": 21798,
+      "C_M": 143937,
+      "budget_caps": [
+        13047,
+        21798,
+        82867
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 4297,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": false,
+    "cross_model_sha256": "ce2e5e4d226767083f59e66af3e3c7a649c605649ac54c9235501fa3fdcaefab",
+    "episode_id": "WMA008",
+    "history_sha256": "2ae60a7faeb75cbf68aa9956d717c7da9177a720c3ea103fd46b0068e3afe4dd",
+    "image_occurrences": 5,
+    "image_paths": [
+      "agent/gui/image_edit/images/image_edit_25/image_edit_25_img_001.png",
+      "agent/gui/image_edit/images/image_edit_25/image_edit_25_img_002.png",
+      "agent/gui/image_edit/images/image_edit_25/image_edit_25_img_003.png",
+      "agent/gui/image_edit/images/image_edit_25/image_edit_25_img_004.png",
+      "agent/gui/image_edit/images/image_edit_25/image_edit_25_img_005.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3231,
+        "L_sha256": "2d1d905f4f7b0144231da3c621fa0e77e47afbf4c65ed3252a2953c575916997",
+        "M_bytes": 25455,
+        "M_sha256": "e97c98a204c4c4523088826c33826be9a04db9e39999266e455b320f75b211d4",
+        "alias": "I1",
+        "raw_sha256": "c3f5cf7287659d58ec0f60f5be998e9804cfa3f880d487189b8842444a71da95"
+      },
+      {
+        "L_bytes": 3216,
+        "L_sha256": "bd7f89731ea857aea799bb5d1c906ed1c46bd02b97d958e28bded93d816cefdc",
+        "M_bytes": 25292,
+        "M_sha256": "037e06fd3eea841f98659e412d3d802483e653369332ecefed1b6bc94489298e",
+        "alias": "I2",
+        "raw_sha256": "c0f4e8e1792b11f55fa1a0f0138e40ec182f5143df44d5c84dc86316fac5c7bb"
+      },
+      {
+        "L_bytes": 3205,
+        "L_sha256": "f223fcc4d8333bd73daed029adcf0c438abe380c139b710b148cd973a273b1ef",
+        "M_bytes": 25243,
+        "M_sha256": "a5897da202dfd05dfded2118a505537832b4c824360b89d3dc3229678bde4958",
+        "alias": "I3",
+        "raw_sha256": "777cd95af7cb007618a6241c1857660f6b9565ec2e8cd91042bd880a4bd803c4"
+      },
+      {
+        "L_bytes": 4049,
+        "L_sha256": "876acfedf06bb8b12bb82c114098ebd20eac94519e071bbc0b76423605688180",
+        "M_bytes": 30670,
+        "M_sha256": "bd5923146d2f7fa16d4518165094c554a0e6373487a64aae1ca3b19a3e507002",
+        "alias": "I4",
+        "raw_sha256": "91b27248cc9538cebeff6c83ead7ec4b2a81c941b091a9234376310ac701e7ee"
+      },
+      {
+        "L_bytes": 3800,
+        "L_sha256": "5fd3350b4d11daa3b8c8ae114a28e57cc389f16cb97cfcc59fd2acba293faf24",
+        "M_bytes": 32980,
+        "M_sha256": "5728e0ad8ce66927f11368a5ad5f9280adae59b7fa7f56a4e050e29bb47be6d4",
+        "alias": "I5",
+        "raw_sha256": "1d357148e16296f87334c69e65ca17ff97153a63befd96c6f85b3286bad69ba8"
+      }
+    ],
+    "question_id": "[\"image_edit_25\",\"018635c8\",9]",
+    "question_index": 9,
+    "sample_id": "image_edit_25",
+    "selection_sha256": "058cda9a3dba4dac4f424f378a96c99e97f6f22a77b3b2ad96d34ff516a60bc1",
+    "serialized_history_sha256": "9e517236d40f2f8a067626c9b649572ace1dbce066c15802b38d080ab23bda04",
+    "sessions": 5,
+    "source_path": "agent/gui/image_edit/image_edit_25.json",
+    "task": "VU",
+    "turns": 20,
+    "unique_images": 5
+  },
+  {
+    "checkpoint_id": "4259e708",
+    "component_id": "1d8461e8768a4605615f85374aa03376633ed095b341475ae21c6de244464155",
+    "costs": {
+      "C_D": 10681,
+      "C_L": 28846,
+      "C_M": 169890,
+      "budget_caps": [
+        19763,
+        28846,
+        99368
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 10681,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 15,
+    "cross_model": true,
+    "cross_model_sha256": "54978dda41d664405f7d66f1ceefa05bb1bc69b5cf91923f18b77048660c144e",
+    "episode_id": "WMA009",
+    "history_sha256": "2f2034abe0538cd6650c0cf8907056f621eb38f60c15f4fec95e32a64c66d773",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/web/images/web_20/web_20_img_001.png",
+      "agent/gui/web/images/web_20/web_20_img_002.png",
+      "agent/gui/web/images/web_20/web_20_img_003.png",
+      "agent/gui/web/images/web_20/web_20_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4770,
+        "L_sha256": "65b3c3e5265dfacdeab634e3d8adcc72a85dc2bb5683465e4402bc76289865e6",
+        "M_bytes": 44018,
+        "M_sha256": "447a0e82e05f241aad6f59bee64780d1773f5be5082faa65f716829cf5a24bce",
+        "alias": "I1",
+        "raw_sha256": "8f5296fa3886997001bd520a364e022ab618861a84590e0e649fd6d58eeed141"
+      },
+      {
+        "L_bytes": 3855,
+        "L_sha256": "1ec436731e420d6209ef99a8b09740dcc98fba1c73fe4e69d17c9a45c9c7e26c",
+        "M_bytes": 29977,
+        "M_sha256": "823d66205b441ad2c1ded77ab79fbd8d86d334b091f92d12fcd1ebba360fc8b6",
+        "alias": "I2",
+        "raw_sha256": "b556b1c99acad96022aa239274eae7121c7a4cf8e1c7c3527fec0607231995bb"
+      },
+      {
+        "L_bytes": 4980,
+        "L_sha256": "688dd47b34669ece9c7af8f9b28cf7fa966b210c84ece3e2e1d812feef90d58d",
+        "M_bytes": 42848,
+        "M_sha256": "228f3d8f1c9bb19b6e0645cac129abc0739e37bdac04a8feac9247c6c3656fc9",
+        "alias": "I3",
+        "raw_sha256": "1938faef682c7a5ed154471a1e28d1b512d7a65b0ff84c68caa73593a6b5a7de"
+      },
+      {
+        "L_bytes": 4560,
+        "L_sha256": "f5d8a6330546aa85be1de868b9a0fa0b1e5e5196dbde1f703c4f43e1539bde9b",
+        "M_bytes": 42366,
+        "M_sha256": "7e8ad4203131f17c72ae78ec25fd56d212121fd27f04c1f3db1f9b5ed4d7bf71",
+        "alias": "I4",
+        "raw_sha256": "e1b5267a950fb1bf7681d3d6ddb99c1c6b912ad58a41cf662828203f9589f139"
+      }
+    ],
+    "question_id": "[\"web_20\",\"4259e708\",8]",
+    "question_index": 8,
+    "sample_id": "web_20",
+    "selection_sha256": "05ef2e818ed141a8f95ebc68108824e814141f8cf78d84a15f1db341e47429e8",
+    "serialized_history_sha256": "9f04f8ab0d5a861bfce16bd3f9d404173f07c860b25e756cd4f5f46cfa2d1193",
+    "sessions": 15,
+    "source_path": "agent/gui/web/web_20.json",
+    "task": "VS",
+    "turns": 60,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "14c68f06",
+    "component_id": "2d7107cc7b5f8136340f9dccaa7cce068ea523930bd23330f72f3ade60010e06",
+    "costs": {
+      "C_D": 4465,
+      "C_L": 22064,
+      "C_M": 168838,
+      "budget_caps": [
+        13264,
+        22064,
+        95451
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 4465,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": false,
+    "cross_model_sha256": "b6a9a91bc259ca5aa1f775cd9bec6852293953537b3576c6dfac03cfd662512f",
+    "episode_id": "WMA010",
+    "history_sha256": "724a7c38bd0c6681dbff51e1e09019d5775decc9e12fc30654a3e9a4d14b9edc",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/file_mgmt/images/file_mgmt_06/file_mgmt_06_img_001.png",
+      "agent/gui/file_mgmt/images/file_mgmt_06/file_mgmt_06_img_002.png",
+      "agent/gui/file_mgmt/images/file_mgmt_06/file_mgmt_06_img_003.png",
+      "agent/gui/file_mgmt/images/file_mgmt_06/file_mgmt_06_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4432,
+        "L_sha256": "8567a03ba4a9b0d2d80c315d1f39d34fc1afedf2e5d04adc15c7f29dfadd939e",
+        "M_bytes": 40390,
+        "M_sha256": "67d9aa263c90bad2d492e14cf05b868255c09a3f52995fde85acdb859c35f958",
+        "alias": "I1",
+        "raw_sha256": "cf91aa85e0d8ebf1cb92635dbcc9170d32874db1f59f0f40977a2fbaaace7f9c"
+      },
+      {
+        "L_bytes": 4393,
+        "L_sha256": "e9c50e18711dc539b6cdd07e79a5b267d2030245684017a1cac1fddc4ee4e634",
+        "M_bytes": 40402,
+        "M_sha256": "3752ce128fe70d36014f64b0bed69ffa165508451306388abf0ac52d118bc15f",
+        "alias": "I2",
+        "raw_sha256": "59748ddd612c93158102238a8d3114bbeeb15175bc682bd5954b64e6ab11813e"
+      },
+      {
+        "L_bytes": 4394,
+        "L_sha256": "dbc965fd2b350fcbc11cbced26c68dfcf24e85b20e250dd7f748214f25a508b8",
+        "M_bytes": 42003,
+        "M_sha256": "3fda68bc6ed4292798c1fa87802070d43fbf861fd372b9c8abb1cec672df6a0d",
+        "alias": "I3",
+        "raw_sha256": "124a228b1116257ce1c6c993ed99c3759b258a49ed4ad6ad6e273b84f922c22e"
+      },
+      {
+        "L_bytes": 4380,
+        "L_sha256": "ec994c102ab2858d3052afc1a8ebede9944db92e53d83a06d42eb4dc13ee9323",
+        "M_bytes": 41578,
+        "M_sha256": "a9b65472760bb5f2ba43aa92f65fe3ffa2c696b6d9981b62bde1c4ce3aed98cf",
+        "alias": "I4",
+        "raw_sha256": "5e0ec19a39c4e7e09fdda03b68d1bb9c6677f9e6ed5af79ac4150bb7381f3e71"
+      }
+    ],
+    "question_id": "[\"file_mgmt_06\",\"14c68f06\",10]",
+    "question_index": 10,
+    "sample_id": "file_mgmt_06",
+    "selection_sha256": "07a07a77565ff2397bf70b34d7569df3f0f5487c9358c70895233f2c8d0b9515",
+    "serialized_history_sha256": "7d89dbd1b2ff8a8ca470e7cba0c00a61fd07c47ad48bf70571384d938805b052",
+    "sessions": 5,
+    "source_path": "agent/gui/file_mgmt/file_mgmt_06.json",
+    "task": "CMR",
+    "turns": 20,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "4b12614e",
+    "component_id": "4c5c2f295ebf029910afc54728f7fd44a78d1b17287b3ff27e7f2dd5239c1711",
+    "costs": {
+      "C_D": 11801,
+      "C_L": 24660,
+      "C_M": 132294,
+      "budget_caps": [
+        18230,
+        24660,
+        78477
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 11801,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 14,
+    "cross_model": true,
+    "cross_model_sha256": "5e63e239db98c6a3de12c13e8ae9970dbfd714520e5277164277b001dd434089",
+    "episode_id": "WMA011",
+    "history_sha256": "bdc6c9968f4dc375ed41aa11fb318cb604ba7aaff8ab8948762dca1a5dd0a440",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/file_mgmt/images/file_mgmt_04/file_mgmt_04_img_001.png",
+      "agent/gui/file_mgmt/images/file_mgmt_04/file_mgmt_04_img_002.png",
+      "agent/gui/file_mgmt/images/file_mgmt_04/file_mgmt_04_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4420,
+        "L_sha256": "71f16bf649cefe2d4b1a6fa273c254fd561f92fbdd8d1e368427b4256fec763b",
+        "M_bytes": 39963,
+        "M_sha256": "e86d8e294a66a30ced6405f12dc6c1e493103a6f47f26215a90146f1822bfa23",
+        "alias": "I1",
+        "raw_sha256": "38dea5980cafde0e304d1f03b1ba21c724f94833fddc70f56ae2c6de217c1c3e"
+      },
+      {
+        "L_bytes": 4207,
+        "L_sha256": "2600f286a356fdf47d0c3ff827538a5dcac1af1650927d89dbdb1f1f78db4400",
+        "M_bytes": 40174,
+        "M_sha256": "dccb86d7bc4f2f46283498b4025f0b1cdb2c4cff10af43eb65e006124581debe",
+        "alias": "I2",
+        "raw_sha256": "51495536dd1141fccda34a3e733e06fb970082cf094e5c33ba9d9edfe4df664b"
+      },
+      {
+        "L_bytes": 4232,
+        "L_sha256": "87d04e38749aa4ab78ece6ddb7b1f1950053bf1d5ceea7df37c82dd3cc1c6f8d",
+        "M_bytes": 40356,
+        "M_sha256": "c6517cd08cebb756c974f7f3e831e8d985a0fcd829b5078164f081db02748a69",
+        "alias": "I3",
+        "raw_sha256": "360bdbc183b8caee7de49e43104bb9f1a02d5eca6ff135430f096daae2787713"
+      }
+    ],
+    "question_id": "[\"file_mgmt_04\",\"4b12614e\",8]",
+    "question_index": 8,
+    "sample_id": "file_mgmt_04",
+    "selection_sha256": "08adf0edde7d6a4c245a6ed6367e9fe711a5797dd5635683d54f97175bd35383",
+    "serialized_history_sha256": "ae963ef379ec5090169bd87833c09684cdf57779817cd6f9e935e2313f30ff88",
+    "sessions": 14,
+    "source_path": "agent/gui/file_mgmt/file_mgmt_04.json",
+    "task": "VS",
+    "turns": 56,
+    "unique_images": 3
+  },
+  {
+    "checkpoint_id": "c1fd0697",
+    "component_id": "0a1c8495fc8c2047fdfb96ff65838c9c653c9c99cc672086a1d6e058a20f6051",
+    "costs": {
+      "C_D": 4166,
+      "C_L": 16334,
+      "C_M": 82555,
+      "budget_caps": [
+        10250,
+        16334,
+        49444
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 4166,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": true,
+    "cross_model_sha256": "14ac546a29fdad57561a81703b847613589311f4a79a182b73a7e680b8631a0c",
+    "episode_id": "WMA012",
+    "history_sha256": "cc9f17919122cc7ede80b5457cc03339c86a1e208f1b2e8fb4c7b906e0c545c6",
+    "image_occurrences": 5,
+    "image_paths": [
+      "agent/gui/word_docs/images/word_docs_03/word_docs_03_img_001.png",
+      "agent/gui/word_docs/images/word_docs_03/word_docs_03_img_002.png",
+      "agent/gui/word_docs/images/word_docs_03/word_docs_03_img_003.png",
+      "agent/gui/word_docs/images/word_docs_03/word_docs_03_img_004.png",
+      "agent/gui/word_docs/images/word_docs_03/word_docs_03_img_005.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 2270,
+        "L_sha256": "2de1bca430f5c2175222fd34640b27c71beeb839002c6c607aa8694f46cac9a0",
+        "M_bytes": 16340,
+        "M_sha256": "f62894b08c138a0f62c8ebb6a45ce6246fee7a902b5fdf6697648a7a393fd39a",
+        "alias": "I1",
+        "raw_sha256": "67cd18cb28856bf7ae2db1b6a031ccc9176d8dd762fadbebdaddf42c95e9b4be"
+      },
+      {
+        "L_bytes": 3122,
+        "L_sha256": "c29ac616eec4269b693a3a34c969335195673c6dfd43b844e5b0d366192c14d4",
+        "M_bytes": 20891,
+        "M_sha256": "ee2981ed3e2843d497eb81a310587fc9c5fc859f85926cf838ff85d6a5dca268",
+        "alias": "I2",
+        "raw_sha256": "2bc100f4b04f090820e739583b903b2446df027c007c085620739775dbc67be3"
+      },
+      {
+        "L_bytes": 3126,
+        "L_sha256": "fd1bb19712b1bba83e9b61febbe4b52bee6dd9dcc6b6254ec695a10c61a6280d",
+        "M_bytes": 21038,
+        "M_sha256": "7bb851ef27ba52eb84684ff9288ad124621b818c00ea6d8fca15f40fefd1c170",
+        "alias": "I3",
+        "raw_sha256": "6a6d0a1c38866b0ee5b1c04808f27156f1371c9586acebdbc512f179d4593113"
+      },
+      {
+        "L_bytes": 2346,
+        "L_sha256": "b46a86c8cb686f6d46ed887a28449e6900e3adb3212ab5c51870eaa2b174434f",
+        "M_bytes": 13756,
+        "M_sha256": "78d1cf1e72038346160303544b08a17c50cb79b79ab3ad99764fc70475b609c0",
+        "alias": "I4",
+        "raw_sha256": "cee0d8ccfa4d126d2883e2fb53eb402286aa19a9bb2741a6f7766209e7b78279"
+      },
+      {
+        "L_bytes": 1304,
+        "L_sha256": "d56cc41ef417d9a7dbbdda0c62f7c62defb254e26c307a0286ae67c5e6624e7a",
+        "M_bytes": 6364,
+        "M_sha256": "8a71f8528a386fc6ce4baa0fad3e1182cc02b77a012089e86899ca2a595dd9ab",
+        "alias": "I5",
+        "raw_sha256": "e288c1ef9769adf2f93057ee6d6264296d6686325b856f9af43f511004bd36ba"
+      }
+    ],
+    "question_id": "[\"word_docs_03\",\"c1fd0697\",9]",
+    "question_index": 9,
+    "sample_id": "word_docs_03",
+    "selection_sha256": "08f7eeed689fdb95f4d85d165c9c132d31fda1055e282dbc765179f59ebf1616",
+    "serialized_history_sha256": "e16fcd4f23a8be703a81845dcb5db9eb605f008ba1c3197d6c942b4f4e9b9ff3",
+    "sessions": 5,
+    "source_path": "agent/gui/word_docs/word_docs_03.json",
+    "task": "VU",
+    "turns": 20,
+    "unique_images": 5
+  },
+  {
+    "checkpoint_id": "c4349e58",
+    "component_id": "ab1ca78de06cf7078e38702d83f2444bc791638d324baa2137080f6f200316cd",
+    "costs": {
+      "C_D": 15875,
+      "C_L": 28326,
+      "C_M": 142475,
+      "budget_caps": [
+        22100,
+        28326,
+        85400
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 15875,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 17,
+    "cross_model": true,
+    "cross_model_sha256": "506969e31fec84de54fb14c5cc9c7341abe5602ac1b3795340e4902141c3d27c",
+    "episode_id": "WMA013",
+    "history_sha256": "e3b202f180921ea9249deb790e19874553993dc497079ac15821541734161461",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/word_docs/images/word_docs_15/word_docs_15_img_001.png",
+      "agent/gui/word_docs/images/word_docs_15/word_docs_15_img_002.png",
+      "agent/gui/word_docs/images/word_docs_15/word_docs_15_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4120,
+        "L_sha256": "9afd38dc02877b8a14518c408003bb139c9bd0d58836802a717acb23303d2a87",
+        "M_bytes": 41946,
+        "M_sha256": "e1eea04a229a745f76ccfd96ff5c17f3d844743cc5d50ad3647a2ac43dc838b1",
+        "alias": "I1",
+        "raw_sha256": "63c9096f7c35fa33b4e67a7b5a35f450c6b17ab2fe228e659cec641581a59dec"
+      },
+      {
+        "L_bytes": 4161,
+        "L_sha256": "9b2bd7060c0b3b729f3428074320375b93a61b68ff2a2c32d17a98edcb1bdb13",
+        "M_bytes": 42314,
+        "M_sha256": "bb89325991e1b095a560903576edf7fce3ebbee50d27f94f3384a3d3fa0ee047",
+        "alias": "I2",
+        "raw_sha256": "4357c7093995976dcfb3ef6bb57188936f50b7d2cf29dd2d9f6a38fdb3099b17"
+      },
+      {
+        "L_bytes": 4170,
+        "L_sha256": "c72e09c19fcc684335590ba66edd8056d1a1e431bb3bd3a45d37c20943c63e97",
+        "M_bytes": 42340,
+        "M_sha256": "693152d48e50ac6d2a04b6599684ae58dcf79add387d1f35bdd038a4dcffd914",
+        "alias": "I3",
+        "raw_sha256": "4165efc87da26228b5537de52f3d9fb6c8f58362db0fa8540b0be3180622255c"
+      }
+    ],
+    "question_id": "[\"word_docs_15\",\"c4349e58\",10]",
+    "question_index": 10,
+    "sample_id": "word_docs_15",
+    "selection_sha256": "096a6dbd1c28f180e6a59821cc59f8caa18998c81857320b4b3cf7dc1772f655",
+    "serialized_history_sha256": "3f5d704ec087530249a030fc6bbac20dbe6ae0be4e3d4f13be824ac7269b8b64",
+    "sessions": 17,
+    "source_path": "agent/gui/word_docs/word_docs_15.json",
+    "task": "CMR",
+    "turns": 68,
+    "unique_images": 3
+  },
+  {
+    "checkpoint_id": "1b27622d",
+    "component_id": "8cd697d5b800668186c0981499a889368547490f5dfbdf039909a11a145d7667",
+    "costs": {
+      "C_D": 7294,
+      "C_L": 19293,
+      "C_M": 130587,
+      "budget_caps": [
+        13293,
+        19293,
+        74940
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 7294,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 10,
+    "cross_model": true,
+    "cross_model_sha256": "434b04abc17c49c4c178dfe3e6be471bd9c5b7b62f5eb051c1c2afb9cff28231",
+    "episode_id": "WMA014",
+    "history_sha256": "e34ecb41a1cef7daa691701a0605ffd1f58f110067de7f76d71174482c10ffc4",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/excel/images/excel_20/excel_20_img_001.png",
+      "agent/gui/excel/images/excel_20/excel_20_img_002.png",
+      "agent/gui/excel/images/excel_20/excel_20_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4178,
+        "L_sha256": "ad760631df11d596268e45620c3ff8a3d86181bfbd72f5070a09f85c10da4ebe",
+        "M_bytes": 39270,
+        "M_sha256": "10005fa98ee8f19dad64ec79a07f90a2373d7f3bc531522338fd12fb5cc4878d",
+        "alias": "I1",
+        "raw_sha256": "716c95a1a74a79cd77250347502279c411da03bc6302fa6ebc075c0af03ee885"
+      },
+      {
+        "L_bytes": 4580,
+        "L_sha256": "07623260046c087d76518c93356fb0c8085483782dbb5c0d9ee45ccbcc776d84",
+        "M_bytes": 45177,
+        "M_sha256": "2addf279b4208cc636d7a0fe58587358e49e87c0dce5a0286ff355f340b3e4fe",
+        "alias": "I2",
+        "raw_sha256": "ce01b0ea902308f8143d1a7f00257dff9cb02118d3d192fa7596f9ad664f1f13"
+      },
+      {
+        "L_bytes": 3241,
+        "L_sha256": "19b6885ea52945354ea2ae2fb8aa2eb8e9151678b55d7a445e467c9fe65c74fa",
+        "M_bytes": 38846,
+        "M_sha256": "df7af8d3e5d9e8dda130a7285ffddcd0ae587fc96009fea635825487401d550b",
+        "alias": "I3",
+        "raw_sha256": "350e332d1ac0de66efdea9aac24f220ef15619902e8779ed7d8a087c0c0dc1d3"
+      }
+    ],
+    "question_id": "[\"excel_20\",\"1b27622d\",9]",
+    "question_index": 9,
+    "sample_id": "excel_20",
+    "selection_sha256": "09da11b750fa38c230de16cd750510b29a2254e4e0d2bf8ad2f0875c44068771",
+    "serialized_history_sha256": "62f013cf693cee9433e244667ec183dd326096f7a3567000942b93c2f273ba18",
+    "sessions": 10,
+    "source_path": "agent/gui/excel/excel_20.json",
+    "task": "VU",
+    "turns": 40,
+    "unique_images": 3
+  },
+  {
+    "checkpoint_id": "dd0c4bca",
+    "component_id": "9cfe26c4c84f5b1d5de401006dd2c4040e02d5cf3b25fadea3b07978042f4507",
+    "costs": {
+      "C_D": 9663,
+      "C_L": 22267,
+      "C_M": 113498,
+      "budget_caps": [
+        15965,
+        22267,
+        67882
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 9663,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 14,
+    "cross_model": false,
+    "cross_model_sha256": "ebe749b42e8823b11d94d587019a4b03bab1f62f91a3ee3c95c628c88a421143",
+    "episode_id": "WMA015",
+    "history_sha256": "8fe56360011f8e9339ed1af0fa0b218680d69973e6e47ebf25cc67a899a89522",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/file_mgmt/images/file_mgmt_19/file_mgmt_19_img_001.png",
+      "agent/gui/file_mgmt/images/file_mgmt_19/file_mgmt_19_img_002.png",
+      "agent/gui/file_mgmt/images/file_mgmt_19/file_mgmt_19_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4162,
+        "L_sha256": "888a7706412f42274cb6a767ced56b42dc4ce4bbf64ba7940586f2093c1449b7",
+        "M_bytes": 34167,
+        "M_sha256": "9ec5a11f8da26b752b3f2cd19892a5da6e7f39338752ee41c2c745df393dfca8",
+        "alias": "I1",
+        "raw_sha256": "993e7c09785a411bceb9a88acf68884dfe3414e2dab5f3482845dca4c1dac9af"
+      },
+      {
+        "L_bytes": 4162,
+        "L_sha256": "24ef9a4078a8c4127978a7957a8f7dcda98a5b8617f8b63d0c8f7a896bba1fd0",
+        "M_bytes": 33887,
+        "M_sha256": "472e9654347cb0f267239f1dcbfe03f1f3047a34f526c6112302b6b2cda07312",
+        "alias": "I2",
+        "raw_sha256": "e78543d0c762a10ac960183ff1a9eb9e4598dd57f5e0ee3676da917c632d7b35"
+      },
+      {
+        "L_bytes": 4280,
+        "L_sha256": "14fd9004e45a47ff53bc73b353e5a7417736f936e2063c3646e8b30642cd17fc",
+        "M_bytes": 35781,
+        "M_sha256": "967f3ca4e916a6d71be4ba2c8d83a7d5600ecb3d05a588e42530c068a13ff0dd",
+        "alias": "I3",
+        "raw_sha256": "f28e95e4095dcb587dbec762e65fcfd868c2ceb738ca96b95c8436cea63dc081"
+      }
+    ],
+    "question_id": "[\"file_mgmt_19\",\"dd0c4bca\",9]",
+    "question_index": 9,
+    "sample_id": "file_mgmt_19",
+    "selection_sha256": "0ae1147039998f9b633c12ec508b5737b896a28015d84b96264f3954f7f1743d",
+    "serialized_history_sha256": "41380299c6fcecfff96252889deab71eff4889c9c0d919e0425446c5d8bfc7d4",
+    "sessions": 14,
+    "source_path": "agent/gui/file_mgmt/file_mgmt_19.json",
+    "task": "VU",
+    "turns": 56,
+    "unique_images": 3
+  },
+  {
+    "checkpoint_id": "66a00699",
+    "component_id": "9fb3d6629b9a24f28b9cb0f4799cec2fd1f5b9baf110bf9edc99523928e46fef",
+    "costs": {
+      "C_D": 3863,
+      "C_L": 18514,
+      "C_M": 113592,
+      "budget_caps": [
+        11188,
+        18514,
+        66053
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 3863,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": false,
+    "cross_model_sha256": "cf702e63de54db7c3cf7efa8fb8f4e9cd5e83d121946fd4f335866d5b3071cb3",
+    "episode_id": "WMA016",
+    "history_sha256": "c06dc26533d4417d29d487cab40ed1283d52faccf69316148b619bcfa6e08751",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/excel/images/excel_02/excel_02_img_001.png",
+      "agent/gui/excel/images/excel_02/excel_02_img_002.png",
+      "agent/gui/excel/images/excel_02/excel_02_img_003.png",
+      "agent/gui/excel/images/excel_02/excel_02_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4715,
+        "L_sha256": "ea34bfe1d107b22739d0e4fabf1a462bd121c0e4bc759a1ae1f76475215d7269",
+        "M_bytes": 38766,
+        "M_sha256": "e7874e03055e17b8e1828557440d4fc60f8b126e654fa779cbfebe54a2571174",
+        "alias": "I1",
+        "raw_sha256": "81530eb1ab81224708daf23f475b83d666d7033c5f7f089893fb31f93441b165"
+      },
+      {
+        "L_bytes": 3311,
+        "L_sha256": "9fe7694365e9d062194d771ff2ec7e7ce585fc52b546367ef5c8fc487c11fdc9",
+        "M_bytes": 23375,
+        "M_sha256": "86d8c5b562d5c0aea53a742adba6451e96d88283fc536b0db9fa36ec13c02ee2",
+        "alias": "I2",
+        "raw_sha256": "ab09bd6d577c9cf76e801bddc22f9336308bfa5ad2585a7325254ef1077a8c88"
+      },
+      {
+        "L_bytes": 3311,
+        "L_sha256": "4a6860b5d2e9fd3c64a564caa726deddd1e3c3b7782c934230daac15eef75ade",
+        "M_bytes": 23740,
+        "M_sha256": "b6adc0fd461f5c0df699c3fe9b8c047cd7707e3cf9b43d88f3b9309468ca6296",
+        "alias": "I3",
+        "raw_sha256": "85efa52dce714f50adf7433916e6a37e8cf8dbb367e6ef00b1f8b4e9ed76f79f"
+      },
+      {
+        "L_bytes": 3314,
+        "L_sha256": "341bfe72ca90f229d08882b29455b2f1d24366eb32f01c924aa86e6a2acc5b38",
+        "M_bytes": 23848,
+        "M_sha256": "a09bfb3f480c3a6c8122eefd425386c025d51621dcd881d5405b3498392d736e",
+        "alias": "I4",
+        "raw_sha256": "97a222c5754489eb6366d8c9236d4d26a5b40c26d0cb51e33095e29389816584"
+      }
+    ],
+    "question_id": "[\"excel_02\",\"66a00699\",7]",
+    "question_index": 7,
+    "sample_id": "excel_02",
+    "selection_sha256": "0b1a00cd2b024ca5d46bba318457092264cbfc5aa02c0bcb24713cc99a9cf39e",
+    "serialized_history_sha256": "a8570d76eb02176903c7de2c6bf093ad3e03e655ff90f5778b7899bd704cc6e3",
+    "sessions": 5,
+    "source_path": "agent/gui/excel/excel_02.json",
+    "task": "VFR",
+    "turns": 20,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "16bf65b5",
+    "component_id": "303e61a12e52655a4a9f4b14566f0e03f3be2d3667e7b9612a5c653eed7beac9",
+    "costs": {
+      "C_D": 3961,
+      "C_L": 22503,
+      "C_M": 202543,
+      "budget_caps": [
+        13232,
+        22503,
+        112523
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 3961,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": false,
+    "cross_model_sha256": "6da48f694b2ea5915e26aa1f73e7b663c4ba229fee0ebcdb8871a561857025c4",
+    "episode_id": "WMA017",
+    "history_sha256": "c6a696fcbfb1a774f07ba25e711e9f58923d704e2fea97b923722c233aab8426",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/web/images/web_14/web_14_img_001.png",
+      "agent/gui/web/images/web_14/web_14_img_002.png",
+      "agent/gui/web/images/web_14/web_14_img_003.png",
+      "agent/gui/web/images/web_14/web_14_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4218,
+        "L_sha256": "6f4f59fb4122f345da8ece76cdfcabcb98283aa1f31a7b170318ad4b5e78b942",
+        "M_bytes": 50557,
+        "M_sha256": "0b8e17c0e04f95b77a84a28745f2ab972d53b9f3dccd4f159b1811a7754ddb9f",
+        "alias": "I1",
+        "raw_sha256": "04271eb43d26e55a6f5bb958f74d379625a4d533aeb01fb42db19ab9d958a0a7"
+      },
+      {
+        "L_bytes": 4214,
+        "L_sha256": "39aa5b91f16888190d1e9e6002320fcad10cbd810267665d6cd05bdd4cfc0d53",
+        "M_bytes": 50563,
+        "M_sha256": "7122af29ea507c0311f594fcfdf3287d76bbf0ec5bda5ad29489b3f9f9f67bec",
+        "alias": "I2",
+        "raw_sha256": "278e184b14e099b78d8dfaed92cbb54c0f23b3fb051f52c2409743b29afaedfb"
+      },
+      {
+        "L_bytes": 4914,
+        "L_sha256": "953c2bb9c0b364d644e5babfcda234e3eca25c82eb21ac0bf1f7faeb6544b428",
+        "M_bytes": 45122,
+        "M_sha256": "5ed418248897dc1e4381fba5bb9fa260812d75da9ac061459ea61fcb7c2900f0",
+        "alias": "I3",
+        "raw_sha256": "c82460539d77fbeb37cbfff8c1e901ac582664989801db661d4b50fa06fb3177"
+      },
+      {
+        "L_bytes": 5196,
+        "L_sha256": "924179e9a1524509ec27776e31a6cd11398c5bb3e95c6a71e2c75eddfc9a97a4",
+        "M_bytes": 52340,
+        "M_sha256": "cc4507f3298ae2685ad64be0fb051ccdf0be6fb64d0af620b5c582a56205e34e",
+        "alias": "I4",
+        "raw_sha256": "8fbf2a67839518512160a5f8808f5301d5dae2d96b98cb81975d359db4b4d227"
+      }
+    ],
+    "question_id": "[\"web_14\",\"16bf65b5\",8]",
+    "question_index": 8,
+    "sample_id": "web_14",
+    "selection_sha256": "0b4e023784a515ab018162a4d37768917b9be0644cee3cedf43bf1012b01d0db",
+    "serialized_history_sha256": "13c714b2e444e4f1e52b6fc48ca486d4399f68b479910187bcaddb30f77b7286",
+    "sessions": 5,
+    "source_path": "agent/gui/web/web_14.json",
+    "task": "VS",
+    "turns": 20,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "edaf4158",
+    "component_id": "e49ec108d42878b33916a69e1671e2f17555a262e846547bc24ce1850d011897",
+    "costs": {
+      "C_D": 7787,
+      "C_L": 25719,
+      "C_M": 153977,
+      "budget_caps": [
+        16753,
+        25719,
+        89848
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 7787,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 10,
+    "cross_model": false,
+    "cross_model_sha256": "acf590d19054e652438755966eb43ae09c51b19e7001dbfdfcd74023e5952b7e",
+    "episode_id": "WMA018",
+    "history_sha256": "b5a957fe3c524a5158a71920ba6ae38c77269e16a19897ef2590958ca6edf6a0",
+    "image_occurrences": 5,
+    "image_paths": [
+      "agent/gui/web/images/web_01/web_01_img_001.png",
+      "agent/gui/web/images/web_01/web_01_img_002.png",
+      "agent/gui/web/images/web_01/web_01_img_003.png",
+      "agent/gui/web/images/web_01/web_01_img_004.png",
+      "agent/gui/web/images/web_01/web_01_img_005.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3398,
+        "L_sha256": "7f48f420fcb325e5a02185536d8ce0cd1dbf5bf99349c30507fca1d24cb21200",
+        "M_bytes": 28429,
+        "M_sha256": "c345e874345501c8887fa31bf8b31a5da8afd296cf4ca66b9d9549ec8d815caf",
+        "alias": "I1",
+        "raw_sha256": "80e51ccce56a1e26bdf379075021747b4e69e40c8064c7da3b30ead6a2a7b05e"
+      },
+      {
+        "L_bytes": 2549,
+        "L_sha256": "15406cbd7c544b47666a34880173acf109694d8f9b0b227bba49249b3223f6f8",
+        "M_bytes": 17726,
+        "M_sha256": "432f096615b40c09846be062acee53329cde334ed14e614cc97598e994e85047",
+        "alias": "I2",
+        "raw_sha256": "a77f3ff6edc8e4e9d7def9cc983922db7a1e338642bc868ba43d8f6cb4c32905"
+      },
+      {
+        "L_bytes": 2403,
+        "L_sha256": "91c2035c050fe6953342ac9507311d9d3ee71b9755656aa2901c7c0f467932f8",
+        "M_bytes": 21999,
+        "M_sha256": "5172f712dcc6a0e46e6035f919c723cb39cacc3f2c4ab1e75f08c742923cf3f9",
+        "alias": "I3",
+        "raw_sha256": "832d578fe4d832253fabb374c6324fb95445f31a042ddd7417c507e07d51446b"
+      },
+      {
+        "L_bytes": 4931,
+        "L_sha256": "e0b04d6d2106b5523bc29c95e680d72825ece6410a45d36e0d02affd6778ff76",
+        "M_bytes": 39678,
+        "M_sha256": "4d03511c27dfd610c0f8934e93d4cd0e6f762a508796e7493cf980518439b604",
+        "alias": "I4",
+        "raw_sha256": "126d5ab113481b61fc89e883fde947045d85cf62bcdfc36768efe9e7753e9a45"
+      },
+      {
+        "L_bytes": 4651,
+        "L_sha256": "156b111cad24389d9632da50e987e7f58556e6ee50024a5940c08d513d1da1bd",
+        "M_bytes": 38358,
+        "M_sha256": "accb176030469aeea7e51928fd7a8965ec0591b7243872145f206c5d5e3ef6fd",
+        "alias": "I5",
+        "raw_sha256": "ce739f32260c85a205979472f393da2da8c716df7ad3233f29492166a6cfe56c"
+      }
+    ],
+    "question_id": "[\"web_01\",\"edaf4158\",9]",
+    "question_index": 9,
+    "sample_id": "web_01",
+    "selection_sha256": "0f2f19ee6c33133f695658d6543959b520d9b2224220a627c418e575bfa1e90e",
+    "serialized_history_sha256": "fdcc109a2e997648e7d293feee7b97962825afe0f658a564942d9c0759fb16ba",
+    "sessions": 10,
+    "source_path": "agent/gui/web/web_01.json",
+    "task": "VU",
+    "turns": 40,
+    "unique_images": 5
+  },
+  {
+    "checkpoint_id": "7b22d439",
+    "component_id": "eb983642655d7f285620946bee28eabf1325b7764ce1505c24a60bf5fb33bbcd",
+    "costs": {
+      "C_D": 4039,
+      "C_L": 16032,
+      "C_M": 89123,
+      "budget_caps": [
+        10035,
+        16032,
+        52577
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 4039,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": true,
+    "cross_model_sha256": "26fb9998913eebb02c04dd451164c5b70938cff264afccb105b941f679af42d3",
+    "episode_id": "WMA019",
+    "history_sha256": "d156d60253ddc70d44ca5ca35f799846535710693447368c81c896846d10f97a",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/excel/images/excel_18/excel_18_img_001.png",
+      "agent/gui/excel/images/excel_18/excel_18_img_002.png",
+      "agent/gui/excel/images/excel_18/excel_18_img_003.png",
+      "agent/gui/excel/images/excel_18/excel_18_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 2856,
+        "L_sha256": "40bd9c3ddba69957b7d33eb0a56a8ec6becaafa94e981b3fe388da32ac894b73",
+        "M_bytes": 21103,
+        "M_sha256": "1699e3e6409a619f262bf1d808faeb93bc1abc59501ebbfdc3f61b6d356eae2c",
+        "alias": "I1",
+        "raw_sha256": "481c6b6429b76220843921fcf9aaf5f083cbc536d0de380fe8de8d0baf7110d8"
+      },
+      {
+        "L_bytes": 2524,
+        "L_sha256": "464e15290e70ee541a3d65a70dd081da169caa6a5688c2a85226f2f009d49e09",
+        "M_bytes": 17606,
+        "M_sha256": "a9cf6fcfb2bc14652a34dfe9d03ccb408a63cfa256bf8e2e9e70981180af780d",
+        "alias": "I2",
+        "raw_sha256": "75e3acff48c48d1a65ffdfa0db5943ed14d697824e527ac915e98e9f0ad3bc64"
+      },
+      {
+        "L_bytes": 3307,
+        "L_sha256": "33736bbf8310ddd494a50d5b839a4c38a31a9142f2a4ab733073ce792b4a2ee5",
+        "M_bytes": 23458,
+        "M_sha256": "ff4b8c89a74dc5f9293c98e4bb46d6a1583b96d7bc7ce04f58606a950284d632",
+        "alias": "I3",
+        "raw_sha256": "a92bc65d236e80d78e1b1f4519f0ca994e54cdea2c6e5c30bf2bb864853fad12"
+      },
+      {
+        "L_bytes": 3306,
+        "L_sha256": "0c3e5d2a0d10369f52212c5a8ec3441bfd2c6a2f8c004cd1f33ac3fd84d4e5bf",
+        "M_bytes": 22917,
+        "M_sha256": "334743707b43fb9effb372655088d14a66c1e2aa5a930ddbbd35ef7992ac9d8f",
+        "alias": "I4",
+        "raw_sha256": "46b99795efca18862e79390b15c4e9e686d26d8184d7de5094845e492e7a4a9d"
+      }
+    ],
+    "question_id": "[\"excel_18\",\"7b22d439\",10]",
+    "question_index": 10,
+    "sample_id": "excel_18",
+    "selection_sha256": "0f6ea0ff7d8823bcfc057e2508df9c21040af4ac90cd5558025e087d7b0475ce",
+    "serialized_history_sha256": "d2da44a842472d9fbb2e965c503c5d41e95cbb01573dc912e6288dd4e86f9271",
+    "sessions": 5,
+    "source_path": "agent/gui/excel/excel_18.json",
+    "task": "CMR",
+    "turns": 20,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "0a0a22f2",
+    "component_id": "599b0b48a0e7dd19d7a19e5d21d5db77e029407ccfff172e06086a8adb3783a3",
+    "costs": {
+      "C_D": 16373,
+      "C_L": 25821,
+      "C_M": 89944,
+      "budget_caps": [
+        21097,
+        25821,
+        57882
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 16373,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 19,
+    "cross_model": false,
+    "cross_model_sha256": "ae06b777c7c2a8cecba53af6c45a7aa759f81d1266fc4e32fadcc30bc7963642",
+    "episode_id": "WMA020",
+    "history_sha256": "d9aab20650a3d2daa452605d215de1363f21755662c722fac1ec1575077d8ddd",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/file_mgmt/images/file_mgmt_08/file_mgmt_08_img_001.png",
+      "agent/gui/file_mgmt/images/file_mgmt_08/file_mgmt_08_img_002.png",
+      "agent/gui/file_mgmt/images/file_mgmt_08/file_mgmt_08_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3206,
+        "L_sha256": "4cad5257ffadb322a18aea21fe63f69b3e2fe34331ee2daf6482f5e4209c1980",
+        "M_bytes": 25286,
+        "M_sha256": "870744fe159274e819b9a4e0b2a0815109339b7d8ba1ad8cd88a025bcd18e2cb",
+        "alias": "I1",
+        "raw_sha256": "7dade7defa50cf2533e4c5b57f38426f5ea8762ebcebf0ab06762660a94d50fd"
+      },
+      {
+        "L_bytes": 3190,
+        "L_sha256": "55848335d83f8628ec74bfbee8dd6590e7b25f84be692a33320b581ce07ca75a",
+        "M_bytes": 24891,
+        "M_sha256": "febfcde3545cd2adad5c9e84819c77363d7f05c35522d3e88a9cb1ab90b2440c",
+        "alias": "I2",
+        "raw_sha256": "934938cda91c5150509117c1308c52d4b56d214cc7b0a8d2802407e24d0fc10a"
+      },
+      {
+        "L_bytes": 3052,
+        "L_sha256": "0e7d57a01605c02e703a2836427ebedfd3bfc7a0d0f6a7646545390014b9837e",
+        "M_bytes": 23394,
+        "M_sha256": "0bdb34e6dd7d05d8a5fe9cd82e19b95c4f8c221bc263ad62db6ec7986ae47313",
+        "alias": "I3",
+        "raw_sha256": "c1b3126627d30c412f2c15728e37d311d19da656a137ad21d28ac23bf45c7168"
+      }
+    ],
+    "question_id": "[\"file_mgmt_08\",\"0a0a22f2\",10]",
+    "question_index": 10,
+    "sample_id": "file_mgmt_08",
+    "selection_sha256": "11e15692a28aee3fc6a7eb752164587193e0ba8cd1571a5242c040321cea450c",
+    "serialized_history_sha256": "1350fb3407d96105be687e37ce154f8f889f00fa2d343909ed19e6d7b5792543",
+    "sessions": 19,
+    "source_path": "agent/gui/file_mgmt/file_mgmt_08.json",
+    "task": "CMR",
+    "turns": 76,
+    "unique_images": 3
+  },
+  {
+    "checkpoint_id": "6f7d0d0e",
+    "component_id": "e9996f39f7552b6622eb2b46aa320cb960aa540203341fb6f91a963010e21089",
+    "costs": {
+      "C_D": 4662,
+      "C_L": 15256,
+      "C_M": 101857,
+      "budget_caps": [
+        9959,
+        15256,
+        58556
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 4662,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": true,
+    "cross_model_sha256": "2ebb5e3193c0642f55427829ba9b9e5ad29262c3e8bef379d7ade39fa4772964",
+    "episode_id": "WMA021",
+    "history_sha256": "8654defc3f7d7dd18ff1b1df7c59e1b63b99bc1ff6d158dda3c4141779106aa0",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/web/images/web_13/web_13_img_001.png",
+      "agent/gui/web/images/web_13/web_13_img_002.png",
+      "agent/gui/web/images/web_13/web_13_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3204,
+        "L_sha256": "53d516f902a142cac294f30fdd187f2f069373f899738e8763cda0af95a6df91",
+        "M_bytes": 25230,
+        "M_sha256": "3dba52c0b89e83a4a813cb6bfd7a15024d5bbf01f1668022273ecbbc48ab7ff7",
+        "alias": "I1",
+        "raw_sha256": "ffa4e809e28520c13a02787a3f1d24df7e743824a1ee103782f4a60a6b657d7a"
+      },
+      {
+        "L_bytes": 4169,
+        "L_sha256": "3461d34836941aed63c81b6c0c5c38304a44dfc7e47821a49e053a7917fc8c36",
+        "M_bytes": 33296,
+        "M_sha256": "2ebe54f049d5fbfd25944aa210cccf790c53bd9e3fba6d0887a79104d1b1f868",
+        "alias": "I2",
+        "raw_sha256": "6924c7b3cf9285835f01dbb80bb980cd0e114c207504187029185d39bc7c8686"
+      },
+      {
+        "L_bytes": 3221,
+        "L_sha256": "3e8fa7e256021151245480131ead2c0a49ed9dde1a344d48a933abb9aff85517",
+        "M_bytes": 38669,
+        "M_sha256": "49ec62314a0065d09d6e28e54f56f4a5aae25e0d1057ff47732818d47c697483",
+        "alias": "I3",
+        "raw_sha256": "7845e8c8555b28a9f020d526b0df413e0c2f42d0ef798df5bedd9b21b046aaf1"
+      }
+    ],
+    "question_id": "[\"web_13\",\"6f7d0d0e\",10]",
+    "question_index": 10,
+    "sample_id": "web_13",
+    "selection_sha256": "15a6ff6d0f2c0fd3599a43addb906a07d21fec4ce9251cf30383e7bc1eba1d35",
+    "serialized_history_sha256": "294d343e4938a84c497d470dd664c833bd717cf882b6ede57567b4a1a5b57c9b",
+    "sessions": 5,
+    "source_path": "agent/gui/web/web_13.json",
+    "task": "CMR",
+    "turns": 20,
+    "unique_images": 3
+  },
+  {
+    "checkpoint_id": "4b0c0d31",
+    "component_id": "02032085db81bd8a3f885b7c6980c54df8b36b99c7edbd8a811a976381de1aa7",
+    "costs": {
+      "C_D": 11601,
+      "C_L": 16547,
+      "C_M": 47303,
+      "budget_caps": [
+        14074,
+        16547,
+        31925
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 11601,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 14,
+    "cross_model": false,
+    "cross_model_sha256": "9dceac0ea857550b092828dac8a9d176419563aad6f9c1efb1f423d952875590",
+    "episode_id": "WMA022",
+    "history_sha256": "a28f030eb1eec6ea1bf0188505e8b79e9feec2813b6389b26730359b5694f3ec",
+    "image_occurrences": 2,
+    "image_paths": [
+      "agent/gui/web/images/web_05/web_05_img_001.png",
+      "agent/gui/web/images/web_05/web_05_img_002.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 2474,
+        "L_sha256": "227666faf0305fdd340a157d596e726fb69e8c4afed3cd70f91c28e8332d3460",
+        "M_bytes": 17851,
+        "M_sha256": "012b173f74f5b549594dbe70799ade66665e80b907c9b27d71bf64a7f3dbc4ff",
+        "alias": "I1",
+        "raw_sha256": "c74dafe48a3d3ffe084b9046adcf4c2d36c411509eef281075cd1903989ea3b5"
+      },
+      {
+        "L_bytes": 2472,
+        "L_sha256": "6768285d4f75a1ee5089b95aea64e99db1d86d9bbaf2b6402b07c1107a4a7679",
+        "M_bytes": 17851,
+        "M_sha256": "facd51b9837d39367beefb914b1e626030c5bc3051721da02cfdab654844665e",
+        "alias": "I2",
+        "raw_sha256": "730c70c69140f43b0c8a3b570e6a904bd6f6dfb754bc632d628cd3650b73d3b1"
+      }
+    ],
+    "question_id": "[\"web_05\",\"4b0c0d31\",9]",
+    "question_index": 9,
+    "sample_id": "web_05",
+    "selection_sha256": "15c60ae1979f22229bd47e5b6974a834e745dd24962c8b3c404b9dc004b98160",
+    "serialized_history_sha256": "35f27668b40024107f148afa859252670746bff24fa9ec90c56a0a190492a0ab",
+    "sessions": 14,
+    "source_path": "agent/gui/web/web_05.json",
+    "task": "VU",
+    "turns": 56,
+    "unique_images": 2
+  },
+  {
+    "checkpoint_id": "b63bc1ac",
+    "component_id": "83521c978874e0f025f53dbbf9c253704821f4b70e50e4fcbfed6326daca0ded",
+    "costs": {
+      "C_D": 6795,
+      "C_L": 16644,
+      "C_M": 86438,
+      "budget_caps": [
+        11719,
+        16644,
+        51541
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 6795,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 10,
+    "cross_model": false,
+    "cross_model_sha256": "94f85f2d5af239e61101da492088519ea6bd22beb8ac8e9846b7994b22b9ba95",
+    "episode_id": "WMA023",
+    "history_sha256": "9e6e1e81339e193e527f6f59835a38142c45cadf868dec71715fcc1160668950",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/image_edit/images/image_edit_15/image_edit_15_img_001.png",
+      "agent/gui/image_edit/images/image_edit_15/image_edit_15_img_002.png",
+      "agent/gui/image_edit/images/image_edit_15/image_edit_15_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3287,
+        "L_sha256": "e2485d2c1eb59cb9480f18d6e801f53f512635e25144930c7007bbda31b25364",
+        "M_bytes": 26151,
+        "M_sha256": "f2fc291cd0bf374c35a5e6393355b54e79805f7dbd9ca097a021a002e20deda0",
+        "alias": "I1",
+        "raw_sha256": "2e55095d11873db961d27f8c7cf0bea3e24367c2ef0a407e6abfb0469dd2823b"
+      },
+      {
+        "L_bytes": 2733,
+        "L_sha256": "f8294ee54726a77bdefd464eed1b8ecd6a0af5a2ade07a8df0d693b46f4db8b0",
+        "M_bytes": 25111,
+        "M_sha256": "6a38916e84a0c414d15f69ea36920d4eb0df8f6612f4e46e32f15de5a8897ebe",
+        "alias": "I2",
+        "raw_sha256": "a9a2ecff33d374198545acdb7a9547fc86051bb2556e453e72f8dc38e093f125"
+      },
+      {
+        "L_bytes": 3829,
+        "L_sha256": "4b4bcb7d936f6552401b2be0eed9e88e2bb00f5cb2d0f65d3bacbe491a67fb38",
+        "M_bytes": 28381,
+        "M_sha256": "774778db4101bd4e9a7fa87a024311813057723d92427a4b10e1bcf89c72e15f",
+        "alias": "I3",
+        "raw_sha256": "c985de32f57b1ecfba307abb4f0f46ffda573e23b1c1d16f96341095d457d85c"
+      }
+    ],
+    "question_id": "[\"image_edit_15\",\"b63bc1ac\",8]",
+    "question_index": 8,
+    "sample_id": "image_edit_15",
+    "selection_sha256": "161da31f5f70532aadafe49a9887a2d38f191b9f1c5ccf476867d144b0801cfb",
+    "serialized_history_sha256": "16b2144bb0f93918602d9343aad594845bade270632a115eaad62e4be1030f60",
+    "sessions": 10,
+    "source_path": "agent/gui/image_edit/image_edit_15.json",
+    "task": "VU",
+    "turns": 40,
+    "unique_images": 3
+  },
+  {
+    "checkpoint_id": "f207cc71",
+    "component_id": "f80d81e1c04edc7f91e4b21d132c9a70cbc73e4e7396271721a0a0f50d3df20c",
+    "costs": {
+      "C_D": 14920,
+      "C_L": 33689,
+      "C_M": 207295,
+      "budget_caps": [
+        24304,
+        33689,
+        120492
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 14920,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 19,
+    "cross_model": false,
+    "cross_model_sha256": "ab9a1b3300ecbc2c2f9b35589526b6952453953f786dbcacabbb4881215caab9",
+    "episode_id": "WMA024",
+    "history_sha256": "aae9dc1b92dbef3437709e69246d7092f9c96200d7576b26aa5ab4f02f2b982a",
+    "image_occurrences": 5,
+    "image_paths": [
+      "agent/gui/image_edit/images/image_edit_23/image_edit_23_img_001.png",
+      "agent/gui/image_edit/images/image_edit_23/image_edit_23_img_002.png",
+      "agent/gui/image_edit/images/image_edit_23/image_edit_23_img_003.png",
+      "agent/gui/image_edit/images/image_edit_23/image_edit_23_img_004.png",
+      "agent/gui/image_edit/images/image_edit_23/image_edit_23_img_005.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3666,
+        "L_sha256": "d0f052204347e44da7c4f019c4d84af2728fde1b70d1d6af3d353905b060e1b8",
+        "M_bytes": 37490,
+        "M_sha256": "cd6e200298d0f4696373081a972e810899521ce9670f6e9eb27ecab1f2072ddb",
+        "alias": "I1",
+        "raw_sha256": "8257d35eccc5b83a8a7d1877cd58155d055fc251d9495c9a76d9f97503a22798"
+      },
+      {
+        "L_bytes": 4331,
+        "L_sha256": "ff0cf1f24ee0569db551d8bbb73c931d368545c20d8465a99077224df4c27a0d",
+        "M_bytes": 54191,
+        "M_sha256": "a5b990104de71e9b7d35ba00a853ef6dab07acba16cf8a7ae454d172a7f351bc",
+        "alias": "I2",
+        "raw_sha256": "0f77f2882ef11d0c82d1653c1987a1740b94c6485bd5d163629f15a12325b6c3"
+      },
+      {
+        "L_bytes": 4052,
+        "L_sha256": "2855c52e8ca9b6e5221e98bb3d015305c58259dfddc0a83b6c954a7e5f65b6db",
+        "M_bytes": 39634,
+        "M_sha256": "36b0a408d77bd7fa54cc182cff469c3b8400981ad1d74a88271dadb2b44bcd83",
+        "alias": "I3",
+        "raw_sha256": "6770b8915187ae19bf03050cc225a1441fc349fe998005ed99ba4d7020c46bf8"
+      },
+      {
+        "L_bytes": 3324,
+        "L_sha256": "ec044879d811197f89bcc8ed8adf0302781faea46886bfe74fa10df79e9088fa",
+        "M_bytes": 30850,
+        "M_sha256": "a9265f2d1ab6d02841d587a16e86b27a42ac5b8ceb798bd2fcc465b13d96741f",
+        "alias": "I4",
+        "raw_sha256": "f3e047d8c4b355aa1e313f1384df6cbe409d58c51608404c131f87867c463e47"
+      },
+      {
+        "L_bytes": 3396,
+        "L_sha256": "9430fdbfe41403dfcc22b2d9bfe1e75b844fe905d3dad6ffab9e0baae8c2f5ac",
+        "M_bytes": 30210,
+        "M_sha256": "2d58bf62fbcc08d507e8c2badab11dc1e0740cb23615c1ef096e008fdbfd7ace",
+        "alias": "I5",
+        "raw_sha256": "48bbd3cd2616a7b6998c3031235e0d45ec271e832d2c4b2224cbd3248f1da0c8"
+      }
+    ],
+    "question_id": "[\"image_edit_23\",\"f207cc71\",9]",
+    "question_index": 9,
+    "sample_id": "image_edit_23",
+    "selection_sha256": "19033cdbbc6bf3dbfce881e096e2719e6a3ca07606dad40645150a4858115cb2",
+    "serialized_history_sha256": "1178e34bfbd83b10233a43f6ebd0d1692a3a7d4f1bb696101b9ef6d02263d3c7",
+    "sessions": 19,
+    "source_path": "agent/gui/image_edit/image_edit_23.json",
+    "task": "VU",
+    "turns": 76,
+    "unique_images": 5
+  },
+  {
+    "checkpoint_id": "0385cbc1",
+    "component_id": "d25800d98177404384c1eb893a95f32d5888041c1caca9bbd34e462daf4c0ab4",
+    "costs": {
+      "C_D": 3813,
+      "C_L": 17565,
+      "C_M": 105129,
+      "budget_caps": [
+        10689,
+        17565,
+        61347
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 3813,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": true,
+    "cross_model_sha256": "01cb883afa51f20b98702cdb7a9a66e62a62825cd4702e7ef0a57261de7da868",
+    "episode_id": "WMA025",
+    "history_sha256": "229aadc0c05ae73e30a5b099476ba6b3381196fcf1528cfd44307504b163fbc4",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/excel/images/excel_08/excel_08_img_001.png",
+      "agent/gui/excel/images/excel_08/excel_08_img_002.png",
+      "agent/gui/excel/images/excel_08/excel_08_img_003.png",
+      "agent/gui/excel/images/excel_08/excel_08_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3789,
+        "L_sha256": "ed084c8e448cc0d84be1deea6a7853ce07534c4d43d5a76077514dd016b08c50",
+        "M_bytes": 30674,
+        "M_sha256": "1c2c45b06647ead1871a8fdef52aaf75a64313798132527f84a421e6b297b100",
+        "alias": "I1",
+        "raw_sha256": "7fcc1d4df76ceedc7c43bf228854722afca4c12bcb07829379140e590a74657e"
+      },
+      {
+        "L_bytes": 3932,
+        "L_sha256": "c9f2776425b14602056388b67ed60a88d3ebc87ce567119b92359ddeccf87221",
+        "M_bytes": 28419,
+        "M_sha256": "2c70cb4c3a34a409cefed81bdfec3a996535419461e742c208422a2ed4de1a3a",
+        "alias": "I2",
+        "raw_sha256": "33734f1a8228fb8705e7b296e5533f71d81c1c5d215f3f1707fc565c21e8f58c"
+      },
+      {
+        "L_bytes": 2779,
+        "L_sha256": "6357bc139e322abfa43b19285d076a8828fd921fe4206e0906eacf68953aee9b",
+        "M_bytes": 18697,
+        "M_sha256": "365ad32226bcf9e588d6d6a3c07dc027042023b9a7157c3735408d3a550d34c3",
+        "alias": "I3",
+        "raw_sha256": "972260a71060fe3d6be3f164ca5de4431e6a891c37b2fe1462eb8290f548aaaf"
+      },
+      {
+        "L_bytes": 3252,
+        "L_sha256": "51bfdc04dd26675694a46269fe03e8da26d0e2133344134ff5f23707d76d598a",
+        "M_bytes": 23526,
+        "M_sha256": "b67f3162c5ef7c8aafbe617005b4468b04464c3adeeb4885292fc0e6e9486254",
+        "alias": "I4",
+        "raw_sha256": "0fc79d914320b5fe04425f627d9768e575e6ebe4f0aa58d5bb8b1973be423395"
+      }
+    ],
+    "question_id": "[\"excel_08\",\"0385cbc1\",7]",
+    "question_index": 7,
+    "sample_id": "excel_08",
+    "selection_sha256": "1b34af91271f4cf4d506b18ce21242c85c724ec51e310d1380ca605042d36ba2",
+    "serialized_history_sha256": "cb16447cffdc03d919ce25aeb333a3e6d393613fb606567ac3b7d375a840e82d",
+    "sessions": 5,
+    "source_path": "agent/gui/excel/excel_08.json",
+    "task": "VFR",
+    "turns": 20,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "02925c47",
+    "component_id": "a9fe5a0b83697f4b05849d17357653189c1da738f78e0dca40e2f4c87b0069e5",
+    "costs": {
+      "C_D": 15803,
+      "C_L": 26920,
+      "C_M": 109534,
+      "budget_caps": [
+        21361,
+        26920,
+        68227
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 15803,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 19,
+    "cross_model": true,
+    "cross_model_sha256": "3b91e5b0d2270df1268fd4b7c64b9b4863cd9f556304c338f40202056d3a840f",
+    "episode_id": "WMA026",
+    "history_sha256": "d20e0fa95f4c7b5084092366ff4f3b17d2fe3bae76352e1c8bfd131e1b5a1a04",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/image_edit/images/image_edit_06/image_edit_06_img_001.png",
+      "agent/gui/image_edit/images/image_edit_06/image_edit_06_img_002.png",
+      "agent/gui/image_edit/images/image_edit_06/image_edit_06_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3520,
+        "L_sha256": "d8d2b5252b2182cf863fe6937eabcc0950ad5eba24fd3d58cc63cd117f895392",
+        "M_bytes": 27353,
+        "M_sha256": "a05d89e7d2860c254d02c3710ee4e3a0b568f1ba3fdb2e536be7f06599405530",
+        "alias": "I1",
+        "raw_sha256": "76bd59b68e12742dbb1b78d600a4a5c66cbecc3cdfaefca743ec7a5b815e43b7"
+      },
+      {
+        "L_bytes": 3824,
+        "L_sha256": "6a9069e8d387370bee784c002732f4997a32ba205f64235dad3c1bab8cf9b09c",
+        "M_bytes": 33491,
+        "M_sha256": "7a81598ef0143608a6d6f7e6211ccb719542f570fbc71750086c044f0c0f2692",
+        "alias": "I2",
+        "raw_sha256": "bf740e3a704845337948896fe0909ab515559591932a52e7d476f321542e690f"
+      },
+      {
+        "L_bytes": 3773,
+        "L_sha256": "d330c2d70182201bb425bb19a8660bee561040b38b4c05f1524d21d9c0d22881",
+        "M_bytes": 32887,
+        "M_sha256": "08427ffe8c9ee8c6d94426b79a028aa88b49ba46b95fe8d3c32bfc88fa557804",
+        "alias": "I3",
+        "raw_sha256": "9440302acd3005b56c07bfda6ed4bdb6744beb2e027dddaa7c0524d7e88baef0"
+      }
+    ],
+    "question_id": "[\"image_edit_06\",\"02925c47\",8]",
+    "question_index": 8,
+    "sample_id": "image_edit_06",
+    "selection_sha256": "1d8ff46781d25bcfcdc43aa08ac61bb4af904970b364976f161633ad05eb6902",
+    "serialized_history_sha256": "fa19547f3177544332977239bebe6b1e7fb28f3fdc70315d37962919bf8b7522",
+    "sessions": 19,
+    "source_path": "agent/gui/image_edit/image_edit_06.json",
+    "task": "VU",
+    "turns": 76,
+    "unique_images": 3
+  },
+  {
+    "checkpoint_id": "9c4de58a",
+    "component_id": "b5538746dea13eb3d8ea057a4a739521cad0aa28d5fac35a648934eab949c2c8",
+    "costs": {
+      "C_D": 7445,
+      "C_L": 29542,
+      "C_M": 193469,
+      "budget_caps": [
+        18493,
+        29542,
+        111505
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 7445,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 10,
+    "cross_model": true,
+    "cross_model_sha256": "621c837ac34c77dfc0458daaa3f27e0bd112669e286730eb960b729b3dfefe30",
+    "episode_id": "WMA027",
+    "history_sha256": "d953d2361b8a5fb5496b9ba43da01ced0a4a821754cd75af6c290173dd6d54d6",
+    "image_occurrences": 5,
+    "image_paths": [
+      "agent/gui/web/images/web_08/web_08_img_001.png",
+      "agent/gui/web/images/web_08/web_08_img_002.png",
+      "agent/gui/web/images/web_08/web_08_img_003.png",
+      "agent/gui/web/images/web_08/web_08_img_004.png",
+      "agent/gui/web/images/web_08/web_08_img_005.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3313,
+        "L_sha256": "f80747beae08e9ae02f966bfe33f5babccf1559c7c6fb71fdd43115547b0487b",
+        "M_bytes": 25920,
+        "M_sha256": "9c755b091a80447f14c3d79263c2e391a1661fb6da38149b23c1aa1b399a32ee",
+        "alias": "I1",
+        "raw_sha256": "bc090bffc72c41d531b70a9abcb3bbdba5950f24ae9bd2d121a760f87eeb9976"
+      },
+      {
+        "L_bytes": 4934,
+        "L_sha256": "0c0c7e07486ba413e664bcdd64f78d5b1e2e41eee7ee15214fe34aa3ffd0d081",
+        "M_bytes": 40642,
+        "M_sha256": "d359c16744ed32604be4ff84dc3953412ae13cd479141e14511bc56fbf488bdc",
+        "alias": "I2",
+        "raw_sha256": "7dbd92420e7cc1a22af7d7defda29ef4cb20170d0eb766693f44f6ba6548d5a2"
+      },
+      {
+        "L_bytes": 4634,
+        "L_sha256": "ff5eb58166f62c337c19611272658ada656d2cf2938aba05a04c354be5ace9ca",
+        "M_bytes": 40347,
+        "M_sha256": "32c3d296d9612ffd7c6d13e42dd8c3177b3d544e8f4b6dbd1b7090757f53ee9c",
+        "alias": "I3",
+        "raw_sha256": "9edd87ea1b4d885bec70b66b1b39ea43796d23adcba0eead861a93ee65ffada0"
+      },
+      {
+        "L_bytes": 4540,
+        "L_sha256": "122dd58f5919c3a66c65cec7430f70cc0fa560f3ff5e6356c28ae70f6f9a7a01",
+        "M_bytes": 39362,
+        "M_sha256": "67769bf605d11f1dda1c27d59478af18cf896899c8875de7ac0d0ee5b2d1c1cd",
+        "alias": "I4",
+        "raw_sha256": "dd5f1f6984e56292addbbd53bd1b678b2f1c451f71a366a85513e6193292b09f"
+      },
+      {
+        "L_bytes": 4676,
+        "L_sha256": "e237a3849a7a6fe17aff951ea3f67ce802bd7dab2975b28c7ba969ba94ee474d",
+        "M_bytes": 39753,
+        "M_sha256": "257c089144161ce3eb1b7cc6f528a80acc070384a18e7663d5b2ae04fab7355e",
+        "alias": "I5",
+        "raw_sha256": "6ef57462f0cb9f9265d2d0ab6f962e68b0a5f66b45b431ba4ba4dd9b323e4748"
+      }
+    ],
+    "question_id": "[\"web_08\",\"9c4de58a\",9]",
+    "question_index": 9,
+    "sample_id": "web_08",
+    "selection_sha256": "224f8c3d3bc549aaa6f411288cd438e131be6785a8f14c9bb488f67574d5588b",
+    "serialized_history_sha256": "2458ad03bdef06cdc04a71f44496df236426a3a7cf5a793e30e93ed09c07b222",
+    "sessions": 10,
+    "source_path": "agent/gui/web/web_08.json",
+    "task": "VU",
+    "turns": 40,
+    "unique_images": 5
+  },
+  {
+    "checkpoint_id": "f40d69db",
+    "component_id": "c7c9ea85fc9abba6315edf5ca10a518257e9f3df8ffa2d65e4eaf6f1e481abce",
+    "costs": {
+      "C_D": 4268,
+      "C_L": 17269,
+      "C_M": 96982,
+      "budget_caps": [
+        10768,
+        17269,
+        57125
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 4268,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": false,
+    "cross_model_sha256": "6db97716741356aee7175b85da3e8c56f338fae1937d9679a5febbd45425db84",
+    "episode_id": "WMA028",
+    "history_sha256": "79dca34c2c1ad5b1ef4064b297a640b78659cfddc35c44077e5e46b7c3f8da21",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/word_docs/images/word_docs_18/word_docs_18_img_001.png",
+      "agent/gui/word_docs/images/word_docs_18/word_docs_18_img_002.png",
+      "agent/gui/word_docs/images/word_docs_18/word_docs_18_img_003.png",
+      "agent/gui/word_docs/images/word_docs_18/word_docs_18_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 2312,
+        "L_sha256": "b5c0e70d72de92f8f8396bae334cb1d22aaf23c2e53de560d98f7aa83b761d80",
+        "M_bytes": 17871,
+        "M_sha256": "f6bdd74c90e55234625c85244eaaf1375183ae345bff72a78b61958ccaed2f3c",
+        "alias": "I1",
+        "raw_sha256": "5746617401d45cae2d1b0ddd1d2eed632f41923275b70df430e8c229c7e507c9"
+      },
+      {
+        "L_bytes": 3396,
+        "L_sha256": "c5778002ea88be2b9cfade62b4268831be2627b54dc9247d408bf4340f1534f9",
+        "M_bytes": 22611,
+        "M_sha256": "bc1896cfbe27319b01dc9e7df10c89d9bc836f22243060c5064a259d27e93d27",
+        "alias": "I2",
+        "raw_sha256": "7de9fe18d2929c106626946c6bbb121d4931d221f62d1f17fb725001ea6be89b"
+      },
+      {
+        "L_bytes": 3241,
+        "L_sha256": "bd69c758e70e40d1550e8bbb41d30c084f867af1d552798fba43a92bc6ad2216",
+        "M_bytes": 22792,
+        "M_sha256": "d3c751acb18a0477e0d425af5e7ff52f53838e3b6f112b4e3fc056d630c05a66",
+        "alias": "I3",
+        "raw_sha256": "9e611e5c0c77c74b5357ccfd40bd1236d6483920fef884dcd567e18c90ef61d0"
+      },
+      {
+        "L_bytes": 4052,
+        "L_sha256": "994d26221625a91b1212eb609e7078532de1c9be7c169c809318d38e6c3517f4",
+        "M_bytes": 29440,
+        "M_sha256": "91b60f48fcb027605cfda93eb052a9e5008cb5dd68bc8399791593f0a917cae4",
+        "alias": "I4",
+        "raw_sha256": "1f1cccb873b11484345e1396569a397aa00816eae9abb093332813818b56e333"
+      }
+    ],
+    "question_id": "[\"word_docs_18\",\"f40d69db\",7]",
+    "question_index": 7,
+    "sample_id": "word_docs_18",
+    "selection_sha256": "2290f36a2e9b58a717c9a1aa29d5a531947bc99e93cd2d42ecb27677c929e801",
+    "serialized_history_sha256": "d746c6d75fcdbbaaa9860922318c113d981cb5afca6cf2009745d549835d5210",
+    "sessions": 5,
+    "source_path": "agent/gui/word_docs/word_docs_18.json",
+    "task": "VFR",
+    "turns": 20,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "bb184a25",
+    "component_id": "8154b276421890f86ff18dccb29b355e43a24523fdd97ed494af979521c32841",
+    "costs": {
+      "C_D": 4397,
+      "C_L": 15724,
+      "C_M": 86399,
+      "budget_caps": [
+        10060,
+        15724,
+        51061
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 4397,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": false,
+    "cross_model_sha256": "8425c94090400d5303a458e4d01b35522fb4b825acb34fbb2376675a26e7ac9f",
+    "episode_id": "WMA029",
+    "history_sha256": "292887ccd5e23a40cd5a628248d88ed21e9951523c7871faafaff8df15a8048e",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/word_docs/images/word_docs_05/word_docs_05_img_001.png",
+      "agent/gui/word_docs/images/word_docs_05/word_docs_05_img_002.png",
+      "agent/gui/word_docs/images/word_docs_05/word_docs_05_img_003.png",
+      "agent/gui/word_docs/images/word_docs_05/word_docs_05_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 2517,
+        "L_sha256": "dbd595abf0dca302301510f65f7fdfe4189745ebd8d2236bff071d211fcd55a6",
+        "M_bytes": 17770,
+        "M_sha256": "deb36b34138302f0655cd7fb6424a4bfdd86baf27c7ac475ee6b2f3feed8dc6b",
+        "alias": "I1",
+        "raw_sha256": "08668b8eaf67e822bc1d8dbac66cc0f0753c620286a5209c865bbd8404403acf"
+      },
+      {
+        "L_bytes": 3434,
+        "L_sha256": "ca7a58a6e4b0671e1f0897ac4ac35eb146c0ed748ffef174c9b8f7efd1a8e515",
+        "M_bytes": 24707,
+        "M_sha256": "da4752fdd5cb51fd34c6d12fbe96969c6e65400614093a1f8ad29d0ff19caa21",
+        "alias": "I2",
+        "raw_sha256": "d741f1e5826fc24448dc07e308ce0ad75a586714166303689ac545a9f7a1b52d"
+      },
+      {
+        "L_bytes": 2681,
+        "L_sha256": "a4f00d2bc1b0f00d9ce2c3ece860da392b05cd4b4c7b307543368d17bee857b1",
+        "M_bytes": 17440,
+        "M_sha256": "0eeb8e9c2225ad8794bf3c1ebc04f5d608c09218f2a4559c47c963a851733daf",
+        "alias": "I3",
+        "raw_sha256": "4f73092c2b19d0aa6e8fd1aa09c45fa204ce02ca154dbf87ee2c6577780994c6"
+      },
+      {
+        "L_bytes": 2695,
+        "L_sha256": "ca51b5d5ce2a92cb12a0195556efb538b6f023f527ac5c441dab370087692203",
+        "M_bytes": 22085,
+        "M_sha256": "75034cd2896d9c4d4f905e6d4e6958a6aa1a8d0f70ade3edef1235418d11c889",
+        "alias": "I4",
+        "raw_sha256": "76572f0c930716e098582fc16188138089c6375c7f7da02ef266f8b1cf70cb8f"
+      }
+    ],
+    "question_id": "[\"word_docs_05\",\"bb184a25\",9]",
+    "question_index": 9,
+    "sample_id": "word_docs_05",
+    "selection_sha256": "261a1241b5426060df6fa2c13b7dc9a486babbdef2e5f463b47a422fe00c4a2c",
+    "serialized_history_sha256": "b2bac54d3e7321fdec545ff422867414528ff8d3816f1ce5ea36315bfc22a0cd",
+    "sessions": 5,
+    "source_path": "agent/gui/word_docs/word_docs_05.json",
+    "task": "VU",
+    "turns": 20,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "13e8a908",
+    "component_id": "c9db40cd3d6958e0a50a0d1616fae2bf082ad7d99ff4bab9e1b674673a089190",
+    "costs": {
+      "C_D": 3644,
+      "C_L": 19357,
+      "C_M": 113163,
+      "budget_caps": [
+        11500,
+        19357,
+        66260
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 3644,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": true,
+    "cross_model_sha256": "1f1094ab20735fcb99f3c575d2b5498271fbaaeb9daa32431234b821b720e9ed",
+    "episode_id": "WMA030",
+    "history_sha256": "1ec65c5c374b638aa3add10362a629eb92b87f0282ee505f98b6e3e1b408bcd7",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/word_docs/images/word_docs_02/word_docs_02_img_001.png",
+      "agent/gui/word_docs/images/word_docs_02/word_docs_02_img_002.png",
+      "agent/gui/word_docs/images/word_docs_02/word_docs_02_img_003.png",
+      "agent/gui/word_docs/images/word_docs_02/word_docs_02_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4716,
+        "L_sha256": "957e1ec98badb7675109ed9fb0c689ca775290a68f2d1d23cf8864e356573893",
+        "M_bytes": 34544,
+        "M_sha256": "40e0eeece03b46d8de1d86e8b129d156d5c1073c327bb4675712973bc5fc8bc5",
+        "alias": "I1",
+        "raw_sha256": "6b8b338aab4bc2f0cdc4721bd10d52f44b7b86f634da27648e0059c719b7cff1"
+      },
+      {
+        "L_bytes": 4455,
+        "L_sha256": "860983e29773a11a66748bc9d6bcfa4fbf8ad56e6d12fa4b1c890c8cf5def651",
+        "M_bytes": 31594,
+        "M_sha256": "706b19ff9817197f6a0ed21589c1cbf6fbf26f18737358d67add3be359bdcb84",
+        "alias": "I2",
+        "raw_sha256": "1e0493851d65046e74018dc023605deb23951a19157415ebc4aa6c4aeb7a6760"
+      },
+      {
+        "L_bytes": 3255,
+        "L_sha256": "3f78fa608f38abc4172f38949e6ffeb1786663e1313fe4cd2e4359f6738d6199",
+        "M_bytes": 21475,
+        "M_sha256": "486c90c6146044f045550015c92c16b9f60725ebce56001a1fff66c93e67e95e",
+        "alias": "I3",
+        "raw_sha256": "1808d583d3da114c3513f0ee8a3db335c30f6465f2e680a5af08b6dcebfa62c2"
+      },
+      {
+        "L_bytes": 3287,
+        "L_sha256": "f61486cd9f2399e4e4073ac2bae0c52a129b6e4cf002ac9749c7b255a37eefcc",
+        "M_bytes": 21906,
+        "M_sha256": "8066d9b7882d0b0e603013301f86d4aa6baf37cb083bbc6f3c76dd3880dc443f",
+        "alias": "I4",
+        "raw_sha256": "df3871b3812b791c9329465f111b68d44f9724f17f99c775bc68338acbe671c0"
+      }
+    ],
+    "question_id": "[\"word_docs_02\",\"13e8a908\",8]",
+    "question_index": 8,
+    "sample_id": "word_docs_02",
+    "selection_sha256": "27394c3d07d4638255e346fc9899ce4b2ab3f2bc12bb9e3be5070c78b5ebab39",
+    "serialized_history_sha256": "5bc7d9d3df1e4cc35668318ef922aea52736e84ad18c0fa8d1e6dcfbb3620b4f",
+    "sessions": 5,
+    "source_path": "agent/gui/word_docs/word_docs_02.json",
+    "task": "VS",
+    "turns": 20,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "c8a8b675",
+    "component_id": "fbf2f0e43778ac6fb8a073abe1da67ed3219c5cee517255311a3b916c204abb8",
+    "costs": {
+      "C_D": 12278,
+      "C_L": 30226,
+      "C_M": 180165,
+      "budget_caps": [
+        21252,
+        30226,
+        105195
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 12278,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 14,
+    "cross_model": true,
+    "cross_model_sha256": "4db05365a6d8abeee81384c0c93a3fc761a8c683d6b8451b0953f2abdb491880",
+    "episode_id": "WMA031",
+    "history_sha256": "f3bbf19566960a3af9507e68e259ac3caeb91fec1dff382b2ef2bf4faa73f2f3",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/image_edit/images/image_edit_08/image_edit_08_img_001.png",
+      "agent/gui/image_edit/images/image_edit_08/image_edit_08_img_002.png",
+      "agent/gui/image_edit/images/image_edit_08/image_edit_08_img_003.png",
+      "agent/gui/image_edit/images/image_edit_08/image_edit_08_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4396,
+        "L_sha256": "61714829773a1faeb87d08f00c2170148c0bed9dcf6f4cd0496a36c1890e3658",
+        "M_bytes": 38997,
+        "M_sha256": "8d41de8c699b377609d4aa0b0ad8ec322d2fb019af22035603a128cec6a3ded4",
+        "alias": "I1",
+        "raw_sha256": "f228905d14eb9171ab820f6d8237cd7ae2e7f2aad9f9f01704ed00f9d321cb30"
+      },
+      {
+        "L_bytes": 4666,
+        "L_sha256": "db4443bf8f0893eefa1d5ac4e2b90c847000c16d8ed56a893f7c87b0cfec94b2",
+        "M_bytes": 45917,
+        "M_sha256": "5907833c166c51234049b506519a8ae15742abeb96e787e82106852749622cef",
+        "alias": "I2",
+        "raw_sha256": "f996cab7501c6aaa800f6c34fc358dba400667166266ecebb82d74fe1edfed93"
+      },
+      {
+        "L_bytes": 4242,
+        "L_sha256": "2ec9b83bd8c0c03420d14e5ef4efde1109ffa483b51375690e1e3d248ecb5a91",
+        "M_bytes": 36969,
+        "M_sha256": "78941995ef444219a5de0dd904b1686c6b78e85a4b7d53ad7db63a323d5958e1",
+        "alias": "I3",
+        "raw_sha256": "77fb33a53154665aafcb8cd499016934768b58a18b0481b195f3921e854165f1"
+      },
+      {
+        "L_bytes": 4644,
+        "L_sha256": "2d588ecabb98c6af794f6c91075ed85c641860cda647e3194a2cfbaff5133b4b",
+        "M_bytes": 46004,
+        "M_sha256": "3a0288bcefda8d06ce6185dd7f3c599acc544e0dc7b31fb4d22056b1bea6e23f",
+        "alias": "I4",
+        "raw_sha256": "27ad41819516f03c31f7d7b936ad200d711bf3fbeb40b99343d6d5fecd993bbf"
+      }
+    ],
+    "question_id": "[\"image_edit_08\",\"c8a8b675\",10]",
+    "question_index": 10,
+    "sample_id": "image_edit_08",
+    "selection_sha256": "27bbafd2a6c0a74c758561561eeae8b8f2744b8a25e727b4dca33109e4d00592",
+    "serialized_history_sha256": "ce9e8e7dbbc207feb5bd37daacf2ff224144cabd912e3f87455728e173066359",
+    "sessions": 14,
+    "source_path": "agent/gui/image_edit/image_edit_08.json",
+    "task": "CMR",
+    "turns": 56,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "5110d2bb",
+    "component_id": "56aaba5b24d7c5f32bc5fb90a71324575e735a8f113dfad3ab28f318debd4253",
+    "costs": {
+      "C_D": 12353,
+      "C_L": 28425,
+      "C_M": 125442,
+      "budget_caps": [
+        20389,
+        28425,
+        76933
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 12353,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 14,
+    "cross_model": false,
+    "cross_model_sha256": "b68a8a8a6b9df1b2e670fdd97c7e9b68e2cf21a71ab399bf8dd822c67aef2620",
+    "episode_id": "WMA032",
+    "history_sha256": "06ab1177c4514d147e24a726c3901734d5672209af6445c60099432ce443d67c",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/file_mgmt/images/file_mgmt_03/file_mgmt_03_img_001.png",
+      "agent/gui/file_mgmt/images/file_mgmt_03/file_mgmt_03_img_002.png",
+      "agent/gui/file_mgmt/images/file_mgmt_03/file_mgmt_03_img_003.png",
+      "agent/gui/file_mgmt/images/file_mgmt_03/file_mgmt_03_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3922,
+        "L_sha256": "63dfd2fd1e8ee1daafe7c20f7ea10aff85444b2ea648eb62a5d1857af46e837d",
+        "M_bytes": 29479,
+        "M_sha256": "636bde96745915a6e951cad67bef8032106fa7b0fbe7d5d0bf4572ce6ab37ee5",
+        "alias": "I1",
+        "raw_sha256": "c0c96408e976fc6cef506ca02d5b56a4a5bcc5c32053c2a39adc281e7a9ab938"
+      },
+      {
+        "L_bytes": 3941,
+        "L_sha256": "ff276cf2998b27d19f4bc0e510df7a3b51ccb9eb2b0f71ff5fb9a5bed58753e4",
+        "M_bytes": 29538,
+        "M_sha256": "8b2d4d1fd0a9e1babfcfd75193c01f84e7e1ec3d0b4a16e0782cc35d8585108b",
+        "alias": "I2",
+        "raw_sha256": "5c82643a99a7a2b0227b4e3b00892138b6bfa39f7d55135740e12e18c80e955e"
+      },
+      {
+        "L_bytes": 4086,
+        "L_sha256": "aa27dcca09f1bdb8aecb44e805c724cc332152b93fa6da9fc22409fe70628b1f",
+        "M_bytes": 26997,
+        "M_sha256": "e1f18a380ff0e9f075c61c52fe1ce951cd930ed500d4812d8cfc16b386fa577d",
+        "alias": "I3",
+        "raw_sha256": "9b14a42c688b567071448b227759c84b10814191409fcaba6e338370019af3f0"
+      },
+      {
+        "L_bytes": 4123,
+        "L_sha256": "9da05372d2ed842f48b480d5b5a4ddb2ce885326e86f142da9ec632b9773e862",
+        "M_bytes": 27075,
+        "M_sha256": "f2ad9d3271de0e55cd1cd91c38cb058dbf6578bef328fc9c7609a95423efdb9e",
+        "alias": "I4",
+        "raw_sha256": "59c4ed2bccd96c3ba6a1d03c7822b465fc05105db67f7639fae2576b96cef512"
+      }
+    ],
+    "question_id": "[\"file_mgmt_03\",\"5110d2bb\",7]",
+    "question_index": 7,
+    "sample_id": "file_mgmt_03",
+    "selection_sha256": "27d5665858792dd148772824fdca5d75a1d3087e00b6c187f642191d791c57c6",
+    "serialized_history_sha256": "ced2cb533d2e5f361e52727db9731e116ad59f0dd06122c76d325bea1c4f26cc",
+    "sessions": 14,
+    "source_path": "agent/gui/file_mgmt/file_mgmt_03.json",
+    "task": "VFR",
+    "turns": 56,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "082be064",
+    "component_id": "d9b320e1e30966ac1c1783ff1ab0a277c21287e99f04b0c3ef6040cf69c3c953",
+    "costs": {
+      "C_D": 4668,
+      "C_L": 24750,
+      "C_M": 187842,
+      "budget_caps": [
+        14709,
+        24750,
+        106296
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 4668,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": false,
+    "cross_model_sha256": "a4cd02eda1927fcc7b1218f468fb6dbb0c62aa9714e332e2ed9cb63005f0e8ea",
+    "episode_id": "WMA033",
+    "history_sha256": "9ddb75c9a1ccdbce7fc896b519f60b17f1821b1c336faff8f9e0459c2f19df27",
+    "image_occurrences": 5,
+    "image_paths": [
+      "agent/gui/image_edit/images/image_edit_17/image_edit_17_img_001.png",
+      "agent/gui/image_edit/images/image_edit_17/image_edit_17_img_002.png",
+      "agent/gui/image_edit/images/image_edit_17/image_edit_17_img_003.png",
+      "agent/gui/image_edit/images/image_edit_17/image_edit_17_img_004.png",
+      "agent/gui/image_edit/images/image_edit_17/image_edit_17_img_005.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3862,
+        "L_sha256": "af9cb369c7f6d79f31a24c6173f06faa209c43bdfabd1efffdd7d635869ccaec",
+        "M_bytes": 27964,
+        "M_sha256": "de967f6b08809a663171c78090959538477f150b9323e08a427f292db1307b80",
+        "alias": "I1",
+        "raw_sha256": "cc360d3fcc19ef8de960fd61d7c1f580ca1d94bedabfc4a6cc03ac67e0121440"
+      },
+      {
+        "L_bytes": 3993,
+        "L_sha256": "99b6cc4e3b8c87b227009c7458aa594f0d2e38c5e49320cfd3d9d036f4d63665",
+        "M_bytes": 34684,
+        "M_sha256": "eebc2bc7fad244f634320aa9f88b5f751d36eb6455310cd0506fd24529327270",
+        "alias": "I2",
+        "raw_sha256": "03528948de413f9aacba24d41555d92426dfb66aa451f3f0d63cdf16fdeab128"
+      },
+      {
+        "L_bytes": 4025,
+        "L_sha256": "bddb1336f3c53ecf0a8d454331f3681f962ca9b62f7962cf341980e4eb713e1f",
+        "M_bytes": 38443,
+        "M_sha256": "f88cdf4143896608e0d98a483da4f3d62e2144c02c6ec1f8f12388c24b9d8053",
+        "alias": "I3",
+        "raw_sha256": "49663deafad9f3a81946513982f091e34e659a46c517e04d6d57551ccc6ef86e"
+      },
+      {
+        "L_bytes": 4047,
+        "L_sha256": "b3bca021bfd595642c69a61322af8e9b3f554db76a0fc677d849d04cf4f1813c",
+        "M_bytes": 40507,
+        "M_sha256": "0d9f188b333e52b30c8e5b83e10ce9df3300f38e1ae43d63afa6b709b729cdac",
+        "alias": "I4",
+        "raw_sha256": "fb8d55352d4cbf22fff9d68531e6a62b2a9288c646a40cda68a06d53ed4a3ede"
+      },
+      {
+        "L_bytes": 4155,
+        "L_sha256": "297fa841a11a9b4b884dc2cce28ae78d5ae04d1616fdff6f5a9c6e9ab96446db",
+        "M_bytes": 41576,
+        "M_sha256": "149229b3bf9d922f7d9a97af6313572da547780dbbe495868a67155844465686",
+        "alias": "I5",
+        "raw_sha256": "984c5db1d13d2dea58ea9cc82086d66cc93e13990aa8c5ac77f0ab0d0f6230ab"
+      }
+    ],
+    "question_id": "[\"image_edit_17\",\"082be064\",8]",
+    "question_index": 8,
+    "sample_id": "image_edit_17",
+    "selection_sha256": "27de15cefd6893978874946f8262d59a81df7eae76e99cd395bef43ede69a67e",
+    "serialized_history_sha256": "fcf50d8cbae2bf8da61dd888c45a7cf0816b61f4bfac676c663502833a79d257",
+    "sessions": 5,
+    "source_path": "agent/gui/image_edit/image_edit_17.json",
+    "task": "VS",
+    "turns": 20,
+    "unique_images": 5
+  },
+  {
+    "checkpoint_id": "ac714835",
+    "component_id": "89f6c1f5bf3a708e7d35865f5ab5b6f7629d1b8ec4d799c0e7cbcda3b26e32c9",
+    "costs": {
+      "C_D": 12789,
+      "C_L": 30859,
+      "C_M": 193687,
+      "budget_caps": [
+        21824,
+        30859,
+        112273
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 12789,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 14,
+    "cross_model": false,
+    "cross_model_sha256": "c2d40f6a908ad56812e7ec193502d5f153b5e1e4a7abfa2b29d2b3d1f9046390",
+    "episode_id": "WMA034",
+    "history_sha256": "9797dd2d1a0f790230309a28be8cf893179998c8f0c597b715d88b6f2d6479b7",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/word_docs/images/word_docs_17/word_docs_17_img_001.png",
+      "agent/gui/word_docs/images/word_docs_17/word_docs_17_img_002.png",
+      "agent/gui/word_docs/images/word_docs_17/word_docs_17_img_003.png",
+      "agent/gui/word_docs/images/word_docs_17/word_docs_17_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4541,
+        "L_sha256": "7a8eb13cb626f1dd880a63755756e2216b77015d5f35c81119feeaa3ca8b24b4",
+        "M_bytes": 45338,
+        "M_sha256": "089dee17b19d216d3683e4daf7340ba9a69acadb6cf82b66478f65928ef71361",
+        "alias": "I1",
+        "raw_sha256": "661a40c5dc60cdad189827c5ad571ea0ef56bd8fee50c401a1c80e35646215b1"
+      },
+      {
+        "L_bytes": 4494,
+        "L_sha256": "ed68bf178d8e7b269061207d36f871672a439add512549b67f7349ca514d9e65",
+        "M_bytes": 44195,
+        "M_sha256": "652c9b856be73ffbdc74aefc29426fd0c378e47f7e3e8279554b0b33ae5fb235",
+        "alias": "I2",
+        "raw_sha256": "496a12ce3e053268ee92aa52df8841418ffa3ee696c70fdc5ec69de4f048cf6d"
+      },
+      {
+        "L_bytes": 4495,
+        "L_sha256": "8655edc783a24b6ff6b41ef6d5a5a5133aeebbbbfe2b990a2f127eaa9a497d37",
+        "M_bytes": 45283,
+        "M_sha256": "b6bb5c73389e3e07d0f64a3762e1391b8d6100b560664892ef879bd99aed8139",
+        "alias": "I3",
+        "raw_sha256": "80c4d0bf71e2bf010c58676e6bb65c86cc5d8699a2f77da247fbfc81df096e35"
+      },
+      {
+        "L_bytes": 4540,
+        "L_sha256": "8dcd38ebf67c76520a5da7cdd66271fd221571e86045c04fe12acf2253cee093",
+        "M_bytes": 46082,
+        "M_sha256": "791e9580767a8cca8d8c63bd640093e54e57e3343d27f3133b1a135296286ad3",
+        "alias": "I4",
+        "raw_sha256": "c74c17ed9dd8e4d5e26c77b5e6aca7c93dabeeb0f92eb964043f896d01f200bc"
+      }
+    ],
+    "question_id": "[\"word_docs_17\",\"ac714835\",8]",
+    "question_index": 8,
+    "sample_id": "word_docs_17",
+    "selection_sha256": "2c9b8ff8cbf9a349291386d8066c66a995a39f857245c5cd2f6053a85a95d804",
+    "serialized_history_sha256": "5c28d346f5285c41ba4af4188588b61cb9ddd5959954170f2e5b3f605aef0d34",
+    "sessions": 14,
+    "source_path": "agent/gui/word_docs/word_docs_17.json",
+    "task": "VS",
+    "turns": 56,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "63dd02a4",
+    "component_id": "336115296d3e05bf5cf4d2f0aec1abc8c007dc56e0419ea2848dafffdf80b131",
+    "costs": {
+      "C_D": 3811,
+      "C_L": 18227,
+      "C_M": 105512,
+      "budget_caps": [
+        11019,
+        18227,
+        61869
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 3811,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": false,
+    "cross_model_sha256": "de85b3a5b9d8011e77aa62884d5bc0d75b19d8c0149c1f6844a4309e8ea3dc1d",
+    "episode_id": "WMA035",
+    "history_sha256": "00ade73236dd8a38f5a940581b87d5d652bc725578746f80f4c97dca87084cc1",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/excel/images/excel_21/excel_21_img_001.png",
+      "agent/gui/excel/images/excel_21/excel_21_img_002.png",
+      "agent/gui/excel/images/excel_21/excel_21_img_003.png",
+      "agent/gui/excel/images/excel_21/excel_21_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3801,
+        "L_sha256": "b9eea3681d17717d54915230edb821fec54024ccb6fe84a4d57a323bb072b92d",
+        "M_bytes": 28215,
+        "M_sha256": "4fc65dc46f19c350675934b5d1d695bfa42d717f3f8eeaa3a7b6e68826a73d7c",
+        "alias": "I1",
+        "raw_sha256": "807acb1036eef63f0e4fae431f75f5b159ad049639b3649057d0996cd069a347"
+      },
+      {
+        "L_bytes": 4001,
+        "L_sha256": "ea2ea2cbc631918f081075601678939e7e93ed8809f9a498173535c40421666c",
+        "M_bytes": 28045,
+        "M_sha256": "38685e2e65a0178c5e77ba054ea5788feca0a294f1efcb097e910a92aef1f09e",
+        "alias": "I2",
+        "raw_sha256": "1513277eb8291a8f89f37213c96fbc19cb8029acc6a06f4360f8d5dc238908ad"
+      },
+      {
+        "L_bytes": 2813,
+        "L_sha256": "3291e7264048d8e5c8f6e44b34181b68964f1c9ea481b9e5281688ae49b20df2",
+        "M_bytes": 17231,
+        "M_sha256": "fd45d253ba1746c2783da90cf05010e834ded6f5b4418f9dbb2867c90cc7a1d5",
+        "alias": "I3",
+        "raw_sha256": "424208d4ac991d09f1039b695192724f3eb6b23133735f941e462bcbde703e0f"
+      },
+      {
+        "L_bytes": 3801,
+        "L_sha256": "08a582f21f722dcbce10c2664db57cc3f60eb309816c239444a9df1d4961c4d5",
+        "M_bytes": 28210,
+        "M_sha256": "1909f6865cd097156d7e01385e566c38ff280c586c15c2cc02cf91630b94d15c",
+        "alias": "I4",
+        "raw_sha256": "213fa5875aefcd33c1fef6f171f989f70040e27f3a92c1733be4046fae474b38"
+      }
+    ],
+    "question_id": "[\"excel_21\",\"63dd02a4\",7]",
+    "question_index": 7,
+    "sample_id": "excel_21",
+    "selection_sha256": "2eaf40b1b9f497680107aba9fdde563ff1ebee4ea4bc09e35c716ce318bfc34b",
+    "serialized_history_sha256": "b85ef517a3177653e09422544a6533a78090bc38f2d536545d0ad59e14d471fe",
+    "sessions": 5,
+    "source_path": "agent/gui/excel/excel_21.json",
+    "task": "VFR",
+    "turns": 20,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "b14832b2",
+    "component_id": "2cd16cd6a2886de5abec8ee0692367e5fb50c8a35009c521f708a42a4c97944a",
+    "costs": {
+      "C_D": 13137,
+      "C_L": 26712,
+      "C_M": 138537,
+      "budget_caps": [
+        19924,
+        26712,
+        82624
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 13137,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 14,
+    "cross_model": true,
+    "cross_model_sha256": "0b987eddad506a1d5cf5794bc3c11aaf7cb6975298200fdad61cd58855b40a6b",
+    "episode_id": "WMA036",
+    "history_sha256": "e2a3ae660e2f019708e4f859ef633fb2e85fc7a63f4d208bbfb81833e27d6d0b",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/file_mgmt/images/file_mgmt_02/file_mgmt_02_img_001.png",
+      "agent/gui/file_mgmt/images/file_mgmt_02/file_mgmt_02_img_002.png",
+      "agent/gui/file_mgmt/images/file_mgmt_02/file_mgmt_02_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4496,
+        "L_sha256": "a2b96cb3cd77acf13b77f5e120d25857130893c86dfb8a7b3d16bed512dc1219",
+        "M_bytes": 40774,
+        "M_sha256": "96bf2ae61caeb253af16a6b09ff8fc5d568148b3c6a0e3787a5295ebe84b53ea",
+        "alias": "I1",
+        "raw_sha256": "86ce9268516aad72b9ed1b8441fcd0cf72f04a31ce279b2677c5126c5d958b9d"
+      },
+      {
+        "L_bytes": 4516,
+        "L_sha256": "de4c04dbdfaf1d167bae603465f9b9c86d4b7e612a3364f917d56e7a760bd4e3",
+        "M_bytes": 40752,
+        "M_sha256": "562cc77f98df145870f283ed49db0eeb7658c7b5e024e33fd1b34512455cdfa5",
+        "alias": "I2",
+        "raw_sha256": "7b210db8c2311d22fa91a0713dc98eb36903cb56d8583547f04effaf23979377"
+      },
+      {
+        "L_bytes": 4563,
+        "L_sha256": "20f56987a0a50b1f37c00fedaf23523a2d46600cc939a0edbc88d19669008f8d",
+        "M_bytes": 43874,
+        "M_sha256": "3becf5d63df105e40f2dd63d19c37bf795a41528d206d38087ee1b12a6617067",
+        "alias": "I3",
+        "raw_sha256": "10edec63a35926304e994f3b1efa23d27ae33e44ecd0f432936c401f0b4f58f4"
+      }
+    ],
+    "question_id": "[\"file_mgmt_02\",\"b14832b2\",10]",
+    "question_index": 10,
+    "sample_id": "file_mgmt_02",
+    "selection_sha256": "35f29b1832c51b0ba6ede6912ab57bfba7cfa95f7f9f9cb3b195aea27da2f673",
+    "serialized_history_sha256": "f8eb66245dec1bb5cbea2af041fd31ad2b3c32eee329a8f9f57f3a987a676d7d",
+    "sessions": 14,
+    "source_path": "agent/gui/file_mgmt/file_mgmt_02.json",
+    "task": "CMR",
+    "turns": 56,
+    "unique_images": 3
+  },
+  {
+    "checkpoint_id": "8033bd1c",
+    "component_id": "197c70cac7e9045cd08f706cf29b1018fd35da8d642dc67cac6cfcb4bf9f81f0",
+    "costs": {
+      "C_D": 3951,
+      "C_L": 16481,
+      "C_M": 93385,
+      "budget_caps": [
+        10216,
+        16481,
+        54933
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 3951,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": true,
+    "cross_model_sha256": "505adc37f62f0ec572cbdd1d87e5875ed6de7c13da3a9f9dd534947eab7162c4",
+    "episode_id": "WMA037",
+    "history_sha256": "b2be230e9cffbd5d9ec519816a246502f324ecab31ec97e265441f325ec3f43b",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/excel/images/excel_23/excel_23_img_001.png",
+      "agent/gui/excel/images/excel_23/excel_23_img_002.png",
+      "agent/gui/excel/images/excel_23/excel_23_img_003.png",
+      "agent/gui/excel/images/excel_23/excel_23_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3565,
+        "L_sha256": "44bf68ff6f7d743c6a44fedabac88be05481a8eb272438293c8382fd4883467d",
+        "M_bytes": 29539,
+        "M_sha256": "077a8322b404a3a9ec4782343517644f7f2deeb9ce7d7cc5c82deb64b3ca1c9f",
+        "alias": "I1",
+        "raw_sha256": "30676179feef3ae961190f738828b1f023b2dea70efca69dd76e0bda4b14e89e"
+      },
+      {
+        "L_bytes": 3395,
+        "L_sha256": "3a0a45bdd9aa1790c4dcf490751b3f480e66f8cd0deb82b809f44a64475d4d33",
+        "M_bytes": 22621,
+        "M_sha256": "eaa97e5bd919aeaf02aaa659fc220de938a4d3f90cc92698df019f52f01cac7a",
+        "alias": "I2",
+        "raw_sha256": "953ee0bef642e9772657cb9e876a7a7950b76b06107988467cb80a68ce03ead8"
+      },
+      {
+        "L_bytes": 2960,
+        "L_sha256": "7845663475c1780c564bc55baefc2bc1326ab606ebe45462d7c7c2aa6b36408d",
+        "M_bytes": 17800,
+        "M_sha256": "7f56a519392c726927585acc4d617b12ba62723d0afb5554884c65dc7d7e6815",
+        "alias": "I3",
+        "raw_sha256": "b3b2ae68828c12e1dba06e20ee3b7dcc31549d44900a41c7530ca16194d3c450"
+      },
+      {
+        "L_bytes": 2610,
+        "L_sha256": "00aac68a551b350ad0c33d674b9bb31eec0e9bbd8a3ba3acdf5bc850e932a0c2",
+        "M_bytes": 19474,
+        "M_sha256": "dda91d823154ed231c324559d7fa84114195d79fd5f4365d23aa8fd1acbf2e52",
+        "alias": "I4",
+        "raw_sha256": "8b2f101d0d1b573ecc36cde2a08fce32f835db89f59ef49c11da787293cf7155"
+      }
+    ],
+    "question_id": "[\"excel_23\",\"8033bd1c\",10]",
+    "question_index": 10,
+    "sample_id": "excel_23",
+    "selection_sha256": "38ac22affe94593ac165c630de600c0b0de29dcd8522a3301c703966791702f2",
+    "serialized_history_sha256": "57f2f8bd1141942e264f5666d991c50879216ac8825c8c2cea71601dff594692",
+    "sessions": 5,
+    "source_path": "agent/gui/excel/excel_23.json",
+    "task": "CMR",
+    "turns": 20,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "38d51d8f",
+    "component_id": "8e4be78943bc52f9d89aebeebb3067447b633de147a50bf989ec1b813d437005",
+    "costs": {
+      "C_D": 7866,
+      "C_L": 29334,
+      "C_M": 192111,
+      "budget_caps": [
+        18600,
+        29334,
+        110722
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 7866,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 10,
+    "cross_model": false,
+    "cross_model_sha256": "eee0ee28ef7ad25416f58ad13d2aa865b1195c97997ebed327ad731dd8aef4d2",
+    "episode_id": "WMA038",
+    "history_sha256": "d8711eff5c6558af7fa215912997a0d22a2ebc923e6ced0a23f1c9a4b15f6d7b",
+    "image_occurrences": 5,
+    "image_paths": [
+      "agent/gui/image_edit/images/image_edit_14/image_edit_14_img_001.png",
+      "agent/gui/image_edit/images/image_edit_14/image_edit_14_img_002.png",
+      "agent/gui/image_edit/images/image_edit_14/image_edit_14_img_003.png",
+      "agent/gui/image_edit/images/image_edit_14/image_edit_14_img_004.png",
+      "agent/gui/image_edit/images/image_edit_14/image_edit_14_img_005.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3800,
+        "L_sha256": "a2d3db7c2c547133ec81852db4ec337911936372dab63efa7700aa67511c2298",
+        "M_bytes": 28189,
+        "M_sha256": "f1c58d935a2720a7a369b63b80ed55f478a459b7abda668036592b016d5d2aa2",
+        "alias": "I1",
+        "raw_sha256": "5aaa7485c3769a6a98385f10774ffe83266ff2eee499cfd1d264599ccd9dc03c"
+      },
+      {
+        "L_bytes": 4988,
+        "L_sha256": "acf3a07af2ff881c0dca688f0eba64397f718303b302ff91d0decba9bdb56262",
+        "M_bytes": 43675,
+        "M_sha256": "cc9ca3fe89d7aa58e36b96514a63a9cc85f6fcc551522fabe91a71342a6a81fc",
+        "alias": "I2",
+        "raw_sha256": "419b81ac1b6e1fa4fc12931ca48f8d3003950df55fee259bd00c9d2da308955d"
+      },
+      {
+        "L_bytes": 4224,
+        "L_sha256": "9df1dfb40325408a83d46fb808c4f4c7b7ce047621db6847cdcacad8a0d87f86",
+        "M_bytes": 37543,
+        "M_sha256": "a6c43ccf9f0ff4de36a6460cb2fb74b4c3224ae0651e2a8ca5fe7d57fb25c1af",
+        "alias": "I3",
+        "raw_sha256": "a601ff06ff30970f729911c6a1b6daebda8b723dcb4454c35a11651ffad78c0e"
+      },
+      {
+        "L_bytes": 4219,
+        "L_sha256": "59aa6ec687970ed5abeffecbf669de03d3c1809f4a7aad503ea323a8826d9d04",
+        "M_bytes": 37313,
+        "M_sha256": "9584e7417c6d9e85d1362bfeeba837b6c496d5c6e81a75f50ac5fe91b6fdf7d1",
+        "alias": "I4",
+        "raw_sha256": "8f93c0ed5b40b02cb384c4eb5c4221cbb37e1d610583b2b99758db4639c758b0"
+      },
+      {
+        "L_bytes": 4237,
+        "L_sha256": "fe028c61dfb90aae2754fed8c341fd320bc61c041fbbe28b903e7b3dd1fb1686",
+        "M_bytes": 37525,
+        "M_sha256": "4d3e1aadc0826b4f8089828871f92a09cfe10e5b56cb03c714df5a8967c67043",
+        "alias": "I5",
+        "raw_sha256": "fd2ced0618502ef5c2fa29b86c3e7d9e5a9ec9e17fa9c0b231fc84529b003356"
+      }
+    ],
+    "question_id": "[\"image_edit_14\",\"38d51d8f\",8]",
+    "question_index": 8,
+    "sample_id": "image_edit_14",
+    "selection_sha256": "3afba369acd11b8b2c55ebf427782c838ac3df5c4c2f59f974a4be6edc900024",
+    "serialized_history_sha256": "e2bca036bcf453d898ba6095b92ffbd3d982f4fe5d667ff31ab1527de5154131",
+    "sessions": 10,
+    "source_path": "agent/gui/image_edit/image_edit_14.json",
+    "task": "VS",
+    "turns": 40,
+    "unique_images": 5
+  },
+  {
+    "checkpoint_id": "e6100719",
+    "component_id": "85bdef8a54e7bcb52f5625424ea14f4e93f563d7bbb0607b149679e3834c6cb9",
+    "costs": {
+      "C_D": 3861,
+      "C_L": 18010,
+      "C_M": 119786,
+      "budget_caps": [
+        10935,
+        18010,
+        68898
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 3861,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": false,
+    "cross_model_sha256": "c28c020ee5f10076d3f2eeeabfba867dddb89879007c44e77e33a7f2aa6e3edc",
+    "episode_id": "WMA039",
+    "history_sha256": "8b66ef8001704c5473cc3a6b118e07f7d925744431ff7e9010232ae0aa7bbc0e",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/excel/images/excel_16/excel_16_img_001.png",
+      "agent/gui/excel/images/excel_16/excel_16_img_002.png",
+      "agent/gui/excel/images/excel_16/excel_16_img_003.png",
+      "agent/gui/excel/images/excel_16/excel_16_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3955,
+        "L_sha256": "cb59ea814af1029a0b92282c565e78e521a7d0ce77714d93aeba200e133a67e0",
+        "M_bytes": 36629,
+        "M_sha256": "500786c0527a631591ad8727f6fd3a5a413fe9e0a2f8d3ef15161be2ae0618ce",
+        "alias": "I1",
+        "raw_sha256": "2477cdb72a3607d0eb39883adeea75cd479d398ec03622fc0271c596f3b85977"
+      },
+      {
+        "L_bytes": 4041,
+        "L_sha256": "4be731426ef1b17fb6994262c204c5f4c6d9ce678adad00fb937806a20004cf8",
+        "M_bytes": 33180,
+        "M_sha256": "28d3ef462d5cd79753a4a83b859813fe57ff6a0a25c0f1fadd446fb60f585fd6",
+        "alias": "I2",
+        "raw_sha256": "d609007f5bac8bd8c388bd7c3e9195ec48a88f88f07b70527ce0ccca0006bf9b"
+      },
+      {
+        "L_bytes": 3071,
+        "L_sha256": "f03177a9f4be4621d2151d5642aceb85d154202f47156f0cc8ffd4b30e60f325",
+        "M_bytes": 22919,
+        "M_sha256": "7614e0d625e24740e3afec355e799594435440057d35497eef9e95f8d4370ca9",
+        "alias": "I3",
+        "raw_sha256": "269111da8a9a1c7df0785d1bb840479062cb63d4f64fb32d4417c45296d18084"
+      },
+      {
+        "L_bytes": 3082,
+        "L_sha256": "7fa3a5a232ead73ba7aa9101e86d4e1cb33195113533da5fec5058ef18e11b81",
+        "M_bytes": 23197,
+        "M_sha256": "55b4fe65c71279e1acb804efebb611b3e8015ba17a80ca51c9ea56da85fafad3",
+        "alias": "I4",
+        "raw_sha256": "72ce074bbacd4a57f832ea64b5d9464f713de205a925a2f4b58553d1c1de60bc"
+      }
+    ],
+    "question_id": "[\"excel_16\",\"e6100719\",10]",
+    "question_index": 10,
+    "sample_id": "excel_16",
+    "selection_sha256": "3eda83e3ef46e0b73b0eb5bca7448ca2633a418178aec07264fa85d2c19930ef",
+    "serialized_history_sha256": "3e5c52d843bdd39ccd1e7e4f41d4af2479221544a52bb0a3b7dbb719eb9f50b6",
+    "sessions": 5,
+    "source_path": "agent/gui/excel/excel_16.json",
+    "task": "CMR",
+    "turns": 20,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "d77697c7",
+    "component_id": "ff6479e5516ce34a7a40f324fced88c4ff41e41c70171c876582ebcb9f3294ce",
+    "costs": {
+      "C_D": 4320,
+      "C_L": 14286,
+      "C_M": 88140,
+      "budget_caps": [
+        9303,
+        14286,
+        51213
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 4320,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": true,
+    "cross_model_sha256": "16ace7bc3d32420c260381c47591c47d187822447d83c6e2672cd78f8054a3e3",
+    "episode_id": "WMA040",
+    "history_sha256": "b990ceb12af0d904c08658775689b9e2cbc74238411f071bad0b3e88cb4b4fd4",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/web/images/web_26/web_26_img_001.png",
+      "agent/gui/web/images/web_26/web_26_img_002.png",
+      "agent/gui/web/images/web_26/web_26_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4255,
+        "L_sha256": "1451e329bd93bedd7df551d599fbcaa51865e20ffd286bfa04e9bbb900e4caeb",
+        "M_bytes": 38841,
+        "M_sha256": "78d0902873fe5488a1ccadf1ef6d60ce718e6ac4d6cab127bd0979af2f5d807c",
+        "alias": "I1",
+        "raw_sha256": "3e132973279cf59a81ed0d24768945c9b5726671996b0a2a476468df7c9d8159"
+      },
+      {
+        "L_bytes": 2852,
+        "L_sha256": "f5ce28e4c915a712c48f54d93c1cdab1c0288015ae5ffb2585597915d8ff7e49",
+        "M_bytes": 17474,
+        "M_sha256": "26abc59509358fbe3ddb2f7c806da2e9196e093563b4e053c0dcf7b09fd33def",
+        "alias": "I2",
+        "raw_sha256": "47ec98a155f6908859bbddfd74016694542e2f3c4f8f944e8dc6a5e3d6cba3c6"
+      },
+      {
+        "L_bytes": 2859,
+        "L_sha256": "e3a21bd5e28a7b9e40b3ac49280fd3ffcf59be6b41ff14585985852b3d563ec4",
+        "M_bytes": 27505,
+        "M_sha256": "93c5ec8b67f197c0cd4c6234fc48c459b2f4438f8afdafae8f2e93be0d0a5ee8",
+        "alias": "I3",
+        "raw_sha256": "2d2b3b0893d77e6016d285d5c423a6c753f38c2052780d19a7a42bc9290849cc"
+      }
+    ],
+    "question_id": "[\"web_26\",\"d77697c7\",9]",
+    "question_index": 9,
+    "sample_id": "web_26",
+    "selection_sha256": "4051e656f64043dc671669b5a48b3ed0e5f01db0d214d39ec978797c22eb4110",
+    "serialized_history_sha256": "00b4c3474f3231acf5286321acadd8fcddb6b31fa52125121aeb1077d22b6205",
+    "sessions": 5,
+    "source_path": "agent/gui/web/web_26.json",
+    "task": "VU",
+    "turns": 20,
+    "unique_images": 3
+  },
+  {
+    "checkpoint_id": "a27c8f19",
+    "component_id": "eab6f0ae9d6f9f87797f493f2b4124eb2f98e63824655a90d3588dc584d6e0f4",
+    "costs": {
+      "C_D": 12026,
+      "C_L": 23597,
+      "C_M": 114426,
+      "budget_caps": [
+        17811,
+        23597,
+        69011
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 12026,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 15,
+    "cross_model": true,
+    "cross_model_sha256": "1d4886d883d8748b0b398245fe9509c4c8c3f93e1d0afa3276521c16745b1c59",
+    "episode_id": "WMA041",
+    "history_sha256": "59541b22e0c4999f978e2289d10a37584f6e40a9d58eb7112a1b887dab10c443",
+    "image_occurrences": 2,
+    "image_paths": [
+      "agent/gui/web/images/web_10/web_10_img_001.png",
+      "agent/gui/web/images/web_10/web_10_img_002.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 5785,
+        "L_sha256": "7dc52d1dcbce2e18e22a96929d172628556ca2aa6969a3cd78e41e6edac359ac",
+        "M_bytes": 51040,
+        "M_sha256": "e5d55b3c20c7e6dcb2d8696cd9685697bc5f28dfc68ec15c717c78564fb54ed4",
+        "alias": "I1",
+        "raw_sha256": "bd09ec9e2f50004c728ffe76ded76f7a29de35d84d999afc458a70a1dd07fc52"
+      },
+      {
+        "L_bytes": 5786,
+        "L_sha256": "c22739469c89672b079e18053024f4fa91376cb5bcf0f887775e9898fa9344c7",
+        "M_bytes": 51360,
+        "M_sha256": "234710c09e33e28d7ab7f9f48fe826c062456fd4bcbcdc9de3ed2343aa4072af",
+        "alias": "I2",
+        "raw_sha256": "c7aa89acda1b7a7b99940ced48ee707a849c8f784353bdae5dc5e5c48dbdb62e"
+      }
+    ],
+    "question_id": "[\"web_10\",\"a27c8f19\",7]",
+    "question_index": 7,
+    "sample_id": "web_10",
+    "selection_sha256": "428f4a05b06344a124e52caa48995c3a2412db00fe3c77b7ed1f9f0e54d40fec",
+    "serialized_history_sha256": "bdd0f7ceae7691f302f0f4c9525502d21ecbdc9bf0ad5e66da52782856c222d3",
+    "sessions": 15,
+    "source_path": "agent/gui/web/web_10.json",
+    "task": "VS",
+    "turns": 60,
+    "unique_images": 2
+  },
+  {
+    "checkpoint_id": "cb3a2e43",
+    "component_id": "193851838b7d18bce9699ef3ac18f295d356462baa4a58f44f69e2cec43adf87",
+    "costs": {
+      "C_D": 3946,
+      "C_L": 17416,
+      "C_M": 105078,
+      "budget_caps": [
+        10681,
+        17416,
+        61247
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 3946,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": true,
+    "cross_model_sha256": "6b72cc268e81c7bdf5116863edaf7d242fd124909656a42a9a2b5d6b04eb6051",
+    "episode_id": "WMA042",
+    "history_sha256": "f9a9104133ef94f6eff303688296c2f4f5c165250352d1e36a49e9ec789725c2",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/excel/images/excel_14/excel_14_img_001.png",
+      "agent/gui/excel/images/excel_14/excel_14_img_002.png",
+      "agent/gui/excel/images/excel_14/excel_14_img_003.png",
+      "agent/gui/excel/images/excel_14/excel_14_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3811,
+        "L_sha256": "c25168e5fc505b570654dcebf40d8e3f0e3004a6cb088838c4e320bd0be12e5f",
+        "M_bytes": 31629,
+        "M_sha256": "3ceb01f685fb53274c20c26f8708f30fd4ed144e09740839ce764ba602a90cce",
+        "alias": "I1",
+        "raw_sha256": "d840248bc9221ed63bd65c78c3ec3e3a377ab4eb8841f28eca0660dad383b5a5"
+      },
+      {
+        "L_bytes": 4050,
+        "L_sha256": "5a76f125ba600e2f4b7a39554cbcd7f82c9273317a788629d1cfa8b4f1f4ee69",
+        "M_bytes": 30858,
+        "M_sha256": "2805a19a4f84f0b90a3eb9c6e64b8183f81928d532d81b73c843b46116b47939",
+        "alias": "I2",
+        "raw_sha256": "ed70ba824ea931004f2ca6429e7bb2732e841c1702da0d3a92078c6e52ba39cb"
+      },
+      {
+        "L_bytes": 2808,
+        "L_sha256": "0dd2c0ccfcbc42ac392efe2a13388531844a3f652f1b084a576360bd1e19d44c",
+        "M_bytes": 19263,
+        "M_sha256": "b1a82106fd44a3720637268c02040662322cd1aa7e1dce92ab68c0d3c4b554ac",
+        "alias": "I3",
+        "raw_sha256": "c17347c38891f45acbf7e10e2bde6fbab1286fef090e9c58f3f6c9086840b407"
+      },
+      {
+        "L_bytes": 2801,
+        "L_sha256": "a23f662b5cd127ef576e1c26bba6ef75f347ac997ffb37aeb742d403f4faad8c",
+        "M_bytes": 19382,
+        "M_sha256": "e6012b05eaad38c66c633b0f89e41cff8d3a331299409f87196d9654a19967d2",
+        "alias": "I4",
+        "raw_sha256": "b30d3d5867303badf6395a08f79fa894cd25d6ad51c372ca1cfe025016fc2a78"
+      }
+    ],
+    "question_id": "[\"excel_14\",\"cb3a2e43\",8]",
+    "question_index": 8,
+    "sample_id": "excel_14",
+    "selection_sha256": "461954f4bf84e0ef16a04a70d85def2032b42e9bc3afdcfc64c5c74e0c8f3f4e",
+    "serialized_history_sha256": "f2a9834a602376c0ca4247a617688b0a51a313da6769da0c34aa37804de58e6d",
+    "sessions": 5,
+    "source_path": "agent/gui/excel/excel_14.json",
+    "task": "VS",
+    "turns": 20,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "c36e4cb4",
+    "component_id": "6375ff57d6a66eca0fc214a4507c8040afbe3074782826b5566f0c48bb32f069",
+    "costs": {
+      "C_D": 17934,
+      "C_L": 26851,
+      "C_M": 99898,
+      "budget_caps": [
+        22392,
+        26851,
+        63374
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 17934,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 19,
+    "cross_model": false,
+    "cross_model_sha256": "fa1f975bccb281eaa4fafd5ea756dd68725d3c76210b44cd80849605d7fa9c5b",
+    "episode_id": "WMA043",
+    "history_sha256": "6458fd191e88bb2670e491a03dc29f0f4a58c63ddc872055c136f86ea988bab0",
+    "image_occurrences": 2,
+    "image_paths": [
+      "agent/gui/word_docs/images/word_docs_10/word_docs_10_img_001.png",
+      "agent/gui/word_docs/images/word_docs_10/word_docs_10_img_002.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4473,
+        "L_sha256": "babb83218c7f292e98ee7ec509d699501055008d2b84c5a6cc4b76b09b7047ac",
+        "M_bytes": 41459,
+        "M_sha256": "f6b184c4145aa621588cbbdd1d160cefb971ef4d4e0b3f119673fb5da2db3d93",
+        "alias": "I1",
+        "raw_sha256": "d48d5ae6a6de25aab2bf430f1f37799b2303a2d0b99508313a47a2619569dd1d"
+      },
+      {
+        "L_bytes": 4444,
+        "L_sha256": "6d923fe0682ab73bed668d2e81a3f52fe8d9085e77926595ef1d82a4e947faad",
+        "M_bytes": 40505,
+        "M_sha256": "01736783ca8927a3f76ac62b51385988ff1d853eb28a9185c303989215f5361b",
+        "alias": "I2",
+        "raw_sha256": "e79764ba57beec1f40ec6665c094fe1cf500228292f42e4ae36c432dfd1fb573"
+      }
+    ],
+    "question_id": "[\"word_docs_10\",\"c36e4cb4\",8]",
+    "question_index": 8,
+    "sample_id": "word_docs_10",
+    "selection_sha256": "53fb69eeb856fd574a58ff08ff5533b94e29093d4a120c6221ba85afa86d8620",
+    "serialized_history_sha256": "37ebe1898cfffb7ec856ecce17ad58862d722222dd76dd882f7e0b20ed9625af",
+    "sessions": 19,
+    "source_path": "agent/gui/word_docs/word_docs_10.json",
+    "task": "VS",
+    "turns": 76,
+    "unique_images": 2
+  },
+  {
+    "checkpoint_id": "579539fa",
+    "component_id": "5ba1aa376d7e695df42eb6ab84c091b26dbd852763deac2a99d0a93a7f900528",
+    "costs": {
+      "C_D": 4729,
+      "C_L": 14980,
+      "C_M": 123558,
+      "budget_caps": [
+        9854,
+        14980,
+        69269
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 4729,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": false,
+    "cross_model_sha256": "f47b2cd0561f6abc5d12611fcf62b2682e7aa0b8f3378f1c2a79c363d3393d10",
+    "episode_id": "WMA044",
+    "history_sha256": "6eea59da18fa9792f9ee0a697d390fb18175421956daec65f64e20c60892260b",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/word_docs/images/word_docs_24/word_docs_24_img_001.png",
+      "agent/gui/word_docs/images/word_docs_24/word_docs_24_img_002.png",
+      "agent/gui/word_docs/images/word_docs_24/word_docs_24_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3359,
+        "L_sha256": "6626d184c86c13303fb5c313e855ded5b6deba326621fba1602ba42f9b34da29",
+        "M_bytes": 39303,
+        "M_sha256": "add03ad72c7d0f88b7930eb0f7679d3c6afe5adec237ac6de53d16412f0813b6",
+        "alias": "I1",
+        "raw_sha256": "2e35b8c9d3b85acef65922c260dac58180606d452123272b06d1e8e45efd596c"
+      },
+      {
+        "L_bytes": 3431,
+        "L_sha256": "de3a325d58a65c6208761899282f55553b073bea5e1b72f57a38213d97c5a342",
+        "M_bytes": 39719,
+        "M_sha256": "6b7987f2b1dd9b123cf538c24d1267014969232fd4b106c06d67dd90d9fef1b2",
+        "alias": "I2",
+        "raw_sha256": "9770130af23ab2dcb8775289218790c756d3c2450bb919a4c0b7224a8e2bf7e0"
+      },
+      {
+        "L_bytes": 3461,
+        "L_sha256": "81db996fc520769bcf5f29bae5c9a6e76d831557ae23e862e47e2afdfcff1915",
+        "M_bytes": 39807,
+        "M_sha256": "f9b2b7c341893481f2f7a80ed6505f51dfee7eb9894159da3828daa1c9b28a05",
+        "alias": "I3",
+        "raw_sha256": "a994b2b84afa6cbde7abe541ff1a2264c90cf04ec3d8d7b4a358ca6453859402"
+      }
+    ],
+    "question_id": "[\"word_docs_24\",\"579539fa\",9]",
+    "question_index": 9,
+    "sample_id": "word_docs_24",
+    "selection_sha256": "55cae3009299f30d1a3210442b2a2efea14e6e1a06f0b34ac044065be921957d",
+    "serialized_history_sha256": "d38f6045dead28ddf3b9df893f3630e9e564e0721f7755543bdc5c65f0fa3286",
+    "sessions": 5,
+    "source_path": "agent/gui/word_docs/word_docs_24.json",
+    "task": "VU",
+    "turns": 20,
+    "unique_images": 3
+  },
+  {
+    "checkpoint_id": "b2da4ee0",
+    "component_id": "b19706e32c992133276823b426abbab6211e55aef0afd86a309d6a60fd9be36f",
+    "costs": {
+      "C_D": 4456,
+      "C_L": 17533,
+      "C_M": 101478,
+      "budget_caps": [
+        10994,
+        17533,
+        59505
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 4456,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": true,
+    "cross_model_sha256": "15f86f0e0bd9660cf07739acb7c2aeb9c62f9d49e6b200d2504589bf1d868b06",
+    "episode_id": "WMA045",
+    "history_sha256": "c08dcab25227c20cf813401010ff1d555efdec8b3b20cf5a81b0c4c5a20a7c59",
+    "image_occurrences": 4,
+    "image_paths": [
+      "agent/gui/image_edit/images/image_edit_09/image_edit_09_img_001.png",
+      "agent/gui/image_edit/images/image_edit_09/image_edit_09_img_002.png",
+      "agent/gui/image_edit/images/image_edit_09/image_edit_09_img_003.png",
+      "agent/gui/image_edit/images/image_edit_09/image_edit_09_img_004.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4003,
+        "L_sha256": "b59f2d807018d8ceee6e3beb5dcbdfef9c2d4a6801df0cbae6c1e41b94ca15c2",
+        "M_bytes": 32164,
+        "M_sha256": "6977ac7f18b4dac3078496d6cf362f184c1066fe478286748b1dd3db0fe9faa7",
+        "alias": "I1",
+        "raw_sha256": "debfa2f53ddccc81b728be8b60a14b7b8f19ddc24c6204cf73e80d9af0b2e901"
+      },
+      {
+        "L_bytes": 2510,
+        "L_sha256": "da12f121ec5c0a2bcb70c4bb7c862f163b6040ec956b591c00279a199e20c6c0",
+        "M_bytes": 17928,
+        "M_sha256": "75a46617ff3a8e702a836d45f35a231c245d510bd74e42af31e762b8d220dddd",
+        "alias": "I2",
+        "raw_sha256": "879324d4f68a2c6eb31e50ea82a2a47527b4143c59b31f9f27f64d6063cc2e17"
+      },
+      {
+        "L_bytes": 3283,
+        "L_sha256": "63b2d4d119ae17faf1a140684914a818c823d219818951d0101669ebe46a5ef7",
+        "M_bytes": 23743,
+        "M_sha256": "cb538e84d16be5ae959e54cfeeb17e9a7e3b905dca30eb7aa175d81927979fd8",
+        "alias": "I3",
+        "raw_sha256": "76bbb40659c416d4cf48ae0e43bf6a1bb64834a9d945483f1ff61e28e06bca7e"
+      },
+      {
+        "L_bytes": 3281,
+        "L_sha256": "9c32d6ebf3ff0e3b09ee94ea2e185d18b5d9ed057f74abace60297e3246f0aa4",
+        "M_bytes": 23187,
+        "M_sha256": "aeafd3720dc7605fc5bf8b3d8d235e15b32332b1060fd4704e6331daf93cdcbf",
+        "alias": "I4",
+        "raw_sha256": "6f5f643afaf18a6f3d449948b4dbf5c1d022bf5f8104dd948f1ae6b01a6dd760"
+      }
+    ],
+    "question_id": "[\"image_edit_09\",\"b2da4ee0\",9]",
+    "question_index": 9,
+    "sample_id": "image_edit_09",
+    "selection_sha256": "56146d3f8c37f6fa70da9480cd69558630ddc0fc85d344c2cea4d4aa96d938bc",
+    "serialized_history_sha256": "c14b0e942af839be39e1bc165237911021d878d1edbae62793a872611c44ec47",
+    "sessions": 5,
+    "source_path": "agent/gui/image_edit/image_edit_09.json",
+    "task": "VU",
+    "turns": 20,
+    "unique_images": 4
+  },
+  {
+    "checkpoint_id": "70c094b1",
+    "component_id": "f603b23b3bc91f20572a6f5d9c534ed81b5f73dbcedf6ae315ffc9191275e601",
+    "costs": {
+      "C_D": 11970,
+      "C_L": 22287,
+      "C_M": 86337,
+      "budget_caps": [
+        17128,
+        22287,
+        54312
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 11970,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 14,
+    "cross_model": true,
+    "cross_model_sha256": "5fad6c183fa7e85bf142c58d8223a08fd39d2c821df97019c844387f85451a1c",
+    "episode_id": "WMA046",
+    "history_sha256": "919b0753bcf2cfc1363e8e68a5e4e1c1cb848c765a85ed19f4a5c6a599dd7729",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/word_docs/images/word_docs_09/word_docs_09_img_001.png",
+      "agent/gui/word_docs/images/word_docs_09/word_docs_09_img_002.png",
+      "agent/gui/word_docs/images/word_docs_09/word_docs_09_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3358,
+        "L_sha256": "022a5023a06a797ff94ac24d827f09b71cbb6cf53bbce242dd28933913f56897",
+        "M_bytes": 23544,
+        "M_sha256": "1a49199758c09ea5f244550890ad8ac879d547bcd31225662ff251de8f80a291",
+        "alias": "I1",
+        "raw_sha256": "d077c5d49a1446815c1d15a0a14305ce35a4b1f99221c01650ca54e7b986001f"
+      },
+      {
+        "L_bytes": 3346,
+        "L_sha256": "868bae1e7725ffecc4179eaac66d825ce1859763f0a3848b8da9c4fb7bbe6d98",
+        "M_bytes": 23148,
+        "M_sha256": "58897aae54d65b1082967f77b35959b03a5527a6986ff508e4ba6ede43f670f3",
+        "alias": "I2",
+        "raw_sha256": "1272c68e2f7086c90c09ef423fde561fee4ff04de4f0efa3040601fa3ce46be0"
+      },
+      {
+        "L_bytes": 3613,
+        "L_sha256": "9007097d3fd487931e55212a35488f57da25bfecfc1476981a64ef0a5d7e8b56",
+        "M_bytes": 27675,
+        "M_sha256": "b868e8543413c74fe5c8a68b1e0bacec600bbf68a72fb80b3966bc55c7a144ff",
+        "alias": "I3",
+        "raw_sha256": "723926c0f17b05f5761fbf72c696a9435162a76076d707f74d0ddb9d6e2beaa3"
+      }
+    ],
+    "question_id": "[\"word_docs_09\",\"70c094b1\",10]",
+    "question_index": 10,
+    "sample_id": "word_docs_09",
+    "selection_sha256": "562edbe4ff226f4e724d36efdb7d2ab8dc8dd4a2dd235a50f50b58c0e80737ef",
+    "serialized_history_sha256": "92d3a556b7f8357985003cfa4a9dbaecc9daa9f4ee5394689dd94bf535bf2f28",
+    "sessions": 14,
+    "source_path": "agent/gui/word_docs/word_docs_09.json",
+    "task": "CMR",
+    "turns": 56,
+    "unique_images": 3
+  },
+  {
+    "checkpoint_id": "b19c4d03",
+    "component_id": "a1987053d4138165e48736a6f6659af781ffde3374bd73268453f21e7d76ff97",
+    "costs": {
+      "C_D": 10893,
+      "C_L": 22607,
+      "C_M": 108693,
+      "budget_caps": [
+        16750,
+        22607,
+        65650
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 10893,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 14,
+    "cross_model": true,
+    "cross_model_sha256": "1681dc1e2f5c4fca562a5558fa6cdd8a129e1dcdd672292a6b438352e53b8be4",
+    "episode_id": "WMA047",
+    "history_sha256": "39674949271325cece36bae2133e7f68130b1308c474e43fbe915eac8f02b5db",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/image_edit/images/image_edit_22/image_edit_22_img_001.png",
+      "agent/gui/image_edit/images/image_edit_22/image_edit_22_img_002.png",
+      "agent/gui/image_edit/images/image_edit_22/image_edit_22_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 4031,
+        "L_sha256": "8016abfc3508f418648a747d167ea8220514c51169fec1635856859676d03783",
+        "M_bytes": 33923,
+        "M_sha256": "25cdd7322f1aa72eb5f82c7f10c929d4493c91c6f6916a69a03e65488f69d289",
+        "alias": "I1",
+        "raw_sha256": "89cc83de1d8aa333ed9cc1157e262f203809db29f0094f607d97ceab1fb1d36a"
+      },
+      {
+        "L_bytes": 4016,
+        "L_sha256": "88bf04d0fcda14fa3f456e2557f305967546dbd39f441501cb6f024b36e0b7f6",
+        "M_bytes": 35114,
+        "M_sha256": "2816501e42d53da0c763b3cd7dc3b58195979958fd792b6aabc032ae593afacb",
+        "alias": "I2",
+        "raw_sha256": "33ac78bea56f5aaea28be68ea9b3b3ca3346602b7791b57ee66400b773fded65"
+      },
+      {
+        "L_bytes": 3667,
+        "L_sha256": "4bf7e244e89d6e11f35aec34ad2e4e254cc81263302a645d6599c47a1b81a498",
+        "M_bytes": 28763,
+        "M_sha256": "8f691138b1f86b7928ec8004f359782dc80d9b551653bbd5a7d6e14791b19535",
+        "alias": "I3",
+        "raw_sha256": "349711c028e12b464d64c56548e876c14a69f2c25d4347a40983ecc7d6165d08"
+      }
+    ],
+    "question_id": "[\"image_edit_22\",\"b19c4d03\",6]",
+    "question_index": 6,
+    "sample_id": "image_edit_22",
+    "selection_sha256": "57778e595b4fe639432266d83dfce49d92705d8917f1185462ea791fd45e1d49",
+    "serialized_history_sha256": "306ca8f0ef15e52ba863d9abb88f36b07c24557f4a73cfef2f6f55fe6ba1aa74",
+    "sessions": 14,
+    "source_path": "agent/gui/image_edit/image_edit_22.json",
+    "task": "VFR",
+    "turns": 56,
+    "unique_images": 3
+  },
+  {
+    "checkpoint_id": "eabfbb4a",
+    "component_id": "9a41a7b3cbb47cabe1ad8edb56107eca6b0c09decd0ec61abfa95f5803768710",
+    "costs": {
+      "C_D": 3810,
+      "C_L": 12731,
+      "C_M": 68401,
+      "budget_caps": [
+        8270,
+        12731,
+        40566
+      ],
+      "distinct_caps": true,
+      "equal_L_M_payload_pairs": 0,
+      "history_bytes": 3810,
+      "nonmonotone_quality_cost_pairs": 0,
+      "strictly_increasing_caps": true
+    },
+    "covered_session_count": 5,
+    "cross_model": true,
+    "cross_model_sha256": "6cac2670846db5b97313bd945f03ee91e5ce1c9aee08a6675608cab928df6ebb",
+    "episode_id": "WMA048",
+    "history_sha256": "d402e8ca7f42c9401e4ecf984eb426f17dcfcb02c5cc1ac1ea006eb7bbf52640",
+    "image_occurrences": 3,
+    "image_paths": [
+      "agent/gui/web/images/web_06/web_06_img_001.png",
+      "agent/gui/web/images/web_06/web_06_img_002.png",
+      "agent/gui/web/images/web_06/web_06_img_003.png"
+    ],
+    "image_payloads": [
+      {
+        "L_bytes": 3815,
+        "L_sha256": "e2ce856509a6b3f7d48a447ec42860f869eb7f3ad2dd264c857dd5d6aab9c5be",
+        "M_bytes": 28387,
+        "M_sha256": "241fd8baaf0778d248e7ce03889babd56927a646dacbe62c9da66f5679730f32",
+        "alias": "I1",
+        "raw_sha256": "ec69b696d5779740f950438590b0a103eb1af802023c06a4ffd4c67abf99a069"
+      },
+      {
+        "L_bytes": 2488,
+        "L_sha256": "0a10a1fee970c1327740857cc9eb5d692b02aa10f8f3e9f811f4683b06a92456",
+        "M_bytes": 17870,
+        "M_sha256": "cb0d75a0d87ab184eeb0e0433662da7ccfc12250614cd2301c0a2266a4d9c17a",
+        "alias": "I2",
+        "raw_sha256": "a2a64df5901c7470d99b7ca6d1cd4b2ce34f9c6eb426e619878ca14e3a56af12"
+      },
+      {
+        "L_bytes": 2618,
+        "L_sha256": "1cc0c776ee34f02685c93fc369fd8f641e36b7e4005a16a72c957b06e083b1bc",
+        "M_bytes": 18334,
+        "M_sha256": "79d1044aa6e4e59862f331a1d76645b856d6305f6afc7c4568a20754c762de4b",
+        "alias": "I3",
+        "raw_sha256": "b8e85319239f51b779db096f9b6607bd72528247081a1f6f0371e721d4fe89ce"
+      }
+    ],
+    "question_id": "[\"web_06\",\"eabfbb4a\",7]",
+    "question_index": 7,
+    "sample_id": "web_06",
+    "selection_sha256": "6419b0a22cf8f681db2a77ab106a817eb4dde56ac36ddc183b07d6b77140b23b",
+    "serialized_history_sha256": "9ce60052530dbd26372674cf63896460727e3d5566794a4103dbed9d222845cc",
+    "sessions": 5,
+    "source_path": "agent/gui/web/web_06.json",
+    "task": "VFR",
+    "turns": 20,
+    "unique_images": 3
+  }
+]

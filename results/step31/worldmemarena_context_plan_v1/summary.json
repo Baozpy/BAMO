@@ -1,0 +1,44 @@
+{
+  "all_M_bytes_max": 207295,
+  "all_M_bytes_min": 47303,
+  "candidate_checkpoints": 82,
+  "candidate_components": 52,
+  "checkpoints_with_equal_L_M_payload": 0,
+  "checkpoints_with_non_distinct_or_non_increasing_caps": 0,
+  "checkpoints_with_nonmonotone_quality_cost": 0,
+  "cohort_selected": 0,
+  "context_diagnostic_calls_authorized": 0,
+  "context_fit_audited": false,
+  "history_bytes_max": 17934,
+  "history_bytes_min": 3547,
+  "history_text_exported": false,
+  "media_shared_blob_fallback_reads": 0,
+  "media_shared_snapshot_reads": 200,
+  "media_snapshot_reads": 0,
+  "media_verified_blob_fallback_reads": 0,
+  "model_calls": 0,
+  "models": [
+    "qwen3.5:27b",
+    "gemma4:12b"
+  ],
+  "num_ctx": 32768,
+  "num_predict": 512,
+  "pillow_version": "13.0.0",
+  "pins": {
+    "results/step30/prospective_protocol_v1": "1f0c341351e7eb6b33b47c9a88cad276e90e09b2ccfb4a422c1ed41b4fe8a445",
+    "results/step31/worldmemarena_eligibility_lock_v1": "2dcbcb3d7d619e1374c1f04d8adfe8af64f273e5701b549af65ce096f708c29c",
+    "results/step31/worldmemarena_inventory_v2": "e0f7c802f5ba6f112a76aee5e6a182864955e49c512b3e9a18e2fac8d00398e9",
+    "results/step31/worldmemarena_media_audit_v1": "9105f57a89928e12ef8a8eddeef5094c91c6f086b48a789a7bf4f3735aeaa0a0",
+    "results/step31/worldmemarena_model_identity_v2": "af247c0c6c3e800fb15937e841de5b9dd1c36adc49e00697b43528439d02e5c0"
+  },
+  "planned_requests": 164,
+  "qa_text_fields_accessed": 0,
+  "reward_calls_authorized": 0,
+  "script_sha256": "00d34a683d4bbdcf535c61a8e14094f8b225361e4a53686cbe1826da8b5f8594",
+  "source_cache_read_counts": {
+    "snapshot_reads": 53
+  },
+  "source_json_files_read": 53,
+  "status": "worldmemarena_context_plan_ready_authorization_pending",
+  "unique_source_images_encoded": 200
+}

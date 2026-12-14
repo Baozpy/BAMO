@@ -1,0 +1,20 @@
+{
+  "batch": 26,
+  "items": [
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i001)**, the person in the portrait is holding a **paintbrush** in their right hand, which is positioned next to the artist's palette held in their left hand. The brush appears to have paint on its tip, indicating it is being used for painting.",
+      "answer_sha256": "b6a1b59117b8ea75ec998a3eb9217acf8c82a40804e6b819933c4948201c3efc",
+      "item_id": "4600b921a63ab9341ca05cf84b2bcc0ab5e397b399b9b00c0da6921f8ea2e18f",
+      "question": "For historical image i001, what is the person in the portrait holding in the hand next to the palette?",
+      "reference_answer": "A paintbrush.",
+      "scoring_key": [
+        "paintbrush",
+        "painting brush",
+        "artist’s brush"
+      ]
+    }
+  ],
+  "plan_sha256": "28566205b03f41767aa082321ffa6260acbb553d60af936c3af88de86fa66d17",
+  "protocol": "bamo-step28-support-execution-v1",
+  "rubric": "Judge only the requested atomic visual fact. Accept semantic equivalents and correct paraphrases; incorrect, contradicted, absent or explicitly insufficient answers are no; genuinely ambiguous answers are uncertain. Keys are semantic guides, not substring matching."
+}

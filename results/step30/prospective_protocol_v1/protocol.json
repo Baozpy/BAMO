@@ -1,0 +1,128 @@
+{
+  "algorithms": {
+    "adaptive_rules": "Step28/Step27 pinned selectors; independent reservation per round, shared cache only after independently selected requests; same logical cap; ungated and gated share each trace; no sharing across models/episodes.",
+    "adaptive_traces": [
+      "reference_directed",
+      "exploration_only",
+      "coupled_expected_shared"
+    ],
+    "budget_rule": "Three independent endpoint-based caps: C_D+floor((C_L-C_D)/2), C_L, C_L+floor((C_M-C_L)/2); equal weights. No BAMO-conditioned cap in primary analysis. Require distinct caps.",
+    "implementation_pins": {
+      "bamo/policies/budget_allocator.py": "82d0f4d93163f1ac3955d5a8ca20159bb4697ea6fd9c1b5eaea35585f165d39d",
+      "bamo/policies/counterfactual_acquisition.py": "252e19b3faf7ed21af354e14aff8ce35ab3e201ff6f15f6a7619786ca30b99bb",
+      "bamo/policies/reference_certificate.py": "f667b4accd2b2874fdc81efa8599b4aaf2128ed15647f1743883ab24e9f530f4",
+      "bamo/policies/utility_proposal.py": "c3a3ed6a63cfcff9242468778cf3481ff36ae4cce3130de86acb2bc2f0166871",
+      "experiments/step30/replay_step30b_strong_baselines.py": "a6c04aea298724ae614217c85805ee7e0275a2a4cb3db485de55a84851a11159"
+    },
+    "margin": 1e-08,
+    "oracle_rule": "No full reward matrix required or inferred. Support certificate conditional on observed label correctness and finite support set.",
+    "policies": [
+      "fixed_reference",
+      "max_bytes",
+      "max_coverage_quality",
+      "singleton_robust",
+      "reference_directed/gated",
+      "reference_directed/ungated",
+      "exploration_only/gated",
+      "exploration_only/ungated",
+      "coupled_expected_shared/gated",
+      "coupled_expected_shared/ungated"
+    ],
+    "primary": "original Step27 continuous BAMO",
+    "quality": [
+      "D",
+      "L",
+      "M"
+    ],
+    "quality_rule": "Step28 D omit image bytes; L/M max side 128/512 JPEG90 no upscale; full text and all repeated occurrences retained. Use exact serialized history plus image bytes. No QA-specific allocation. Replace source paths and original IDs by opaque image aliases in model and allocator inputs; never expose evidence flags or path roles.",
+    "rho": 0.5,
+    "singleton_rule": "Step30B singleton_robust using paid anchors only; no adaptive evidence.",
+    "static_rules": "Use Step30B max_bytes and max_coverage_quality tie rules, Step27 coverage reference; zero evidence cost.",
+    "support_rule": "One reviewed atomic visual fact per distinct image, exact binary correctness; 3q common paid anchors then min(8,eligible nonanchor cells) adaptive calls per trace; failed/ambiguous/length-terminated observation remains [0,1] and counts against cap. No retries.",
+    "tie_tolerance": 1e-10
+  },
+  "baseline_archive": {
+    "archive_sha256": "e10eb95c5f60979ed1825cd90d6bdc2ffcf3ac05ea4916eb44d69a7c824e8fe8",
+    "manifest_sha256": "cccefeb1b7597496743e628f96dbb834e8fc3a182fd62edad10c164fbee18af3",
+    "members_verified": 6
+  },
+  "metrics": {
+    "cost_rule": "Report independent cap curves and logical policy-level cost vs physical deduplicated execution cost separately; no claim of equal realized bytes.",
+    "interpretation": "Target cohort is resource-bounded design choice, not a power calculation. No outcome-dependent stopping or sample extension. Preserve negative results.",
+    "primary": "BAMO gated minus Singleton Robust, paired mean official QA correctness across three budgets then equal weight per selected independent component, primary model",
+    "sampling_rule": "Episode/component-level bootstrap percentile 95% of the lower and upper paired bounds recomputed within each resample (shared unknown coefficients), 20000 draws fixed seed 20261209, report outer percentile envelope as exploratory sampling sensitivity; secondary descriptive unless multiplicity plan fixed in final execution lock. No statistical significance or population guarantee from positive finite-cohort bounds alone.",
+    "scoring": "All decisions locked before reading official question/answer strings. Blind semantic rubric yes=1,no=0,uncertain=[0,1]. Second judge on all deduplicated official QA triples; preserve both verdicts. Shared exact request outcomes use one variable, never independently impute per policy. Primary judge and second judge model/version must be pinned before rewards. No retrospective override.",
+    "secondary": [
+      "BAMO gated vs exploration gated (acquisition effect)",
+      "BAMO gated vs coupled gated",
+      "BAMO gated vs fixed reference",
+      "BAMO gated vs max bytes",
+      "BAMO gated vs max coverage quality",
+      "BAMO gated vs paired ungated",
+      "cross-model paired replication on locked subset",
+      "certified coverage and lower improvement on support tasks",
+      "memory bytes, logical evidence, physical calls, tokens, inference and selector wall time"
+    ],
+    "unknown_rule": "Report sharp min/max of paired linear accuracy contrasts by aggregating coefficients of each unique unknown request then choosing each endpoint; no dropping missing outcomes."
+  },
+  "models": {
+    "context_policy": "Full all-M nonreward context preflight on both models before cohort lock, only after a separate diagnostic authorization; shared compatible rendering/limits. A successful diagnostic is not proof of no truncation for every future request. Any changed context or model setting requires a recorded pre-reward amendment. Do not truncate or retry failed scored requests.",
+    "num_ctx_initial": 32768,
+    "num_predict": 512,
+    "primary": "qwen3.5:27b",
+    "primary_digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "secondary_candidate": "different model family, e.g. Gemma 3 12B, actual installed tag/digest and native-image/context feasibility to be pinned before execution",
+    "secondary_scope": "same locked 24 histories, independent support outcomes and decisions, not a second independent cohort",
+    "seed": 2026,
+    "temperature": 0
+  },
+  "protocol": "bamo-step30b2-prospective-design-v1",
+  "resource_ceiling": {
+    "combined_max_model_calls_excluding_preflight": 4968,
+    "model_calls_authorized": 0,
+    "primary_max_model_calls": 3312,
+    "qa_unique_upper_per_episode": 30,
+    "reward_calls_authorized": 0,
+    "secondary_max_model_calls": 1656,
+    "support_unique_upper_per_episode": 39
+  },
+  "restrictions": [
+    "No Step26D access",
+    "No modification of Step27/28",
+    "No new H9 tuning",
+    "No inference in this phase; context diagnostics and reward execution require separate authorizations",
+    "No new cohort claim at metadata stage"
+  ],
+  "script_sha256": "93f847f13265032fa347f76d1d28c6c3afa2cea3792d51c655728466a338e74e",
+  "selection": {
+    "cross_model_target_components": 24,
+    "primary_min_components": 30,
+    "primary_target_components": 48,
+    "rule": "After structural, overlap and model-compatibility gates, select the minimum SHA256(seed|question_id) within each component; rank component representatives by same hash, take up to 48. If fewer than 30, halt. Cross-model subset is first 24 from a separate seed suffix |cross-model on primary cohort, locked before any QA rewards. All selected image support slots must pass annotation gate; no replacement after annotation lock. Halt and document if gate fails. No outcome-based exclusions.",
+    "seed": "BAMO-STEP31-2026-12-09-v1"
+  },
+  "source_candidate": {
+    "file": "dataset_32k.json",
+    "repo": "xiyuRenBill/MEMLENS",
+    "revision": "resolve_and_pin_on_inventory",
+    "scope": "Full original history only; no truncation or evidence-based selection. Metadata inventory can fail; alternative source requires a separately recorded design amendment before any rewards.",
+    "tier": "32K"
+  },
+  "source_rules": {
+    "max_distinct_images": 5,
+    "max_image_occurrences": 8,
+    "min_distinct_images": 2,
+    "min_sessions": 2,
+    "min_turns": 12,
+    "one_record_per_overlap_component": true,
+    "overlap_edges": [
+      "shared session ID",
+      "shared history hash",
+      "shared image path",
+      "raw image SHA256",
+      "decoded RGB SHA256"
+    ],
+    "previous_exposure_exclusion": "Exclude known prior development/test history and image hashes, report exact prior coverage and limitations; no access to Step26D. Exclude an entire connected component when a prior overlap is detected. No claim of semantic or training-set independence."
+  },
+  "status": "design_locked_cohort_and_execution_pending"
+}

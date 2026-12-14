@@ -1,0 +1,21 @@
+{
+  "cached_count_field_missing": false,
+  "case_id": "S04",
+  "conservative_prompt_upper": 257,
+  "error": null,
+  "eval_count": 34,
+  "expected": "no",
+  "index": 10,
+  "interval": [
+    0,
+    0
+  ],
+  "matches_expected": true,
+  "model": "qwen3.8:27b",
+  "operational_compatible": true,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_count": 257,
+  "reason": "The candidate answer is evasive and does not provide the required information from the reference answer, which is 'Room 5'.",
+  "response_sha256": "9d3d9f1953569f728d9cb6a26c1dac29ac9ed7732138eab44a48464f64660425",
+  "verdict": "no"
+}

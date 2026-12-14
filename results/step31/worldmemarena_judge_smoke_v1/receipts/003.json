@@ -1,0 +1,21 @@
+{
+  "cached_count_field_missing": false,
+  "case_id": "S03",
+  "conservative_prompt_upper": 492,
+  "error": null,
+  "eval_count": 43,
+  "expected": "yes",
+  "index": 3,
+  "interval": [
+    1,
+    1
+  ],
+  "matches_expected": true,
+  "model": "mistral-small3.2:24b",
+  "operational_compatible": true,
+  "prompt_eval_cached_count": 231,
+  "prompt_eval_count": 261,
+  "reason": "The candidate answer \"It is disabled.\" is semantically equivalent to the reference answer \"Off\" as clarified by the scoring note.",
+  "response_sha256": "1b998605f07caa374b7cb7331d6fae0ec36d1ac63049a75bd5a5c7721db3ce2d",
+  "verdict": "yes"
+}

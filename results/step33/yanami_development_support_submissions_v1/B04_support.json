@@ -1,0 +1,886 @@
+{
+  "batch_id": "B04",
+  "batch_sha256": "bf11caf78606ebab9b3dd7e99b1510fe1a3a5c674d0cd75e0788979bdbe18dad",
+  "reviewer": "ChatGPT (GPT-6.2)",
+  "provenance": "model_assisted",
+  "episodes": [
+    {
+      "episode_id": "D016",
+      "probes": [
+        {
+          "slot_id": "A01",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What color is the floor covering in the narrow aisle in I1?",
+          "answer": "Muted green.",
+          "evidence": "The aisle between the wall and the bed has a dull green carpet.",
+          "scoring_note": "Accept olive, pale green, or muted green carpet.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A02",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "On which side of the gray rectangular box is the small red item in I2?",
+          "answer": "To its right.",
+          "evidence": "The red item lies farther back and to image-right of the gray box on the wooden top.",
+          "scoring_note": "Require image-right of the box.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A03",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "What color is the border around the dark screen of the tablet in I3?",
+          "answer": "White.",
+          "evidence": "The black rectangular screen is surrounded by a light white frame near the front of the table.",
+          "scoring_note": "Accept white or off-white.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A04",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "On which side of the tablet is the pen in I4?",
+          "answer": "To its right.",
+          "evidence": "The slender pen is on the right of the rectangular tablet in the image.",
+          "scoring_note": "Require image-right.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A05",
+          "status": "accepted",
+          "images": [
+            4
+          ],
+          "text_turns": [],
+          "question": "What is the main surface finish of the dresser front in I5?",
+          "answer": "Brown wood grain.",
+          "evidence": "Horizontal brown wood-grain lines extend across the drawer fronts.",
+          "scoring_note": "Accept brown wooden or wood-grain finish.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A06",
+          "status": "accepted",
+          "images": [
+            5
+          ],
+          "text_turns": [],
+          "question": "Where are the round drawer knobs positioned horizontally relative to the center of the dresser front in I6?",
+          "answer": "Left of center.",
+          "evidence": "The small circular knobs form a vertical column on the left half of the dresser front.",
+          "scoring_note": "Require left of center, not merely on the dresser.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C1",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What is the dominant color of the flat rectangular object lying on the bed in I1?",
+          "answer": "Dark teal green.",
+          "evidence": "A dark green-blue rectangular object lies on the white bedspread.",
+          "scoring_note": "Accept teal, dark green, or blue-green.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C2",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "What shape is the pale patch on top of the gray rectangular object in I2?",
+          "answer": "An elongated rounded rectangle.",
+          "evidence": "The top surface of the gray object has an oblong white patch with rounded ends.",
+          "scoring_note": "Accept oval-like or oblong rounded rectangle.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C3",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "What color is the base directly beneath the glowing lampshade in I3?",
+          "answer": "Black.",
+          "evidence": "A dark circular base sits under the pale lampshade on the tabletop.",
+          "scoring_note": "Accept black or very dark gray.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C4",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "How many orange-red key heads are visible below the tabletop in I4?",
+          "answer": "Two.",
+          "evidence": "Two orange-red heads appear on the metal keys near the lower left of the keyring.",
+          "scoring_note": "Require two; do not count the brown circular tag.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S1",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "What shape is the large wire loop attached to the key cluster in I4?",
+          "answer": "A roughly rectangular loop with rounded corners.",
+          "evidence": "The prominent wire loop on the right side of the key cluster is nearly rectangular with rounded corners.",
+          "scoring_note": "Accept rounded rectangle or rectangular wire loop; not a circular ring alone.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S2",
+          "status": "accepted",
+          "images": [
+            2,
+            4
+          ],
+          "text_turns": [],
+          "question": "Compare the supporting furniture surfaces in I3 and I5. Where is the large gray box with a pale top patch present, and where is the flat white-bordered black screen present?",
+          "answer": "The gray box is on the dresser in I5; the white-bordered screen is on the small table in I3.",
+          "evidence": "I5 shows a thick gray box on the wooden top, whereas I3 shows a thin black-screen tablet with a white frame.",
+          "scoring_note": "Require both correct image-to-object associations.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S3",
+          "status": "accepted",
+          "images": [
+            0,
+            2
+          ],
+          "text_turns": [],
+          "question": "How does the visible view of the small table change from I1 to I3?",
+          "answer": "From a distant view showing its front to a close, downward view showing the tabletop.",
+          "evidence": "I1 shows the table at the end of the aisle; I3 shows a much larger table with its top viewed from above.",
+          "scoring_note": "Require distant/front versus close/downward tabletop view; no claim about unseen robot movement.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S4",
+          "status": "accepted",
+          "images": [
+            4
+          ],
+          "text_turns": [
+            "R07_user",
+            "R08_assistant"
+          ],
+          "question": "In the arrival-at-the-dresser view requested in R07_user, what color is the narrow strip on the right side of the gray object mentioned in R08_assistant?",
+          "answer": "Green.",
+          "evidence": "I5, supplied in R07_assistant, shows a distinct green strip on the right edge of the gray box.",
+          "scoring_note": "Require green; identify the intended historical view from the arrival request.",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "episode_id": "D017",
+      "probes": [
+        {
+          "slot_id": "A01",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "Which numeral is upside down near the center of the visible die in I1?",
+          "answer": "15.",
+          "evidence": "The large central marking above 13 and 12 is an inverted 15.",
+          "scoring_note": "Require 15; inversion does not change the numeral.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A02",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "Which numeral occupies the large central triangular face of the die in I2?",
+          "answer": "3.",
+          "evidence": "A large rotated 3 is printed in the middle, below 11.",
+          "scoring_note": "Require 3.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A03",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "Which numeral is printed on the upper-left sloping face in I3?",
+          "answer": "14.",
+          "evidence": "The sloping upper-left face bears 14 above the inverted 20.",
+          "scoring_note": "Require 14.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A04",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "How many triangular numbered faces meet at the central vertex in I4?",
+          "answer": "Five.",
+          "evidence": "Five numbered triangles converge at the middle of the pentagon-like silhouette.",
+          "scoring_note": "Require five; count the central triangles only.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A05",
+          "status": "accepted",
+          "images": [
+            4
+          ],
+          "text_turns": [],
+          "question": "Which numeral is upside down on the far-left visible face in I5?",
+          "answer": "15.",
+          "evidence": "An inverted 15 appears on the left edge, beside the large 12.",
+          "scoring_note": "Require 15.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A06",
+          "status": "accepted",
+          "images": [
+            5
+          ],
+          "text_turns": [],
+          "question": "Which numeral is on the upper-left sloping face in I6?",
+          "answer": "1.",
+          "evidence": "The upper-left face has 1, while the adjacent upper-right face has 17.",
+          "scoring_note": "Require 1.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C1",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "Which numeral appears vertically along the far-right face in I1?",
+          "answer": "20.",
+          "evidence": "The far-right side bears a rotated 20.",
+          "scoring_note": "Require 20.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C2",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "Which two-digit numeral is immediately to the lower right of the central 3 in I2?",
+          "answer": "16.",
+          "evidence": "16 is clearly visible on the front-right triangular face.",
+          "scoring_note": "Require 16.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C3",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "Which single-digit numeral appears near the bottom point in I3?",
+          "answer": "7.",
+          "evidence": "A rotated 7 is visible on the lower triangular face above the bottom vertex.",
+          "scoring_note": "Require 7.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C4",
+          "status": "accepted",
+          "images": [
+            5
+          ],
+          "text_turns": [],
+          "question": "Which numeral is upside down on the left front face in I6?",
+          "answer": "10.",
+          "evidence": "An inverted 10 appears left of the prominent 13.",
+          "scoring_note": "Require 10.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S1",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "Which numeral is on the lower-left triangular face, below and to the left of the central vertex in I4?",
+          "answer": "2.",
+          "evidence": "The lower-left triangle contains the rotated numeral 2.",
+          "scoring_note": "Require 2, not the adjacent 8 or 7.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S2",
+          "status": "accepted",
+          "images": [
+            1,
+            2
+          ],
+          "text_turns": [],
+          "question": "Where does the numeral 18 appear in I2 compared with I3?",
+          "answer": "On the lower-left front face in I2 and on the large central front face in I3.",
+          "evidence": "18 lies to the left of 3 in I2, but is the main central marking in I3.",
+          "scoring_note": "Require both relative positions: lower-left in I2 and center in I3.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S3",
+          "status": "accepted",
+          "images": [
+            0,
+            5
+          ],
+          "text_turns": [],
+          "question": "From the first reference I1 to the final view I6, how does the position of numeral 13 change?",
+          "answer": "From the left side to the center of the visible front faces.",
+          "evidence": "13 is left of the inverted 15 in I1 and becomes the large central numeral in I6.",
+          "scoring_note": "Require left-to-center change, not a renumbering of the die.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S4",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [
+            "R02_user"
+          ],
+          "question": "For the reference designated as the back view in R02_user (among I1 through I6), which numeral is on the lowest visible face on the right side?",
+          "answer": "5.",
+          "evidence": "R02_user designates I1 as the back reference; the bottom-right triangle in I1 bears a rotated 5.",
+          "scoring_note": "Require 5; use corrected reference identity and actual face marking.",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "episode_id": "D018",
+      "probes": [
+        {
+          "slot_id": "A01",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What kind of fixture is directly below the window in I1?",
+          "answer": "A radiator.",
+          "evidence": "A white finned radiator stands below the bright window.",
+          "scoring_note": "Accept radiator or heater with vertical fins.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A02",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "What color are the horizontal bands near the base of the middle trophy in I2?",
+          "answer": "Green.",
+          "evidence": "The middle gold trophy has green stripes on its base.",
+          "scoring_note": "Require green.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A03",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "What color are the bristles of the brush in I3?",
+          "answer": "Black.",
+          "evidence": "The head of the brush is filled with dark black bristles.",
+          "scoring_note": "Accept black or very dark gray.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A04",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "What color are the person's shorts in I4?",
+          "answer": "Dark navy blue.",
+          "evidence": "The shorts below the white shirt are dark blue.",
+          "scoring_note": "Accept navy, dark blue, or blue-black.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C1",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What color are the foot caps at the bottoms of the trampoline legs in I1?",
+          "answer": "Black.",
+          "evidence": "Each visible short metal leg ends in a dark rubber-like cap.",
+          "scoring_note": "Require black or very dark gray.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C2",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "What color is the watchband on the wrist at image-right in I2?",
+          "answer": "Black.",
+          "evidence": "The watch strap next to the rightmost trophy is dark black.",
+          "scoring_note": "Accept black or very dark gray.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C3",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "What is the shape of the brush head in I3?",
+          "answer": "Rounded rectangular paddle.",
+          "evidence": "The bristle pad is a broad rectangle with rounded corners.",
+          "scoring_note": "Accept rounded rectangular or oblong paddle shape.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C4",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "What color are the socks visible just above the person's shoes in I4?",
+          "answer": "White.",
+          "evidence": "White socks contrast with the dark shoes and legs.",
+          "scoring_note": "Require white.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S1",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "What protrudes from the very end of the brush handle opposite the bristle pad in I3?",
+          "answer": "A short hollow-looking gold-colored metal cylinder.",
+          "evidence": "The handle end has a small brass-colored cylindrical connector with a dark opening.",
+          "scoring_note": "Accept short gold/brass-colored cylindrical metal piece; no electrical-function inference needed.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S2",
+          "status": "accepted",
+          "images": [
+            0,
+            3
+          ],
+          "text_turns": [],
+          "question": "Compare the center of the trampoline in I1 and I4. What is on its mat in each view?",
+          "answer": "The mat is empty in I1; the person's two shoes are visible over its center in I4.",
+          "evidence": "I1 has an unoccupied reflective center; I4 visibly shows both shoes over the central mat.",
+          "scoring_note": "Require both empty and occupied by shoes/person; no claim about jumping or motion.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S3",
+          "status": "accepted",
+          "images": [
+            1,
+            3
+          ],
+          "text_turns": [],
+          "question": "How does the direction of the person's visible left arm (at image-right) change from I2 to I4?",
+          "answer": "It bends inward to support the trophies in I2 and extends outward and downward in I4.",
+          "evidence": "The forearm on image-right angles inward across the trophies in I2; in I4 the arm extends away from the torso to image-right.",
+          "scoring_note": "Require inward versus outward/downward pose change; do not infer motion or health.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S4",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [
+            "R04_user"
+          ],
+          "question": "In I4, what is the orientation of the handle of the object that R04_user asked to place on the small foreground table, relative to its bristle head?",
+          "answer": "The handle points down and left in the image.",
+          "evidence": "The brush head is at the upper-right of the tabletop brush, with its handle angled toward the lower-left.",
+          "scoring_note": "Require down-left relative to the bristle head, not merely on the table.",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "episode_id": "D019",
+      "probes": [
+        {
+          "slot_id": "A01",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What pattern covers the sleeveless top in I1?",
+          "answer": "Black-and-white houndstooth.",
+          "evidence": "The top is covered in repeated black-and-white jagged check motifs.",
+          "scoring_note": "Accept houndstooth, dogtooth, or jagged black-and-white checks.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A02",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "What shape does the visible tube inside the clear bottle in I2 take?",
+          "answer": "It curves toward the left near its lower end.",
+          "evidence": "The tube descends from the cap and bends to image-left near the bottom.",
+          "scoring_note": "Require curved or bent toward the left; not straight.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A03",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "What color are the long straps of the tote in I3?",
+          "answer": "Tan brown.",
+          "evidence": "The two straps are warm tan leather-like strips against the pale bag.",
+          "scoring_note": "Accept tan, caramel, light brown, or cognac.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A04",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "What kind of red fruit sits nearest the front corner of the vendor table in I4?",
+          "answer": "An apple.",
+          "evidence": "A round red apple with a small stem is visible near the front corner.",
+          "scoring_note": "Require apple; no variety needed.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C1",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What is the shape of the earrings visible on the person in I1?",
+          "answer": "Hoops.",
+          "evidence": "Circular loop earrings are visible beside the face.",
+          "scoring_note": "Accept hoops or circular rings.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C2",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "What is the shape of the top of the dropper bulb in I2?",
+          "answer": "Rounded dome.",
+          "evidence": "The black rubber-looking bulb has a smooth domed tip.",
+          "scoring_note": "Accept rounded or dome-shaped top.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C3",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "How far down the tote front do the long tan straps extend in I3?",
+          "answer": "All the way to the bottom edge.",
+          "evidence": "Both tan vertical bands continue from the handles to the bottom of the pale bag.",
+          "scoring_note": "Require to the bottom edge/base, not just upper half.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C4",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "What shape is the open wooden container at the right edge of the vendor table in I4?",
+          "answer": "Rectangular box.",
+          "evidence": "A small open rectangular wooden crate occupies the right edge of the table.",
+          "scoring_note": "Accept rectangular crate or box.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S1",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "What stitch pattern is visible at the upper attachment of the tan strap on the right in I3?",
+          "answer": "A rectangular stitched patch with a diagonal X.",
+          "evidence": "The right strap has a small box-shaped stitched reinforcement with crossing diagonals.",
+          "scoring_note": "Require crossing diagonal/X stitching; accept box-X reinforcement.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S2",
+          "status": "accepted",
+          "images": [
+            2,
+            3
+          ],
+          "text_turns": [],
+          "question": "Compare the orientation of the tan straps across the front of the tote in I3 and I4.",
+          "answer": "Nearly vertical in I3; diagonal in I4.",
+          "evidence": "The tan bands run vertically down the upright bag in I3, and slant across the tilted bag in I4.",
+          "scoring_note": "Require both vertical versus diagonal orientation in image coordinates.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S3",
+          "status": "accepted",
+          "images": [
+            0,
+            3
+          ],
+          "text_turns": [],
+          "question": "How does the orientation of the person's face change from I1 to I4?",
+          "answer": "From facing toward the camera to a side view with the face tilted downward toward image-right.",
+          "evidence": "I1 shows a frontal upright face; I4 shows a right-facing profile with downward gaze.",
+          "scoring_note": "Require front-facing versus side/downward orientation; do not infer intent beyond view.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S4",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [
+            "R03_user"
+          ],
+          "question": "For the bottle location requested in R03_user, what color fruit is directly beside the larger foreground bottle on its image-right in I4?",
+          "answer": "Orange.",
+          "evidence": "A bright orange fruit sits immediately to the right of the clear bottle at the front of the stall.",
+          "scoring_note": "Require orange-colored fruit; accept orange or mandarin.",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "episode_id": "D020",
+      "probes": [
+        {
+          "slot_id": "A01",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What color are the person's lips in I1?",
+          "answer": "Pink-red.",
+          "evidence": "The lips show a saturated rosy pink-red color.",
+          "scoring_note": "Accept rose, pink, reddish pink, or red-pink.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A02",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "What is stacked to the left of the jar in I2?",
+          "answer": "White towels.",
+          "evidence": "Folded and rolled white towels sit on the counter to the left.",
+          "scoring_note": "Require white towels; cloths acceptable.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A03",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "What kind of terrain is under the hand tool in I3?",
+          "answer": "Sand.",
+          "evidence": "The tool lies on a sandy beach in front of waves.",
+          "scoring_note": "Accept sand or sandy beach.",
+          "reason": ""
+        },
+        {
+          "slot_id": "A04",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "What color are the large flower clusters immediately left of the person's shoulder in I4?",
+          "answer": "Blue.",
+          "evidence": "Several blue hydrangea clusters appear behind the near shoulder at image-left.",
+          "scoring_note": "Accept blue or blue-purple.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C1",
+          "status": "accepted",
+          "images": [
+            0
+          ],
+          "text_turns": [],
+          "question": "What shape is the neckline of the pale blue blouse in I1?",
+          "answer": "A V-shaped neckline.",
+          "evidence": "The blouse opening slopes inward to form a shallow V below the neck.",
+          "scoring_note": "Accept V-neck or shallow V opening.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C2",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "What shape is the planter behind the jar in I2?",
+          "answer": "A tapered cylindrical pot.",
+          "evidence": "The white planter is round and wider at the top than at its base.",
+          "scoring_note": "Accept round tapered pot or truncated cone.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C3",
+          "status": "accepted",
+          "images": [
+            2
+          ],
+          "text_turns": [],
+          "question": "Which direction does the pointed blade of the tool face in I3?",
+          "answer": "Toward the lower right of the image.",
+          "evidence": "The handle starts toward image-left and the blade tip extends down-right.",
+          "scoring_note": "Require image-right or lower-right.",
+          "reason": ""
+        },
+        {
+          "slot_id": "C4",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [],
+          "question": "What is the orientation of the slats in the bench backrest visible at image-left in I4?",
+          "answer": "Vertical.",
+          "evidence": "The wooden backrest has upright narrow slats between horizontal rails.",
+          "scoring_note": "Require vertical/upright.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S1",
+          "status": "accepted",
+          "images": [
+            1
+          ],
+          "text_turns": [],
+          "question": "What is visible around the transparent neck of the open jar in I2?",
+          "answer": "Raised spiral screw threads.",
+          "evidence": "Multiple clear raised ridges wrap around the jar neck just below its opening.",
+          "scoring_note": "Accept screw threads or raised threading ridges.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S2",
+          "status": "accepted",
+          "images": [
+            1,
+            3
+          ],
+          "text_turns": [],
+          "question": "Compare how the jar is supported in I2 and I4. What is beneath it in each image?",
+          "answer": "A flat counter in I2 and the person's fingers/hand in I4.",
+          "evidence": "The jar base rests on the white counter in I2; in I4 fingers support its base and side.",
+          "scoring_note": "Require both flat counter and hand/fingers, no claims about ingredients.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S3",
+          "status": "accepted",
+          "images": [
+            2,
+            3
+          ],
+          "text_turns": [],
+          "question": "How does the orientation of the trowel change from I3 to I4?",
+          "answer": "From lying almost horizontally on the sand with its blade pointing right to standing nearly upright with its blade pointing downward.",
+          "evidence": "I3 shows a diagonal tool along the beach surface; I4 shows its handle above the blade, which is planted downward in a pot.",
+          "scoring_note": "Require lying/slanted versus upright/blade-down orientation, not a claim about unseen motion.",
+          "reason": ""
+        },
+        {
+          "slot_id": "S4",
+          "status": "accepted",
+          "images": [
+            3
+          ],
+          "text_turns": [
+            "R05_user"
+          ],
+          "question": "In I4, what is the visible material surrounding the blade of the tool whose appearance R05_user asked to preserve?",
+          "answer": "Dark soil in a pot.",
+          "evidence": "The trowel blade is partly embedded in dark soil in a container next to the bench.",
+          "scoring_note": "Require soil or earth in a pot/container; no assumption that the requested ground placement was followed.",
+          "reason": ""
+        }
+      ]
+    }
+  ]
+}

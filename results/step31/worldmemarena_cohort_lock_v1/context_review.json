@@ -1,0 +1,40 @@
+{
+  "both_models_operational_checkpoints": 82,
+  "both_models_operational_components": 52,
+  "by_model": {
+    "gemma4:12b": {
+      "attempted": 82,
+      "marker_exact": 82,
+      "operational_compatible": 82
+    },
+    "qwen3.5:27b": {
+      "attempted": 82,
+      "marker_exact": 82,
+      "operational_compatible": 82
+    }
+  },
+  "context_fit_audited": true,
+  "context_truncation_certified": false,
+  "receipts_reviewed": 164,
+  "scope": "Reviewed stored operational receipts, not raw server response bodies or independent runner tokenization. Missing cached count treated as zero by original diagnostic contract; not proof of no truncation. No marker-based filtering or task scoring.",
+  "token_diagnostics": {
+    "gemma4:12b": {
+      "cached_count_field_missing": 0,
+      "conservative_prompt_upper_max": 7881,
+      "conservative_prompt_upper_min": 1490,
+      "length_terminated": 0,
+      "minimum_reported_reserve_margin": 24375,
+      "prompt_eval_count_max": 6399,
+      "prompt_eval_count_min": 1486
+    },
+    "qwen3.5:27b": {
+      "cached_count_field_missing": 0,
+      "conservative_prompt_upper_max": 7737,
+      "conservative_prompt_upper_min": 1586,
+      "length_terminated": 0,
+      "minimum_reported_reserve_margin": 24519,
+      "prompt_eval_count_max": 6233,
+      "prompt_eval_count_min": 1586
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "cached_count_field_missing": false,
+  "case_id": "S01",
+  "conservative_prompt_upper": 272,
+  "error": null,
+  "eval_count": 43,
+  "expected": "yes",
+  "index": 1,
+  "interval": [
+    1,
+    1
+  ],
+  "matches_expected": true,
+  "model": "mistral-small3.2:24b",
+  "operational_compatible": true,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_count": 272,
+  "reason": "The candidate answer '42 px' is semantically equivalent to the reference answer '42 pixels' as per the scoring note.",
+  "response_sha256": "cca2a98b5a4ab6bf36008fdac6bcaeebf4adb5ae72d0ba3f8e44d25562219045",
+  "verdict": "yes"
+}

@@ -1,0 +1,639 @@
+{
+  "protocol": "bamo-step31-support-semantic-review-receipt-v1",
+  "batch": 3,
+  "reviewer": "OpenAI ChatGPT (GPT-6.2)",
+  "review_date": "2026-12-10",
+  "review_provenance": "Same-assistant image-only second pass over supplied PNGs using targeted native-resolution evidence crops and direct original PNG inspection; no OCR. Not independent.",
+  "independent_review": false,
+  "formal_annotation_lock": false,
+  "annotation_gate_passed": false,
+  "zip_sha256": "099232e03ee8cb2408463bd39a26df087c808f4de2d3d9e88e63a39a2174b341",
+  "image_index_canonical_sha256": "4ea4bc0f7bae0836d86dbe865c31a5dd537f7d227e69457c9620d7e3b6860329",
+  "original_proposal_sha256": "3a3bb19a5a2650b24a0f98fb326f466c51bb675a6a37d5a0fc6da42d6388af6d",
+  "revised_proposal_sha256": "7ef949fa9ce3171d493429a269a34620a5a8da44f5bca016bd123925eef50f83",
+  "summary": {
+    "slots_reviewed": 30,
+    "original_substantive_revisions": 15,
+    "original_scoring_only_clarifications": 7,
+    "original_unchanged": 8,
+    "original_incorrect_reference_answers": 0,
+    "revised_same_model_review_pass": 30,
+    "abstain": 0,
+    "remaining_batches": 3,
+    "remaining_slots": 89,
+    "experimental_model_calls": 0,
+    "support_calls_authorized": 0,
+    "official_qa_calls_authorized": 0
+  },
+  "limitations": [
+    "Same assistant generated and reviewed proposals; this is not independent validation.",
+    "Some GUI labels, dates, clocks and common layouts may be predictable without images; image necessity and fidelity sensitivity have not been tested.",
+    "Clock readings and UI states describe the depicted screenshot only, not current time or actual application behavior.",
+    "No official QA, private mapping or historical text consulted. No final annotation gate or support inference authorization."
+  ],
+  "rows": [
+    {
+      "annotation_id": "A061",
+      "png_sha256": "5142912900ac584191856f891871e901564cf1705bd02e405db9b69841a69d9c",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Distinguish total slide count from the current slide number and visible thumbnails.",
+      "changed_fields": [
+        "question",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "8",
+      "revised_reference_answer": "8",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A062",
+      "png_sha256": "449b1ab6d915e6bc211734d2f70820db84b98fd0f743f39100998d93d154dd0c",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Callout is visible on the chart; permit capitalization and semantic expansion.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "max growth",
+      "revised_reference_answer": "max growth",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A063",
+      "png_sha256": "353fd9f744230a1def1dc6bb571d61d9feb333f7dbea4a2210aa51d0792be336",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "The middle column places Chat immediately below News; no change needed.",
+      "changed_fields": [],
+      "original_reference_answer": "Chat",
+      "revised_reference_answer": "Chat",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A064",
+      "png_sha256": "b81d78907c4fc2671387e1b5c8b6c1c8e45ff8554ea5a757faf7f5b0d6a44eea",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "The terminal hides part of the cookie banner, but all three buttons are visible; specify horizontal order.",
+      "changed_fields": [
+        "question",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Reject all",
+      "revised_reference_answer": "Reject all",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A065",
+      "png_sha256": "38cd4b13e0632427f35953944d15809faed10d2fe6400039c7b49bff1f13cf42",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Native crop confirms 12:59 PM; time is the depicted clock, not the current time.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "12:59 PM",
+      "revised_reference_answer": "12:59 PM",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A066",
+      "png_sha256": "027c22d47f553926e6fccf89614dcab82c48e57323325b12cf81e41cfe9f3389",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Native crop confirms the quoted search term; specify exact text rather than search outcome.",
+      "changed_fields": [
+        "question",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "excel",
+      "revised_reference_answer": "excel",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A067",
+      "png_sha256": "34fa036dddb9050cd789c0d58c54bbeaa89acf12f116388ce991f228501a32d7",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Status bar reports 19 items; count should not depend on visible list rows.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "19",
+      "revised_reference_answer": "19",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A068",
+      "png_sha256": "0690d4432e72879e2c1713c9072096a967fb7a31561dff7938deb5f6d3b92a98",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Native crop confirms the time in the otherwise blank window screenshot.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "11:26 AM",
+      "revised_reference_answer": "11:26 AM",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A069",
+      "png_sha256": "10c6722f7c5e31e384e2e1f24197960ba815f2d99854862900ab275f9bec3289",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Preserve the displayed numeric date; avoid requiring a locale-dependent month/day interpretation.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "5/10/2025",
+      "revised_reference_answer": "5/10/2025",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A070",
+      "png_sha256": "da255e65eb41924a168332eccefd7fc9698f33a2eff9aa26d583d6e7bedcdb0e",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Bold text is observable, unlike hidden application sorting state.",
+      "changed_fields": [
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Relevance",
+      "revised_reference_answer": "Relevance",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A071",
+      "png_sha256": "7a7b6cee974d804ee6abd460bebbb57121bad6dc2220765cdd6d132274e9952d",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "The status bar explicitly reports zero, independent of the visible blank list.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "0",
+      "revised_reference_answer": "0",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A072",
+      "png_sha256": "7a1f80ea4e3db8984c114b7232a0d01dd33831401f2d44396f8611cdb6f286e2",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "The calendar day 9 is highlighted in a green circle; distinguish the pale badge above it.",
+      "changed_fields": [
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "9",
+      "revised_reference_answer": "9",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A073",
+      "png_sha256": "3acd6fabd3e06481b1a093fda98fbb1a7e6e9539726a58cc7c7c140332509eaa",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "The chapter strip belongs to the lower video result, not the sponsored result above.",
+      "changed_fields": [
+        "question",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "13",
+      "revised_reference_answer": "13",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A074",
+      "png_sha256": "a2a967834aac34e9122d8ba149ec520276557cb4cd129994f4959149a547b5d8",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "Native crop confirms the X shortcut and its immediate left neighbor.",
+      "changed_fields": [],
+      "original_reference_answer": "X",
+      "revised_reference_answer": "X",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A075",
+      "png_sha256": "42351a78def9511e38c66d9323c75cd5d143b24389f307e6161522fd5fe3a4f8",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Native crop confirms there is no space between excel and microsoft; preserve that distinction.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "excelmicrosoft office",
+      "revised_reference_answer": "excelmicrosoft office",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A076",
+      "png_sha256": "ad492e0c07d7a1137a1881a2711f283243567f825abd18e5fe9bf29f8afdea81",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "Native crop confirms Todoist directly to the right of One Calendar.",
+      "changed_fields": [],
+      "original_reference_answer": "Todoist",
+      "revised_reference_answer": "Todoist",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A077",
+      "png_sha256": "2f77075681d2fa6e77cb45ed3a462183f8c122fd6198be8adc56547b655ea460",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Visible right-hand listing rating is 4.33, neighboring card is 4.34.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "4.33",
+      "revised_reference_answer": "4.33",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A078",
+      "png_sha256": "1384ff91141a355bbfd69fadcd6c617bb91e80cf44196258cc43d9ac24358507",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Native crop confirms the third listing price; specify listed USD amount, not total stay cost.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "$960.00 USD",
+      "revised_reference_answer": "$960.00 USD",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A079",
+      "png_sha256": "f42d8a2bc61a4805e12c6e8c79de26f0d5818c65c3d96a7c1b22f7faec92bd95",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "The notification says Done; distinguish main installer size from separate help download.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "348 MB",
+      "revised_reference_answer": "348 MB",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A080",
+      "png_sha256": "06850af0a68dfd6c2362dd718c2d87fa4d86eb3b275f0c91c8cca18ffb6c01dd",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Native crop confirms the clock reading; no inference about actual current time.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "6:33 AM",
+      "revised_reference_answer": "6:33 AM",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A081",
+      "png_sha256": "ba333cff2032cdeaefe334c65702389a4661fb704a60ad1c465ec90c200b5d8b",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Native crop confirms the center tile directly below Windows PowerShell, not the ISE tile.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Task Manager",
+      "revised_reference_answer": "Task Manager",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A082",
+      "png_sha256": "593b457c8643c93d698c749140bfffad5b29d5a5cb64095721af4549c8c4aab8",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Native crop confirms selected tab bold and underlined; not the sheet status count.",
+      "changed_fields": [
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "downstairs",
+      "revised_reference_answer": "downstairs",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A083",
+      "png_sha256": "18617b1408c6c0cff8db7e27a8ad1acef030e2bdbef5839bf8be682596fc209d",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "The visible panel displays version 25.2.3; no external release claim.",
+      "changed_fields": [],
+      "original_reference_answer": "25.2.3",
+      "revised_reference_answer": "25.2.3",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A084",
+      "png_sha256": "6b57d7c34e957311a4824351b4305c8db5703fe15902744db470521cd6dfa21c",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "Native crop confirms Zoom Workplace directly below X in the fifth column.",
+      "changed_fields": [],
+      "original_reference_answer": "Zoom Workplace",
+      "revised_reference_answer": "Zoom Workplace",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A085",
+      "png_sha256": "f6abf861177ef7291c280c3d79d71251bd07f54709667d239c047a004bb30ab3",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Native crop confirms size and completion state; retain units.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "1,247 KB",
+      "revised_reference_answer": "1,247 KB",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A086",
+      "png_sha256": "3340f854b17a0d36682188b48e59874a6ac95c5bd0e51c640adddc0f8226ee01",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "The selected Best match result explicitly reads Exploit protection.",
+      "changed_fields": [],
+      "original_reference_answer": "Exploit protection",
+      "revised_reference_answer": "Exploit protection",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A087",
+      "png_sha256": "37c49ea6a2118e3644c7932eaf1e7e43638f360face0d9c7e5582c6deaa7acb3",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Ask about the proposed action in the warning, not a file operation that actually occurred.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Create a new file",
+      "revised_reference_answer": "Create a new file",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A088",
+      "png_sha256": "17364427c4d771959b378a0b86c6b47aabc01dc7a19f7ae83f28916a67a490b0",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Category and Format are neighboring lists; distinguish Number from General.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Number",
+      "revised_reference_answer": "Number",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A089",
+      "png_sha256": "25df586476a7e9b5f8708670f247925eb043bc60ff6127720bd7d5b2bec9b053",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "Native crop confirms the folder label Office-files in the stated position.",
+      "changed_fields": [],
+      "original_reference_answer": "Office-files",
+      "revised_reference_answer": "Office-files",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A090",
+      "png_sha256": "31ed65e0a2bd68dfe512c2e61ccd76afffb792ba19f8488b7aaa1d230bd63712",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "The visible shortcut row begins with Medium; no change needed.",
+      "changed_fields": [],
+      "original_reference_answer": "Medium",
+      "revised_reference_answer": "Medium",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    }
+  ]
+}

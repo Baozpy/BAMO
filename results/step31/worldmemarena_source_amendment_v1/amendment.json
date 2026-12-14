@@ -1,0 +1,18 @@
+{
+  "evaluation_unit": "Official QA checkpoint with covered_sessions exactly equal to a chronological prefix of source sessions; every session/turn through endpoint retained. No sliding windows or arbitrary truncation. Full-history structural counts reported separately. This changes domain/evaluation unit from full conversation to official checkpoint-visible history.",
+  "grouping": "All source samples including ineligible parents participate; one component across checkpoints of same sample, shared canonical repo image paths, exact session text-role-timestamp hashes and full history hashes. Local session IDs scoped to parent, not treated as global. Raw/RGB hashes later merge components, including possible bridge parents. Never count checkpoints as independent samples.",
+  "memlens_stop_manifest_sha256": "1dce982a46e23f5b2d17419958e6a9a9e18d17673bfe83681b44d4dd7ccf7fb0",
+  "model_calls": 0,
+  "models": "Micius excluded per user; primary Qwen3.5 unchanged; different-family secondary pending; Qwen3.8 same-family sensitivity only.",
+  "parent_manifest_sha256": "1f0c341351e7eb6b33b47c9a88cad276e90e09b2ccfb4a422c1ed41b4fe8a445",
+  "parent_protocol_sha256": "310f5ad7a42907c185c00bc434b3bc55a0d217f2c2e3c823e6153aa074b88442",
+  "revision": "resolve once at inventory and pin",
+  "reward_calls_authorized": 0,
+  "script_sha256": "0d96ef9ddb5b055bec7f54de862041b8fcb820e7f88170f6b20bef1f37a70d72",
+  "selection": "No selection in this phase; later use existing seed and one representative per component; stable source sample/checkpoint/question-index ID. Minimum 30, target 48, cross-model subset 24 unchanged.",
+  "source": "LCZZZZ/WorldMemArena",
+  "status": "source_amendment_locked_inventory_pending",
+  "structural_rule": "Same 2-5 unique image paths, <=8 image occurrences, >=2 sessions, >=12 turns; raw/RGB duplicates and previous exposure checked in separate later gate.",
+  "task_rule": "Only documented visual task abbreviations VFR, VS, VU, CMR; questions without these tags not eligible. No question/answer/evidence inspection. Report counts for all exact-prefix checkpoints as separate diagnostic.",
+  "unchanged": "All algorithms, budget rules, scoring, primary endpoint, sample targets, resource ceilings and prior restrictions from parent protocol unchanged. No Step26D access; no H9 tuning."
+}

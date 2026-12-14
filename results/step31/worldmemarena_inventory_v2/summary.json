@@ -1,0 +1,95 @@
+{
+  "checkpoint_prefix_counts": {
+    "agent/embodied": {
+      "exact_prefix": 1100
+    },
+    "agent/gui": {
+      "exact_prefix": 995
+    },
+    "lifelong/personal": {
+      "exact_prefix": 40,
+      "nonprefix_contiguous_window": 60
+    },
+    "lifelong/project": {
+      "exact_prefix": 36,
+      "nonprefix_contiguous_window": 54
+    }
+  },
+  "checkpoints": 2285,
+  "cohort_selected": 0,
+  "compatibility_manifest_sha256": "90249c916cab64ff50225a7a6e8f398073d0d6f52d524c74a40c2f2fa0ccc14f",
+  "design_manifest_sha256": "1f0c341351e7eb6b33b47c9a88cad276e90e09b2ccfb4a422c1ed41b4fe8a445",
+  "diagnostic_manifest_sha256": "d0747bff1f8de546c336cb69752af4d8e6fae3f20db525699a70a0df2822ffc9",
+  "domain_timestamp_counts": {
+    "agent/embodied": {
+      "checkpoints": 1100,
+      "null_timestamps": 12872,
+      "records": 220,
+      "sessions": 3275,
+      "turns": 12872
+    },
+    "agent/gui": {
+      "checkpoints": 995,
+      "null_timestamps": 16114,
+      "records": 203,
+      "sessions": 4074,
+      "turns": 16114
+    },
+    "lifelong/personal": {
+      "checkpoints": 100,
+      "records": 20,
+      "sessions": 600,
+      "string_timestamps": 16294,
+      "turns": 16294
+    },
+    "lifelong/project": {
+      "checkpoints": 90,
+      "records": 18,
+      "sessions": 540,
+      "string_timestamps": 14578,
+      "turns": 14578
+    }
+  },
+  "eligible_by_image_count": {
+    "2": 8,
+    "3": 29,
+    "4": 34,
+    "5": 14
+  },
+  "eligible_by_task": {
+    "CMR": 83,
+    "VFR": 85,
+    "VS": 84,
+    "VU": 80
+  },
+  "exact_prefix_checkpoints": 2171,
+  "exclusion_reasons": {
+    "fewer_than_12_turns": 223,
+    "fewer_than_2_sessions": 32,
+    "more_than_8_image_occurrences": 1504,
+    "not_exact_chronological_prefix": 114,
+    "unique_images_outside_2_5": 1854
+  },
+  "full_history_structural_eligible": 9,
+  "history_text_exported": false,
+  "in_memory_analyzer_sha256": "fca9064a45fade4912db1b7b7b4b2857b4837ce2f6da30b868c2dc3bdde7fb6d",
+  "largest_component": 79,
+  "metadata_components": 254,
+  "metadata_components_with_eligible_records": 55,
+  "model_calls": 0,
+  "qa_text_fields_accessed": 0,
+  "repo": "LCZZZZ/WorldMemArena",
+  "revision": "e2148757921fc7e2d66d8ed899823b763227c341",
+  "reward_calls_authorized": 0,
+  "scope": "Metadata feasibility only. JSON parser loads full records but no official question/answer/evidence strings or annotations accessed. No image download. Not independence or context fit proof.",
+  "script_sha256": "24f20889408b4e749842c6ce4f5510ee2d91d212aab6ba69bc5d143b40d4ddbf",
+  "source_amendment_manifest_sha256": "3487a950c73922fa12d1d8739e1d08ad5b5d8d204a330768f80de47f3297c18c",
+  "source_json_bytes": 83660156,
+  "source_json_files": 461,
+  "source_samples": 461,
+  "status": "worldmemarena_metadata_ready_for_media_audit",
+  "structural_eligible_checkpoints": 94,
+  "visual_eligible_checkpoints": 85,
+  "visual_eligible_parents": 55,
+  "visual_eligible_question_indices": 332
+}

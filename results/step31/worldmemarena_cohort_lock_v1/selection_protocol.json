@@ -1,0 +1,15 @@
+{
+  "context_truncation_certified": false,
+  "cross_model_hash": "SHA256(UTF-8(seed + \"|cross-model|\" + question_id))",
+  "history_text_exported": false,
+  "known_scope_prior_exposure_only": true,
+  "model_calls": 0,
+  "primary_hash": "SHA256(UTF-8(seed + \"|\" + question_id))",
+  "qa_text_fields_accessed": 0,
+  "question_id_encoding": "UTF-8 compact JSON array [sample_id,checkpoint_id,zero_based_question_index], ensure_ascii=False; no whitespace",
+  "reward_calls_authorized": 0,
+  "scope": "Identifier serialization specified before selection; no task text, answer, reward, diagnostic marker, token length, or task balancing used in ranking. One question per component. No post-lock replacement.",
+  "seed": "BAMO-STEP31-2026-12-09-v1",
+  "selection_rule": "After structural, overlap and model-compatibility gates, select the minimum SHA256(seed|question_id) within each component; rank component representatives by same hash, take up to 48. If fewer than 30, halt. Cross-model subset is first 24 from a separate seed suffix |cross-model on primary cohort, locked before any QA rewards. All selected image support slots must pass annotation gate; no replacement after annotation lock. Halt and document if gate fails. No outcome-based exclusions.",
+  "tie_break": "Lexicographic question_id on hash collision only"
+}

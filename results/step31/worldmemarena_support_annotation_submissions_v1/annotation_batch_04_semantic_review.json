@@ -1,0 +1,636 @@
+{
+  "protocol": "bamo-step31-support-semantic-review-receipt-v1",
+  "batch": 4,
+  "reviewer": "OpenAI ChatGPT (GPT-6.2)",
+  "review_date": "2026-12-10",
+  "review_provenance": "Same-assistant image-only second pass over supplied PNGs using targeted native-pixel evidence crops. No OCR. Not independent.",
+  "independent_review": false,
+  "formal_annotation_lock": false,
+  "annotation_gate_passed": false,
+  "zip_sha256": "88effe9543d5a81548f5810514c6b310cc3c93bf0614edd0e55918641f2587cc",
+  "image_index_canonical_sha256": "ac6eaddb48649bc673312698a53e5ac33bf9f9d1d0b18732a444f880d23ebdc1",
+  "original_proposal_sha256": "96ebe5e5bd10ae8a163c5d9c1d3489f205e7656d480175fed62aafa4a6b8057a",
+  "revised_proposal_sha256": "4eeab36eea1214e260c91fbf11f998a72bc6c84707966093133c956209b6b7a5",
+  "summary": {
+    "slots_reviewed": 30,
+    "original_substantive_revisions": 14,
+    "original_scoring_only_clarifications": 7,
+    "original_unchanged": 9,
+    "original_incorrect_reference_answers": 0,
+    "revised_same_model_review_pass": 30,
+    "abstain": 0,
+    "remaining_batches": 2,
+    "remaining_slots": 59,
+    "experimental_model_calls": 0,
+    "support_calls_authorized": 0,
+    "official_qa_calls_authorized": 0
+  },
+  "limitations": [
+    "Same assistant generated and reviewed proposals; this is not independent validation.",
+    "Some questions concern common GUI labels, layouts or timestamps; image necessity and D/L/M discrimination have not been established.",
+    "Only the supplied images were consulted; official QA, private mappings and history were not accessed.",
+    "This receipt documents a semantic second pass, not formal annotation approval."
+  ],
+  "rows": [
+    {
+      "annotation_id": "A091",
+      "png_sha256": "856b0d3422371493e9679bb7fb7f361d58ba6ea5f655d7553d54535b9c929a47",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Distinguish the highlighted result from the text entered in the taskbar.",
+      "changed_fields": [
+        "question",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "LibreOffice Writer",
+      "revised_reference_answer": "LibreOffice Writer",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A092",
+      "png_sha256": "823b402ef155b4593189c2121df33765ca96ec05942151e358c582b923451492",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Specify the large title rather than the subtitle or a thumbnail title.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "20XX Case Study",
+      "revised_reference_answer": "20XX Case Study",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A093",
+      "png_sha256": "8cfae04e3999da60c353145422d5de8675233c4009ac056aefc7acd7c6d4be75",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Account type and calendar description are semantically equivalent here.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Google",
+      "revised_reference_answer": "Google",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A094",
+      "png_sha256": "e61f113c04aaf57d9ef105ff4826f1c29e7df3596af12d483c92df4448d05a06",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "The Recently added heading and Google Drive label are fully visible.",
+      "changed_fields": [],
+      "original_reference_answer": "Google Drive",
+      "revised_reference_answer": "Google Drive",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A095",
+      "png_sha256": "03b81006f09971e28f90b390dc47c35555bc85d7999d18d6f7c13d3b860a228a",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Specify the Settings subsection and not the app result above it.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Highlight misspelled words",
+      "revised_reference_answer": "Highlight misspelled words",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A096",
+      "png_sha256": "30fbc82d93dad2ed9d64a8e4624cca1fff904e931e215ff59fc740d3784c0d6b",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "Uber and Stripe are adjacent and completely visible in the logo strip.",
+      "changed_fields": [],
+      "original_reference_answer": "Stripe",
+      "revised_reference_answer": "Stripe",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A097",
+      "png_sha256": "60fca1b9c88d5deb62ab7ab42eb56fb25c37694b446396ab90d8f57e3bff8fef",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Require the visible highlight, not an inferred launch or active application.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Zoom Workplace",
+      "revised_reference_answer": "Zoom Workplace",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A098",
+      "png_sha256": "a5ad8aa5ea9efe30b96effabeba475ccff2d712dce5a01a43492bb433594cd71",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Distinguish the tooltip version from unrelated numbers.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "2.10.38",
+      "revised_reference_answer": "2.10.38",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A099",
+      "png_sha256": "cf3a2b038ba831482c427f62f9e47558cb7957a525f8b12c362f6345df17b4ff",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Separate the help download from the 348 MB installer notification.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "2.8 MB",
+      "revised_reference_answer": "2.8 MB",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A100",
+      "png_sha256": "c78bbec9f3c5d207717b64503e9c71ebfc42295c7addc85944d17e8ed2bdda12",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "The reason is explicitly stated in the first sentence, not inferred from the URL.",
+      "changed_fields": [],
+      "original_reference_answer": "A network policy",
+      "revised_reference_answer": "A network policy",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A101",
+      "png_sha256": "7cf39c90fbe961628c4ed2faacd98d4651753e3c7a9a8aeb1086e07b1c5fca68",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Use the reported total, not the current slide number or the number of visible thumbnails.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "17",
+      "revised_reference_answer": "17",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A102",
+      "png_sha256": "addfb97461722818599bbbbcae33b9109ef95be2b1d8d2d37f51caf6fa5f7b61",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "The Apps list clearly places Impress below Base.",
+      "changed_fields": [],
+      "original_reference_answer": "LibreOffice Impress",
+      "revised_reference_answer": "LibreOffice Impress",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A103",
+      "png_sha256": "11da9947cd43d5c442c1bbdfbf8dd9af6a66b5eba00c3f4d6b1be473e1afc0a6",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "The foreground window reports compressed size, not actual extracted size.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "392,227 KB",
+      "revised_reference_answer": "392,227 KB",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A104",
+      "png_sha256": "7d0b437fada397edefab11f0cc5f0517835fb34386423c1f14ead4e7b5f4b901",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "The upper result is sponsored; specify its thumbnail rather than the chocolate cake result below.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "6:17",
+      "revised_reference_answer": "6:17",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A105",
+      "png_sha256": "048be5d5f6e7d56f9410601670a17f8cdb8348e23aaa442b9f0b1d17bcf479b7",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "The four chips are visible; Editorial Content is rightmost.",
+      "changed_fields": [],
+      "original_reference_answer": "Editorial Content",
+      "revised_reference_answer": "Editorial Content",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A106",
+      "png_sha256": "61ed738f80468e712c3f8e6c963a089cb89549951a77cb989ae2abefe74bda04",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Distinguish the adjacent word and character counts.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "166",
+      "revised_reference_answer": "166",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A107",
+      "png_sha256": "28183237ebf38d33bc3d8b60ebdcf874a74c6986616d983abcb7224b35812b77",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "The splash wordmark and Community subtitle are unobscured.",
+      "changed_fields": [],
+      "original_reference_answer": "Community",
+      "revised_reference_answer": "Community",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A108",
+      "png_sha256": "fbc390e63ae30b31a90f41f9ceda78ed32187e5745a360e3d794fa999ba6d000",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Distinguish the adjacent word and character counts.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "63",
+      "revised_reference_answer": "63",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A109",
+      "png_sha256": "276378751a8314afaa39e3ab2ed78fc20547110890a49fdabd63e9927325f898",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The question concerns displayed dates, not a confirmed booking.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Jun 13 - Jun 16",
+      "revised_reference_answer": "Jun 13 - Jun 16",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A110",
+      "png_sha256": "e3f3021b0829852f208f09fc453082fa3e9a099cd74b9c4c30a492c6f7e749cf",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "A highlight is visible but the image does not establish that the file was opened.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "MarkText",
+      "revised_reference_answer": "MarkText",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A111",
+      "png_sha256": "10d9ecdbaccc32fc482e20d3ad0735d9ee914a31db0744d5a588ca4c0eb0a928",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The service name is visible in the sign-in subtitle.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Sheets",
+      "revised_reference_answer": "Sheets",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A112",
+      "png_sha256": "b17ded2300359648454a1d234cc8b3fa8a929a978215eb7e30c4aa3fd1d87c64",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "Chat and Calendar share the center column in consecutive rows.",
+      "changed_fields": [],
+      "original_reference_answer": "Calendar",
+      "revised_reference_answer": "Calendar",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A113",
+      "png_sha256": "874c25314244c07a39c754e47b15dc8c2650f7cfb04de9629285bd651bc6ac59",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Treat the displayed progress text as visible evidence only.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Working on it...",
+      "revised_reference_answer": "Working on it...",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A114",
+      "png_sha256": "fedf8f529785cef51fcbc2e97cd4cf352ed8eac1b6fd9bfd21cbe85aeddc7f85",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "Notion and One Calendar share the third icon column in consecutive rows.",
+      "changed_fields": [],
+      "original_reference_answer": "One Calendar",
+      "revised_reference_answer": "One Calendar",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A115",
+      "png_sha256": "7448f0412d8e2ce386ba3c28ac1bb23e5c4017174ee400d397b44af8c0d63fde",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "The Best match row is distinct from the Settings results.",
+      "changed_fields": [],
+      "original_reference_answer": "One Calendar",
+      "revised_reference_answer": "One Calendar",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A116",
+      "png_sha256": "4faf666a1def3a7b6173e4e4b58d31f710d323f97d4ecd61655c3c1281b41ee8",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The clock reports morning time; avoid treating it as the actual current time.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "9:45 AM",
+      "revised_reference_answer": "9:45 AM",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A117",
+      "png_sha256": "6d31743c71f85c0c0903d4999ecd79f3f8e03aea6f5fe3b4ef2e50e0124aceb2",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The clock reports morning time; avoid treating it as the actual current time.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "10:44 AM",
+      "revised_reference_answer": "10:44 AM",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A118",
+      "png_sha256": "227d6869926683123170377698380a086bcacf68e670ed01698b1fa8cf8a6623",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Ask for the literal window title, not a claim about actual privilege.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Administrator: Windows PowerShell",
+      "revised_reference_answer": "Administrator: Windows PowerShell",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A119",
+      "png_sha256": "fe53f0507e4016b751270fc8ff95ff558d9266bdc6e40fb0ac17bfdad454ddc1",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "The heart count is distinct from neighboring cards and the age label.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "91",
+      "revised_reference_answer": "91",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A120",
+      "png_sha256": "b3165ee16fd0cb6ef5b5ce4e5979bba192a4ce8d2ec7f571499fc3b9be77e97a",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Use the page status text, not an independent claim about software version.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Your Chrome is up to date",
+      "revised_reference_answer": "Your Chrome is up to date",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    }
+  ]
+}

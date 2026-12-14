@@ -1,0 +1,21 @@
+{
+  "cached_count_field_missing": false,
+  "case_id": "S02",
+  "conservative_prompt_upper": 278,
+  "error": null,
+  "eval_count": 38,
+  "expected": "no",
+  "index": 8,
+  "interval": [
+    0,
+    0
+  ],
+  "matches_expected": true,
+  "model": "qwen3.8:27b",
+  "operational_compatible": true,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_count": 278,
+  "reason": "The candidate answer states 24 pixels, which directly contradicts the reference answer of 42 pixels and is explicitly rejected by the scoring note.",
+  "response_sha256": "a69da3e205c656b0639470ddbd3394588f1fa680e926ff9bfa086609328aa39f",
+  "verdict": "no"
+}

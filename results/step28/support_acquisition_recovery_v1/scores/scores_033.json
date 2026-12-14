@@ -1,0 +1,63 @@
+{
+  "batch": 33,
+  "independent_review": false,
+  "packet_sha256": "1ac6016d7c5d8b68595b99681a3d4bae2a28d80315922a8ac572fa6f34efb8f2",
+  "protocol": "bamo-step28-support-execution-v1",
+  "reviewer": "ChatGPT semantic review (same model-assisted annotation and review workflow)",
+  "rows": [
+    {
+      "answer_sha256": "4939c04652791b1fcf8d31f7745105d271467b76f15e1fda066583f597b42941",
+      "item_id": "0fc81c31238ea12dc3f329f450cfe1991929a594523d954c9ea0e45badaaa668",
+      "reason": "Terracotta alone does not establish the specified red hue of the right-edge roof; consistent with batches 009 and 014 for this question.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "43062069ac19d7efc62a5b226014e107566cd3bf159ab51c9b1fddab94b2a724",
+      "item_id": "25b8b416b27498d15cf5635bee12c2de2ce6a8978e2c898f45d4c99f10574ae4",
+      "reason": "The answer explicitly reports insufficient evidence and supplies no count of the requested arched openings.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "156513e2f4014f5318a1aa2269493f9265e08b081426f00714b6919e2023cc77",
+      "item_id": "3753da5656577f4a1d7858aa3e816a92e2cbcfa986013cca3fb08864d68f6e7d",
+      "reason": "The answer does not identify the requested window shape and explicitly reports insufficient evidence.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "57bafd4c126331f76b90d5c8fb2026395690c358cf71e19b302dcc530efd3fb1",
+      "item_id": "4b2e428fb8f81ef14f66cdc95a5b8ccd3971106a8f823ef6fe39e04000b735e5",
+      "reason": "The answer does not identify sunglasses or another equivalent eyewear description.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "d2c322d40b3689e1623bfc703405bc2bf351db94edc9ad733bd17481aac9d072",
+      "item_id": "61f456caa25beeab44b3d9b756677b7f2d44306db214fbb8e5c0b710d24e99c7",
+      "reason": "Scull or oar correctly identifies the requested implement.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "7abaac62119e15be591adc62c0872382469e520b5a188b85dec9487b1d98cc42",
+      "item_id": "840878f02f911dd717ded8375830fb0578e33a7fabe450cd2bed2c02db201d84",
+      "reason": "Curly, ruffled, and frilly correctly describe the requested leaf edges.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "91eb002091f24f67d8305160232fa1c8202e16c6ea56d9f411c1a0619833a441",
+      "item_id": "a6328f5bb68058e35593933ab96aefebd185e34e59fc67c745e0000a2490b15c",
+      "reason": "Curly, ruffled, and frilly are accepted equivalent descriptions of the leaf edges.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "037402d5c3f135fd3c15aceb3d03cca35fb705cd194631910094c3539d2cb371",
+      "item_id": "ab81838fe61905d582dad119bf54ec22023d23bd49aa962c525a67c99b86f4cd",
+      "reason": "The answer identifies the niches as arched rather than rectangular.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "dc73259a01e1ad51e2939194f479050e6b17e0a29f14538bc9cc45970f0888d1",
+      "item_id": "fe5592578ef358ee73b3424feb95566cdda06220de2ec15adbf44ae979cbc55e",
+      "reason": "The answer explicitly declines to determine the requested cross color and does not provide gold.",
+      "verdict": "no"
+    }
+  ]
+}

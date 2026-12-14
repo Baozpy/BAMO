@@ -1,0 +1,54 @@
+{
+  "cohort_selected": 0,
+  "context_fit_audited": false,
+  "coverage_limitations": [
+    "H9/H10b/H11d/H12: verified original raw hashes only; decoded RGB and cross-source history coverage not yet established.",
+    "Step28: all 67 prepared histories and original assets checked; exact session-bounded text hashes ignore role names and timestamps.",
+    "Early MMDU and other development/test artifacts: coverage not yet established. Directory listing is discovery only, not evidence of exposure.",
+    "No Step26D access; no semantic/near-duplicate or model-training independence claims.",
+    "RGB path-alias mismatch sensitivity is diagnostic only; no checkpoint eligibility change."
+  ],
+  "eligible_checkpoint_rgb_count_mismatches": 3,
+  "eligible_components_excluded_by_known_overlap": 0,
+  "gate_locked": false,
+  "history_text_exported": false,
+  "known_overlap_components": 0,
+  "known_overlap_parent_counts_by_source": {},
+  "known_overlap_parents": 0,
+  "media_manifest_sha256": "9105f57a89928e12ef8a8eddeef5094c91c6f086b48a789a7bf4f3735aeaa0a0",
+  "model_calls": 0,
+  "plan_manifest_sha256": "8511eb5e667711eb48ac21c0b6e5ed2335f4ce50f744becd6d88a4aa20cb897f",
+  "prior_earlier_manifest_pins": {
+    "h10b_quality_pool_v1": "1d956f6d4662bf29c234060f0f039cf0a6c593ce64097f431ec62bc5e9f124ba",
+    "h11d_real_scale_pilot_v1": "a36c3922cc4f244771e4b41005687e373ad1b2a99bfb3e4946e5649f5b82cd61",
+    "h12_decision_calibration_pool_v1": "cec65524660357fff2ad87a60ca5f51dd3339a141c2533c9a7ffdaa3b5596cbe",
+    "h9_quality_pool_v1": "684bff546b862e4c44c8886cb156f2263a3486868bb35acad3242ecaca494842"
+  },
+  "prior_earlier_raw_hash_counts": {
+    "h10b_quality_pool_v1": 14,
+    "h11d_real_scale_pilot_v1": 15,
+    "h12_decision_calibration_pool_v1": 67,
+    "h9_quality_pool_v1": 11
+  },
+  "prior_earlier_raw_union": 107,
+  "prior_exposure_audited": false,
+  "prior_step28_preflight": {
+    "histories": 67,
+    "image_slots": 223,
+    "manifest_sha256": "8936270e5ef85119ea1989b4ca8a80282c96aea558019d9de76f107048be6dda",
+    "unique_raw": 170,
+    "unique_rgb": 170,
+    "unique_text_hashes": 67
+  },
+  "prior_total_raw_union": 277,
+  "prior_total_rgb_union": 170,
+  "prior_total_text_union": 67,
+  "qa_text_fields_accessed": 0,
+  "remaining_eligible_components_if_alias_mismatch_excluded": 52,
+  "remaining_eligible_components_known_scope_only": 54,
+  "reward_calls_authorized": 0,
+  "script_sha256": "525a5a2f03498680a0d14a4682ed9d161ac25e1223702c67eca0a37939fcae04",
+  "status": "worldmemarena_prior_scope_ready_coverage_review_pending",
+  "text_hash_rule": "SHA256(b\"SessionTextv1\\0\" + canonical JSON array of sessions, each a list of exact turn content strings; retain session boundaries and order, ignore source-specific role names/timestamps/media identifiers). Exact full history or official prefix vs Step28 full preflight histories; not semantic similarity.",
+  "world_parents_text_checked": 461
+}

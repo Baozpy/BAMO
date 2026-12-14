@@ -1,0 +1,20 @@
+{
+  "cohort_selected": 0,
+  "context_diagnostic_calls_authorized": 0,
+  "context_fit_audited": false,
+  "design_manifest_sha256": "1f0c341351e7eb6b33b47c9a88cad276e90e09b2ccfb4a422c1ed41b4fe8a445",
+  "eligibility_manifest_sha256": "2dcbcb3d7d619e1374c1f04d8adfe8af64f273e5701b549af65ce096f708c29c",
+  "model_calls": 0,
+  "observed_local_id_prefix": "c7597fc90b86",
+  "original_candidate_policy": "different model family, e.g. Gemma 3 12B, actual installed tag/digest and native-image/context feasibility to be pinned before execution",
+  "previous_proposed_tag": "gemma3:12b",
+  "protocol": "bamo-step31-secondary-model-selection-v2",
+  "protocol_sha256": "310f5ad7a42907c185c00bc434b3bc55a0d217f2c2e3c823e6153aa074b88442",
+  "qa_text_fields_accessed": 0,
+  "reason": "User selected locally installed Gemma 4 12B as distinct-family candidate before diagnostic or reward inference; no model outcome used.",
+  "reward_calls_authorized": 0,
+  "scope": "Selection record only; no original design modification or context authorization.",
+  "selected_digest": "c7597fc90b86aff6965317f37dd5465402284e26382d9b4bf2dfe3ef1491f4b6",
+  "selected_tag": "gemma4:12b",
+  "unchanged": "Primary model and full digest, context and decoding settings, eligibility, cohort selection, algorithms, endpoints, resource ceilings and scoring remain unchanged."
+}

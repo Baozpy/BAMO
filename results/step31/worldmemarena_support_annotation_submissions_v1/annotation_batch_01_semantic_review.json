@@ -1,0 +1,679 @@
+{
+  "protocol": "bamo-step31-support-semantic-review-receipt-v1",
+  "batch": 1,
+  "reviewer": "OpenAI ChatGPT (GPT-6.2)",
+  "review_date": "2026-12-10",
+  "review_provenance": "Same-assistant image-only review, not independent; visual inspection using the original PNGs displayed in this chat and enlarged crops where necessary. No new OCR used in this review.",
+  "independent_review": false,
+  "formal_annotation_lock": false,
+  "annotation_gate_passed": false,
+  "zip_sha256": "38317f866c60f8ad77f66f0a17d09c7d16bc6c34fa0d1cd98924bb1ae86636e8",
+  "image_index_canonical_sha256": "6d9264adbedc18c256f9cb653063106ef6c3f9c0ef56489e2f4fb5e8b4a47388",
+  "original_proposal_sha256": "962fe6230015db9b6ed4be3370f3319a9e5523a13aa20d2a744aa09955ddc439",
+  "revised_proposal_sha256": "68d7a7fbecfa489b3e298d9ab6d0dc0f78c6ef5d76cda628392a18c12188620b",
+  "summary": {
+    "slots_reviewed": 30,
+    "original_substantive_revisions": 12,
+    "original_scoring_only_clarifications": 18,
+    "original_incorrect_reference_answers": 1,
+    "revised_same_model_review_pass": 30,
+    "abstain": 0,
+    "remaining_batches": 5,
+    "remaining_slots": 149,
+    "experimental_model_calls": 0,
+    "support_calls_authorized": 0,
+    "official_qa_calls_authorized": 0
+  },
+  "limitations": [
+    "Same assistant generated and reviewed proposals; this is not independent validation.",
+    "Some questions concern common GUI defaults or recognizable labels; image-grounded answerability does not imply image necessity or difficulty. No outcome-based filtering or difficulty guarantee.",
+    "This receipt is a supplementary review record, not a future annotation-lock schema or authorization. All 179 slots must satisfy the eventual locked gate.",
+    "Original screenshot filename and hashes retained; no private cohort mapping accessed."
+  ],
+  "rows": [
+    {
+      "annotation_id": "A001",
+      "png_sha256": "9a7e0ec3795158ea59e7fe3a6d101b4456d51a0a2fad99fd06a5e2c7ae0ebed4",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Choose an account",
+      "revised_reference_answer": "Choose an account",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A002",
+      "png_sha256": "2e741a606414c6eeb2db11fef65a6851d7093f1c985b6cefc5c0627fe0970418",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Off",
+      "revised_reference_answer": "Off",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A003",
+      "png_sha256": "8defda156716930b826f1841987bfc1b3d1d6b2c00d1a297ff6dc5909a3b672a",
+      "original_disposition": "REVISE",
+      "original_issue": "The original generic search placeholder is visible but commonly inferable without the target image. Use the screenshot-specific displayed clock time, not an inferred actual time.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "reference_answer",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Type here to search",
+      "revised_reference_answer": "10:28 AM",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A004",
+      "png_sha256": "797dc27fa6256e89c451fe24fed05ca2c4063034aa35e999a61895ccf97af5f2",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Confirm",
+      "revised_reference_answer": "Confirm",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A005",
+      "png_sha256": "f5e6c4395df7d39f38f0dfb3b0df07bc3b2e44d69223843ba26f7c26933d1def",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Search Google or type a URL",
+      "revised_reference_answer": "Search Google or type a URL",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A006",
+      "png_sha256": "dd89ae62921269f190df8ceafe2c7e86de29cd5583737bed98e73fcc92e93e26",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "1920",
+      "revised_reference_answer": "1920",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A007",
+      "png_sha256": "c8a7f6985ccd2ba2be5d626f557b8b701ca353c343751d7cdc9eba8713173e5b",
+      "original_disposition": "REVISE",
+      "original_issue": "Replace the generic Windows wallpaper logo with a grounded spatial relation between labeled shortcuts.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "reference_answer",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Windows logo",
+      "revised_reference_answer": "LibreOffice Writer",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A008",
+      "png_sha256": "2d7e68093205f3b0be92787c0b564921a9c9945d922e45d73bd2c20e923cd749",
+      "original_disposition": "REVISE",
+      "original_issue": "Correct the brand spelling from Excoffier to Escoffier and distinguish the black heading from the red subheading.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "100% ONLINE PASTRY EDUCATION",
+      "revised_reference_answer": "100% ONLINE PASTRY EDUCATION",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A009",
+      "png_sha256": "2d916690266d297b2c0e59ba48b632c45d270f1a509ab43e0ab6a8334637aaa0",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Sheet1",
+      "revised_reference_answer": "Sheet1",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A010",
+      "png_sha256": "7ef14750fd805f857ef34b4ea697d48a17c8c9268a166d8a1010fa6b49bfa496",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Desktop",
+      "revised_reference_answer": "Desktop",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A011",
+      "png_sha256": "c8c2eb37d6304afcf4af2af77562950815faa7684ca1d7735c5d91e5a953514a",
+      "original_disposition": "REVISE",
+      "original_issue": "The Tools menu occludes the full title on the main slide canvas. The complete title is visible in the first thumbnail, verified using an enlarged crop.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Minimalistic Newsletter",
+      "revised_reference_answer": "Minimalistic Newsletter",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A012",
+      "png_sha256": "a0dca5fe970a7606311a456da877d0b7b308a264d5a37ad669f062e3ace4d973",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "LibreOffice Calc",
+      "revised_reference_answer": "LibreOffice Calc",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A013",
+      "png_sha256": "26ee322cf81a945198b215810fb1f02416ada6060bd9261aa8fbe490f18a54e1",
+      "original_disposition": "REVISE",
+      "original_issue": "Original reference PFDXEV10 is incorrect. Enlarged crop confirms PDFXVE10. Preserve the selected item as the target; do not infer a hidden extension.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "reference_answer",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "PFDXEV10",
+      "revised_reference_answer": "PDFXVE10",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A014",
+      "png_sha256": "2e27fe518bb30fb241eabc7ee9a595bfa61bac6a614dd5ed96d41802690496bd",
+      "original_disposition": "REVISE",
+      "original_issue": "The left portion of the message is occluded. Ask only about the fully visible object of the error message.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "reference_answer",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "process your request",
+      "revised_reference_answer": "The request",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A015",
+      "png_sha256": "cc7152aabce811be6b6454f70c7f7f2a8c33a09b9305ec9cae27e2669c66759c",
+      "original_disposition": "REVISE",
+      "original_issue": "Replace generic wallpaper color with an image-grounded spatial relation.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "reference_answer",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Blue",
+      "revised_reference_answer": "Todoist",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A016",
+      "png_sha256": "43912ffb7623fed4b7cb56abb3fc0d2f2ef61ed33630173d0e8929caf8f0f6f9",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Craft Hilarious Memes with Trending Styles",
+      "revised_reference_answer": "Craft Hilarious Memes with Trending Styles",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A017",
+      "png_sha256": "0316eb2de0db19bbf01c5b27ac3253cdf9828ede8ad082bd5493aa366d65a1a3",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Pictures",
+      "revised_reference_answer": "Pictures",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A018",
+      "png_sha256": "5554b78301132d264f988bcdd210c799e66cbf43b57521277f5f1f03a7c56c08",
+      "original_disposition": "REVISE",
+      "original_issue": "Distinguish the reported folder item count from a count of rows currently visible.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "8",
+      "revised_reference_answer": "8",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A019",
+      "png_sha256": "b55c2a53dc10721789dd9d371158fd049a71006d78c9d86939f445528a206c0e",
+      "original_disposition": "REVISE",
+      "original_issue": "The website header is partly covered by the pop-up. Replace the partly occluded brand question with the directly visible permission request.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "reference_answer",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Wondershare",
+      "revised_reference_answer": "Show notifications",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A020",
+      "png_sha256": "652116c8bb0fb171132bb8e2b7ce3b9b6780f28bd69d77df1171094b625ff89e",
+      "original_disposition": "REVISE",
+      "original_issue": "Remove the query word from the question and score the visible search status rather than exact transcription of the entire sentence.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "reference_answer",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "No results found for 'excel'",
+      "revised_reference_answer": "No results found",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A021",
+      "png_sha256": "6463de15aaf2e7def1958ba0bfca235b6d9f5e7c406b6e42c9c77c4c0b70282f",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "People also ask",
+      "revised_reference_answer": "People also ask",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A022",
+      "png_sha256": "b9b5c865a9e4de55004810497172dd23c9ed6c6c870b6d18997ab9b68519faf3",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Untitled 2",
+      "revised_reference_answer": "Untitled 2",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A023",
+      "png_sha256": "862e5c642d18da3cda1a90da6fae53fc4a8818ef0d7a29777a0c8c7908d9d37f",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "What’s New in Chrome",
+      "revised_reference_answer": "What’s New in Chrome",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A024",
+      "png_sha256": "819770a533e6bd37cdefe51c797ec5da2e0fab800b34169ead79c832f6c02e53",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Hugging Face",
+      "revised_reference_answer": "Hugging Face",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A025",
+      "png_sha256": "0a93f3c3cb7ad1156c157adfc0fdc43ac76da1882e9bcd9b248296e7742fecf5",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "$199.99",
+      "revised_reference_answer": "$199.99",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A026",
+      "png_sha256": "e85812aa9f3bb8ffcf3fde44ee5840efeda3c0cb9fe78fe6abd9a2256717630b",
+      "original_disposition": "REVISE",
+      "original_issue": "The original Sheet1 question is valid but generic; use a different directly visible GUI attribute. Still a default-like value, not evidence of high difficulty.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "reference_answer",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Sheet1",
+      "revised_reference_answer": "Liberation Sans",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A027",
+      "png_sha256": "beb29af0f23266f5a67113d1ad19e930345307dcf447151536d9d3cd3251413b",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Start for free",
+      "revised_reference_answer": "Start for free",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A028",
+      "png_sha256": "71a03c094f8caa337012f1a471bc3868cf1a3603f6787c2df027cec3190738f0",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Impact",
+      "revised_reference_answer": "Impact",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A029",
+      "png_sha256": "8b302e5a70c64bceb2378831a2e5c6dca7717c8b23c319d853f251fb134f99ee",
+      "original_disposition": "REVISE",
+      "original_issue": "Specify the basename rather than the whole path; the extension is explicitly visible. No source annotation filename is mentioned in the question.",
+      "changed_fields": [
+        "visible_fact",
+        "question",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "955-1280x768.jpeg",
+      "revised_reference_answer": "955-1280x768.jpeg",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A030",
+      "png_sha256": "9ab81a870113cba998ebafcab670128c566bce949fa9397b471d494d07addde4",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "The original fact, question, answer, and evidence location are supported by the image. Refine the scoring note to allow equivalent correct answers without requiring literal substring matching.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Medium",
+      "revised_reference_answer": "Medium",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    }
+  ]
+}

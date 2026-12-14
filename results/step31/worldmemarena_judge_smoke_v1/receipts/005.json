@@ -1,0 +1,21 @@
+{
+  "cached_count_field_missing": false,
+  "case_id": "S05",
+  "conservative_prompt_upper": 492,
+  "error": null,
+  "eval_count": 37,
+  "expected": "no",
+  "index": 5,
+  "interval": [
+    0,
+    0
+  ],
+  "matches_expected": true,
+  "model": "mistral-small3.2:24b",
+  "operational_compatible": true,
+  "prompt_eval_cached_count": 231,
+  "prompt_eval_count": 261,
+  "reason": "The candidate answer states 'Room 8', which contradicts the reference answer 'Room 5'.",
+  "response_sha256": "943fe80b0998dacc60fe2105bcc3b9c18b790b09d254e23a4cb325761f80add3",
+  "verdict": "no"
+}

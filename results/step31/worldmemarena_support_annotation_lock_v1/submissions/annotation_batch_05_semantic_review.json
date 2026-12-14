@@ -1,0 +1,630 @@
+{
+  "protocol": "bamo-step31-support-semantic-review-receipt-v1",
+  "batch": 5,
+  "reviewer": "OpenAI ChatGPT (GPT-6.2)",
+  "review_date": "2026-12-10",
+  "review_provenance": "Same-assistant image-only second pass over supplied PNGs, with original-pixel evidence crops and full-resolution inspection as needed. No OCR. Not independent.",
+  "independent_review": false,
+  "formal_annotation_lock": false,
+  "annotation_gate_passed": false,
+  "zip_sha256": "053e69f09dfc985b23f29d51381e49bf9e03f63bc73ad8832ea6728d35f35fe0",
+  "image_index_canonical_sha256": "eeda122c5be46bd8efa50522de6f1effa64e9afe9e453ea626ec27c31cf38fa3",
+  "original_proposal_sha256": "e7603b58a5ffc88bbbbaa4c3b8db049898b5640057123f075909d0acecf4f8b1",
+  "revised_proposal_sha256": "3ae5776d8f9e20963856252d1502d5a629a0e4dd215a2f1f106469400e7f48e7",
+  "summary": {
+    "slots_reviewed": 30,
+    "original_substantive_revisions": 13,
+    "original_scoring_only_clarifications": 7,
+    "original_unchanged": 10,
+    "original_incorrect_reference_answers": 0,
+    "revised_same_model_review_pass": 30,
+    "abstain": 0,
+    "remaining_batches": 1,
+    "remaining_slots": 29,
+    "experimental_model_calls": 0,
+    "support_calls_authorized": 0,
+    "official_qa_calls_authorized": 0
+  },
+  "limitations": [
+    "Same assistant generated and reviewed proposals; this is not independent validation.",
+    "Some questions concern common GUI labels, layouts or timestamps; image necessity and D/L/M discrimination have not been established. A150 is an otherwise nearly blank window and uses only the visible clock.",
+    "Only the supplied images were consulted; official QA, private mappings and history were not accessed.",
+    "This receipt documents a semantic second pass, not formal annotation approval."
+  ],
+  "rows": [
+    {
+      "annotation_id": "A121",
+      "png_sha256": "79e1a6254a82a93ad09bf814827ed7f8ce2bacc032a333c1d7c4e57d6af2b412",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "Outlook",
+      "revised_reference_answer": "Outlook",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A122",
+      "png_sha256": "25fc52496c09f22c81e4f30c8043910cfe970bddf581a29070e108fc2c2bd0de",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Preserve the actual concatenated search term, rather than normalizing it.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "ExcelLibreOffice",
+      "revised_reference_answer": "ExcelLibreOffice",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A123",
+      "png_sha256": "a958dbfb7ef96cd00caf3adce4f5a9e2ad7be69fceda6ea27ea59a3177f40e97",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "Outlook",
+      "revised_reference_answer": "Outlook",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A124",
+      "png_sha256": "fc2454df68c0ddc06a52d63bca40165348937f2f7a762d11a507db133c9baacf",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Specify the count in the heading, rather than the number of visible thumbnails.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "21,121",
+      "revised_reference_answer": "21,121",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A125",
+      "png_sha256": "d95be117809c5eca8ea048adbc5d96f61774063dacf91d0bf727c5aa31cbaef0",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Keep time-of-day explicit.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "9:44 AM",
+      "revised_reference_answer": "9:44 AM",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A126",
+      "png_sha256": "ff792f03d284c7ebe25805e93af8f072f0e26915a56e6e16ca348e6fd36dcccc",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Restrict to the visible checkbox rather than any hidden password state.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Unchecked",
+      "revised_reference_answer": "Unchecked",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A127",
+      "png_sha256": "9e5380975ed41024e96c799a4d96b8cb566b29cad40a976359a75ccf8ff566e2",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "Browser Sandboxes",
+      "revised_reference_answer": "Browser Sandboxes",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A128",
+      "png_sha256": "e7208d91bac73b8ae8ee4d6ffc77faecc7addd81a17fb7c24e9b7fd77f938d9e",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "The visible status-bar number is a reported count, not a count of the text visible in the viewport.",
+      "changed_fields": [
+        "question",
+        "evidence_location",
+        "scoring_note"
+      ],
+      "original_reference_answer": "535",
+      "revised_reference_answer": "535",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A129",
+      "png_sha256": "318ad1d5651c5cb984d808ff5f9255553efae766a89eff9e522bbd718ff17fb0",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Distinguish selected words from selected characters.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "54",
+      "revised_reference_answer": "54",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A130",
+      "png_sha256": "85735eb1b6f04077eed023a9aa162e29f5d88928d319113890457e238aaaf94f",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Use the literal displayed shortcut name; equivalent brand reference is acceptable if unambiguous.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "X",
+      "revised_reference_answer": "X",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A131",
+      "png_sha256": "416808eae98497910a36961e04b700b5e73ff18ecd576b7894d8763a31a85715",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Pale-blue row is visible but selection versus hover is not established; avoid that inference.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "65 KB",
+      "revised_reference_answer": "65 KB",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A132",
+      "png_sha256": "55bd6972e739e0bbb445c74d32f68f7435ac3f88a9f6d4a44c166f43af91cc62",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Separate the installer size from the built-in help button size.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "348 MB",
+      "revised_reference_answer": "348 MB",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A133",
+      "png_sha256": "a2830e5a60cbdc7ea3b6b22da38dc9768433c8eb54612d54c94c5297b3ab711b",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "The screenshot shows a shaded tile; avoid asserting an activation or selection state.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Chat",
+      "revised_reference_answer": "Chat",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A134",
+      "png_sha256": "b614927242ad5b10e7db26e65abf66b6a49998ca1e95c66522d60429fcc507a3",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "upstairs",
+      "revised_reference_answer": "upstairs",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A135",
+      "png_sha256": "0db9cd6b05ec04b2941f67c107bb802bcc40c8789f34c23696393cdf47c5325d",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Preserve the intentional repeated letters in the actual visible string.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "woorrdd",
+      "revised_reference_answer": "woorrdd",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A136",
+      "png_sha256": "7c1a2768cc8fd6b10142540c2598252bb7777b7b4936c2c1c58a060ea9d308c8",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "Google Lens",
+      "revised_reference_answer": "Google Lens",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A137",
+      "png_sha256": "407d65d58f94aeb1126bd2a0ccc2731cc2e1ad95d16204c5da89b10dfa63312a",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "Google Drive",
+      "revised_reference_answer": "Google Drive",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A138",
+      "png_sha256": "37b393bd594446a50457a7aacc1e98a71b018b8a9f6b6cfa45aaf707196cdf6d",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Keep time-of-day explicit.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "10:27 AM",
+      "revised_reference_answer": "10:27 AM",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A139",
+      "png_sha256": "c469a7845f92444d31f426d0c7299f3cfa3ca741d70a109ac561ef4c8f8a5502",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "Google Analytics",
+      "revised_reference_answer": "Google Analytics",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A140",
+      "png_sha256": "ffa6b57ff8a20292bfd301dd8ca4bee8be8decfc5459b702603bda365c5e7158",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Use the status-bar count, rather than an inference about files that may be hidden.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "0",
+      "revised_reference_answer": "0",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A141",
+      "png_sha256": "b7ff6ea2f34de34397bb0ac31f939ce8cc79920d4cfd12e28d33d863708b5747",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Refer to the visible blue row rather than a possible unseen action.",
+      "changed_fields": [
+        "question",
+        "evidence_location"
+      ],
+      "original_reference_answer": "Images",
+      "revised_reference_answer": "Images",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A142",
+      "png_sha256": "3348d8c8b81ac63b15130fb19fe3ef303b2e7ed0fbb19cd0b2d664e7c501029f",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "Digital experience designer",
+      "revised_reference_answer": "Digital experience designer",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A143",
+      "png_sha256": "c2096179133122f1e7ad56ad41e7df665bf8a9f8cee874b837a9b4d1aee4624d",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Distinguish selected characters from the adjacent selected word count.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "166",
+      "revised_reference_answer": "166",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A144",
+      "png_sha256": "450edda10c632f6be7ccddf8bfa1cbca365bdc819c243cc70c026d38f6644010",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "Working on it...",
+      "revised_reference_answer": "Working on it...",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A145",
+      "png_sha256": "cf3c027e1df48e6be4d283878ff9ff741434fcae835a4dc3794d254446edc8db",
+      "original_disposition": "PASS_UNCHANGED",
+      "original_issue": "No substantive issue identified in second-pass visual review.",
+      "changed_fields": [],
+      "original_reference_answer": "Get Brave",
+      "revised_reference_answer": "Get Brave",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A146",
+      "png_sha256": "1b8c7f9da884eea197057af866ed5a804efc1d16773a19ab3745dc7d159fe5b5",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Ground the question in the exact row.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "Audios",
+      "revised_reference_answer": "Audios",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A147",
+      "png_sha256": "69741ef559bc3845b921a688a39f1a48eddd9eae217c61f2a2146f9720197152",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Ask for the radio option visibly selected, not a completed insertion.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "Before current sheet",
+      "revised_reference_answer": "Before current sheet",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A148",
+      "png_sha256": "304f38ffdece1b98b88048452f43ee5a99c8779b8dd3241e78e0dd58ae17bb74",
+      "original_disposition": "REVISE_THEN_REVIEW",
+      "original_issue": "Ask for the displayed ratio string, not an assertion that the Fixed setting is enabled.",
+      "changed_fields": [
+        "question",
+        "scoring_note"
+      ],
+      "original_reference_answer": "1920:1080",
+      "revised_reference_answer": "1920:1080",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A149",
+      "png_sha256": "e32683fd371be82d08fdda6f06c0f126770ec22769f651125961d05eee99e852",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Keep time-of-day explicit.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "6:12 AM",
+      "revised_reference_answer": "6:12 AM",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    },
+    {
+      "annotation_id": "A150",
+      "png_sha256": "3c68d2726211307ef227f5dd3530a9192655f4cf569f7bbc6c4b9081132516e8",
+      "original_disposition": "PASS_WITH_SCORING_CLARIFICATION",
+      "original_issue": "Keep time-of-day explicit; the otherwise blank window provides little application-specific evidence.",
+      "changed_fields": [
+        "scoring_note"
+      ],
+      "original_reference_answer": "10:44 AM",
+      "revised_reference_answer": "10:44 AM",
+      "revised_checks": {
+        "visibility": "PASS",
+        "atomicity": "PASS",
+        "grounding": "PASS",
+        "answerability": "PASS",
+        "non_leakage": "PASS",
+        "scoring_clarity": "PASS"
+      },
+      "review_disposition": "PASS_SAME_MODEL_REVIEW"
+    }
+  ]
+}

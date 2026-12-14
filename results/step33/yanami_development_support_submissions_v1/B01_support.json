@@ -1,0 +1,937 @@
+{
+  "batch_id": "B01",
+  "batch_sha256": "e660d814c09d33487e1128819529092b667b4247c6d49ff0b14a52664ca00531",
+  "episodes": [
+    {
+      "episode_id": "D001",
+      "probes": [
+        {
+          "answer": "A city skyline of tall buildings.",
+          "evidence": "Dark high-rise silhouettes with spires are visible on both sides of her head.",
+          "images": [
+            0
+          ],
+          "question": "What type of structures form the background behind the woman in I1?",
+          "reason": "",
+          "scoring_note": "Accept city skyline, skyscrapers or tall urban buildings; do not require a city name.",
+          "slot_id": "A01",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Pink or magenta.",
+          "evidence": "A bright pink circular graphic is cropped by the top and left edges of the gold backdrop.",
+          "images": [
+            1
+          ],
+          "question": "What color is the circular graphic partly visible in the upper-left corner of I2?",
+          "reason": "",
+          "scoring_note": "Accept pink, hot pink, fuchsia or magenta.",
+          "slot_id": "A02",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Pale feathery grass plumes.",
+          "evidence": "Thin tan stems with feathery heads extend into the lower-left foreground.",
+          "images": [
+            2
+          ],
+          "question": "What kind of vegetation enters I3 from the lower-left side?",
+          "reason": "",
+          "scoring_note": "Accept dry ornamental grass, pampas-like grass or pale grass plumes.",
+          "slot_id": "A03",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Black or very dark gray.",
+          "evidence": "A broad dark sheet hangs vertically across the left background.",
+          "images": [
+            3
+          ],
+          "question": "What color is the large hanging sheet behind the woman on the left side of I4?",
+          "reason": "",
+          "scoring_note": "Accept black, charcoal or very dark gray.",
+          "slot_id": "A04",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Beside her eye or temple.",
+          "evidence": "Her raised fingers touch the area next to an eye on the viewer-right side of her face.",
+          "images": [
+            4
+          ],
+          "question": "Where is the raised hand of the figure in I5 positioned relative to her face?",
+          "reason": "",
+          "scoring_note": "Accept beside the eye, temple or upper cheek near the eye; not mouth or chin.",
+          "slot_id": "A05",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Pendant lamps.",
+          "evidence": "Several dark hanging shades with warm glowing undersides appear above the café seating.",
+          "images": [
+            5
+          ],
+          "question": "What kind of lights hang in the background of I6?",
+          "reason": "",
+          "scoring_note": "Accept hanging pendant lights or suspended lamps.",
+          "slot_id": "A06",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Light lavender.",
+          "evidence": "The garment crossing the lower edge of the portrait is pale purple.",
+          "images": [
+            0
+          ],
+          "question": "What color is the visible strapless garment in I1?",
+          "reason": "",
+          "scoring_note": "Accept lavender, lilac or light purple.",
+          "slot_id": "C1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A rounded square.",
+          "evidence": "The bright stud has a roughly square outline with rounded corners.",
+          "images": [
+            1
+          ],
+          "question": "What shape is the visible stud earring on the viewer-right side of I2?",
+          "reason": "",
+          "scoring_note": "Accept square, cushion-shaped or rounded-square stud; reject hoop.",
+          "slot_id": "C2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "The viewer-right side.",
+          "evidence": "The long dark hair extends down along the right side of the pictured figure.",
+          "images": [
+            2
+          ],
+          "question": "On which side of I3 does most of the woman’s loose hair hang down over her shoulder?",
+          "reason": "",
+          "scoring_note": "Use image coordinates; accept right side of the image.",
+          "slot_id": "C3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "White.",
+          "evidence": "The teapot on the tray is white ceramic in appearance.",
+          "images": [
+            5
+          ],
+          "question": "What color is the teapot carried by the standing woman in I6?",
+          "reason": "",
+          "scoring_note": "Accept white, off-white or cream-white.",
+          "slot_id": "C4",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Three.",
+          "evidence": "Three closely spaced silver-toned strands curve around the neck and end in staggered stones near the front opening.",
+          "images": [
+            1
+          ],
+          "question": "How many thin parallel strands form the open choker necklace in I2?",
+          "reason": "",
+          "scoring_note": "Require three strands; do not count the individual stones.",
+          "slot_id": "S1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Both have a high ponytail.",
+          "evidence": "I1 shows hair gathered high on the head; the right seated woman in I6 also has hair gathered into a high ponytail.",
+          "images": [
+            0,
+            5
+          ],
+          "question": "Compare the hairstyle of the portrait subject in I1 with the seated woman in the lavender top in I6. What arrangement is shared?",
+          "reason": "",
+          "scoring_note": "Require the shared high ponytail or hair tied high; do not require identity recognition.",
+          "slot_id": "S2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A sunset city skyline is replaced by a gold backdrop with lettering.",
+          "evidence": "I1 shows silhouetted skyscrapers against an orange sky; I2 shows gold with cropped white letters and a pink graphic.",
+          "images": [
+            0,
+            1
+          ],
+          "question": "What background is visible in I1, and what replaces it in the later I2?",
+          "reason": "",
+          "scoring_note": "Require the earlier city skyline and later golden lettered backdrop; sunset is optional.",
+          "slot_id": "S3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "White.",
+          "evidence": "R01_user asks for partial large lettering; I2 has large pale white letters against gold, including a cropped C.",
+          "images": [
+            1
+          ],
+          "question": "In I2, what color is the textual graphic element requested in the revised backdrop instruction at R01_user?",
+          "reason": "",
+          "scoring_note": "Accept white or pale white; not the gold background itself.",
+          "slot_id": "S4",
+          "status": "accepted",
+          "text_turns": [
+            "R01_user"
+          ]
+        }
+      ]
+    },
+    {
+      "episode_id": "D002",
+      "probes": [
+        {
+          "answer": "The red cone.",
+          "evidence": "The tall pointed red shape stands at the right side of the scene.",
+          "images": [
+            0
+          ],
+          "question": "Which object is farthest to the right in the pictured scene in I1?",
+          "reason": "",
+          "scoring_note": "Require the red cone.",
+          "slot_id": "A01",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "To its left.",
+          "evidence": "The sphere appears horizontally left of the torus near the upper part of the arrangement.",
+          "images": [
+            1
+          ],
+          "question": "Where is the blue sphere relative to the blue ring in I2?",
+          "reason": "",
+          "scoring_note": "Accept left of the torus/ring, using image coordinates.",
+          "slot_id": "A02",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "To the left.",
+          "evidence": "The cone is at the lower-left of the object group, well left of the green cube.",
+          "images": [
+            2
+          ],
+          "question": "Where is the red cone relative to the green cube in I3?",
+          "reason": "",
+          "scoring_note": "Accept left or lower-left; reject right.",
+          "slot_id": "A03",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "The blue ring.",
+          "evidence": "The torus appears above the cube on the rendered ground plane.",
+          "images": [
+            3
+          ],
+          "question": "Which object is higher in the image in I4, the green cube or the blue ring?",
+          "reason": "",
+          "scoring_note": "Require the blue ring/torus; this is screen position, not physical height.",
+          "slot_id": "A04",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "To the left.",
+          "evidence": "All four spherical objects have screen centers left of the green cube.",
+          "images": [
+            4
+          ],
+          "question": "On which side of the green cube are the blue spheres grouped in I5?",
+          "reason": "",
+          "scoring_note": "Accept left or upper-left and left; do not require sphere count.",
+          "slot_id": "A05",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Below and to the left.",
+          "evidence": "The sphere lies left of and visibly lower than the ring in the image.",
+          "images": [
+            5
+          ],
+          "question": "Where is the single blue sphere relative to the blue ring in I6?",
+          "reason": "",
+          "scoring_note": "Require both lower and left, or lower-left.",
+          "slot_id": "A06",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "The lower-left cube.",
+          "evidence": "The lower-left foreground cube has a much larger projected outline than the other two red cubes.",
+          "images": [
+            6
+          ],
+          "question": "Which red cube is visibly largest in I7, the upper-left, central, or lower-left cube?",
+          "reason": "",
+          "scoring_note": "Require lower-left or foreground cube; apparent size only.",
+          "slot_id": "A07",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "The green cube.",
+          "evidence": "Its bottom edge extends lower than the red cube, blue ring and blue sphere.",
+          "images": [
+            7
+          ],
+          "question": "Which object is closest to the bottom of I8 among the visible colored solids?",
+          "reason": "",
+          "scoring_note": "Require green cube; screen position only.",
+          "slot_id": "A08",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Blue.",
+          "evidence": "The upper half of the image is blue sky with scattered white clouds.",
+          "images": [
+            0
+          ],
+          "question": "What color is the sky above the objects in I1?",
+          "reason": "",
+          "scoring_note": "Accept blue or light blue.",
+          "slot_id": "C1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Irregular tan stone paving.",
+          "evidence": "The ground is a mosaic of small uneven stone-like polygons.",
+          "images": [
+            1
+          ],
+          "question": "What texture or pattern covers the ground beneath the objects in I2?",
+          "reason": "",
+          "scoring_note": "Accept cobblestone, irregular stone tile or cracked-stone paving pattern.",
+          "slot_id": "C2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Tan, matching the ground.",
+          "evidence": "The circular opening in the ring shows the tan paving through its center.",
+          "images": [
+            4
+          ],
+          "question": "What color is the exposed inner opening of the blue ring in I5?",
+          "reason": "",
+          "scoring_note": "Accept tan or ground-colored; do not describe the blue outer ring.",
+          "slot_id": "C3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "The viewer-left face.",
+          "evidence": "The visible face on the left of the red cube is dark maroon in shadow; the face on the right is brighter red.",
+          "images": [
+            7
+          ],
+          "question": "Which side face of the red cube in I8 is darker, the viewer-left face or the viewer-right face?",
+          "reason": "",
+          "scoring_note": "Require viewer-left face; do not identify top face or infer lighting direction.",
+          "slot_id": "C4",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A bright specular highlight.",
+          "evidence": "A small bright oval reflection is visible on the glossy red cone.",
+          "images": [
+            1
+          ],
+          "question": "What small lighting detail is visible on the front curved surface of the red cone in I2?",
+          "reason": "",
+          "scoring_note": "Accept bright spot, reflection, glare or shiny highlight; no exact shape or color required.",
+          "slot_id": "S1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "I8.",
+          "evidence": "In I2 the cube is nearly beneath the ring, whereas in I8 its center is noticeably left of the ring.",
+          "images": [
+            1,
+            7
+          ],
+          "question": "Compare the red cube’s horizontal alignment with the blue ring in I2 and I8. In which image is the cube more clearly displaced to the left of the ring?",
+          "reason": "",
+          "scoring_note": "Require I8 or the later view; accept explanation of the relative alignment.",
+          "slot_id": "S2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "The upper-left region and the lower-left foreground region.",
+          "evidence": "I7 has a small red cube toward the upper left and a larger red cube toward the lower left; both positions are empty in I8, while the central red cube remains.",
+          "images": [
+            6,
+            7
+          ],
+          "question": "Between I7 and I8, which two visible regions lose their red cubes?",
+          "reason": "",
+          "scoring_note": "Require both removed positions in image coordinates, not only the number removed.",
+          "slot_id": "S3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "One is visibly smaller than the other three.",
+          "evidence": "R08_user corrects the added objects to blue spheres. I5 shows four spheres with one smaller at far left.",
+          "images": [
+            4
+          ],
+          "question": "In I5, what size variation is visible among the objects whose color was corrected in R08_user?",
+          "reason": "",
+          "scoring_note": "Require one smaller sphere and three larger ones; apparent size only.",
+          "slot_id": "S4",
+          "status": "accepted",
+          "text_turns": [
+            "R08_user"
+          ]
+        }
+      ]
+    },
+    {
+      "episode_id": "D003",
+      "probes": [
+        {
+          "answer": "Hoop earrings.",
+          "evidence": "Metallic loops are visible beside both sides of the face.",
+          "images": [
+            0
+          ],
+          "question": "What kind of earrings is the woman wearing in I1?",
+          "reason": "",
+          "scoring_note": "Accept hoops or ring-shaped earrings.",
+          "slot_id": "A01",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Curved into a loop or coil.",
+          "evidence": "The elongated rear body bends back around itself behind the head.",
+          "images": [
+            1
+          ],
+          "question": "How is the rear part of the reptile’s body arranged in I2?",
+          "reason": "",
+          "scoring_note": "Accept looped, coiled or curved back around itself.",
+          "slot_id": "A02",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Teardrop-shaped with a pointed top.",
+          "evidence": "The item has a rounded broad base and tapers to a point.",
+          "images": [
+            2
+          ],
+          "question": "What is the shape of the pink object in I3?",
+          "reason": "",
+          "scoring_note": "Accept egg/teardrop makeup sponge with pointed end; not a cube.",
+          "slot_id": "A03",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Ferns.",
+          "evidence": "Segmented fern fronds appear along the bottom edge around the crouching woman.",
+          "images": [
+            3
+          ],
+          "question": "What type of leafy plants frame the lower foreground in I4?",
+          "reason": "",
+          "scoring_note": "Accept ferns or fern-like fronds.",
+          "slot_id": "A04",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A metal button.",
+          "evidence": "A round metal button is visible above the fly at the waistband.",
+          "images": [
+            0
+          ],
+          "question": "What fastening is visible at the center of the woman’s jeans waistband in I1?",
+          "reason": "",
+          "scoring_note": "Accept button or metallic jeans button.",
+          "slot_id": "C1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Clawed toes.",
+          "evidence": "The dark front foot near the bottom center has distinct elongated digits ending in pointed claws.",
+          "images": [
+            1
+          ],
+          "question": "What is visible at the ends of the reptile’s front limbs in I2?",
+          "reason": "",
+          "scoring_note": "Accept toes with claws, clawed feet or pointed digits.",
+          "slot_id": "C2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A peach-colored towel or soft fabric.",
+          "evidence": "The object rests on a textured, folded peach cloth.",
+          "images": [
+            2
+          ],
+          "question": "What material is the pink object resting on in I3?",
+          "reason": "",
+          "scoring_note": "Accept towel, terry-like fabric or cloth; not bare sand.",
+          "slot_id": "C3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "From the upper center through the trees.",
+          "evidence": "A bright shaft of filtered light descends behind the woman from near the top center.",
+          "images": [
+            3
+          ],
+          "question": "Where in I4 does the strongest light enter the forest scene?",
+          "reason": "",
+          "scoring_note": "Accept top center or above through the canopy.",
+          "slot_id": "C4",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A small black elongated logo or symbol.",
+          "evidence": "A short black horizontal symbol with several narrow diagonal or upright strokes is visible on the chest.",
+          "images": [
+            0
+          ],
+          "question": "What small mark is printed on the chest of the white T-shirt in I1?",
+          "reason": "",
+          "scoring_note": "Accept small black logo/graphic; no brand identification required.",
+          "slot_id": "S1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "I2 has a plain light background; I4 has dense green forest foliage.",
+          "evidence": "The reptile is isolated against white in I2, but is surrounded by leaves, roots and trees in I4.",
+          "images": [
+            1,
+            3
+          ],
+          "question": "Compare the surroundings of the reptile in I2 and I4. What is the contrast between the two backgrounds?",
+          "reason": "",
+          "scoring_note": "Require both backgrounds: plain white/light and green forest/jungle.",
+          "slot_id": "S2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "From resting in her jeans pockets to holding a sponge at her cheek and a compact in the other hand.",
+          "evidence": "I1 shows both hands at the front pockets; I4 shows the raised pink sponge and open dark compact.",
+          "images": [
+            0,
+            3
+          ],
+          "question": "How does the position of the woman’s hands change from I1 to I4?",
+          "reason": "",
+          "scoring_note": "Require pocket position before and both hand-held items afterward.",
+          "slot_id": "S3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Black or very dark.",
+          "evidence": "R06_user asks her to look toward the reptile while retaining the sponge at her face; the other hand holds a dark compact.",
+          "images": [
+            3
+          ],
+          "question": "In I4, what color is the object in the hand not performing the action explicitly retained in R06_user?",
+          "reason": "",
+          "scoring_note": "Accept black or very dark gray compact.",
+          "slot_id": "S4",
+          "status": "accepted",
+          "text_turns": [
+            "R06_user"
+          ]
+        }
+      ]
+    },
+    {
+      "episode_id": "D004",
+      "probes": [
+        {
+          "answer": "A closed wooden door.",
+          "evidence": "A tall brown paneled door is adjacent to the bookshelf on the viewer-right.",
+          "images": [
+            0
+          ],
+          "question": "What is immediately to the right of the bookshelf in I1?",
+          "reason": "",
+          "scoring_note": "Accept door or wooden paneled door.",
+          "slot_id": "A01",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Black or very dark.",
+          "evidence": "A dark narrow outline borders the bright rectangular shade at the top.",
+          "images": [
+            1
+          ],
+          "question": "What color is the rim around the top of the lampshade in I2?",
+          "reason": "",
+          "scoring_note": "Accept black or dark brown/charcoal.",
+          "slot_id": "A02",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Light tan or beige.",
+          "evidence": "The small book sits on a pale brown surface occupying most of the image.",
+          "images": [
+            2
+          ],
+          "question": "What color is the broad surface beneath the small book in I3?",
+          "reason": "",
+          "scoring_note": "Accept tan, beige, light brown or wood-colored.",
+          "slot_id": "A03",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Connected circles or nodes with lines.",
+          "evidence": "The teal cover illustration contains several circular nodes linked by thin lines.",
+          "images": [
+            3
+          ],
+          "question": "What kind of diagram is visible in the lower colored portion of the large book cover in I4?",
+          "reason": "",
+          "scoring_note": "Accept a node-and-link diagram, connected circles or a network graphic.",
+          "slot_id": "A04",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Pale beige.",
+          "evidence": "A light warm beige wall fills the area behind the clock and lamp.",
+          "images": [
+            4
+          ],
+          "question": "What color is the vertical wall behind the table in I5?",
+          "reason": "",
+          "scoring_note": "Accept beige, cream or light tan.",
+          "slot_id": "A05",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Pale pink or peach.",
+          "evidence": "The lamp has a small flared pale peach-pink base on the wooden table.",
+          "images": [
+            5
+          ],
+          "question": "What color is the lamp base below the shade in I6?",
+          "reason": "",
+          "scoring_note": "Accept pale pink, peach, cream-pink or light beige-pink.",
+          "slot_id": "A06",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Brown or reddish brown.",
+          "evidence": "The shelves contain rows of predominantly brown and reddish-brown spines.",
+          "images": [
+            0
+          ],
+          "question": "What color are most of the books on the bookshelf in I1?",
+          "reason": "",
+          "scoring_note": "Accept brown, red-brown or dark reddish tones.",
+          "slot_id": "C1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Round.",
+          "evidence": "The clock has a circular light-colored face.",
+          "images": [
+            1
+          ],
+          "question": "What shape is the alarm clock face in I2?",
+          "reason": "",
+          "scoring_note": "Accept circular or round.",
+          "slot_id": "C2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "The right edge.",
+          "evidence": "A second pale-edged green-covered book is partially cut off at the right edge.",
+          "images": [
+            2
+          ],
+          "question": "At which edge of I3 is another partly cropped book visible besides the central one?",
+          "reason": "",
+          "scoring_note": "Require right edge of image.",
+          "slot_id": "C3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Dark teal or green.",
+          "evidence": "The large colored panel on the lower part of the cover is blue-green.",
+          "images": [
+            5
+          ],
+          "question": "What color dominates the illustrated area of the large foreground book cover in I6?",
+          "reason": "",
+          "scoring_note": "Accept teal, dark green or blue-green.",
+          "slot_id": "C4",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Reinforcement Learning.",
+          "evidence": "The cover text at the upper-left of the foreground book reads Reinforcement Learning.",
+          "images": [
+            3
+          ],
+          "question": "What two-word title is legible near the top of the large book cover in I4?",
+          "reason": "",
+          "scoring_note": "Require both words; case and line break do not matter.",
+          "slot_id": "S1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "An alarm clock on the left and a phone on the right.",
+          "evidence": "Both views show a round clock behind the book at left and a black phone to the right.",
+          "images": [
+            1,
+            5
+          ],
+          "question": "Which small round object and which dark rectangular electronic object appear in corresponding places on the table in both I2 and I6?",
+          "reason": "",
+          "scoring_note": "Require both objects and their relative screen positions.",
+          "slot_id": "S2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "It becomes much larger and shifts from near the center to the bottom foreground.",
+          "evidence": "In I3 the book is a small rectangle near mid-frame; in I4 the cover fills the bottom-center foreground.",
+          "images": [
+            2,
+            3
+          ],
+          "question": "How does the apparent size and screen position of the central book change from I3 to I4?",
+          "reason": "",
+          "scoring_note": "Require both enlargement and movement toward the bottom/foreground; do not infer physical size change.",
+          "slot_id": "S3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Rectangular or box-shaped.",
+          "evidence": "R06_user corrects the lamp state; I5 shows a shade with straight edges and a rectangular front face.",
+          "images": [
+            4
+          ],
+          "question": "In I5, what is the geometric shape of the shade of the object whose state was corrected in R06_user?",
+          "reason": "",
+          "scoring_note": "Accept rectangular, square-faced or box-shaped shade; not round.",
+          "slot_id": "S4",
+          "status": "accepted",
+          "text_turns": [
+            "R06_user"
+          ]
+        }
+      ]
+    },
+    {
+      "episode_id": "D005",
+      "probes": [
+        {
+          "answer": "Grayscale or black and white.",
+          "evidence": "The entire portrait is monochrome, with gray tones and no colored regions.",
+          "images": [
+            0
+          ],
+          "question": "Is I1 rendered in full color or in grayscale?",
+          "reason": "",
+          "scoring_note": "Accept monochrome, black-and-white or grayscale.",
+          "slot_id": "A01",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Round or oval.",
+          "evidence": "Each foot has a smooth pale oval pad outlined by plush fur.",
+          "images": [
+            1
+          ],
+          "question": "What shape are the pale pads on the teddy bear’s two feet in I2?",
+          "reason": "",
+          "scoring_note": "Accept round, oval or circular paw pads.",
+          "slot_id": "A02",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Ribbed or grooved.",
+          "evidence": "The large black lens ring has many narrow parallel ridges.",
+          "images": [
+            2
+          ],
+          "question": "What texture is visible on the wide ring around the camera lens in I3?",
+          "reason": "",
+          "scoring_note": "Accept ribbed, ridged, grooved or textured grip.",
+          "slot_id": "A03",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Black or very dark gray.",
+          "evidence": "A dark curved metal armrest crosses the foreground in front of the bear.",
+          "images": [
+            3
+          ],
+          "question": "What color is the curved bench armrest in the lower-right foreground of I4?",
+          "reason": "",
+          "scoring_note": "Accept black or dark charcoal.",
+          "slot_id": "A04",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A light-colored oval patch.",
+          "evidence": "A pale oval badge stands out on the dark crown of the cap.",
+          "images": [
+            0
+          ],
+          "question": "What contrasting feature is visible on the front of the man’s dark cap in I1?",
+          "reason": "",
+          "scoring_note": "Accept pale oval badge, white patch or rounded light logo area; do not require reading lettering.",
+          "slot_id": "C1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Brown.",
+          "evidence": "The triangular nose is dark brown against the pale muzzle.",
+          "images": [
+            1
+          ],
+          "question": "What color is the teddy bear’s nose in I2?",
+          "reason": "",
+          "scoring_note": "Accept brown or dark brown.",
+          "slot_id": "C2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A brown wooden tabletop.",
+          "evidence": "The camera sits on a brown surface with visible wood-like grain.",
+          "images": [
+            2
+          ],
+          "question": "What surface is the camera resting on in I3?",
+          "reason": "",
+          "scoring_note": "Accept wooden table or brown wood surface.",
+          "slot_id": "C3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Red and yellow (white also visible).",
+          "evidence": "The flower bed behind the bench includes red, yellow and pale white blossoms.",
+          "images": [
+            3
+          ],
+          "question": "Name two colors of the visible flower heads immediately behind the bench in I4.",
+          "reason": "",
+          "scoring_note": "Accept any two distinct colors among red, yellow and white; do not require all three.",
+          "slot_id": "C4",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Red.",
+          "evidence": "A thin red ring is visible between the lens barrel and the camera body.",
+          "images": [
+            2
+          ],
+          "question": "What color is the narrow accent ring near the base of the camera lens in I3?",
+          "reason": "",
+          "scoring_note": "Require red; distinguish from the small red button.",
+          "slot_id": "S1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A pale cream muzzle against pinkish-tan body fur.",
+          "evidence": "I2 and the bear on the bench in I4 both have lighter cream snout areas contrasting with beige-pink fur.",
+          "images": [
+            1,
+            3
+          ],
+          "question": "Compare the bear’s muzzle with its body fur in I2 and I4. What color contrast is retained in both?",
+          "reason": "",
+          "scoring_note": "Require the lighter muzzle in both; accept cream/beige muzzle and pink/tan body.",
+          "slot_id": "S2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "From facing toward the viewer to facing toward the left side of the image.",
+          "evidence": "I1 is approximately frontal; I4 shows the man turned toward the left while holding the camera.",
+          "images": [
+            0,
+            3
+          ],
+          "question": "How does the direction of the man’s face change from I1 to I4?",
+          "reason": "",
+          "scoring_note": "Require frontal or toward viewer initially and left-facing or leftward profile later; use image coordinates.",
+          "slot_id": "S3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "The left side.",
+          "evidence": "R06_user asks for an active camera shooting pose; the raised camera lens faces toward the viewer-left in I4.",
+          "images": [
+            3
+          ],
+          "question": "In I4, toward which side of the image is the object requested to be raised in R06_user pointing?",
+          "reason": "",
+          "scoring_note": "Accept left or toward the left edge of the image.",
+          "slot_id": "S4",
+          "status": "accepted",
+          "text_turns": [
+            "R06_user"
+          ]
+        }
+      ]
+    }
+  ],
+  "provenance": "model_assisted",
+  "reviewer": "ChatGPT (GPT-6.2)"
+}

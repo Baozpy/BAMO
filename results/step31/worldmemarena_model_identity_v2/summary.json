@@ -1,0 +1,73 @@
+{
+  "candidate_checkpoints": 82,
+  "candidate_components": 52,
+  "cohort_selected": 0,
+  "context_diagnostic_calls_authorized": 0,
+  "context_fit_audited": false,
+  "design_manifest_sha256": "1f0c341351e7eb6b33b47c9a88cad276e90e09b2ccfb4a422c1ed41b4fe8a445",
+  "eligibility_manifest_sha256": "2dcbcb3d7d619e1374c1f04d8adfe8af64f273e5701b549af65ce096f708c29c",
+  "model_calls": 0,
+  "models": [
+    {
+      "architecture": "qwen35",
+      "capabilities": [
+        "completion",
+        "vision",
+        "tools",
+        "thinking"
+      ],
+      "context_metadata_key": "qwen35.context_length",
+      "declared_context_length": 262144,
+      "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+      "family": "qwen35",
+      "metadata_response_sha256": "202522d4ee3d5e60b4acdb8c423031fa1c621d785f0ee54973d5023a505dbfe8",
+      "model_format": "gguf",
+      "parameter_size": "27.8B",
+      "parameters_sha256": "ca0b0a53ea0ebb617fd0c6d8d2b69bf4b2c65fb8a1af62c7ed69507993cf3ca7",
+      "parser": "qwen3.5",
+      "quantization_level": "Q4_K_M",
+      "renderer": "qwen3.5",
+      "size_bytes": 17420432728,
+      "tag": "qwen3.5:27b",
+      "template_sha256": "b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+      "template_source": "renderer_parser"
+    },
+    {
+      "architecture": "gemma4_unified",
+      "capabilities": [
+        "completion",
+        "vision",
+        "audio",
+        "tools",
+        "thinking"
+      ],
+      "context_metadata_key": "gemma4_unified.context_length",
+      "declared_context_length": 262144,
+      "digest": "c7597fc90b86aff6965317f37dd5465402284e26382d9b4bf2dfe3ef1491f4b6",
+      "family": "gemma4_unified",
+      "metadata_response_sha256": "ac901838c2fcdad17a41acf7e48cd13ab28573e2d79bb332aad00ac644bbefde",
+      "model_format": "safetensors",
+      "parameter_size": "12.4B",
+      "parameters_sha256": "0eb81d97ee4ac6d2079269b992cc5ef2ce333d7bdb652579d3c8388178ce2fb7",
+      "parser": "gemma4",
+      "quantization_level": "nvfp4",
+      "renderer": "gemma4-large",
+      "size_bytes": 7714091504,
+      "tag": "gemma4:12b",
+      "template_sha256": "b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+      "template_source": "renderer_parser"
+    }
+  ],
+  "num_ctx_requested": 32768,
+  "num_predict_scored": 512,
+  "ollama_version": "0.40.18",
+  "protocol_sha256": "310f5ad7a42907c185c00bc434b3bc55a0d217f2c2e3c823e6153aa074b88442",
+  "qa_text_fields_accessed": 0,
+  "reward_calls_authorized": 0,
+  "scope": "Local Ollama metadata only. No actual image input or inference. Separate diagnostic authorization required.",
+  "script_sha256": "d94960482d26b8c84f1c45ddfe124beea88ffcb627d172371bf81308affdd55e",
+  "secondary_selection": "Gemma 4 12B selected under original different-family candidate rule before diagnostic or reward inference; family and vision metadata checked locally; actual rendering and context fit not established.",
+  "seed": 2026,
+  "status": "worldmemarena_model_identity_locked_context_diagnostics_pending",
+  "temperature": 0
+}

@@ -1,0 +1,69 @@
+{
+  "batch": 3,
+  "independent_review": false,
+  "packet_sha256": "a41618ec39ae52f76a8cfac53d222bd6d7946a4013bf781badfaf04743d1d29d",
+  "protocol": "bamo-step28-official-qa-v1",
+  "reviewer": "ChatGPT semantic review (same model-assisted annotation and review workflow)",
+  "rows": [
+    {
+      "answer_sha256": "4167963dcaa8501bf1c29775d6a51dcfe3baceeb6828b4aed9db83474c9ba84c",
+      "item_id": "d9be642a61f7e293dfdfc90129347cbbc8b041d18bed8d0d8f9a2c5c9058eb07",
+      "reason": "Ballet flats or ballet slippers identifies ballet footwear, matching the general reference category.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "7ac9b0ad6cb250efe89d3e76e8bed99ace2973635961ffaa81484e05fb9f4816",
+      "item_id": "de41d7a96804fbeaa390ec95a8add96a059f8c91a6da79fc4866782cca9fa6f7",
+      "reason": "Identifies the seaside building as a lighthouse.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "209fb623421bbadb17d169b25b4100b4deadd14812450e816ba806ef8b7c2d2d",
+      "item_id": "e206bffc4faf5b3175d6133a0451f0c084fa889fab40fbfe46f08e266d848cd4",
+      "reason": "Explicitly states insufficient evidence and does not identify a drum kit.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "aa12284303275660f0e55238e3364e9b3631dab23f04c5a2ddeb845b7999581c",
+      "item_id": "e6103669a15afed3fe15120016cd3217e4c1447af1ca154e66dc42c76273f73f",
+      "reason": "All three reported figures differ from the official reference.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "4fe57902084332bf0f6e67057c666bb3300bdaa4cd0764323d1d75f886fba704",
+      "item_id": "e833e541a9a10168641d4b42dea9c44237e9412fb92fdfa2159dd1c6a7f004e3",
+      "reason": "Identifies the seaside building as a lighthouse.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "a89a5a9a72e80aa883dab689ebe0b11345660875f69024e5c0ecb228691aa339",
+      "item_id": "ec285390888d5cef56d21ca39c27ffa25181eede19211f06d1685e3d0b157044",
+      "reason": "Clearly states that the umbrellas are open.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "182f0554fb65f319be2e6ddbf135c2d3db6ee7060735fd0296f232b07d6444e0",
+      "item_id": "efe883371179355aff45b892a77572a3a1b3b56957e538656919d38d621e9369",
+      "reason": "Provides an approximate May 9–15 range, not the specific date May 9, 2024.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "3b57dce40fed6d71259e06352c093fbaf98d322eb74d2bb9fd8df74c8426f334",
+      "item_id": "efff75f0938a4d83ec442b1fac486d2a9b320e1d426dbd860209d1a277b80cee",
+      "reason": "Restates the clothing preference but does not identify Image B or select a concrete casual outfit from the options.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "662f82a4acbede6b7e6c4c498d7e3d8a847e8dfededdf2a9ff445e2846b3beab",
+      "item_id": "f73f893c14e37edc89bb2b4cfc562603b3f8c8bfc9aa8a4e3cf4e78fcb4b4e11",
+      "reason": "Explicitly describes the bicycle frame as light pastel blue; the basket is not requested.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "403d984dd7fea2aae6ac3c05ea65c2bef520ae86c4db0d169ff5dde24152abf8",
+      "item_id": "f9b35745ef28d94dec355e13c105635cfad81d04bd37e9dbaf29533292c868ee",
+      "reason": "Identifies the instrument as a drum set, equivalent to drum kit.",
+      "verdict": "yes"
+    }
+  ]
+}

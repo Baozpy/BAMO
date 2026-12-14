@@ -1,0 +1,8 @@
+phase,model,attempts,wall_seconds_sum,wall_seconds_recorded,prompt_eval_count_sum,prompt_eval_count_recorded,prompt_eval_cached_count_sum,prompt_eval_cached_count_recorded,eval_count_sum,eval_count_recorded
+generation,gemma4:12b,133,1935.686658,133,420004,133,2292,133,8550,133
+generation,qwen3.5:27b,335,20117.559679,335,924536,335,0,335,71680,335
+primary_judge,mistral-small3.2:24b,434,4896.052173,434,217899,434,103195,434,26697,434
+second_judge,qwen3.8:27b,434,3214.701264,434,217672,433,101999,433,32152,433
+support_generation,gemma4:12b,594,6091.004097,594,1767475,594,117476,594,14126,594
+support_generation,qwen3.5:27b,1346,50631.414786,1345,3549094,1342,288166,1342,120918,1342
+support_judge,mistral-small3.2:24b,1921,13581.621654,1921,673827,1921,456724,1921,84361,1921

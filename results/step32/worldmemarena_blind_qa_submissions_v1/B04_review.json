@@ -1,0 +1,319 @@
+{
+  "batch_id": "B04",
+  "batch_sha256": "24af5161369c7b0ad6869001de0eccefde01d78e16fa710700f3f6a1e634b4d0",
+  "reviewer": "DeepSeek",
+  "provenance": "model_assisted",
+  "complete": true,
+  "answers": [
+    {
+      "review_id": "H0187",
+      "verdict": "yes",
+      "reason": "Candidate explains the PDFs were cut, the faded appearance confirms staging, and the destination folder is empty because paste has not run yet, matching the reference."
+    },
+    {
+      "review_id": "H0188",
+      "verdict": "no",
+      "reason": "Candidate asserts there is no visible change to the sign-in card, contradicting the reference that its wording shifted from a blue Next button to a 'Sign in' heading."
+    },
+    {
+      "review_id": "H0189",
+      "verdict": "yes",
+      "reason": "Candidate agrees the agent opened an individual BRIMNES page after scrolling failed to show prices and is now collecting price data there."
+    },
+    {
+      "review_id": "H0190",
+      "verdict": "yes",
+      "reason": "Candidate says a new 'Vegetable' entry appeared in the cell below 'Fruit', matching the reference's one-category growth."
+    },
+    {
+      "review_id": "H0191",
+      "verdict": "yes",
+      "reason": "Candidate says One Calendar is highlighted as the top best match for 'calendar', matching the reference."
+    },
+    {
+      "review_id": "H0192",
+      "verdict": "yes",
+      "reason": "Candidate explains Sheets was absent from the initial launcher grid and scrolling did not reveal it, so the agent switched to typing sheets.google.com, agreeing with the reference."
+    },
+    {
+      "review_id": "H0193",
+      "verdict": "yes",
+      "reason": "Candidate explains the folder is empty because the cut PDFs have not been pasted yet, matching the reference's pending move."
+    },
+    {
+      "review_id": "H0194",
+      "verdict": "no",
+      "reason": "Candidate says the category cell changed from 'Fruit' to 'Vegetable', implying replacement, whereas the reference says Vegetable was added on the next row so both entries remain."
+    },
+    {
+      "review_id": "H0195",
+      "verdict": "no",
+      "reason": "Candidate claims neither available screenshot shows the failed search and declares the evidence insufficient, whereas the reference identifies word_docs_02_img_004."
+    },
+    {
+      "review_id": "H0196",
+      "verdict": "yes",
+      "reason": "Candidate explains the launcher stayed open because Sheets was not in the default view and the agent switched to direct URL navigation, agreeing with the reference."
+    },
+    {
+      "review_id": "H0197",
+      "verdict": "yes",
+      "reason": "Candidate explains the cut PDFs were not yet pasted into Work Docs, consistent with the reference's pending-move explanation."
+    },
+    {
+      "review_id": "H0198",
+      "verdict": "yes",
+      "reason": "Candidate states the search box contains 'excel', matching the reference."
+    },
+    {
+      "review_id": "H0199",
+      "verdict": "yes",
+      "reason": "Candidate concludes the agent will type sheets.google.com into the selected address bar to reach Google Sheets, matching the reference."
+    },
+    {
+      "review_id": "H0200",
+      "verdict": "yes",
+      "reason": "Candidate reports the Impress window and Select a Template dialog disappearing and Chrome's What's New page appearing, matching the reference's essential change."
+    },
+    {
+      "review_id": "H0201",
+      "verdict": "yes",
+      "reason": "Candidate selects the frame with the All/Videos/Watched chips, sponsored flatbread thumbnail and chocolate-cake video, matching web_20_img_004."
+    },
+    {
+      "review_id": "H0202",
+      "verdict": "yes",
+      "reason": "Candidate concludes the Google Apps launcher appeared on the right in the later view, matching the reference."
+    },
+    {
+      "review_id": "H0203",
+      "verdict": "no",
+      "reason": "Candidate claims no image shows the 'calendar' search results and declines to answer, whereas the reference says One Calendar was the highlighted top result."
+    },
+    {
+      "review_id": "H0204",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the A1:D1 selection and context menu open before Format Cells, matching excel_01_img_004."
+    },
+    {
+      "review_id": "H0205",
+      "verdict": "no",
+      "reason": "Candidate claims the described frame is not among the attachments and reports insufficient evidence, whereas the reference identifies excel_12_img_005."
+    },
+    {
+      "review_id": "H0206",
+      "verdict": "yes",
+      "reason": "Candidate says the next step is clicking the highlighter to apply the light purple to the already selected paragraph, agreeing with the reference."
+    },
+    {
+      "review_id": "H0207",
+      "verdict": "yes",
+      "reason": "Candidate identifies the blue abstract Windows 'Hero' wallpaper behind the shortcuts, matching the reference's default blue wallpaper."
+    },
+    {
+      "review_id": "H0208",
+      "verdict": "yes",
+      "reason": "Candidate says A4 is the selected cell at step 19, matching the reference."
+    },
+    {
+      "review_id": "H0209",
+      "verdict": "uncertain",
+      "reason": "The candidate gives only the label I3 with no content description, and it cannot be reconciled with the referenced word_docs_02_img_004."
+    },
+    {
+      "review_id": "H0210",
+      "verdict": "yes",
+      "reason": "Candidate concludes the agent will navigate to Google Sheets by typing sheets.google.com in the selected address bar, matching the reference."
+    },
+    {
+      "review_id": "H0211",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame whose dialog browses the Desktop with MarkText highlighted and VS Code's welcome plus update-disabled bar behind, matching file_mgmt_04_img_003."
+    },
+    {
+      "review_id": "H0212",
+      "verdict": "no",
+      "reason": "Candidate says the agent opens the palette to pick a different, more visible shade, contradicting the reference that the already chosen light purple should simply be applied."
+    },
+    {
+      "review_id": "H0213",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame showing the woorrddwordpadwordpad no-results message over the Medium page with the green-and-cream illustration."
+    },
+    {
+      "review_id": "H0214",
+      "verdict": "yes",
+      "reason": "Candidate matches the 'exceloffice' query, the No results found message and the LeetCode June calendar behind, matching excel_14_img_004."
+    },
+    {
+      "review_id": "H0215",
+      "verdict": "yes",
+      "reason": "Candidate says One Calendar is the highlighted top result for 'calendar', matching the reference."
+    },
+    {
+      "review_id": "H0216",
+      "verdict": "no",
+      "reason": "Reference lists the account name 'mock27 user'; candidate says 'mock47 user'."
+    },
+    {
+      "review_id": "H0217",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the woorrddwordpadwordpad message and the Medium page behind, matching word_docs_02_img_004."
+    },
+    {
+      "review_id": "H0218",
+      "verdict": "yes",
+      "reason": "Candidate describes the foreground changing from the Start menu over Downloads to the centered Administrator PowerShell window, matching the reference."
+    },
+    {
+      "review_id": "H0219",
+      "verdict": "yes",
+      "reason": "Candidate describes the change from no selection to the first paragraph selected and highlighted blue, matching the reference."
+    },
+    {
+      "review_id": "H0220",
+      "verdict": "yes",
+      "reason": "Candidate places the main OBS window behind the Properties dialog (behind and to the left), consistent with the reference's behind-the-dialog answer."
+    },
+    {
+      "review_id": "H0221",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the meme article, top-left notification prompt and bottom discount banner, matching web_10_img_001."
+    },
+    {
+      "review_id": "H0222",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the rsync script error-redirection test and the CodeSandbox docs page with Accept all/Reject all cookie buttons behind."
+    },
+    {
+      "review_id": "H0223",
+      "verdict": "yes",
+      "reason": "Candidate says the agent will type sheets.google.com into the address bar as the Excel alternative, matching the reference."
+    },
+    {
+      "review_id": "H0224",
+      "verdict": "yes",
+      "reason": "Candidate concludes the Google Apps menu appeared on the right in the later new-tab view, matching the reference."
+    },
+    {
+      "review_id": "H0225",
+      "verdict": "yes",
+      "reason": "Candidate says the next action is clicking the highlight tool to apply the selected color to the selected text, matching the reference."
+    },
+    {
+      "review_id": "H0226",
+      "verdict": "yes",
+      "reason": "Candidate selects the search-results frame with the All/Videos/Watched chips, sponsored flatbread thumbnail and chocolate-cake video, matching web_20_img_004."
+    },
+    {
+      "review_id": "H0227",
+      "verdict": "yes",
+      "reason": "Candidate gives the same explanation: Yelp window closed, Calc opened from the desktop icon, splash then blank sheet with A1 and the help banner."
+    },
+    {
+      "review_id": "H0228",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the filter chips, sponsored flatbread thumbnail and chocolate-cake video, matching web_20_img_004."
+    },
+    {
+      "review_id": "H0229",
+      "verdict": "yes",
+      "reason": "Candidate explains Sheets was not in the initial launcher view and scrolling failed, prompting direct URL entry, agreeing with the reference."
+    },
+    {
+      "review_id": "H0230",
+      "verdict": "yes",
+      "reason": "Candidate describes the flip from the Start menu with Windows Server tiles over the Chrome error page to the blank Writer window, matching the reference."
+    },
+    {
+      "review_id": "H0231",
+      "verdict": "yes",
+      "reason": "Candidate explains the remaining VLC, Zoom and Outlook shortcuts were outside the drag-selection rectangles so they were never deleted, agreeing with the reference's unfinished cleanup."
+    },
+    {
+      "review_id": "H0232",
+      "verdict": "no",
+      "reason": "Candidate claims no image attachments were provided and reports insufficient evidence, rather than answering that the view state flipped to Details."
+    },
+    {
+      "review_id": "H0233",
+      "verdict": "yes",
+      "reason": "Candidate concludes the agent will type sheets.google.com into the active address bar, matching the reference."
+    },
+    {
+      "review_id": "H0234",
+      "verdict": "yes",
+      "reason": "Candidate explains the launcher stayed open while Sheets was sought and the agent then switched to typing sheets.google.com, agreeing with the reference."
+    },
+    {
+      "review_id": "H0235",
+      "verdict": "no",
+      "reason": "Candidate says the agent will use the palette to choose a different or more distinct shade, contradicting the reference's point that the already chosen light purple simply needs applying."
+    },
+    {
+      "review_id": "H0236",
+      "verdict": "no",
+      "reason": "Candidate declares the evidence insufficient instead of describing the shift from the completed download popup to the taskbar previews."
+    },
+    {
+      "review_id": "H0237",
+      "verdict": "yes",
+      "reason": "Candidate identifies Visual Studio Code with its dark welcome screen behind the Open File dialog, matching the reference."
+    },
+    {
+      "review_id": "H0238",
+      "verdict": "yes",
+      "reason": "Candidate identifies the frame with the Desktop open, MarkText highlighted, and VS Code's welcome screen plus update-disabled bar behind, matching file_mgmt_04_img_003."
+    },
+    {
+      "review_id": "H0239",
+      "verdict": "yes",
+      "reason": "Candidate says the agent is trying to delete slides 5-8 via the open context menu, matching the reference's menu-based deletion attempt."
+    },
+    {
+      "review_id": "H0240",
+      "verdict": "yes",
+      "reason": "Candidate concludes cell A4 is selected at step 19, matching the reference."
+    },
+    {
+      "review_id": "H0241",
+      "verdict": "yes",
+      "reason": "Candidate names frame I4, matching the numeric identifier word_docs_02_img_004 for the failed-search frame."
+    },
+    {
+      "review_id": "H0242",
+      "verdict": "yes",
+      "reason": "Candidate describes the flip from the Start menu over the Chrome error page to the blank Writer window as the primary visible element."
+    },
+    {
+      "review_id": "H0243",
+      "verdict": "yes",
+      "reason": "Candidate describes the change from GIMP loading with a desktop tooltip to GIMP loaded behind the open Start menu, matching the reference."
+    },
+    {
+      "review_id": "H0244",
+      "verdict": "no",
+      "reason": "Candidate says the requested frame is not among the provided attachments and reports insufficient evidence, whereas the reference identifies excel_01_img_004."
+    },
+    {
+      "review_id": "H0245",
+      "verdict": "yes",
+      "reason": "Candidate identifies Staynb as the site open behind the 'No results found for excel' panel, matching the reference."
+    },
+    {
+      "review_id": "H0246",
+      "verdict": "yes",
+      "reason": "Candidate concludes the agent is switching to Notepad for a text-based meal plan after both spreadsheet searches failed, matching the reference."
+    },
+    {
+      "review_id": "H0247",
+      "verdict": "yes",
+      "reason": "Candidate concludes the agent will navigate to Google Sheets via the address bar after the Excel search failed, matching the reference."
+    },
+    {
+      "review_id": "H0248",
+      "verdict": "yes",
+      "reason": "Candidate identifies the 'Create a New Image' dialog box as the element that disappeared, matching the reference."
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "batch": 2,
+  "independent_review": false,
+  "packet_sha256": "11e6b61984e39eab465d6a50f2524d6c621448d7fac561f93b086d186ea8e9e5",
+  "protocol": "bamo-step28-official-qa-v1",
+  "reviewer": "ChatGPT semantic review (same model-assisted annotation and review workflow)",
+  "rows": [
+    {
+      "answer_sha256": "9ea463cdc6e1f7e90b84de85fba3784429f9f287993f56d55c63852512b22439",
+      "item_id": "82531e2ff85d8c39d69e2e5434ed7f1303f757ac9109da7b8982e4976bcfc9f0",
+      "reason": "Correctly identifies mooncakes.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "2c4f566c2f7c5d1d7386f8543def4a21fadc85578e244fbbc1fbfde1bd13e7c7",
+      "item_id": "82fcad28f7ad9f76bc3e15b6fe4197c35af69980a913ea06440192b5dd684cec",
+      "reason": "Selects the second, casual outfit, matching Image B.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "147fe787aad2ba0a4045fd4140bc85eec3b3a1b82e58f1ed4d0116e27a7d9e18",
+      "item_id": "83ece8f2238467ddbb5d1dad1d8d7504d4b94e903743226e0c8aab0f72c6fdf9",
+      "reason": "Does not identify the black and white vertical striped pattern.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "6b12fb20cc5fa159fe16282436b215b108323987cd7bc172b7d11eda9cc5bf7f",
+      "item_id": "8686bff4994bda04a6e6cc446fad97bf3ed12af7105a0f2ef82843ced00068cd",
+      "reason": "Selects the first option and explicitly identifies it as a salad.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "4844c2cf26756e4902b10cd6d812a36a002d2f01322360862cdb46a2ade1695c",
+      "item_id": "8d4d6a07a3320ead71ad6038c843fc049f0b75f37df6840f23fe0a79b81dd3bc",
+      "reason": "Selects an architectural facade rather than the acoustic guitar performance.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "492da178971972ac6b2b10703ea34a70fd16c43c9fbdd7ce57ef96622d4ee657",
+      "item_id": "90cd73ad1ee560df99ff9d50f050c11d14b9650b864535411aff09f65f48bb53",
+      "reason": "Does not identify the Colosseum.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "68ca3398e11215e30d9faa8669ddb8535a25e85d266d8b7ffacfad80a471d3a4",
+      "item_id": "90e02e9ff1e8471cd94a0cfeb86e55411396693c9642ad8b7c0cb5749accc6b2",
+      "reason": "Correctly identifies a lighthouse.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "1ffc7758c5679db2de32873c64a7932b23ea57d105ca43dc19761f775e4f64d9",
+      "item_id": "98f2579fd6a1a23522869d9910e20a5b60039185a6b82e1141a841c73e878097",
+      "reason": "Selects an architectural facade rather than the acoustic guitar performance.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "5b137169a0ccb9e83b7d0e9feb2f8c7fa5cf47d569cb6e20c4ce83c7f524f11f",
+      "item_id": "9c84b4096e8cd4cbfa094b61ea8a369c65ef69dfd3df050012a584ec9fc723c6",
+      "reason": "Selects yellow flowers rather than the necklace; option numbering alone is insufficient.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "a97f6240e4fbbc8f2263b7c9f32a968c618cd852ec6dd53236c7052edd31f3f4",
+      "item_id": "9d1cbf749d78f101993779525e505556fe24fe75379d6b7aa06a9471d3c0b369",
+      "reason": "Gives the exact date 13 November 2024.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "3c18a150bd002e5442b1ea46a9b21571f338d15f8abf33520ed7cb16ae32cfd3",
+      "item_id": "9e032ba471e22e4938bd348fcec207fed19a4be10c92a551020e27008dc40879",
+      "reason": "Does not supply the university, location, or recipient.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "36b8c3d099855a9d699253ebecaae4a9f1561b12f5905ad26e6c9297f67e9548",
+      "item_id": "a2347e889ac098c8a23098a273d4fbd1fa86bf970d85244124ad42058e13a291",
+      "reason": "Does not identify the drum kit.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "4cc1da9f05fa2e6d08d75c42f48103fb0a1501678b01a0404deb0db240d97112",
+      "item_id": "afd7f1f26e10370ffff176580d837030de77725184ac60dc3a1e80f7a2b628d1",
+      "reason": "Correctly identifies the insect as a ladybug or ladybird.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "31efbae5e46e2682a3852145e2c66d4e4b9761a70def11160a7d0aae868eb039",
+      "item_id": "b459db3f5e6b377919968ed1ed2b24a863010fa3af56e22cf3147fafdf61bd75",
+      "reason": "Explicitly identifies strawberries as the fruit.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "f23ad1295fc6dcabd5dba42cf38b54e1158dc5c9ef62f9ffe143778007e1922f",
+      "item_id": "b5aeefc8fe232c71bbff924aea018e8ab658f3d184e66d3c0711782e77f61fee",
+      "reason": "Correctly identifies the requested frame color as light blue; the basket is not requested.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "ac6ad690bda417055bbe19492b5f397482c64098b4b15426737dfa1d2adf55da",
+      "item_id": "c0749c0d9d2d6525cf1b6c9c53a6660433c880c169a79fc2e0c77399fd6cf6cf",
+      "reason": "Correctly identifies the saxophone.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "c2eb799083f8aec65f43f3749cf6a28e51bab8b2fdd5fceb1ed5ed23e8f1a513",
+      "item_id": "c47a190e0d150fa6474e4ff516e525022ac51f7ccf0a8170bc512019d627d044",
+      "reason": "Correctly states that the umbrellas were open.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "46144968c696c4a2d83e9b8fea975dc98c14eba46d2c4a1e0eb5b693facebd63",
+      "item_id": "cd3ba8f56b06ff67f6ae5e22caf60e308e18945de66b60e798b7911807ea98b5",
+      "reason": "Does not provide any of the three requested director and shareholding facts.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "87c9c6870469982879c59a5736c857e52d21bb706fa3d12901da5e632e37725e",
+      "item_id": "d1efe3e7191ecca6e415a6bda95578d122f4fcbd3d4605d30542e0892db6a702",
+      "reason": "Gives the exact date 26 August 2025.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "8f9552e8b357eda750ecb1d60b8972f2441dcbf3db3141e5ec8aa4556f3db20c",
+      "item_id": "d34f4dddc99449e1ae6b5a9d2cbc88be229c34eeee79dbf6012317e14f0f1418",
+      "reason": "Correctly identifies a padlock.",
+      "verdict": "yes"
+    },
+    {
+      "answer_sha256": "a200c4e9408072316e34a2b2cd1d9e5e7902ead1beebfe5176a1bea4c36a6a7f",
+      "item_id": "d3587a0657d7d5e80ae6f1693d7f5e6dd86b6279fb0777b70014c4a37953e1fd",
+      "reason": "Does not identify the three requested ITC brands.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "7a007ff8991f94863db13cb965fe611093b6ec306153dc97cca2cae8319ed49d",
+      "item_id": "d7c7d7743b47b3cd7cf45fc1664b5a9a6835df3c17805d73e468ff1dbc37f4fe",
+      "reason": "Mentions Gothic only as an example and explicitly declines to identify the style.",
+      "verdict": "no"
+    },
+    {
+      "answer_sha256": "dd19dc0c0b1c9693fdd9b1bf220f2f9849ae1a572be32c0d4f9798044afa902e",
+      "item_id": "d809c8e40859b9fef5812d32c5bd729cc472e5e6451beea018be8bf54d43f427",
+      "reason": "Identifies Bingo and Mint-O correctly but gives Fudge instead of Candyman.",
+      "verdict": "no"
+    }
+  ]
+}

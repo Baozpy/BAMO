@@ -1,0 +1,846 @@
+{
+  "batch_id": "B02",
+  "batch_sha256": "eb986f3882b85712014eeffad6a488c3ccecba14eff55e6de15b79781b9324bf",
+  "episodes": [
+    {
+      "episode_id": "D006",
+      "probes": [
+        {
+          "answer": "It is tied in a knot.",
+          "evidence": "Two ends of the yellow fabric are tied together at the front waist.",
+          "images": [
+            0
+          ],
+          "question": "How is the lower front of the woman’s top fastened in I1?",
+          "reason": "",
+          "scoring_note": "Accept a front knot or tie at the waist.",
+          "slot_id": "A01",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Dark gray.",
+          "evidence": "The front is a dark metallic gray panel surrounded by a light housing.",
+          "images": [
+            1
+          ],
+          "question": "What color is the large front panel of the appliance in I2?",
+          "reason": "",
+          "scoring_note": "Accept charcoal, dark gray or dark metallic gray.",
+          "slot_id": "A02",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Horizontally around its middle.",
+          "evidence": "A dark seam separates the domed top from the lower shell.",
+          "images": [
+            2
+          ],
+          "question": "Where does the main seam run on the small device in I3?",
+          "reason": "",
+          "scoring_note": "Require a horizontal seam around the middle or between the two halves.",
+          "slot_id": "A03",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A knife.",
+          "evidence": "A knife lies diagonally on the board beside the pale food pieces.",
+          "images": [
+            3
+          ],
+          "question": "What cutting utensil lies on the wooden board in I4?",
+          "reason": "",
+          "scoring_note": "Accept kitchen knife.",
+          "slot_id": "A04",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A short bob with bangs.",
+          "evidence": "Hair ends around her chin and a fringe crosses her forehead.",
+          "images": [
+            0
+          ],
+          "question": "What hairstyle does the woman have in I1?",
+          "reason": "",
+          "scoring_note": "Require short bob and bangs/fringe.",
+          "slot_id": "C1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "On the rear part of the top surface.",
+          "evidence": "The light top has a perforated patch behind the black control panel.",
+          "images": [
+            1
+          ],
+          "question": "Where is the perforated ventilation grille on the appliance in I2?",
+          "reason": "",
+          "scoring_note": "Accept on top behind the control panel.",
+          "slot_id": "C2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A rounded square.",
+          "evidence": "A dark square with rounded corners is visible low on the front shell.",
+          "images": [
+            2
+          ],
+          "question": "What shape is the small dark feature on the front of the device in I3?",
+          "reason": "",
+          "scoring_note": "Accept square or rounded-square button/mark; do not require its function.",
+          "slot_id": "C3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "White rectangular tiles.",
+          "evidence": "The backsplash behind the appliance consists of pale rectangular tiles in rows.",
+          "images": [
+            3
+          ],
+          "question": "What wall surface is visible behind the countertop on the right in I4?",
+          "reason": "",
+          "scoring_note": "Accept white subway tiles or a white rectangular tiled backsplash.",
+          "slot_id": "C4",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Three.",
+          "evidence": "Three distinct outlined oval controls are visible along the front edge of the top surface.",
+          "images": [
+            1
+          ],
+          "question": "How many separate oval controls are arranged on the light strip immediately in front of the black display in I2?",
+          "reason": "",
+          "scoring_note": "Require three; do not count icons inside the black display.",
+          "slot_id": "S1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "I2 is box-shaped; I3 is flattened and rounded.",
+          "evidence": "I2 has upright sides and rounded rectangular corners, while I3 has a low domed shell with a curved perimeter.",
+          "images": [
+            1,
+            2
+          ],
+          "question": "How do the main body shapes of the devices in I2 and I3 differ?",
+          "reason": "",
+          "scoring_note": "Require correct assignment of both shapes.",
+          "slot_id": "S2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "From her trouser pocket to resting on the cutting board.",
+          "evidence": "In I1 the hand is tucked into the white trousers pocket; in I4 that hand rests at the board edge.",
+          "images": [
+            0,
+            3
+          ],
+          "question": "How does the position of the hand on the image-right side of the woman change from I1 to I4?",
+          "reason": "",
+          "scoring_note": "Require both the pocket and the board or counter edge in chronological order.",
+          "slot_id": "S3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A smartphone.",
+          "evidence": "The specified tracker is the white rounded object in the foreground. A dark rectangular phone lies just behind it toward the appliance.",
+          "images": [
+            3
+          ],
+          "question": "In I4, what flat rectangular object lies immediately behind and to the right of the device that R03_user says must remain separate from the keys?",
+          "reason": "",
+          "scoring_note": "Accept phone or smartphone; not the keys or appliance.",
+          "slot_id": "S4",
+          "status": "accepted",
+          "text_turns": [
+            "R03_user"
+          ]
+        }
+      ]
+    },
+    {
+      "episode_id": "D007",
+      "probes": [
+        {
+          "answer": "White foam.",
+          "evidence": "A thick pale foam layer sits above the amber liquid in the glass.",
+          "images": [
+            0
+          ],
+          "question": "What is visible on top of the drink in the glass in I1?",
+          "reason": "",
+          "scoring_note": "Accept white foam or froth.",
+          "slot_id": "A01",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Both are upright.",
+          "evidence": "Two pointed ears stand erect above the dog’s head.",
+          "images": [
+            1
+          ],
+          "question": "How are the dog’s ears positioned in I2?",
+          "reason": "",
+          "scoring_note": "Accept upright, erect or pointed up.",
+          "slot_id": "A02",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Light tan.",
+          "evidence": "The circular top is pale natural wood, contrasting with its darker brown body.",
+          "images": [
+            2
+          ],
+          "question": "What color is the flat top surface of the wooden object in I3?",
+          "reason": "",
+          "scoring_note": "Accept light brown, beige or pale wood.",
+          "slot_id": "A03",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Pink or magenta flowering plants.",
+          "evidence": "Dense bright pink blossoms extend down the left building near the balcony.",
+          "images": [
+            3
+          ],
+          "question": "What colorful plants climb the building on the left in I4?",
+          "reason": "",
+          "scoring_note": "Accept pink/magenta flowering vines or bougainvillea.",
+          "slot_id": "A04",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Two puffs or buns.",
+          "evidence": "Two dark rounded masses of hair are visible high on the head.",
+          "images": [
+            0
+          ],
+          "question": "How is the hair arranged at the top of the woman’s head in I1?",
+          "reason": "",
+          "scoring_note": "Require two puffs or buns.",
+          "slot_id": "C1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Behind the dog, toward the image-left side of its head.",
+          "evidence": "A bright sunlit disk appears behind the head near the left ear.",
+          "images": [
+            1
+          ],
+          "question": "Where is the bright sun relative to the dog in I2?",
+          "reason": "",
+          "scoring_note": "Accept behind and to the left of the head, or behind the left ear in image coordinates.",
+          "slot_id": "C2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Rounded and bulging outward.",
+          "evidence": "The dark body curves out from its top and narrows toward its base.",
+          "images": [
+            2
+          ],
+          "question": "What is the profile of the wooden object’s side in I3?",
+          "reason": "",
+          "scoring_note": "Accept rounded, bowl-like, barrel-like or outward-curved sides.",
+          "slot_id": "C3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Black.",
+          "evidence": "Dark black shoes show beneath the red skirt.",
+          "images": [
+            3
+          ],
+          "question": "What color are the dancer’s shoes in I4?",
+          "reason": "",
+          "scoring_note": "Accept black or very dark black shoes.",
+          "slot_id": "C4",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "On the upper-right side of the curved body.",
+          "evidence": "A dark decorative design is visible to the viewer’s right on the brown surface, just below the top.",
+          "images": [
+            2
+          ],
+          "question": "Where on the wooden object in I3 is a small dark ornate motif visible?",
+          "reason": "",
+          "scoring_note": "Require the right side of the body; upper-right or near its top is acceptable.",
+          "slot_id": "S1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "I3 is rounded, whereas the seats in I4 are rectangular boxes.",
+          "evidence": "The earlier wooden object has a curved body and circular top; the two seats behind the dancer have straight vertical edges and flat faces.",
+          "images": [
+            2,
+            3
+          ],
+          "question": "How does the shape of the wooden object in I3 differ from the wooden seats beneath the percussion players in I4?",
+          "reason": "",
+          "scoring_note": "Require both rounded earlier object and box-shaped seats.",
+          "slot_id": "S2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Two high puffs become a compact bun decorated with a red flower.",
+          "evidence": "I1 shows two high puffs; I4 shows hair gathered close to the back of the head with red floral decoration.",
+          "images": [
+            0,
+            3
+          ],
+          "question": "How does the woman’s hair arrangement change between I1 and the dancer depiction in I4?",
+          "reason": "",
+          "scoring_note": "Require two puffs/buns initially and a single compact gathered hairstyle with red flower later.",
+          "slot_id": "S3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Orange-brown wood.",
+          "evidence": "R04_user specifies wooden boxes as seats. The rightmost player instead sits on a chair and holds a warm orange/tan wooden guitar.",
+          "images": [
+            3
+          ],
+          "question": "In I4, what color is the instrument held by the musician sitting on a different type of seat from the wooden boxes specified in R04_user?",
+          "reason": "",
+          "scoring_note": "Accept orange, amber, golden brown or light brown wood; the instrument name alone is insufficient.",
+          "slot_id": "S4",
+          "status": "accepted",
+          "text_turns": [
+            "R04_user"
+          ]
+        }
+      ]
+    },
+    {
+      "episode_id": "D008",
+      "probes": [
+        {
+          "answer": "In his trouser pocket.",
+          "evidence": "The bent arm at the right leads into the pocket near the hip.",
+          "images": [
+            0
+          ],
+          "question": "Where is the man’s hand on the image-right side in I1?",
+          "reason": "",
+          "scoring_note": "Accept hand in pocket.",
+          "slot_id": "A01",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "On the image-right side.",
+          "evidence": "The curved blue handle protrudes from the right edge of the cup.",
+          "images": [
+            1
+          ],
+          "question": "On which side of the cup is its handle in I2?",
+          "reason": "",
+          "scoring_note": "Require right in image coordinates.",
+          "slot_id": "A02",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Steam.",
+          "evidence": "A diffuse pale vapor plume rises against the black background.",
+          "images": [
+            2
+          ],
+          "question": "What rises above the tea stream and cup in I3?",
+          "reason": "",
+          "scoring_note": "Accept steam or vapor.",
+          "slot_id": "A03",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A low brick or masonry wall.",
+          "evidence": "A low wall follows the curved bank on the left edge of the path.",
+          "images": [
+            3
+          ],
+          "question": "What separates the riverside walkway from the water in I4?",
+          "reason": "",
+          "scoring_note": "Accept low brick, stone or masonry parapet/wall.",
+          "slot_id": "A04",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A black belt with a rectangular buckle.",
+          "evidence": "A dark belt and metal rectangular buckle appear beneath the white shirt.",
+          "images": [
+            4
+          ],
+          "question": "What accessory is visible at the man’s trouser waist in I5?",
+          "reason": "",
+          "scoring_note": "Accept dark belt with rectangular buckle.",
+          "slot_id": "A05",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Open.",
+          "evidence": "The white shirt has an unbuttoned collar with no necktie.",
+          "images": [
+            0
+          ],
+          "question": "How is the shirt collar fastened at the neck in I1?",
+          "reason": "",
+          "scoring_note": "Accept open or unbuttoned at the neck.",
+          "slot_id": "C1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "The left side.",
+          "evidence": "The green pot is cropped at the left and its spout projects right toward the cup.",
+          "images": [
+            1
+          ],
+          "question": "From which side of I2 does the teapot spout extend into view?",
+          "reason": "",
+          "scoring_note": "Require image-left.",
+          "slot_id": "C2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "At the upper-left edge, partly cropped.",
+          "evidence": "The lid and top of the pot extend out of the upper-left frame.",
+          "images": [
+            2
+          ],
+          "question": "Where is the visible teapot lid relative to the image boundary in I3?",
+          "reason": "",
+          "scoring_note": "Require upper-left with partial cropping.",
+          "slot_id": "C3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Blue.",
+          "evidence": "The underside of the low bridge glows bright blue above the river.",
+          "images": [
+            3
+          ],
+          "question": "What color lighting is visible beneath the distant bridge arches in I4?",
+          "reason": "",
+          "scoring_note": "Accept blue or cyan-blue.",
+          "slot_id": "C4",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Round and white or silver-white.",
+          "evidence": "A pale circular watch dial is visible at the right of the cup-holding hand.",
+          "images": [
+            4
+          ],
+          "question": "What shape and color is the watch face on the wrist holding the cup in I5?",
+          "reason": "",
+          "scoring_note": "Require a round pale/white/silver face; do not require a brand or time.",
+          "slot_id": "S1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "In both images the river is on the left and the tree trunks are on the right.",
+          "evidence": "I4 has water beyond the left parapet and trees along the right path; I5 retains water at the left and purple-lit trunks at the right.",
+          "images": [
+            3,
+            4
+          ],
+          "question": "Compare the river and the illuminated tree trunks in I4 and I5. On which side of each image are they located?",
+          "reason": "",
+          "scoring_note": "Require both positions for both images.",
+          "slot_id": "S2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "From green to off-white or cream.",
+          "evidence": "I2 has a solid green curved spout; the corresponding spout in I3 is pale cream.",
+          "images": [
+            1,
+            2
+          ],
+          "question": "How does the color of the pouring spout itself change from I2 to I3?",
+          "reason": "",
+          "scoring_note": "Require green first and pale white/cream later. Do not substitute the floral body pattern for the spout.",
+          "slot_id": "S3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "By its curved handle from above.",
+          "evidence": "The requested floral teapot is held by the hand at image-left, with fingers wrapped around the pale handle.",
+          "images": [
+            4
+          ],
+          "question": "In I5, how is the man gripping the vessel that R07_user asks him to use for pouring?",
+          "reason": "",
+          "scoring_note": "Accept gripping the teapot handle from above; not holding the spout or cup.",
+          "slot_id": "S4",
+          "status": "accepted",
+          "text_turns": [
+            "R07_user"
+          ]
+        }
+      ]
+    },
+    {
+      "episode_id": "D009",
+      "probes": [
+        {
+          "answer": "Blue with cyan highlights.",
+          "evidence": "A broad diagonal blue/cyan band crosses the dark stage image.",
+          "images": [
+            0
+          ],
+          "question": "What color is the bright diagonal band of light across the dark background in I1?",
+          "reason": "",
+          "scoring_note": "Accept blue or blue-green/cyan.",
+          "slot_id": "A01",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Both arms are bent and held out to the sides.",
+          "evidence": "Both elbows bend outward and the hands are raised away from the torso.",
+          "images": [
+            1
+          ],
+          "question": "What gesture does the performer make with the arms in I2?",
+          "reason": "",
+          "scoring_note": "Require both arms bent/outward, not hanging straight down.",
+          "slot_id": "A02",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "On the stack of metallic stools.",
+          "evidence": "One sneaker rests on the horizontal metal pieces while the other is on the floor.",
+          "images": [
+            2
+          ],
+          "question": "Where is the studio subject’s raised foot resting in I3?",
+          "reason": "",
+          "scoring_note": "Accept on the stack of metal stools or metal furniture.",
+          "slot_id": "A03",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Toward the image-left side, at the performer.",
+          "evidence": "The lens projects left from the camera held by the person on the right.",
+          "images": [
+            3
+          ],
+          "question": "In which direction does the camera lens point in I4?",
+          "reason": "",
+          "scoring_note": "Require left or toward the performer on the left.",
+          "slot_id": "A04",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "The upper-left corner.",
+          "evidence": "A small cursive white mark is near the top-left image edge.",
+          "images": [
+            0
+          ],
+          "question": "Where is the small white inscription located in I1?",
+          "reason": "",
+          "scoring_note": "Require upper-left; no transcription needed.",
+          "slot_id": "C1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A long dark fabric sash or belt end.",
+          "evidence": "A matching navy fabric strip hangs vertically from the waistband.",
+          "images": [
+            1
+          ],
+          "question": "What hangs down from the performer’s waist at the front in I2?",
+          "reason": "",
+          "scoring_note": "Accept a sash, hanging belt end or fabric tie.",
+          "slot_id": "C2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Gray.",
+          "evidence": "The image shows a plain gray studio wall fading into shadow.",
+          "images": [
+            2
+          ],
+          "question": "What is the dominant color tone of the plain studio backdrop in I3?",
+          "reason": "",
+          "scoring_note": "Accept gray or grayscale backdrop.",
+          "slot_id": "C3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Blue.",
+          "evidence": "The dark backdrop contains multiple diffuse blue and cyan highlights.",
+          "images": [
+            3
+          ],
+          "question": "What color are the blurred light spots behind the two people in I4?",
+          "reason": "",
+          "scoring_note": "Accept blue/cyan.",
+          "slot_id": "C4",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A headset microphone.",
+          "evidence": "A thin boom ends in a round black microphone at his cheek near the mouth.",
+          "images": [
+            3
+          ],
+          "question": "What small black device is positioned immediately beside the performer’s mouth in I4?",
+          "reason": "",
+          "scoring_note": "Accept headset mic or cheek-mounted boom microphone.",
+          "slot_id": "S1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Small pale dot-like motifs on dark fabric.",
+          "evidence": "Both jackets have densely repeated small light spots or tiny motifs against a dark ground.",
+          "images": [
+            2,
+            3
+          ],
+          "question": "Compare the jacket of the studio subject in I3 with the jacket of the camera holder in I4. What small repeating pattern is visible on both?",
+          "reason": "",
+          "scoring_note": "Accept small white/light dots, tiny geometric or floral motifs on dark fabric; require the shared fine pattern, not merely patterned jackets.",
+          "slot_id": "S2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "From looking toward the left to looking toward the right.",
+          "evidence": "In I2 his eyes and face turn slightly toward image-left; in I4 his face and eyes point right toward the other person.",
+          "images": [
+            1,
+            3
+          ],
+          "question": "How does the direction of the performer’s gaze change from I2 to I4 in image coordinates?",
+          "reason": "",
+          "scoring_note": "Require left then right; looking toward the photographer in the later image is acceptable.",
+          "slot_id": "S3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A broad smile.",
+          "evidence": "The subject holding the camera has raised cheeks and visible teeth in a smile.",
+          "images": [
+            3
+          ],
+          "question": "What facial expression is visible on the person assigned the camera role in R04_user, as depicted in I4?",
+          "reason": "",
+          "scoring_note": "Accept smiling or grinning, not the performer’s serious expression.",
+          "slot_id": "S4",
+          "status": "accepted",
+          "text_turns": [
+            "R04_user"
+          ]
+        }
+      ]
+    },
+    {
+      "episode_id": "D010",
+      "probes": [
+        {
+          "answer": "A cluster of flowers.",
+          "evidence": "Large pale blossoms decorate the garment at the viewer-left shoulder/bust.",
+          "images": [
+            0
+          ],
+          "question": "What decoration is visible on the left side of the woman’s dress in I1?",
+          "reason": "",
+          "scoring_note": "Accept flowers or a floral corsage on the dress.",
+          "slot_id": "A01",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A tree trunk.",
+          "evidence": "The bear sits beside a thick tree trunk on the left.",
+          "images": [
+            1
+          ],
+          "question": "What large natural object is immediately behind and to the left of the teddy bear in I2?",
+          "reason": "",
+          "scoring_note": "Accept tree or tree trunk.",
+          "slot_id": "A02",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A sink with a faucet.",
+          "evidence": "A basin and chrome tap are visible immediately behind the upright brush.",
+          "images": [
+            2
+          ],
+          "question": "What bathroom fixture is visible directly behind the toothbrush in I3?",
+          "reason": "",
+          "scoring_note": "Accept sink/basin with tap or faucet.",
+          "slot_id": "A03",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Framed children’s pictures.",
+          "evidence": "Several framed illustrations hang on the wall above the table, including a drawing of a girl.",
+          "images": [
+            3
+          ],
+          "question": "What is displayed on the wall above the nightstand in I4?",
+          "reason": "",
+          "scoring_note": "Accept framed drawings, framed pictures or wall art.",
+          "slot_id": "A04",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Against or beside her cheek.",
+          "evidence": "Her fingers touch the side of her face near her cheek and chin.",
+          "images": [
+            0
+          ],
+          "question": "Where is the raised hand of the woman positioned in I1?",
+          "reason": "",
+          "scoring_note": "Accept hand near cheek, face or chin.",
+          "slot_id": "C1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Light cream.",
+          "evidence": "Both feet have pale oval pads contrasting with the brown fur.",
+          "images": [
+            1
+          ],
+          "question": "What color are the soles of the teddy bear’s feet in I2?",
+          "reason": "",
+          "scoring_note": "Accept beige, white, cream or off-white.",
+          "slot_id": "C2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Toward the image-left side.",
+          "evidence": "The neck curves left, placing the brush head left of the base of the handle.",
+          "images": [
+            2
+          ],
+          "question": "Which direction does the toothbrush head bend relative to the upright handle in I3?",
+          "reason": "",
+          "scoring_note": "Require left in image coordinates.",
+          "slot_id": "C3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A table lamp.",
+          "evidence": "A lamp with a pale conical shade stands on the right side of the nightstand.",
+          "images": [
+            3
+          ],
+          "question": "What household object stands to the right of the toothbrush on the table in I4?",
+          "reason": "",
+          "scoring_note": "Accept lamp or bedside lamp.",
+          "slot_id": "C4",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "Pink or reddish pink.",
+          "evidence": "The ornate necklace has a pink-red oval stone at the center of the chest.",
+          "images": [
+            3
+          ],
+          "question": "What color is the central oval jewel in the woman’s necklace in I4?",
+          "reason": "",
+          "scoring_note": "Accept pink, rose, reddish pink or red; do not require gemstone identity.",
+          "slot_id": "S1",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A dark brown nose on a light cream muzzle.",
+          "evidence": "Both depictions show a small brown nose centered on a pale muzzle patch.",
+          "images": [
+            1,
+            3
+          ],
+          "question": "Compare the nose and muzzle colors of the main teddy bear in I2 and I4. What color combination is shared?",
+          "reason": "",
+          "scoring_note": "Require dark/brown nose and pale/cream muzzle in both images.",
+          "slot_id": "S2",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "She holds a hand near her face in I1 and uses her hands to hold the teddy bear in I4.",
+          "evidence": "The earlier portrait has fingers near the cheek; the later depiction has both hands touching or supporting the toy.",
+          "images": [
+            0,
+            3
+          ],
+          "question": "How does the woman’s hand interaction change from I1 to I4?",
+          "reason": "",
+          "scoring_note": "Require near-face gesture first and hands holding/touching bear later.",
+          "slot_id": "S3",
+          "status": "accepted",
+          "text_turns": []
+        },
+        {
+          "answer": "A stack of books.",
+          "evidence": "The corrected furniture is the nightstand; its lower shelf holds a horizontal stack of colorful books.",
+          "images": [
+            3
+          ],
+          "question": "What is stored on the lower shelf of the furniture specified for the toothbrush in R04_user, as seen in I4?",
+          "reason": "",
+          "scoring_note": "Accept books or a stack of books, not the lamp or drawer.",
+          "slot_id": "S4",
+          "status": "accepted",
+          "text_turns": [
+            "R04_user"
+          ]
+        }
+      ]
+    }
+  ],
+  "provenance": "model_assisted",
+  "reviewer": "ChatGPT (GPT-6.2)"
+}

@@ -1,0 +1,35 @@
+{
+  "api_source": [
+    "https://github.com/ollama/ollama/blob/v0.40.18/api/types.go",
+    "https://github.com/ollama/ollama/blob/v0.40.18/server/routes.go"
+  ],
+  "cohort_selected": 0,
+  "context_diagnostic_calls_authorized": 0,
+  "context_fit_audited": false,
+  "context_plan_manifest_sha256": "736a5745b329e7b423e1f69062180ea88e653358a9bf09225f88f6d8691de5dd",
+  "endpoint": "http://127.0.0.1:11434/api/chat",
+  "failure_rule": "Any request attempt consumes a slot; write intent before network. Transport/server/API errors stop this run for review. Incomplete intent never retried. Non-error telemetry incompatibility recorded and run may continue. No changing context or request body.",
+  "flags": {
+    "shift": false,
+    "truncate": false
+  },
+  "history_text_exported": false,
+  "identity_script_sha256": "d94960482d26b8c84f1c45ddfe124beea88ffcb627d172371bf81308affdd55e",
+  "max_diagnostic_calls": 164,
+  "model_calls": 0,
+  "operational_rule": "HTTP success, valid final response with stop or length, positive reported prompt count with conservative cached-count upper bound <=32256, valid eval count <=512, and /api/ps matching pinned model digest and context_length exactly 32768. Marker not a pass criterion. Missing telemetry is unresolved, not success. No absolute proof of truncation absence, image understanding, or future QA fit.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 512,
+    "seed": 2026,
+    "temperature": 0
+  },
+  "order": "model-major, then sample_id and checkpoint_id; one request each; no retries",
+  "original_plan_script_sha256": "00d34a683d4bbdcf535c61a8e14094f8b225361e4a53686cbe1826da8b5f8594",
+  "qa_text_fields_accessed": 0,
+  "request_amendment": "Only add top-level truncate=false and shift=false; original body hash independently reconstructed before deriving new hash. Use the same guards in scored request runner, subject to later lock.",
+  "reward_calls_authorized": 0,
+  "scope": "Nonreward diagnostic only; do not select a cohort from this output automatically.",
+  "script_sha256": "b7fb7970b9917244402484ddfeaea5ed1d47ab2e822886c40f1a95d0d3a7c006",
+  "status": "locked_proposal_not_authorized"
+}

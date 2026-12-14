@@ -1,0 +1,105 @@
+{
+  "changed_reference_ids": [
+    "A003",
+    "A007",
+    "A013",
+    "A014",
+    "A015",
+    "A019",
+    "A020",
+    "A026"
+  ],
+  "execution_authorization_required": true,
+  "judge_lock_required": true,
+  "per_batch": [
+    {
+      "annotation_provenance": "Original proposals by OpenAI ChatGPT from the supplied image-only PNGs; revised by OpenAI ChatGPT (GPT-6.2) in a second visual semantic review on 2026-12-10. Same-assistant review; not independent or human-reviewed. No source histories, official QA, or experimental model outputs consulted. Original proposal preserved separately. Earlier proposal pass included OCR-assisted text reading; this review used visual inspection of supplied PNGs and crops.",
+      "annotator": "OpenAI ChatGPT (GPT-6.2)",
+      "batch": 1,
+      "independent_review": false,
+      "limitations": [
+        "Same assistant generated and reviewed proposals; this is not independent validation.",
+        "Some questions concern common GUI defaults or recognizable labels; image-grounded answerability does not imply image necessity or difficulty. No outcome-based filtering or difficulty guarantee.",
+        "This receipt is a supplementary review record, not a future annotation-lock schema or authorization. All 179 slots must satisfy the eventual locked gate.",
+        "Original screenshot filename and hashes retained; no private cohort mapping accessed."
+      ],
+      "review_provenance": "Same-assistant image-only review, not independent; visual inspection using the original PNGs displayed in this chat and enlarged crops where necessary. No new OCR used in this review.",
+      "reviewer": "OpenAI ChatGPT (GPT-6.2)"
+    },
+    {
+      "annotation_provenance": "Image-only proposal and same-assistant semantic revision by OpenAI ChatGPT (GPT-6.2), 2026-12-10. Original PNGs inspected visually in pairs; native-pixel crops rechecked for small labels, selection rectangles, counts and occluded UI. No OCR, source history, official QA, or experimental model output consulted. Not an independent review.",
+      "annotator": "OpenAI ChatGPT (GPT-6.2)",
+      "batch": 2,
+      "independent_review": false,
+      "limitations": [
+        "Same assistant generated and reviewed proposals; this is not independent validation.",
+        "Some visible GUI labels, default values or layouts may be predictable without images; image necessity and fidelity sensitivity have not been tested.",
+        "Clock readings and UI states describe the depicted screenshot only, not current time or real application behavior.",
+        "No official QA, private mapping or historical text consulted. No final annotation gate or support inference authorization."
+      ],
+      "review_provenance": "Same-assistant image-only second pass over the displayed original PNGs, including targeted native-pixel crops; no OCR. Not independent.",
+      "reviewer": "OpenAI ChatGPT (GPT-6.2)"
+    },
+    {
+      "annotation_provenance": "Image-only proposal and same-assistant semantic revision by OpenAI ChatGPT (GPT-6.2), 2026-12-10. Initial grouped PNG views followed by native-resolution evidence crops and direct PNG inspection for review. No OCR, source history, official QA, private mapping or experimental model output consulted. Not an independent review.",
+      "annotator": "OpenAI ChatGPT (GPT-6.2)",
+      "batch": 3,
+      "independent_review": false,
+      "limitations": [
+        "Same assistant generated and reviewed proposals; this is not independent validation.",
+        "Some GUI labels, dates, clocks and common layouts may be predictable without images; image necessity and fidelity sensitivity have not been tested.",
+        "Clock readings and UI states describe the depicted screenshot only, not current time or actual application behavior.",
+        "No official QA, private mapping or historical text consulted. No final annotation gate or support inference authorization."
+      ],
+      "review_provenance": "Same-assistant image-only second pass over supplied PNGs using targeted native-resolution evidence crops and direct original PNG inspection; no OCR. Not independent.",
+      "reviewer": "OpenAI ChatGPT (GPT-6.2)"
+    },
+    {
+      "annotation_provenance": "Image-only proposals from direct visual inspection of supplied PNGs in native-pixel grouped views on 2026-12-10; no OCR, source history, official QA, or private mappings consulted. Not independent review. Second pass used targeted original-pixel crops to verify each answer and clarify question/score semantics. Same assistant, no independent review.",
+      "annotator": "OpenAI ChatGPT (GPT-6.2)",
+      "batch": 4,
+      "independent_review": false,
+      "limitations": [
+        "Same assistant generated and reviewed proposals; this is not independent validation.",
+        "Some questions concern common GUI labels, layouts or timestamps; image necessity and D/L/M discrimination have not been established.",
+        "Only the supplied images were consulted; official QA, private mappings and history were not accessed.",
+        "This receipt documents a semantic second pass, not formal annotation approval."
+      ],
+      "review_provenance": "Same-assistant image-only second pass over supplied PNGs using targeted native-pixel evidence crops. No OCR. Not independent.",
+      "reviewer": "OpenAI ChatGPT (GPT-6.2)"
+    },
+    {
+      "annotation_provenance": "Image-only proposals from direct visual inspection of supplied PNGs in grouped views and targeted native-pixel crops on 2026-12-10; no OCR, source history, official QA, or private mappings consulted. Not independent review. Same-assistant second pass rechecked image evidence and refined question/score semantics; not independent.",
+      "annotator": "OpenAI ChatGPT (GPT-6.2)",
+      "batch": 5,
+      "independent_review": false,
+      "limitations": [
+        "Same assistant generated and reviewed proposals; this is not independent validation.",
+        "Some questions concern common GUI labels, layouts or timestamps; image necessity and D/L/M discrimination have not been established. A150 is an otherwise nearly blank window and uses only the visible clock.",
+        "Only the supplied images were consulted; official QA, private mappings and history were not accessed.",
+        "This receipt documents a semantic second pass, not formal annotation approval."
+      ],
+      "review_provenance": "Same-assistant image-only second pass over supplied PNGs, with original-pixel evidence crops and full-resolution inspection as needed. No OCR. Not independent.",
+      "reviewer": "OpenAI ChatGPT (GPT-6.2)"
+    },
+    {
+      "annotation_provenance": "Image-only proposals from direct visual inspection of supplied PNGs in grouped views and targeted native-pixel crops on 2026-12-10; no OCR, source history, official QA, or private mappings consulted. Not independent review. Same-assistant semantic second pass with original-pixel crops; see separate review receipt.",
+      "annotator": "OpenAI ChatGPT (GPT-6.2)",
+      "batch": 6,
+      "independent_review": false,
+      "limitations": [
+        "Same assistant generated and reviewed proposals; this is not independent validation.",
+        "A151 uses the visible taskbar clock in an otherwise nearly blank spreadsheet. A164, A167, A169, A174, A176 and A178 concern common GUI labels or layouts; image necessity and D/L/M discrimination have not been established.",
+        "A155 and A156 ask for visible spreadsheet output values; numerical inference from other retained information may also be possible.",
+        "Only the supplied images were consulted; official QA, private mappings and history were not accessed.",
+        "This receipt documents a semantic second pass, not formal annotation approval."
+      ],
+      "review_provenance": "Same-assistant image-only second pass over supplied PNGs and native-pixel evidence crops. No OCR. Not independent.",
+      "reviewer": "OpenAI ChatGPT (GPT-6.2)"
+    }
+  ],
+  "reported_reference_correction_ids": [
+    "A013"
+  ],
+  "scope": "Structural, cryptographic and recorded same-assistant semantic review acceptance; not a new independent visual review. No claim of image necessity or fidelity sensitivity. Batch01 original OCR assistance retained. Some default GUI labels, timestamps and inferable values remain. No sample replacement or outcome-based edits."
+}

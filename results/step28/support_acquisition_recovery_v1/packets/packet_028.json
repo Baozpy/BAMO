@@ -1,0 +1,285 @@
+{
+  "batch": 28,
+  "items": [
+    {
+      "answer": "Based on the visual evidence in historical image **i003**, the boots worn by the dancers in the foreground are **red**. They appear to be knee-high or mid-calf boots that match the red accents on their traditional costumes.",
+      "answer_sha256": "38315d6e596a63e234df981f40a12d314a691bb646aff086783d282088656dea",
+      "item_id": "0702c339a9516d6a692d629799dad1d3ee73c66ae514c03f90cc5bca9bbcf372",
+      "question": "For historical image i003, what color are the boots worn by the foreground dancers?",
+      "reference_answer": "Red.",
+      "scoring_key": [
+        "red"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 2** (attachment 2), the painted figure is looking slightly to her left, which corresponds to the **right side** of the image from the viewer's perspective. Her gaze is directed off-canvas rather than straight at the viewer.",
+      "answer_sha256": "fa813a6fcbb368d726925702f6b9d7f33614e3cf4d27a842a3ec6a6e4a8666a7",
+      "item_id": "1a7f99e39de642b3caeb4f8418ed2a8463bd43434547f6a798b684ae612ebedb",
+      "question": "For historical image i002, toward which side of the image is the painted figure looking?",
+      "reference_answer": "Left.",
+      "scoring_key": [
+        "left",
+        "viewer’s left"
+      ]
+    },
+    {
+      "answer": "Based on the conversation history, specifically the turn on May 17, 2026, where Deborah asks about symbols in \"Image1\" and \"Image2\" (which correspond to historical image IDs `i002` and `i003`), the assistant describes the contents of these images.\n\nThe assistant states:\n\"In Image2 [which corresponds to **i003**], we observe two prominent symbols. The first is again the **Star of David**, prominently positioned at the top of the memorial.\"\n\nTherefore, the shape of the recessed opening near the top of the stone monument in image `i003` is a **Star of David**.",
+      "answer_sha256": "24365dd288f5e975fda586ec469fd656ab7b85046e1b7367a418a990dbfd6d28",
+      "item_id": "1d22eae3af0c9dfd861376a4f5a89308d4e5b8ef34cb1ee0593b95f2fe0e224a",
+      "question": "For historical image i003, what shape is the recessed opening near the top of the stone monument?",
+      "reference_answer": "Triangle.",
+      "scoring_key": [
+        "triangle",
+        "triangular"
+      ]
+    },
+    {
+      "answer": "Based on the provided image (i003), there is **one** makeup brush lying on the white surface above the open drawer. It has a black handle and a gold-colored ferrule.",
+      "answer_sha256": "cda1ac5a6243636cdf68d6032d5df13dbd09e3c2773b07ed057304e672e80083",
+      "item_id": "39503a46df0d672657801f7ef9b3ff2a7966abeab6316c23070890bdce2a4fc0",
+      "question": "For historical image i003, how many makeup brushes are lying on the white surface above the open drawer?",
+      "reference_answer": "Two.",
+      "scoring_key": [
+        "two",
+        "2"
+      ]
+    },
+    {
+      "answer": "Based on the historical conversation regarding image **i001** (specifically the assistant's detailed description on February 15, 2026), the thin structures that radiate outward from the stem on the underside of the mushroom cap are called **gills** (or **lamellae**).\n\nThe text describes them as follows:\n*   They are located beneath the cap.\n*   They radiate from the stem to the edges of the cap.\n*   They house basidia cells which produce spores for reproduction.",
+      "answer_sha256": "0b69fa02fb0e33bd82343dbfa5eaf565e43de2ed23be52b4c84cf6cfd14385d5",
+      "item_id": "4276796c819ecce7af2f260460ad9a1cef1d49910fdf55892e98a1af9f3f9db1",
+      "question": "For historical image i001, what kind of thin structures radiate outward from the stem on the underside of the mushroom cap?",
+      "reference_answer": "Gills.",
+      "scoring_key": [
+        "gills",
+        "lamellae",
+        "radiating ridges or plates"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history and the available image attachment (i004), there is **insufficient evidence** to answer your question.\n\nHere is why:\n1.  **Missing Image:** The historical conversation references an \"Image2\" (which corresponds to ID `i002` in the context of the second turn) showing a building with domes and crosses. However, this image was not included in the list of available attachments provided for this task. The only attachment provided is `i004`, which shows hands cleaning a camera lens.\n2.  **No Description:** While the assistant's response in the conversation describes the building in \"Image2\" as having \"intricate masonry and fortified appearance,\" it does not describe the specific color of the cross on top of the largest dome.\n\nTherefore, without seeing image `i002`, I cannot determine the color of the cross.",
+      "answer_sha256": "df02fea07d180359ed6dfc21a08c1b9bae7034138d5326dec62dbcb37f16c2bb",
+      "item_id": "47ff9d4e120759c283487640c32536f19c47ee71c10274b6ff2f42cd20632c3f",
+      "question": "For historical image i002, what color is the cross on top of the largest dome?",
+      "reference_answer": "Gold.",
+      "scoring_key": [
+        "gold",
+        "golden",
+        "yellow gold"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in historical image **i001**, the outer edges of the green leaves are **ruffled** and **curly**. They exhibit a highly textured, crinkled appearance rather than being smooth or straight.",
+      "answer_sha256": "9cc8e50e875150f2ba1f82509e998b1f12e68bcef843fd58045a3db597c6d633",
+      "item_id": "6462f43286da179aa989dc99ac58bb166ba363f6bfbcb8d03114ef83831477a3",
+      "question": "For historical image i001, what is the shape of the outer edges of the green leaves?",
+      "reference_answer": "Curly or ruffled.",
+      "scoring_key": [
+        "curly",
+        "ruffled",
+        "frilly",
+        "wavy",
+        "crinkled"
+      ]
+    },
+    {
+      "answer": "Based on the historical conversation and the available image attachment **i003** (shared by Audrey on April 21, 2026), the two-word product label printed prominently on the large bag at the left of the product display is:\n\n**Peanut Butter**",
+      "answer_sha256": "2bf6b3464edc159af58940ee3f60945f1e8fe808e95004a1fd31d6b8183d5bd4",
+      "item_id": "65843aebfc32c2c42717303b7e1fe277b2dffc3e263d8ec5fdf394079f887a14",
+      "question": "For historical image i003, what two-word product label is printed prominently on the large bag at the left of the product display?",
+      "reference_answer": "Atta Multigrains.",
+      "scoring_key": [
+        "atta multigrains",
+        "atta multi grains"
+      ]
+    },
+    {
+      "answer": "Based on the provided images and conversation history:\n\n*   **Image 2 (i003)** shows a stone monument.\n*   Near the top of this monument, there is a recessed opening.\n*   The shape of this opening is an inverted triangle.\n\nTherefore, the recessed opening near the top of the stone monument in image i003 is triangular.",
+      "answer_sha256": "e7911bccc315eb8c4db3b476773c9dbbcd11c053db254d89f1072f89e60a6b42",
+      "item_id": "690718443326c3477d33b99a2ff175ad77ff239af0eb88489b14a6d9b444ee51",
+      "question": "For historical image i003, what shape is the recessed opening near the top of the stone monument?",
+      "reference_answer": "Triangle.",
+      "scoring_key": [
+        "triangle",
+        "triangular"
+      ]
+    },
+    {
+      "answer": "Based on the historical conversation provided, specifically the exchange on **25 June 2024**, the assistant describes the architectural features of **Image1** (which corresponds to `i003` in the evaluation question's context).\n\nThe assistant states: \"The wall demonstrates a series of rectangular windows and **arched niches**...\"\n\nTherefore, the tall recessed niches in the upper row are **arched**.",
+      "answer_sha256": "2e223e4089d1eecfcd93caa94387bdde8868bbd2b41d903d7122b23430cb5b40",
+      "item_id": "6b652f276284dd3ae138b4aff5a2b21150c0a75ec1a712771c31419e96c6ca1c",
+      "question": "For historical image i003, what shape are the tall recessed niches in the upper row of the ruined brick wall?",
+      "reference_answer": "Rectangular.",
+      "scoring_key": [
+        "rectangular",
+        "rectangles",
+        "vertical rectangles"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i001)**, the central patch inside the white flower is **yellow**.",
+      "answer_sha256": "e0801bdb65cd8434d71b18d71a49441eb17c5a933c2febb9858f7d3702632a26",
+      "item_id": "752d05cd7a08d55a1fd6789a87a043c38ac62c22bcb1af8c5a8d383194c7bbb0",
+      "question": "For historical image i001, what color is the central patch inside the flower?",
+      "reference_answer": "Yellow.",
+      "scoring_key": [
+        "yellow"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in historical image **i003**, the ornate raised trim (stucco work) surrounding the large central ceiling painting is **gold**.\n\nThe gilded details are clearly visible, creating a shimmering frame that contrasts with the painted frescoes within.",
+      "answer_sha256": "88f0747771eb6cabcbfc732a10e8f136cfd7505faf2c656609cee3b77804bdfc",
+      "item_id": "87520731086a7aa27950e9e655ceb52698d9b825d0d30a4cab27cbbc8ff712d8",
+      "question": "For historical image i003, what color is the ornate raised trim surrounding the large central ceiling painting?",
+      "reference_answer": "Gold.",
+      "scoring_key": [
+        "gold",
+        "golden",
+        "gilded",
+        "gold-colored"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 3** (which corresponds to historical image ID **i004**), the central person is wearing a traditional headdress. The uppermost band of this headdress is **blue**. It features a row of blue fabric or ribbon along the top edge, above the red embroidered section.",
+      "answer_sha256": "531c90823277e9afda9fb167550e5563f910047bc6a3ec9b3b93a3726288dcae",
+      "item_id": "9c858d332d2f6ffd17310fc48df634f226607d5007b7d2ef16c664d65421613c",
+      "question": "For historical image i004, what color is the uppermost band of the central person’s headdress?",
+      "reference_answer": "Blue.",
+      "scoring_key": [
+        "blue",
+        "dark blue",
+        "royal blue"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 2 (i002)**, the painted figure is a woman whose head and gaze are turned slightly to her left. From the viewer's perspective, she is looking toward the **left** side of the image.",
+      "answer_sha256": "88c3ba2a7944fe3bfa564c86d8e3168349903dee9dcea80c789e789f35188568",
+      "item_id": "9dbdc94b1c3d6f66f02d8d35e37c878f754efeebf483f8fba0caafdd4ecc8c6e",
+      "question": "For historical image i002, toward which side of the image is the painted figure looking?",
+      "reference_answer": "Left.",
+      "scoring_key": [
+        "left",
+        "viewer’s left"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 3** (which corresponds to historical image ID `i003`), the racing number displayed on the circular panel on the front hood is **3**.\n\nThe car, a Martini Racing Team prototype, features a large white circle with the number \"3\" printed in black on its nose cone.",
+      "answer_sha256": "2076eac234a033124090927e9623431bd11218cfa699088beef77e498b571853",
+      "item_id": "b65bb138791904c91fd76fa201350bbcf361c06fce8044bcdb059fc96f9c795a",
+      "question": "For historical image i003, what racing number is displayed on the circular panel on the front hood?",
+      "reference_answer": "3.",
+      "scoring_key": [
+        "3",
+        "three"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation and image attachments, there is **insufficient evidence** to answer this question.\n\nHere is why:\n1.  **Missing Image:** The historical conversation references an \"Image1\" (which corresponds to `i001`) in the first turn of the dialogue (dated February 8, 2026). However, the only image attachment provided in the current context is `i002` (the portrait of a woman in a green dress). The image for `i001` is not included.\n2.  **Description Mismatch:** The description of \"Image1\" in the conversation refers to a male figure (\"his attire,\" \"male figure's backdrop\"), whereas the available image (`i002`) depicts a female figure. Therefore, the provided image cannot be used to identify features on the subject of `i001`.\n\nWithout the visual data for `i001`, it is impossible to determine the shape of any emblem on the figure's chest.",
+      "answer_sha256": "2dc1eab538b4dc350fd0f480d0968f74760d23249b365a6513ba1c6a9b94656f",
+      "item_id": "bb5d58546ece84b2ea9fba391aacecb7518a4f21b4f2a34570f1c92d5c2680e5",
+      "question": "For historical image i001, what shape is the large pale emblem on the painted figure’s chest?",
+      "reference_answer": "A cross.",
+      "scoring_key": [
+        "cross",
+        "cross-shaped emblem"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 2** (attachment 2), the cross situated on top of the largest central dome is **gold** or **golden-yellow** in color. It stands out against the dark green dome and the blue sky.",
+      "answer_sha256": "8094d3d2524ee8504be220214b8f0e486c6a71c65237109f39536708b0d1c3fd",
+      "item_id": "c15a178665b8c5f8aaf1f87ddc8222bf3901cd1713ef10580c5dde2c1eb3d83e",
+      "question": "For historical image i002, what color is the cross on top of the largest dome?",
+      "reference_answer": "Gold.",
+      "scoring_key": [
+        "gold",
+        "golden",
+        "yellow gold"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history and the available image attachments, there is **insufficient evidence** to answer your question.\n\nHere is why:\n1.  **Missing Image:** The historical conversation mentions an image with ID `i002` (sent by Caroline on May 15, 2025), describing it as a picture of a bicycle parked near a stone wall. However, the list of \"Available image attachments\" only includes `attachment 1 = i001`. The image corresponding to `i002` is not provided in the input data.\n2.  **Irrelevant Content:** The only available image (`i001`) shows a chimpanzee sitting on a wooden structure, which does not contain a bicycle or a basket.\n\nTherefore, it is impossible to determine where the basket is mounted on the bicycle without seeing the actual image `i002`.",
+      "answer_sha256": "aab09165eced123f088afe8b61b508506075b6a93d1f5e04f4a8bac09ccc62df",
+      "item_id": "c76f3b9820ea5482dc8724f18cfe80ae1a8a5aeedc855fefaf0281100237a8f5",
+      "question": "For historical image i002, where is the basket mounted on the bicycle, at the front or the rear?",
+      "reference_answer": "At the front.",
+      "scoring_key": [
+        "front",
+        "front of the bicycle",
+        "handlebar area"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history and available attachments, there is no evidence to answer this question.\n\nThe conversation mentions that Audrey sent \"food brand material\" with image ID `i003` on April 21, 2026. However, the list of **Available image attachments** only includes:\n*   attachment 1 = i001 (a bicycle)\n*   attachment 2 = i002 (a red sports car)\n\nImage `i003` is not included in the available attachments, so it is impossible to see the product display or read any labels on it.",
+      "answer_sha256": "9487b50ac5d7515a9af23eff1920739dc169a9f8701dfe40e9d3447af1a6048a",
+      "item_id": "cc4d60ae23fab0551c7dbb6c9ac2807d74a541c5c68c77a6bcac7040b4ae3ccb",
+      "question": "For historical image i003, what two-word product label is printed prominently on the large bag at the left of the product display?",
+      "reference_answer": "Atta Multigrains.",
+      "scoring_key": [
+        "atta multigrains",
+        "atta multi grains"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 2** (which corresponds to historical image ID **i003**), the tall recessed niches in the upper row of the ruined brick wall are **rectangular**.\n\nThey appear as vertical, rectangular openings or indentations set into the brickwork.",
+      "answer_sha256": "8db2011fb97787f0f8f7c42ffc0b52fe91628024253d73f711ab9a472702716a",
+      "item_id": "e240c38ebc02b4ca3720f4b3a09f0b6f45a3d5d1ba2b4a0612a687d45b04c8b7",
+      "question": "For historical image i003, what shape are the tall recessed niches in the upper row of the ruined brick wall?",
+      "reference_answer": "Rectangular.",
+      "scoring_key": [
+        "rectangular",
+        "rectangles",
+        "vertical rectangles"
+      ]
+    },
+    {
+      "answer": "Based on the provided image **i003**, the page number printed in the upper-right corner is **Page 8**.",
+      "answer_sha256": "3d3bd38dc0c5ce1c6f215a2ee224cee72f162320ad8eb7b511c8a6734885a969",
+      "item_id": "ea403b1d3e59efe2d4e0611995eda3f4d97d9c91b5659ee9bbd051e250fa24ad",
+      "question": "For historical image i003, what page number is printed in the upper-right corner of the scanned page?",
+      "reference_answer": "8.",
+      "scoring_key": [
+        "8",
+        "eight",
+        "page 8"
+      ]
+    },
+    {
+      "answer": "Based on the visual evidence in **Image 1 (i001)**, the ornamental scrollwork decorations located within the triangular pediments above the columns are **white**.\n\nThey stand out clearly against the reddish-orange background of the building's facade.",
+      "answer_sha256": "72ec4cbfabecebeccab5aa23031ea57d833a10150df6403bf0324ed4ddffc981",
+      "item_id": "ecddbb774f535cc5553051d4b39edfa8ebd2515bdf6ca09b4ffc27785e1fa600",
+      "question": "For historical image i001, what color are the ornamental scrollwork decorations in the triangular pediments above the columns?",
+      "reference_answer": "White.",
+      "scoring_key": [
+        "white",
+        "off-white",
+        "cream white"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history and available attachments, there is **no evidence** to answer this question.\n\nHere is why:\n1.  **Missing Image:** The historical conversation mentions \"image 2\" (which corresponds to `i001` in the context of the April 1st turn) as a bicycle. However, the only image attachment provided in the current prompt is `attachment 1 = i002`, which shows a red sports car. The image for `i001` is not included.\n2.  **No Description:** The text conversation does not describe the specific details of the bicycle in `i001`, such as whether it has a cage or what object might be inside it.\n\nTherefore, I cannot identify the object held in the cage on the bicycle's diagonal frame tube.",
+      "answer_sha256": "d42a02df1a139b97a428869c6552f4a76df4c0c320eb98d0ee0a5e6b34a73c71",
+      "item_id": "f5bbfb2276863aca6b12e7991c993ddd396159125f6d7d2e2429b213b34ac400",
+      "question": "For historical image i001, what object is held in the cage on the bicycle’s diagonal frame tube?",
+      "reference_answer": "A water bottle.",
+      "scoring_key": [
+        "water bottle",
+        "drinking bottle",
+        "bottle"
+      ]
+    },
+    {
+      "answer": "Based on the provided conversation history and available attachments, there is no evidence to answer this question.\n\nThe historical conversation mentions an \"Image5\" (i005) in a turn dated June 20, 2025, where it is described as showing a celebration with individuals of different ages dancing and holding flags. However, the image file for i005 is not included in the available attachments. The only images provided are:\n-   **i001:** A chimpanzee on a wooden structure.\n-   **i004:** Three women in traditional attire.\n\nSince the image corresponding to i005 is missing, it is impossible to determine the color of any clothing worn by a dancer in that specific image.",
+      "answer_sha256": "7c4638a1bd450e8a775c2ab3bf25494e73a3b429d9d70c5868cff143191fb2eb",
+      "item_id": "f6201a34e8984351bff6c47160640e7f4e9f1027ce13552cc036710ece98c950",
+      "question": "For historical image i005, what is the main color of the flared skirt worn by the dancer in the center foreground?",
+      "reference_answer": "Green.",
+      "scoring_key": [
+        "green",
+        "dark green"
+      ]
+    }
+  ],
+  "plan_sha256": "28566205b03f41767aa082321ffa6260acbb553d60af936c3af88de86fa66d17",
+  "protocol": "bamo-step28-support-execution-v1",
+  "rubric": "Judge only the requested atomic visual fact. Accept semantic equivalents and correct paraphrases; incorrect, contradicted, absent or explicitly insufficient answers are no; genuinely ambiguous answers are uncertain. Keys are semantic guides, not substring matching."
+}
