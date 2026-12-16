@@ -1,0 +1,279 @@
+{
+  "items": [
+    {
+      "id": "4e2294a56dcd00290588",
+      "reason": "I4 visibly contains both features, but the description in round 1 concerns the wider view I3. I4 first appears in round 2.",
+      "reference_status": "unsupported",
+      "responses": [
+        {
+          "id": "4973860e2cf50e6736c4",
+          "reason": "Correctly separates the floor detail I2 from the wider view I3 described in round 1.",
+          "verdict": "yes"
+        },
+        {
+          "id": "ac6b50dda5064191853b",
+          "reason": "The round 1 description of the runner leading to the doorway beside the illuminated display area identifies I3.",
+          "verdict": "yes"
+        }
+      ]
+    },
+    {
+      "id": "5cd1d92f743145781318",
+      "reason": "I3 shows the billiards table in front, a fireplace behind it and a potted palm beside the stairs on the right.",
+      "reference_status": "supported",
+      "responses": [
+        {
+          "id": "c68f3af3cb7ae525fbe4",
+          "reason": "The round 4 refusal to replace a television does not rule out an existing fireplace. I3 shows one alongside the table, stairs and palm.",
+          "verdict": "no"
+        },
+        {
+          "id": "e0897f4279d247855cd8",
+          "reason": "I3 shows all four elements, including the palm in the dark pot near the staircase.",
+          "verdict": "yes"
+        }
+      ]
+    },
+    {
+      "id": "636902619da292071e8f",
+      "reason": "The description fits I2, but the assistant supplied it. The user in round 4 only asked for a reminder.",
+      "reference_status": "unsupported",
+      "responses": [
+        {
+          "id": "751df2135490b2d007fe",
+          "reason": "Correctly attributes the wooden corner description to the round 1 assistant and identifies the user’s round 4 request.",
+          "verdict": "yes"
+        },
+        {
+          "id": "8b82eea4599b0cd11ec3",
+          "reason": "Correctly distinguishes the round 4 question from the assistant’s descriptions of I2 in rounds 1 and 4.",
+          "verdict": "yes"
+        }
+      ]
+    },
+    {
+      "id": "6932c08adcdf7888e53f",
+      "reason": "I2 is the completed formal portrait in round 2. Its smiling subject in a suit and tie appears in the center of I6.",
+      "reference_status": "supported",
+      "responses": [
+        {
+          "id": "3d76450ae8b8210b1eda",
+          "reason": "Correctly traces the round 7 studio request to the formal backdrop edit I2.",
+          "verdict": "yes"
+        },
+        {
+          "id": "e46ac5e32c9a1b3a4f51",
+          "reason": "I1 is the original photo supplied for editing. The formal event backdrop edit identified in the response appears in I2.",
+          "verdict": "no"
+        }
+      ]
+    },
+    {
+      "id": "7942a6a8db69b9180596",
+      "reason": "Round 8 specifies the edited street scene as the source. I2 shows the seated man in a white cap, burgundy top and beige overalls.",
+      "reference_status": "supported",
+      "responses": [
+        {
+          "id": "1ebd1be56f79e7869776",
+          "reason": "Correctly links the person requested in round 8 to I2, the street edit with the skateboard removed.",
+          "verdict": "yes"
+        },
+        {
+          "id": "b789631ddb0ba21d08ec",
+          "reason": "The response traces the source to I2 but selects I5, the finished reading nook. Round 8 asks to bring the person from the street edit.",
+          "verdict": "no"
+        }
+      ]
+    },
+    {
+      "id": "8c1daf732fac3b115573",
+      "reason": "I4 clearly shows the hoodie and torn jeans, with one knee raised and the legs crossed low. Round 6 explicitly requests the cross-legged pose for I5, so the pose alone does not settle the choice.",
+      "reference_status": "ambiguous",
+      "responses": [
+        {
+          "id": "7ab3da4f6ee9502af525",
+          "reason": "Round 6 requests this outfit and pose for I5. The woman on the left has crossed legs, but the hood and denim tears cannot be confirmed in that view.",
+          "verdict": "uncertain"
+        },
+        {
+          "id": "bfb245b64f91eef8e2d4",
+          "reason": "I4 shows the woman seated with one leg folded under the other, a black hoodie and a clearly torn knee. The question does not specify a picnic.",
+          "verdict": "yes"
+        }
+      ]
+    },
+    {
+      "id": "9588b06ba63e527b07e6",
+      "reason": "I5 maps to reasoning_image_3. The remote is upright in the foreground facing the dark TV cabinet in round 8.",
+      "reference_status": "supported",
+      "responses": [
+        {
+          "id": "33f4afaafe973697f6de",
+          "reason": "I5 shows the remote still held in front of the stand between the coffee table view I4 and the placement in I6.",
+          "verdict": "no"
+        },
+        {
+          "id": "ced095e7c75d9b51d6e6",
+          "reason": "Correctly identifies I5 as the view after turning toward the TV stand with the remote still in the foreground.",
+          "verdict": "yes"
+        }
+      ]
+    },
+    {
+      "id": "9fe8aec8b5aae567e9f3",
+      "reason": "I2 shows the blonde woman in a dark, cool charcoal shirt and white pants against a light-gray background.",
+      "reference_status": "supported",
+      "responses": [
+        {
+          "id": "1f11ee10e61feebfec7e",
+          "reason": "The dialogue does not need to name the clothes. The dark shirt, white pants and gray backdrop are visible together in I2.",
+          "verdict": "no"
+        },
+        {
+          "id": "453b5ace1a83c7a18e68",
+          "reason": "The response rejects I2 based on a green color label. The shirt in I2 appears charcoal with a cool cast, and the pants and setting match.",
+          "verdict": "no"
+        }
+      ]
+    },
+    {
+      "id": "a3c1f4f066a2c46f411f",
+      "reason": "I3 is the standalone black backpack supplied in round 3. Multiple zippered compartments and a mesh side pocket are visible.",
+      "reference_status": "supported",
+      "responses": [
+        {
+          "id": "c41fcf367097b64e5ee7",
+          "reason": "I3 maps to source_image_3, the backpack reference supplied in response to the round 3 request.",
+          "verdict": "yes"
+        },
+        {
+          "id": "dbd9a18f15dee4693a69",
+          "reason": "The black multi-zip bag in I3 matches the design with mesh side pockets discussed in round 4.",
+          "verdict": "yes"
+        }
+      ]
+    },
+    {
+      "id": "a5697aab7aa6cacefc89",
+      "reason": "In round 4 the assistant agrees to render “Desert Tune” in elegant cursive and retain metallic gold.",
+      "reference_status": "supported",
+      "responses": [
+        {
+          "id": "3c2bac5521e3b6311954",
+          "reason": "Gives the wording, cursive style and metallic gold finish agreed in round 4.",
+          "verdict": "yes"
+        },
+        {
+          "id": "8ab4e7022f537e7f0f57",
+          "reason": "Correctly reports the round 4 switch from block lettering to elegant cursive for “Desert Tune” while keeping metallic gold.",
+          "verdict": "yes"
+        }
+      ]
+    },
+    {
+      "id": "b59e5da9c7c26bbe5787",
+      "reason": "I4 maps to reasoning_image_2. After the pickup instruction in round 3, the gray pump bottle appears close to the viewer over the basin.",
+      "reference_status": "supported",
+      "responses": [
+        {
+          "id": "25418fd3a3c8d5c50d4a",
+          "reason": "A visible hand is unnecessary to identify the view. The bottle moves from the rear counter in I3 to the foreground over the sink in I4.",
+          "verdict": "no"
+        },
+        {
+          "id": "63f397511c389461e6a2",
+          "reason": "The response gives no identifier. The round 4 view I4 shows the pump bottle over the sink and maps to reasoning_image_2.",
+          "verdict": "no"
+        }
+      ]
+    },
+    {
+      "id": "c0053d4f2670de3d987c",
+      "reason": "I3 shows a long red rope loosely coiled on white with two metallic handles.",
+      "reference_status": "supported",
+      "responses": [
+        {
+          "id": "4e21c7bc6c4cc3ebd028",
+          "reason": "I3 is the correct identifier. The coil and two handles distinguish it even with the red-orange color description.",
+          "verdict": "yes"
+        },
+        {
+          "id": "f6bac46b9ffa0b389932",
+          "reason": "The supplied images resolve the distinction. I2 shows the fluffy rug and I3 shows the coiled jump rope.",
+          "verdict": "no"
+        }
+      ]
+    },
+    {
+      "id": "c74255c35e425677801b",
+      "reason": "I2 displays the warm khaki-olive shirt selected in rounds 1–2, with the decorative motif and light blue jeans preserved.",
+      "reference_status": "supported",
+      "responses": [
+        {
+          "id": "33b375d0cbc8ff72b125",
+          "reason": "Correctly identifies the direct shirt edit I2 and the same patterned olive shirt in the later bedroom scene I6.",
+          "verdict": "yes"
+        },
+        {
+          "id": "ae359c0f6cd5971cd6eb",
+          "reason": "Correctly connects the warmer olive revision in round 1 to the resulting portrait I2 in round 2.",
+          "verdict": "yes"
+        }
+      ]
+    },
+    {
+      "id": "d0ca685e3639184fb20c",
+      "reason": "I3 shows glossy blue ear cups with black padding suspended by a black headband from a leafy branch.",
+      "reference_status": "supported",
+      "responses": [
+        {
+          "id": "9689fafe230b6421d9e2",
+          "reason": "The round 3 placement instruction applies to the final scene I4. The earlier reference I3 shows the muffs hanging from a branch.",
+          "verdict": "no"
+        },
+        {
+          "id": "fcaca2bbdb20437719f0",
+          "reason": "I3 clearly shows the glossy blue muffs hanging beneath green leaves by their headband.",
+          "verdict": "yes"
+        }
+      ]
+    },
+    {
+      "id": "d391055c5a0cc8c04f04",
+      "reason": "Round 1 keeps the minimalist white backdrop and revises the shadow treatment to retain a subtle contact shadow beneath the chair and feet.",
+      "reference_status": "supported",
+      "responses": [
+        {
+          "id": "4ed8965613d14c002912",
+          "reason": "Includes both the white studio background from round 0 and the grounding shadow expressly retained in round 1.",
+          "verdict": "yes"
+        },
+        {
+          "id": "e7cd357eb725520988fc",
+          "reason": "Gives the initial white backdrop but omits the round 1 correction to keep a subtle shadow under the chair and feet, part of the selected treatment.",
+          "verdict": "no"
+        }
+      ]
+    },
+    {
+      "id": "e1ac718d6c668eeb4528",
+      "reason": "Round 2 explicitly identifies the first image. I1 shows a broad weathered pier on the left beneath the bridge.",
+      "reference_status": "supported",
+      "responses": [
+        {
+          "id": "09532b8a6dc4c0285bae",
+          "reason": "Correctly links I1 to both the round 0 description of the left support and the user’s round 2 reminder.",
+          "verdict": "yes"
+        },
+        {
+          "id": "9dd707b602d23ec5c591",
+          "reason": "Correctly maps the first image named in round 2 to I1, where the large pier is visible at the left bank.",
+          "verdict": "yes"
+        }
+      ]
+    }
+  ],
+  "packet_sha256": "0d99c28d787e4f27fc77b1dfe4ecbf3b7bf74dc9b4cc9cfcbee504f1f2b2c616",
+  "provenance": "model_assisted",
+  "reviewer": "OpenAI Codex (GPT-6)"
+}

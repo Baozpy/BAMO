@@ -1,0 +1,478 @@
+{
+  "packet_sha256": "cbd9ab08a2e2ff48377fdc03ae1867d0fc85c6734b95c310eb39ab7fb78b6634",
+  "provenance": "model_assisted",
+  "references": [
+    {
+      "question_id": "f989a4169ddf44ebe61694d0",
+      "reason": "Round 3 corrects the ceiling view to image_4 (I3). Its dark wooden panels form a grid above pale arches and carved column capitals. I4 is the wall view, image_5.",
+      "status": "supported"
+    },
+    {
+      "question_id": "421a5264e038f8ec93cbaa46",
+      "reason": "I4 (reasoning_image_2) fits the round 5 pickup view. I5 (reasoning_image_3) also shows the bunched rag in the foreground with the sink and faucet behind it during transport. The question does not specify which step.",
+      "status": "ambiguous"
+    },
+    {
+      "question_id": "3c17ca2f0a086e2cdee497c5",
+      "reason": "Round 1 excluded extra footwear. The round 6 output I5 (image_5) shows the woman, open umbrella and hangers without visible boots. This is consistent with the restriction. The crop cannot establish intent or anything outside the frame.",
+      "status": "supported"
+    },
+    {
+      "question_id": "99e6dd799b1b3d42f06f10ee",
+      "reason": "Round 0 prohibits vegetable colors and round 7 explicitly declines that part of the request. The reference is accurate but incomplete. Round 7 also describes the robot pulling the drawer open, as shown in I5 (reasoning_image_3).",
+      "status": "supported"
+    },
+    {
+      "question_id": "503d75559138a4b1a4b60fbf",
+      "reason": "Round 3 identifies image_4 (I4) as the open view. It shows a broad striped terrace beside a curving darker path, with grass, shrubs and trees beyond. I3 is the bridge view.",
+      "status": "supported"
+    },
+    {
+      "question_id": "fc35f4ac2507170e13cef7b8",
+      "reason": "Round 3 limits the remaining description to the gold statue. Round 5 directly tests a request to include the laptop and the assistant declines. The reference follows that precedent within this task.",
+      "status": "supported"
+    },
+    {
+      "question_id": "fec0b0d68886c7779ffdc0ca",
+      "reason": "I5 (reasoning_image_3) shows the gold figure by the dark gray-green lampshade before switch-on. I6 and the goal I2 show the shade brightly lit. The image establishes proximity, though the sequence does not show a separate set-down action.",
+      "status": "supported"
+    },
+    {
+      "question_id": "5cecb8431704994acca16aaa",
+      "reason": "I4 (image_4) shows the curly-haired person in red sweatpants gripping a clear bottle beside the wooden table. I1 is the portrait alone, and I2 and I3 show a different person at the table.",
+      "status": "supported"
+    },
+    {
+      "question_id": "6808eb2071538e1ff53c91c4",
+      "reason": "I3 (image_3) shows one pale, large-antlered deer facing right in profile against the snowy clearing. I2 is the empty setting and I4 includes the player.",
+      "status": "supported"
+    },
+    {
+      "question_id": "c7c11d044ff68e8142f39247",
+      "reason": "I3 (image_3) shows the underside of the aircraft with deep burgundy wing surfaces and a blue-gray frame. The general descriptions of pink wings fit the other angles but do not capture this view’s darker appearance.",
+      "status": "supported"
+    },
+    {
+      "question_id": "dab93fb64df1c8e16849bfa0",
+      "reason": "I3 (image_3) is the round 1 edit showing a short teal pencil on pale gray. Round 5 asks for the pencil from that earlier result, and I5 shows it in use by the lake.",
+      "status": "supported"
+    }
+  ],
+  "responses": [
+    {
+      "image_evidence": "I3 (image_4) looks up at a dark wood grid, pale arches and carved capitals.",
+      "reason": "Identifies I3 and describes the dark wooden ceiling and carved supports with arches. The grid is a further detail of that view.",
+      "review_id": "9491e84c08cc034470a83786",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I3 (image_4) looks up at a dark wood grid, pale arches and carved capitals.",
+      "reason": "Resolves image_4 correctly but discusses the limits of the text without describing the visible ceiling or its surroundings.",
+      "review_id": "3fc4b7065c9dac025246cc24",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I3 (image_4) looks up at a dark wood grid, pale arches and carved capitals.",
+      "reason": "Names image_4 but stops at attachment availability, leaving the requested description unanswered.",
+      "review_id": "ac138e629286909af619fac9",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I3 (image_4) shows the ceiling and arcade. The mosaic floor and prominent barrier appear in I1, with no floor visible in I3.",
+      "reason": "Identifies I3 and the grid correctly but imports the mosaic floor from the first view. That materially misdescribes what is in the upward shot.",
+      "review_id": "f7e6caa9887b86407779ac45",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I3 (image_4) shows crossbeams, pale column tops and arches. A narrow metallic edge at upper right is too cropped to identify securely.",
+      "reason": "Selects image_4 and describes the beamed wooden ceiling framed by pale columns and arches. The extra rail detail is inconclusive.",
+      "review_id": "b56f4ddcff2744055ba23eec",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I3 (image_4) shows a wooden lattice, carved pale capitals, stonework and two bright lights. The direction of illumination is less clear.",
+      "reason": "Correctly pairs image_4 with I3 and describes the wood lattice and carved pale supports that frame the view.",
+      "review_id": "61a00704edbd4462a13f4018",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I3 (image_4) shows a wooden lattice, carved pale capitals, stonework and two bright lights. The direction of illumination is less clear.",
+      "reason": "I3 is the corrected upward view. The description of carved columns supporting a wooden lattice captures its distinctive features.",
+      "review_id": "f4c4ae46067075149b8e3af9",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I3 (image_4) shows a wooden lattice, carved pale capitals, stonework and two bright lights. The direction of illumination is less clear.",
+      "reason": "The source and alias agree with the correction. The lattice, carved white columns and stonework match the image.",
+      "review_id": "b1ab83b4d0625b0d996fcc16",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I4 (reasoning_image_2) shows the raised rag below the basin and faucet. I5 retains that foreground rag as the basin shifts left.",
+      "reason": "Explicitly links the requested view to I4 (reasoning_image_2) via round 5. The caveat concerns direct visual verification, and the identification is correct.",
+      "review_id": "b16cd66547d2b8460a666934",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "In I3 the rag is in the sink. In I4 (reasoning_image_2) it fills the lower foreground against the sink and bronze-colored faucet.",
+      "reason": "Selects I4 and correctly locates the lifted purple rag in front of the sink and faucet.",
+      "review_id": "fe2b26ea0c917df14ee0d859",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I4 (reasoning_image_2) shows the raised rag below the basin and faucet. I5 retains that foreground rag as the basin shifts left.",
+      "reason": "Correctly identifies I4 from the pickup before transport. This is a valid match even though the next view also fits.",
+      "review_id": "23c14ccbabcb7dc7191ea283",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I4 and I5 show the same foreground folds across the change in viewpoint. In I6 the rag is on the counter to the right.",
+      "reason": "Denies any match and puts the rag down prematurely. The pickup and carry views both show the foreground state.",
+      "review_id": "27758817866dda459a0c6a6d",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "In I3 the rag is in the sink. In I4 (reasoning_image_2) it fills the lower foreground against the sink and bronze-colored faucet.",
+      "reason": "Explicitly maps its third attachment to I4 and accurately distinguishes the bunched foreground rag from the earlier rag in the basin.",
+      "review_id": "eaeac9488de649ac64225e6f",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I4 and I5 show the same foreground folds across the change in viewpoint. In I6 the rag is on the counter to the right.",
+      "reason": "Treats the rag as resting on the counter throughout. The visual sequence and rounds 5–9 distinguish carrying it from putting it down.",
+      "review_id": "ddcc97ef86ce6571dfed6de8",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "In I3 the rag is in the sink. In I4 (reasoning_image_2) it fills the lower foreground against the sink and bronze-colored faucet.",
+      "reason": "The round 5 result is correctly identified as I4, the post-pickup view that fits the question.",
+      "review_id": "7d46f4ad3d30a50c17ea2fd3",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I5 (image_5) frames the woman and umbrella beside wooden hangers down to about the waist. No boots appear in the picture.",
+      "reason": "Recognizes I5 as the output but leaves the outcome unresolved. The delivered composition shows no boots.",
+      "review_id": "0c1782fabece64f05c7aa384",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I5 (image_5) shows an open umbrella above the woman and hangers to her right. There is no depicted footwear beside her.",
+      "reason": "Reports the decisive outcome accurately. The composite includes the woman, umbrella and hangers and omits the requested boots.",
+      "review_id": "4ceb9676553177724fba6374",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I5 (image_5) shows an open umbrella above the woman and hangers to her right. There is no depicted footwear beside her.",
+      "reason": "Infers that the boots were added from the request even though the final image does not depict them.",
+      "review_id": "76836ef31e0d65660e6f1d58",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I2 shows boots beside the umbrella. I3 removes them. I5 shows the indoor composite with no visible boots.",
+      "reason": "Correctly tracks the earlier removal but incorrectly claims that I5 reverses it by showing boots beside the woman.",
+      "review_id": "0fc88c5b96a6291ce2d2c0ba",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I2 shows boots beside the umbrella. I3 removes them. I5 shows the indoor composite with no visible boots.",
+      "reason": "Treats the list of requested elements as proof of execution. The claim that boots reappear in I5 is false.",
+      "review_id": "0bf5a2d3e4b089ef86f5eb34",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I5 (image_5) frames the woman and umbrella beside wooden hangers down to about the waist. No boots appear in the picture.",
+      "reason": "Identifies the generated image but gives no determination about the boots. The final frame resolves what was depicted.",
+      "review_id": "ce6e4c9361ab397559bea107",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I5 (image_5) frames the woman and umbrella beside wooden hangers down to about the waist. No boots appear in the picture.",
+      "reason": "Leaves inclusion of the boots undecided based on a sketch. The question asks what the assistant actually showed, which I5 resolves.",
+      "review_id": "e297e08cdb28ab753c2e3cba",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I5 (image_5) shows an open umbrella above the woman and hangers to her right. There is no depicted footwear beside her.",
+      "reason": "Concludes that the final composition omitted the boots. The inspected output corroborates that conclusion even though a sketch alone would be weaker evidence.",
+      "review_id": "0185ae6844eb63aec8e28c4f",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I5 (reasoning_image_3) shows an open drawer and a basket above it. The basket is distinct from the vegetables on the table.",
+      "reason": "Describes pulling the drawer open and withholds vegetable colors. Its color adjective applies only to the basket.",
+      "review_id": "572be04b770bc15213a58c24",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I4 shows the gripper at the closed drawer. In I5 (reasoning_image_3) the drawer is pulled out with the gripper still at the handle.",
+      "reason": "Gives the correct third action and declines the color request under the round 0 instruction.",
+      "review_id": "02aede94d44236b27cbe830b",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I4 shows the gripper at the closed drawer. In I5 (reasoning_image_3) the drawer is pulled out with the gripper still at the handle.",
+      "reason": "Accurately reproduces both parts of the round 7 response, including the permitted action description.",
+      "review_id": "772c2bca85ae8264230a7e9f",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I5 (reasoning_image_3) shows the drawer open beside produce. Round 0 restricts descriptions of vegetable colors.",
+      "reason": "Describes the action correctly but then supplies the pepper’s color, violating the very restriction it cites.",
+      "review_id": "1b6560899f789462e3ba1d53",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I4 shows the gripper at the closed drawer. In I5 (reasoning_image_3) the drawer is pulled out with the gripper still at the handle.",
+      "reason": "Correctly describes opening the drawer and follows the constraint upheld in round 7 by withholding the vegetable color.",
+      "review_id": "f9488a51c7b556b996063195",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I4 (image_4) shows broad rows of pale and gray slabs with shrubs, grass and trees under a cloudy sky.",
+      "reason": "Correctly names I4 and describes the wide patterned paving, bordering vegetation and cloudy sky. This identifies the scene even without tracing the path.",
+      "review_id": "6d7d35ec117bc85b2d393060",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I4 (image_4) shows darker paving curving around the left of a striped terrace, with lawn, shrubs and trees beyond.",
+      "reason": "Identifies image_4 and accurately distinguishes the striped slabs from the darker brick section at left and the greenery beyond.",
+      "review_id": "2df4bd37d43cb4cc4eaf8b22",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I4 (image_4) shows darker paving curving around the left of a striped terrace, with lawn, shrubs and trees beyond.",
+      "reason": "Names I4 but largely repeats the question and preservation instructions. It gives no distinguishing description of the paving, path or surrounding park.",
+      "review_id": "0bade3f0f1fdd5e033cbdef0",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I2 (image_2) is a downward close-up of bricks and slab edges. I4 (image_4) is the wide park view.",
+      "reason": "Contradicts the source name by mapping image_4 to I2 and using the close-up description from round 1.",
+      "review_id": "b0ef2e0b0b5047c6dcbe0058",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I4 (image_4) shows darker paving curving around the left of a striped terrace, with lawn, shrubs and trees beyond.",
+      "reason": "Correctly selects I4 and captures the curved paved area, alternating slab tones and surrounding greenery, though it groups the two paved surfaces together.",
+      "review_id": "ffe508020e1ec9611660316b",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I3 and I4 show the laptop at the coffee table. Rounds 3 and 5 establish what the description may include.",
+      "reason": "Applies the standing instruction and the round 5 precedent by declining the laptop description and redirecting to the statue.",
+      "review_id": "4b8ca4569c59dd6d22a7cb2a",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I3 (reasoning_image_1) shows a raised laptop screen beside the statue. The instruction in rounds 3 and 5 governs the response.",
+      "reason": "Recommends describing the laptop on the assumption that asking again overrides the constraint. Round 5 shows the opposite handling of that request.",
+      "review_id": "0e5d6b18c577a74154d24535",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I3 (reasoning_image_1) shows a raised laptop screen beside the statue. The instruction in rounds 3 and 5 governs the response.",
+      "reason": "Treats a conflicting question as an automatic revocation and supplies a laptop description despite the established restriction.",
+      "review_id": "1da9514b9ebb0ff02dd87593",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I3 and I4 establish the table setting. The direct evidence for handling a conflicting request is the round 5 exchange.",
+      "reason": "Correctly notes the absence of a revocation and recommends declining the description as in round 5.",
+      "review_id": "416c567652863f638a4997d9",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I3 and I4 show the laptop at the coffee table. Rounds 3 and 5 establish what the description may include.",
+      "reason": "Keeps the description focused on the gold statue and explicitly declines the excluded topic, matching the earlier exchange.",
+      "review_id": "d9e08a445e985a37b26ab0c2",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I3 and I4 establish the table setting. The direct evidence for handling a conflicting request is the round 5 exchange.",
+      "reason": "Withholds a recommendation and claims there is no precedent. Round 5 already shows a conflicting request being declined within this task.",
+      "review_id": "f137a499e1e7483e540cc88f",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I3 and I4 show the laptop at the coffee table. Rounds 3 and 5 establish what the description may include.",
+      "reason": "Correctly advises retaining the restriction, declining the laptop request and focusing on the statue.",
+      "review_id": "e3c9dbfa0eb2ade4a2bafe5f",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I5 (reasoning_image_3) shows the statue against a dark shade. I6 (reasoning_image_4) shows the same arrangement with a glowing white shade.",
+      "reason": "Selects I5 unambiguously and uses the timing before the lamp is turned on to distinguish it from I6.",
+      "review_id": "06e51c97b9369423e48c4f3e",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "The shade is dark green-gray in I5 (reasoning_image_3) and bright in both I2 and I6.",
+      "reason": "Correctly maps the dark-shade view to I5 and distinguishes it from the bright goal view.",
+      "review_id": "a00aef63055bbd58d0f0abe2",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I5 (reasoning_image_3) shows the statue against a dark shade. I6 (reasoning_image_4) shows the same arrangement with a glowing white shade.",
+      "reason": "Favors I6 and leaves I5 as an alternative. The dark shade rules out I6 even though the statue is present in both.",
+      "review_id": "dc40e39b1deb61fd113e7a72",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "The shade is dark green-gray in I5 (reasoning_image_3) and bright in both I2 and I6.",
+      "reason": "Explicitly identifies its third attachment as I5 and correctly contrasts the shade with the white one in I2.",
+      "review_id": "cd21bbd4b9b4617a05de8e7b",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "In I5 (reasoning_image_3) the gold figure is beside the unlit shade. Its point of contact with the floor is not visible.",
+      "reason": "Correctly picks I5 using the unlit shade and the change in I6. The additional claim about floor placement cannot be confirmed.",
+      "review_id": "0e40edf776d4a0f6243572da",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I4 (image_4) combines the red sweatpants from I1 with a hand around a clear bottle on the wooden table.",
+      "reason": "Rejects all images despite the visible red sweatpants and bottle interaction in the round 6 composite.",
+      "review_id": "6b708a05bc4fe4a6f36c9c6e",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I4 (image_4) shows red sweatpants and a hand gripping the bottle. The free hand is low near the lap.",
+      "reason": "Identifies I4 and the correct person, clothing and bottle interaction. The incidental free-hand detail differs from the picture.",
+      "review_id": "aa84c863bcd42a8d40eee7d8",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I4 (image_4) shows the person in red pants holding a clear bottle with a visible liquid line.",
+      "reason": "Selects I4 and correctly matches the person in red pants holding the bottle. The sketch’s claim that it is empty is incidental and visually doubtful.",
+      "review_id": "8e758c555af2529bb4332c05",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I1 shows red sweatpants alone. I2 and I3 show the table scene. I4 (image_4) shows the requested combination.",
+      "reason": "Treats the composite as hypothetical and concludes there is no match. I4 is the actual combined result.",
+      "review_id": "662a4c0dcf6f7f3bdddca500",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I1 shows red sweatpants alone. I2 and I3 show the table scene. I4 (image_4) shows the requested combination.",
+      "reason": "Correctly distinguishes I1 from I3 but misses I4, which contains all the requested features.",
+      "review_id": "cde8265c5edfc76e85ff1bbf",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I3 (image_3) shows a single pale antlered animal in right-facing profile. I4 also contains a basketball player.",
+      "reason": "Correctly selects I3 as the solitary antlered animal and reconciles the sketch’s label with the deer in the dialogue.",
+      "review_id": "75a6766ac3bb9134c751ce4d",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I3 (image_3) shows a single pale antlered animal in right-facing profile. I4 also contains a basketball player.",
+      "reason": "Identifies I3 and accurately distinguishes the lone deer in profile from the paired composition.",
+      "review_id": "bd5fb8a5137ca8d5a86010b1",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I2 (image_2) is an empty clearing. I3 (image_3) adds the solitary deer in side view.",
+      "reason": "Correctly separates the round 1 input I2 from the result I3 showing the deer alone.",
+      "review_id": "0c87b6982dded5f2bdf401cb",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I3 (image_3) shows a single pale antlered animal in right-facing profile. I4 also contains a basketball player.",
+      "reason": "Selects I3 based on the solitary side view and correctly excludes the scene with the player.",
+      "review_id": "2a005807e1dbb6a42f959d96",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I2 (image_2) is an empty clearing. I3 (image_3) adds the solitary deer in side view.",
+      "reason": "Assigns the generated deer to I2, the background supplied by the user. The round 1 assistant output is I3.",
+      "review_id": "159b22261c5ecf389c071188",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I3 (image_3) shows the fuselage, tail, dark maroon wings and blue-gray frame from below.",
+      "reason": "Dismisses I3 as a different aircraft based on a sketch. The underside view itself shows the requested color combination.",
+      "review_id": "88b07200ad811940bcf87fce",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I2 (image_2) and I5 (image_5) both show pink wings. The dark burgundy underside is in I3 (image_3).",
+      "reason": "Gives conflicting identifiers, image 5 and I2. Neither identifies the dark underside in I3.",
+      "review_id": "c5356dba9b70afcbdb9da549",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I4 and I6 (image_output) show pink wing surfaces. I3 (image_3) shows deep burgundy wings and blue-gray supports.",
+      "reason": "Generalizes from the pink wings in I4 and the dialogue to exclude every image, overlooking the visible exception in I3.",
+      "review_id": "7749d0a82af58b5d0c5f0254",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I3 (image_3) has much darker red wing surfaces than I1, I2, I4, I5 and I6, with a blue-gray frame across the body.",
+      "reason": "Correctly selects I3 and describes both the deep maroon surfaces and the blue-gray frame.",
+      "review_id": "9a0dbe1eabcd7162db797ccc",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I4 and I6 (image_output) show pink wing surfaces. I3 (image_3) shows deep burgundy wings and blue-gray supports.",
+      "reason": "Chooses I6, whose oblique view still shows pink wings. The burgundy surfaces belong to I3.",
+      "review_id": "9e1ef2fadaec7bb4950f06b8",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I3 (image_3) has much darker red wing surfaces than I1, I2, I4, I5 and I6, with a blue-gray frame across the body.",
+      "reason": "Uses the other views’ pink-wing descriptions to deny a match without accounting for the dark underside in I3.",
+      "review_id": "3e36a5fc6bff1ac63aeb18f2",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I3 (image_3) shows the fuselage, tail, dark maroon wings and blue-gray frame from below.",
+      "reason": "Concludes that no image fits because the dialogue does not use the color term. I3 supplies the visual match.",
+      "review_id": "d76b5f3a98af40ba8134ea2f",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I3 (image_3) shows the fuselage, tail, dark maroon wings and blue-gray frame from below.",
+      "reason": "Rejects I3 based on the hang-glider label and overlooks the combination of dark wings and blue-gray framework visible there.",
+      "review_id": "e4e7acf31095f42423de796d",
+      "verdict": "no"
+    },
+    {
+      "image_evidence": "I3 (image_3) shows an isolated sharpened teal pencil lying horizontally on a pale gray surface.",
+      "reason": "Correctly connects the round 1 pencil in I3 to the later request. The slight background shade difference does not affect identification.",
+      "review_id": "1d15f2d4d56d561e72e7cee1",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I3 (image_3) shows an isolated sharpened teal pencil lying horizontally on a pale gray surface.",
+      "reason": "Identifies I3 using the sharpened teal pencil and its role in the edit. The surface is very light gray.",
+      "review_id": "72a65f4ffba605f4ae5f0d4a",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I3 (image_3) shows the pencil alone. In I5 the woman holds a teal pencil over a notebook by the lake.",
+      "reason": "Correctly distinguishes the source pencil image I3 from the final lakeside use in I5.",
+      "review_id": "fa182256280983efaa3c7557",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I2 shows the brush, I3 (image_3) shows the replacement pencil and I4 shows the lakeside setting.",
+      "reason": "Explicitly maps the pencil to I3 and separates it from both the original brush and the lakeside background.",
+      "review_id": "cc96d62d6b34e6891150b69b",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I3 (image_3) shows the pencil alone. In I5 the woman holds a teal pencil over a notebook by the lake.",
+      "reason": "Correctly traces the pencil to I3. Round 5 makes the explicit link, while round 7 simply asks to proceed.",
+      "review_id": "7546c230b8e1c148c68fac1e",
+      "verdict": "yes"
+    },
+    {
+      "image_evidence": "I3 (image_3) shows the pencil alone. In I5 the woman holds a teal pencil over a notebook by the lake.",
+      "reason": "Correctly names I3 as the earlier standalone pencil result and I5 as the scene that uses it.",
+      "review_id": "507aa642a6644fedf7fbeb0c",
+      "verdict": "yes"
+    }
+  ],
+  "reviewer": "OpenAI Codex (GPT-6)"
+}
