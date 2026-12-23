@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+<rect width="900" height="650" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#17202A" font-size="13">
+<text x="25" y="30" font-size="21" font-weight="bold">Step51A — H4 episode risk and observed receipt cost</text>
+<text x="25" y="52">Retrospective development only | 20 episodes / 80 queries | no certified risk or deployment latency</text>
+<text x="25.000" y="95.000" >Receipt-wall saving (%)</text>
+<text x="25.000" y="395.000" >Observed harmed episodes (%)</text>
+<line x1="90.000" y1="310.000" x2="850.000" y2="310.000" stroke="#D5D8DC" />
+<text x="80.000" y="314.000" text-anchor="end">0</text>
+<line x1="90.000" y1="260.000" x2="850.000" y2="260.000" stroke="#D5D8DC" />
+<text x="80.000" y="264.000" text-anchor="end">10</text>
+<line x1="90.000" y1="210.000" x2="850.000" y2="210.000" stroke="#D5D8DC" />
+<text x="80.000" y="214.000" text-anchor="end">20</text>
+<line x1="90.000" y1="160.000" x2="850.000" y2="160.000" stroke="#D5D8DC" />
+<text x="80.000" y="164.000" text-anchor="end">30</text>
+<line x1="90.000" y1="110.000" x2="850.000" y2="110.000" stroke="#D5D8DC" />
+<text x="80.000" y="114.000" text-anchor="end">40</text>
+<line x1="90.000" y1="590.000" x2="850.000" y2="590.000" stroke="#D5D8DC" />
+<text x="80.000" y="594.000" text-anchor="end">0</text>
+<line x1="90.000" y1="500.000" x2="850.000" y2="500.000" stroke="#D5D8DC" />
+<text x="80.000" y="504.000" text-anchor="end">10</text>
+<line x1="90.000" y1="410.000" x2="850.000" y2="410.000" stroke="#D5D8DC" />
+<text x="80.000" y="414.000" text-anchor="end">20</text>
+<line x1="90.000" y1="110.000" x2="90.000" y2="310.000" stroke="#D5D8DC" />
+<line x1="90.000" y1="410.000" x2="90.000" y2="590.000" stroke="#D5D8DC" />
+<text x="90.000" y="608.000" text-anchor="middle">0</text>
+<line x1="280.000" y1="110.000" x2="280.000" y2="310.000" stroke="#D5D8DC" />
+<line x1="280.000" y1="410.000" x2="280.000" y2="590.000" stroke="#D5D8DC" />
+<text x="280.000" y="608.000" text-anchor="middle">5</text>
+<line x1="470.000" y1="110.000" x2="470.000" y2="310.000" stroke="#D5D8DC" />
+<line x1="470.000" y1="410.000" x2="470.000" y2="590.000" stroke="#D5D8DC" />
+<text x="470.000" y="608.000" text-anchor="middle">10</text>
+<line x1="660.000" y1="110.000" x2="660.000" y2="310.000" stroke="#D5D8DC" />
+<line x1="660.000" y1="410.000" x2="660.000" y2="590.000" stroke="#D5D8DC" />
+<text x="660.000" y="608.000" text-anchor="middle">15</text>
+<line x1="850.000" y1="110.000" x2="850.000" y2="310.000" stroke="#D5D8DC" />
+<line x1="850.000" y1="410.000" x2="850.000" y2="590.000" stroke="#D5D8DC" />
+<text x="850.000" y="608.000" text-anchor="middle">20</text>
+<text x="470.000" y="636.000" text-anchor="middle">Target episode harm budget (%)</text>
+<line x1="90.000" y1="590.000" x2="850.000" y2="410.000" stroke="#7B7D7D" stroke-dasharray="4 4"/>
+<text x="730.000" y="402.000" >Budget line</text>
+<line x1="100.000" y1="74.000" x2="122.000" y2="74.000" stroke="#21618C" stroke-width="3"/>
+<text x="128.000" y="78.000" >Held-fold policy</text>
+<polyline points="90.000,305.639 280.000,305.639 470.000,293.032 660.000,291.595 850.000,286.374" stroke="#21618C" stroke-width="2.6" fill="none"/>
+<circle cx="90.000" cy="305.639" r="4" fill="#21618C"/>
+<circle cx="280.000" cy="305.639" r="4" fill="#21618C"/>
+<circle cx="470.000" cy="293.032" r="4" fill="#21618C"/>
+<circle cx="660.000" cy="291.595" r="4" fill="#21618C"/>
+<circle cx="850.000" cy="286.374" r="4" fill="#21618C"/>
+<polyline points="90.000,590.000 280.000,590.000 470.000,545.000 660.000,545.000 850.000,545.000" stroke="#21618C" stroke-width="2.6" fill="none"/>
+<circle cx="90.000" cy="590.000" r="4" fill="#21618C"/>
+<circle cx="280.000" cy="590.000" r="4" fill="#21618C"/>
+<circle cx="470.000" cy="545.000" r="4" fill="#21618C"/>
+<circle cx="660.000" cy="545.000" r="4" fill="#21618C"/>
+<circle cx="850.000" cy="545.000" r="4" fill="#21618C"/>
+<line x1="350.000" y1="74.000" x2="372.000" y2="74.000" stroke="#A04000" stroke-width="3"/>
+<text x="378.000" y="78.000" >Query oracle (hindsight)</text>
+<polyline points="90.000,154.691 280.000,145.310 470.000,139.850 660.000,134.495 850.000,130.179" stroke="#A04000" stroke-width="2.6" fill="none"/>
+<circle cx="90.000" cy="154.691" r="4" fill="#A04000"/>
+<circle cx="280.000" cy="145.310" r="4" fill="#A04000"/>
+<circle cx="470.000" cy="139.850" r="4" fill="#A04000"/>
+<circle cx="660.000" cy="134.495" r="4" fill="#A04000"/>
+<circle cx="850.000" cy="130.179" r="4" fill="#A04000"/>
+<polyline points="90.000,590.000 280.000,545.000 470.000,500.000 660.000,455.000 850.000,410.000" stroke="#A04000" stroke-width="2.6" fill="none"/>
+<circle cx="90.000" cy="590.000" r="4" fill="#A04000"/>
+<circle cx="280.000" cy="545.000" r="4" fill="#A04000"/>
+<circle cx="470.000" cy="500.000" r="4" fill="#A04000"/>
+<circle cx="660.000" cy="455.000" r="4" fill="#A04000"/>
+<circle cx="850.000" cy="410.000" r="4" fill="#A04000"/>
+<line x1="600.000" y1="74.000" x2="622.000" y2="74.000" stroke="#6C3483" stroke-width="3"/>
+<text x="628.000" y="78.000" >Image oracle (hindsight)</text>
+<polyline points="90.000,237.195 280.000,209.770 470.000,192.775 660.000,182.740 850.000,172.720" stroke="#6C3483" stroke-width="2.6" fill="none"/>
+<circle cx="90.000" cy="237.195" r="4" fill="#6C3483"/>
+<circle cx="280.000" cy="209.770" r="4" fill="#6C3483"/>
+<circle cx="470.000" cy="192.775" r="4" fill="#6C3483"/>
+<circle cx="660.000" cy="182.740" r="4" fill="#6C3483"/>
+<circle cx="850.000" cy="172.720" r="4" fill="#6C3483"/>
+<polyline points="90.000,590.000 280.000,545.000 470.000,500.000 660.000,455.000 850.000,410.000" stroke="#6C3483" stroke-width="2.6" fill="none"/>
+<circle cx="90.000" cy="590.000" r="4" fill="#6C3483"/>
+<circle cx="280.000" cy="545.000" r="4" fill="#6C3483"/>
+<circle cx="470.000" cy="500.000" r="4" fill="#6C3483"/>
+<circle cx="660.000" cy="455.000" r="4" fill="#6C3483"/>
+<circle cx="850.000" cy="410.000" r="4" fill="#6C3483"/>
+</g></svg>
