@@ -122,7 +122,7 @@ No new BAMO experiment, data acquisition, calibration, or tuning is authorized b
 - The later studies include small, clustered samples and repeated development exposure. Certified independent real-world confirmation was not established for the final method route.
 - Recorded latency depends on the execution environment, model state, caching, rendering, and request order. The measurements should not be interpreted as hardware-independent cost laws.
 - Code, third-party benchmark material, derived annotations, checkpoints, logs, and manifests may have different access and licensing conditions. Repository availability does not grant redistribution or reuse rights. Use only material whose applicable permissions have been verified. Raw data, private receipts, and approval records are not intended as a public data release.
-- ChatGPT assisted with literature checks, mathematical and code development, diagnostics, and writing. Claude assisted with simulated advisory/technical review, consistency checks, literature verification, and statistical diagnostics. Local Qwen and Gemma, and researcher-reported DeepSeek-assisted review, served stage-specific research roles. These activities do not constitute independent human verification. The human researcher remains responsible for the work and its claims.
+- Local Qwen and Gemma, and researcher-reported DeepSeek-assisted review, served stage-specific research roles. These activities do not constitute independent human verification. 
 
 ## 8. Project status and future use
 
